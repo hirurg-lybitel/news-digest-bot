@@ -1,865 +1,1050 @@
 {
   "model": "gpt-4o-mini",
-  "periodHours": 11.947607222222222,
-  "poolSize": 79,
-  "candidateCount": 79,
+  "periodHours": 11.900276111111111,
+  "poolSize": 99,
+  "candidateCount": 80,
   "maxStories": 30,
   "telegramTopN": 10,
   "candidates": [
     {
       "index": 1,
-      "title": "Victorian election 2026 live updates: polls point to Coalition win over Labor in state election results – latest news",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb"
+      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html"
     },
     {
       "index": 2,
+      "title": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html"
+    },
+    {
+      "index": 3,
+      "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+    },
+    {
+      "index": 4,
+      "title": "Afghanistan: Several killed in blast near middle school",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 5,
       "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html"
     },
     {
-      "index": 3,
-      "title": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html"
-    },
-    {
-      "index": 4,
-      "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html"
-    },
-    {
-      "index": 5,
-      "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh"
-    },
-    {
       "index": 6,
-      "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine"
+      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 7,
-      "title": "Behind India’s IIT dream: Student suicides and gaps in support",
+      "title": "Dozens reported killed in series of Myanmar air attacks",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/behind-indias-iit-dream-student-suicides-and-gaps-in-support?traffic_source=rss"
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
     },
     {
       "index": 8,
-      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss"
+      "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 9,
-      "title": "UN chief frontrunner urged to speak out over Albanese detention",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/un-chief-frontrunner-urged-to-speak-out-over-albanese-detention-2?traffic_source=rss"
+      "title": "Counter-terrorism police watching far-right group who pose as security guards",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk"
     },
     {
       "index": 10,
-      "title": "‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss"
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 11,
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
+      "title": "Google told to cease building Belgian datacentre over lack of planning permit",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits"
     },
     {
       "index": 12,
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss"
+      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss"
     },
     {
       "index": 13,
-      "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
-      "source": "The Block",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571"
+      "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss"
     },
     {
       "index": 14,
-      "title": "The split-second teamwork behind an F1 pit stop",
+      "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/the-split-second-teamwork-behind-an-f1-pit-stop?traffic_source=rss"
+      "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss"
     },
     {
       "index": 15,
-      "title": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss"
+      "title": "Latest news bulletin | November 28th, 2026 – Evening",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-evening"
     },
     {
       "index": 16,
-      "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss"
+      "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit"
     },
     {
       "index": 17,
-      "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria"
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 18,
-      "title": "Polls open in Taiwan's closely watched local elections",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/polls-open-in-taiwan-s-closely-watched-local-elections/a-80083086?maca=en-rss-en-all-1573-rdf"
+      "title": "Department for Work and Pensions confirms cyber-attack on its systems",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
     },
     {
       "index": 19,
-      "title": "Bulgarians demand action by French after Marseille match violence",
+      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/bulgarians-demand-action-by-french-after-marseille-match-violence?traffic_source=rss"
+      "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss"
     },
     {
       "index": 20,
-      "title": "Hunted beyond borders: Allegations of Tanzanian repression in Kenya",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/hunted-beyond-borders-allegations-of-tanzanian-repression-in-kenya?traffic_source=rss"
+      "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa"
     },
     {
       "index": 21,
-      "title": "Taiwan votes in local elections to choose mayors, other leaders",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders?traffic_source=rss"
+      "title": "Albania: Clashes erupt at anti-government protest in Tirana",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 22,
-      "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss"
+      "title": "Why Russia Is Erasing Stalin’s Crimes",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html"
     },
     {
       "index": 23,
-      "title": "Israel kills two MSF staff in targeted strike on Gaza clinic",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss"
+      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html"
     },
     {
       "index": 24,
-      "title": "Princess Kate’s Cancer Documentary ‘Heal’: 3 Takeaways",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html"
-    },
-    {
-      "index": 25,
-      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 26,
-      "title": "Nigeria's 'ultimate hard man' who become an online meme",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 27,
-      "title": "Thousands of Puerto Ricans join ‘Day of National Outrage’ protest",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest?traffic_source=rss"
-    },
-    {
-      "index": 28,
-      "title": "Tech Now",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 29,
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 30,
-      "title": "Spain's Sanchez makes final appeal to voters before election",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/spain-s-sanchez-makes-final-appeal-to-voters-before-election/a-80082783?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 31,
-      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 32,
-      "title": "NBC Pulls an Ad That Some Described as Antisemitic",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html"
-    },
-    {
-      "index": 33,
-      "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html"
-    },
-    {
-      "index": 34,
-      "title": "Francesca Albanese seeks apology from Costa Rica after entry ban",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/francesca-albanese-seeks-apology-from-costa-rica-after-entry-ban?traffic_source=rss"
-    },
-    {
-      "index": 35,
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss"
     },
     {
-      "index": 36,
-      "title": "Iran war live: Italy says drone in deadly Kuwait attack was made in Iran",
+      "index": 25,
+      "title": "Violent Protests in Albania: What to Know",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html"
+    },
+    {
+      "index": 26,
+      "title": "How a Cold War Peptide Landed on the F.D.A.’s Agenda",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/science/epitalon-peptide-soviet-history.html"
+    },
+    {
+      "index": 27,
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 28,
+      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown"
+    },
+    {
+      "index": 29,
+      "title": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials"
+    },
+    {
+      "index": 30,
+      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+    },
+    {
+      "index": 31,
+      "title": "California Cities Are Adding Extra Insurance Against El Niño",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html"
+    },
+    {
+      "index": 32,
+      "title": "New York City: Macy’s 100th Thanksgiving Day Parade takes place after historic weather delay",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/11/28/new-york-city-macys-100th-thanksgiving-day-parade-takes-place-after-historic-weather-delay"
+    },
+    {
+      "index": 33,
+      "title": "Mo Salah’s red bus blunder leaves players amused",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss"
+    },
+    {
+      "index": 34,
+      "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html"
+    },
+    {
+      "index": 35,
+      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html"
+    },
+    {
+      "index": 36,
+      "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html"
     },
     {
       "index": 37,
-      "title": "At least eight found dead on migrant boat off Spain’s Canary Islands",
+      "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands?traffic_source=rss"
+      "link": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss"
     },
     {
       "index": 38,
-      "title": "US disables ship attempting to breach Iran blockade",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss"
+      "title": "Germany news: Leftist BSW rules out limiting ties with far-right AfD",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 39,
-      "title": "Purse found of woman, 24, swept from California beach three weeks ago",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/nov/27/purse-found-woman-california-beach-wave"
+      "title": "US environmental agency says no rise in contamination after Iowa detonation",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss"
     },
     {
       "index": 40,
-      "title": "Schools in England must set aside time for pupils to read for pleasure",
+      "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/education/2026/nov/27/schools-in-england-must-set-aside-time-for-pupils-to-read-for-pleasure"
+      "link": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york"
     },
     {
       "index": 41,
-      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599"
     },
     {
       "index": 42,
-      "title": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html"
+      "title": "Being scammed is 'such a challenge to overcome'",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 43,
-      "title": "US disables ship in Gulf of Oman under Iran blockade",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/us-disables-ship-in-gulf-of-oman-under-iran-blockade/a-80082950?maca=en-rss-en-all-1573-rdf"
+      "title": "Violence erupts at anti-government protests in Albania",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss"
     },
     {
       "index": 44,
-      "title": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis",
+      "title": "A.I. Has Upended Math. Is Physics Next?",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html"
+      "link": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html"
     },
     {
       "index": 45,
-      "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss"
+      "title": "Police make 33 arrests as part of child sexual abuse inquiry in Southampton",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton"
     },
     {
       "index": 46,
-      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss"
+      "title": "Albania police, protesters clash as thousands rally against the government",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss"
     },
     {
       "index": 47,
-      "title": "Charity set up by Captain Tom Moore’s family applies to be struck off",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/nov/27/charity-set-up-by-captain-tom-moores-family-applies-to-be-struck-off"
+      "title": "AI-generated lawsuits flood German courts",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/ai-generated-lawsuits-flood-german-courts/a-80076247?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 48,
-      "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss"
+      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories"
     },
     {
       "index": 49,
-      "title": "US military says it disabled merchant ship trying to breach Iran blockade",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss"
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 50,
-      "title": "How to Live Calmly, Despite Stock Market Whiplash",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html"
+      "title": "US regulators eye kratom as overdose deaths mount",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators"
     },
     {
       "index": 51,
-      "title": "Thousands still without power after storms that snarled Thanksgiving travel",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving"
+      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
     },
     {
       "index": 52,
-      "title": "Princess of Wales documentary Heal charts ‘pilgrimage’ after cancer treatment",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/nov/27/catherine-princess-of-wales-heal-documentary-cancer"
+      "title": "Putin unveils new nuclear submarine",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss"
     },
     {
       "index": 53,
-      "title": "‘Activists of rhythm’: Fighting Spain’s far-right through art",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/activists-of-rhythm-fighting-spains-far-right-through-art?traffic_source=rss"
+      "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb"
     },
     {
       "index": 54,
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
     },
     {
       "index": 55,
-      "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html"
+      "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss"
     },
     {
       "index": 56,
-      "title": "Elderly ‘Scrooge’ severs neighbour’s Christmas lights in mobility-scooter raid",
+      "title": "Argentina fails to block oil drilling off Falkland Islands",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/nov/27/elderly-scrooge-severs-neighbours-christmas-lights-in-mobility-scooter-raid"
+      "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal"
     },
     {
       "index": 57,
-      "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition"
+      "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss"
     },
     {
       "index": 58,
-      "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html"
+      "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results"
     },
     {
       "index": 59,
-      "title": "Why are families going hungry in northern Yemen even where food is on sale?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale?traffic_source=rss"
+      "title": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues"
     },
     {
       "index": 60,
-      "title": "Johannesburg Lawmakers Snub Helen Zille in Mayoral Election",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/world/africa/johannesburg-mayor-zille-mashaba-anc.html"
+      "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
     },
     {
       "index": 61,
-      "title": "Venezuela to repeal law that bans opposition figures from office",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/venezuela-to-repeal-law-that-bans-opposition-figures-from-office?traffic_source=rss"
+      "title": "Azerbaijan's opposition leader Ali Karimli: A year behind bars",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/azerbaijan-s-opposition-leader-ali-karimli-a-year-behind-bars/a-80036095?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 62,
-      "title": "Canada: Supreme Court largely upholds Quebec secularism bill",
+      "title": "Ukraine's expertise comes in handy for international drone alliances",
       "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/canada-supreme-court-largely-upholds-quebec-secularism-bill/a-80082571?maca=en-rss-en-all-1573-rdf"
+      "link": "https://www.dw.com/en/ukraine-s-expertise-comes-in-handy-for-international-drone-alliances/a-80075472?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 63,
-      "title": "OpenAI countersues Apple over trade secrets as AI race heats up",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up?traffic_source=rss"
+      "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb"
     },
     {
       "index": 64,
-      "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
+      "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss"
+      "link": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss"
     },
     {
       "index": 65,
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&at_campaign=rss"
+      "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss"
     },
     {
       "index": 66,
-      "title": "Hamas chief’s last surviving son escapes Israeli strike in Gaza",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss"
+      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike"
     },
     {
       "index": 67,
-      "title": "Sales for Biden memoir fall far short of books by Obama and Clinton",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/nov/27/biden-promise-me-america-memoir-sales-fall-short"
+      "title": "Christmas market 'absolutely vital' for businesses",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 68,
-      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss"
+      "title": "AI data centers in space: Millions of satellites and so many unknowns",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 69,
-      "title": "Graham Thorpe’s widow takes legal action against NHS trust after inquest",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/nov/27/graham-thorpe-widow-legal-action-against-nhs-trust-after-inquest"
+      "title": "Poundland closure 'big loss' for former mining town",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 70,
-      "title": "Photos: Macy’s Thanksgiving Day Parade History and Wacky Moments",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/26/nyregion/macys-thanksgiving-parade-history-timeline.html"
+      "title": "Manchester United 4-0 Brentford LIVE: Premier League",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss"
     },
     {
       "index": 71,
-      "title": "Germany news: Lawmakers approve debt-laden 2027 budget",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/germany-news-lawmakers-approve-debt-laden-2027-budget/live-80071074?maca=en-rss-en-all-1573-rdf"
+      "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement"
     },
     {
       "index": 72,
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&at_campaign=rss"
+      "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny"
     },
     {
       "index": 73,
-      "title": "Estonia will close border with Russia 'to secure Europe,' foreign minister says during Baku visit",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/11/27/estonia-will-close-border-with-russia-to-secure-europe-foreign-minister-says-during-baku-v"
+      "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss"
     },
     {
       "index": 74,
-      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
       "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 75,
-      "title": "Azerbaijani and Armenian civil societies seek 'new history' in new round of peace talks",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/11/27/azerbaijani-and-armenian-civil-societies-seek-new-history-in-new-round-of-peace-talks"
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
     },
     {
       "index": 76,
-      "title": "Police suspect criminals robbed fans at Manchester gig disrupted by ‘unknown substance’",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/nov/27/police-believe-criminals-carried-out-robberies-during-don-toliver-manchester-gig-unknown-substance"
+      "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss"
     },
     {
       "index": 77,
-      "title": "Relatives say jailed Iranian twins beaten and tortured, one faces execution",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/11/27/relatives-say-jailed-iranian-twins-beaten-and-tortured-one-faces-execution"
+      "title": "Israel unity government talks stall: What happens now?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss"
     },
     {
       "index": 78,
-      "title": "Stocks Rally at End of a Week of Wild Swings",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/27/business/stocks-tech-stocks-ai.html"
+      "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss"
     },
     {
       "index": 79,
-      "title": "CryptoQuant says bitcoin price recovery needs USDT supply growth",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/markets/2026-11-27-cryptoquant-bitcoin-price-recovery-usdt-supply-growth-447560"
+      "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html"
+    },
+    {
+      "index": 80,
+      "title": "As Spain votes, what could change for Europe?",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf"
     }
   ],
   "clusters": [
     {
-      "representativeIndex": 2,
+      "representativeIndex": 1,
       "memberIndices": [
-        2,
-        6,
-        15,
-        23,
+        1,
         66
       ],
-      "score": 90,
+      "score": 95,
       "category": "conflict",
-      "rationale": "The ongoing violence in France, exacerbated by far-right vigilantes, highlights significant societal tensions and the impact of extremism."
-    },
-    {
-      "representativeIndex": 8,
-      "memberIndices": [
-        8,
-        16,
-        51,
-        22,
-        27
-      ],
-      "score": 85,
-      "category": "disaster",
-      "rationale": "Severe flooding in Peru and Ecuador due to El Niño has resulted in significant humanitarian crises and loss of life."
-    },
-    {
-      "representativeIndex": 58,
-      "memberIndices": [
-        58,
-        62,
-        61,
-        9,
-        34
-      ],
-      "score": 80,
-      "category": "law",
-      "rationale": "The Supreme Court's ruling on Quebec's secularism law marks a pivotal moment in Canadian legal history regarding religious freedoms."
-    },
-    {
-      "representativeIndex": 10,
-      "memberIndices": [
-        10,
-        74,
-        75,
-        60,
-        19
-      ],
-      "score": 75,
-      "category": "conflict",
-      "rationale": "The evolving situation in Kashmir reflects ongoing geopolitical tensions and the struggle for autonomy in the region."
+      "rationale": "The Israeli strike on a Gaza clinic, resulting in the deaths of two medical staff, highlights the ongoing humanitarian crisis and conflict in the region."
     },
     {
       "representativeIndex": 3,
       "memberIndices": [
         3,
-        30,
-        54,
-        18,
-        21
+        36
       ],
-      "score": 70,
+      "score": 90,
       "category": "politics",
-      "rationale": "Spain's upcoming elections are critical for the future of its political landscape, with implications for governance and policy direction."
+      "rationale": "Taiwan's ruling party's significant electoral victory reflects the island's democratic resilience and has implications for its relationship with China."
     },
     {
-      "representativeIndex": 1,
+      "representativeIndex": 4,
       "memberIndices": [
-        1,
         4,
-        32
+        49,
+        75
       ],
-      "score": 65,
-      "category": "politics",
-      "rationale": "The Victorian state election results indicate a potential shift in political power, reflecting broader trends in Australian politics."
-    },
-    {
-      "representativeIndex": 12,
-      "memberIndices": [
-        12
-      ],
-      "score": 60,
-      "category": "conflict",
-      "rationale": "The impact of the Israeli strike on a Doctors Without Borders clinic in Gaza underscores the humanitarian crisis and ongoing conflict in the region.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 45,
-      "memberIndices": [
-        45
-      ],
-      "score": 55,
-      "category": "politics",
-      "rationale": "Taiwan's local elections are a significant indicator of public sentiment towards China and domestic governance issues.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 42,
-      "memberIndices": [
-        42,
-        76,
-        20
-      ],
-      "score": 50,
-      "category": "society",
-      "rationale": "The crackdown on pro-opposition media in Turkey raises concerns about freedom of the press and civil liberties.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 11,
-      "memberIndices": [
-        11
-      ],
-      "score": 45,
+      "score": 85,
       "category": "disaster",
-      "rationale": "The military helicopter crash in Peru highlights the dangers faced by rescue operations in challenging environments."
-    },
-    {
-      "representativeIndex": 13,
-      "memberIndices": [
-        13,
-        41,
-        63,
-        78,
-        79
-      ],
-      "score": 40,
-      "category": "technology",
-      "rationale": "The legal battle between OpenAI and Apple over trade secrets reflects the intensifying competition in the AI industry."
-    },
-    {
-      "representativeIndex": 14,
-      "memberIndices": [
-        14,
-        25,
-        28,
-        35,
-        72
-      ],
-      "score": 35,
-      "category": "technology",
-      "rationale": "The exploration of robotics for spacecraft autonomy represents a significant advancement in space technology."
+      "rationale": "The tragic explosion near a school in Afghanistan, killing students and injuring many, underscores the dire security situation in the country."
     },
     {
       "representativeIndex": 5,
       "memberIndices": [
         5,
-        47
+        43,
+        46
       ],
-      "score": 30,
-      "category": "society",
-      "rationale": "The internal conflict within the Arnault family over LVMH succession reflects broader themes of wealth and power dynamics in society."
+      "score": 80,
+      "category": "conflict",
+      "rationale": "The rise of far-right vigilantes amid ongoing protests in France exacerbates social tensions and poses a threat to public safety."
     },
     {
       "representativeIndex": 7,
       "memberIndices": [
         7,
-        40,
-        29,
-        77
+        17,
+        30
       ],
-      "score": 25,
+      "score": 80,
+      "category": "conflict",
+      "rationale": "The Myanmar military's airstrikes on civilian targets, including a wedding venue, illustrate the brutal nature of the ongoing conflict in the country."
+    },
+    {
+      "representativeIndex": 8,
+      "memberIndices": [
+        8,
+        10,
+        55,
+        56
+      ],
+      "score": 75,
+      "category": "politics",
+      "rationale": "Argentina's failed legal bid to halt oil drilling near the Falkland Islands highlights ongoing geopolitical tensions and national sovereignty issues."
+    },
+    {
+      "representativeIndex": 18,
+      "memberIndices": [
+        18,
+        27
+      ],
+      "score": 75,
+      "category": "technology",
+      "rationale": "The cyber-attack on the UK's Department for Work and Pensions raises concerns about data security and the impact on public services."
+    },
+    {
+      "representativeIndex": 21,
+      "memberIndices": [
+        21,
+        25
+      ],
+      "score": 70,
+      "category": "society",
+      "rationale": "The violent protests in Albania against the government reflect deep-seated public discontent over economic and political issues."
+    },
+    {
+      "representativeIndex": 50,
+      "memberIndices": [
+        50,
+        57
+      ],
+      "score": 70,
       "category": "health",
-      "rationale": "The issues surrounding mental health support for students in India highlight critical gaps in educational and psychological services."
+      "rationale": "The alarming rise in kratom-related overdose deaths in the US prompts a reevaluation of regulatory measures for the substance."
     },
     {
-      "representativeIndex": 67,
+      "representativeIndex": 51,
       "memberIndices": [
-        67,
-        50
+        51,
+        19
       ],
-      "score": 20,
-      "category": "culture",
-      "rationale": "The controversy over an ad perceived as antisemitic during a holiday special illustrates the cultural sensitivities in media representation.",
-      "repaired": true
+      "score": 70,
+      "category": "conflict",
+      "rationale": "Iran's response to the deaths of Italians in a drone strike underscores the escalating tensions in the region and the potential for broader conflict."
     },
     {
-      "representativeIndex": 33,
+      "representativeIndex": 54,
       "memberIndices": [
-        33,
-        36,
-        43
+        54,
+        62
       ],
-      "score": 15,
+      "score": 65,
       "category": "world",
-      "rationale": "The diplomatic tensions surrounding the detention of Albanese in Costa Rica reflect the complexities of international relations.",
-      "repaired": true
+      "rationale": "Ukraine's expanding drone capabilities signal a shift in modern warfare and international defense collaborations."
+    },
+    {
+      "representativeIndex": 59,
+      "memberIndices": [
+        59,
+        74
+      ],
+      "score": 65,
+      "category": "technology",
+      "rationale": "The legal battle between OpenAI and Apple over trade secrets highlights the competitive and contentious nature of the tech industry."
+    },
+    {
+      "representativeIndex": 11,
+      "memberIndices": [
+        11,
+        39
+      ],
+      "score": 60,
+      "category": "law",
+      "rationale": "The halt of Google's datacentre construction in Belgium raises significant questions about regulatory compliance in the tech sector."
+    },
+    {
+      "representativeIndex": 12,
+      "memberIndices": [
+        12,
+        37
+      ],
+      "score": 60,
+      "category": "sport",
+      "rationale": "The Asia Cup final between Pakistan and Sri Lanka showcases the competitive spirit and significance of cricket in the region."
+    },
+    {
+      "representativeIndex": 14,
+      "memberIndices": [
+        14,
+        70
+      ],
+      "score": 60,
+      "category": "sport",
+      "rationale": "Brentford's decisive victory over Manchester United highlights the shifting dynamics in the Premier League."
+    },
+    {
+      "representativeIndex": 22,
+      "memberIndices": [
+        22
+      ],
+      "score": 55,
+      "category": "society",
+      "rationale": "The erasure of Stalin's crimes in Russia reflects ongoing struggles with historical memory and political repression."
+    },
+    {
+      "representativeIndex": 28,
+      "memberIndices": [
+        28,
+        60
+      ],
+      "score": 55,
+      "category": "climate",
+      "rationale": "The impact of climate change on migration patterns in Guatemala underscores the urgent need for international attention and action."
+    },
+    {
+      "representativeIndex": 42,
+      "memberIndices": [
+        42,
+        45
+      ],
+      "score": 55,
+      "category": "society",
+      "rationale": "The challenges faced by scam victims highlight the need for greater public awareness and protective measures against fraud."
     },
     {
       "representativeIndex": 38,
       "memberIndices": [
-        38,
-        49
+        38
       ],
-      "score": 5,
-      "category": "society",
-      "rationale": "The protests in Bulgaria over match violence highlight the intersection of sports, national identity, and public safety.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 24,
-      "memberIndices": [
-        24,
-        52
-      ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The documentary on Princess Kate's cancer journey highlights personal resilience and public engagement with health issues."
-    },
-    {
-      "representativeIndex": 26,
-      "memberIndices": [
-        26,
-        39
-      ],
-      "score": 5,
-      "category": "society",
-      "rationale": "The rise of online memes in Nigeria illustrates the intersection of culture and digital expression."
-    },
-    {
-      "representativeIndex": 31,
-      "memberIndices": [
-        31
-      ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
-    },
-    {
-      "representativeIndex": 37,
-      "memberIndices": [
-        37
-      ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 50,
+      "category": "politics",
+      "rationale": "The internal divisions within Germany's leftist party regarding cooperation with far-right groups reflect broader societal tensions."
     },
     {
       "representativeIndex": 44,
       "memberIndices": [
         44
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 50,
+      "category": "science",
+      "rationale": "The potential for AI to revolutionize physics demonstrates the intersection of technology and scientific inquiry."
     },
     {
-      "representativeIndex": 46,
+      "representativeIndex": 31,
       "memberIndices": [
-        46
+        31,
+        40
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 50,
+      "category": "climate",
+      "rationale": "California's proactive measures against El Niño illustrate the increasing importance of climate resilience in urban planning."
     },
     {
       "representativeIndex": 48,
       "memberIndices": [
         48
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 50,
+      "category": "law",
+      "rationale": "Costa Rica's barring of a UN rapporteur raises significant concerns about human rights and freedom of expression."
+    },
+    {
+      "representativeIndex": 58,
+      "memberIndices": [
+        58,
+        63
+      ],
+      "score": 50,
+      "category": "politics",
+      "rationale": "The historic defeat of the Labor party in Victoria signals a significant political shift and raises questions about future governance."
+    },
+    {
+      "representativeIndex": 2,
+      "memberIndices": [
+        2
+      ],
+      "score": 19.975,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 6,
+      "memberIndices": [
+        6
+      ],
+      "score": 19.925,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 9,
+      "memberIndices": [
+        9
+      ],
+      "score": 19.8875,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 13,
+      "memberIndices": [
+        13
+      ],
+      "score": 19.8375,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 15,
+      "memberIndices": [
+        15
+      ],
+      "score": 19.8125,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 16,
+      "memberIndices": [
+        16
+      ],
+      "score": 19.8,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 20,
+      "memberIndices": [
+        20
+      ],
+      "score": 19.75,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 23,
+      "memberIndices": [
+        23
+      ],
+      "score": 19.7125,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 24,
+      "memberIndices": [
+        24
+      ],
+      "score": 19.7,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 26,
+      "memberIndices": [
+        26
+      ],
+      "score": 19.675,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 29,
+      "memberIndices": [
+        29
+      ],
+      "score": 19.6375,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 32,
+      "memberIndices": [
+        32
+      ],
+      "score": 19.6,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 33,
+      "memberIndices": [
+        33
+      ],
+      "score": 19.5875,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 34,
+      "memberIndices": [
+        34
+      ],
+      "score": 19.575,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 35,
+      "memberIndices": [
+        35
+      ],
+      "score": 19.5625,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 41,
+      "memberIndices": [
+        41
+      ],
+      "score": 19.4875,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 47,
+      "memberIndices": [
+        47
+      ],
+      "score": 19.4125,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 52,
+      "memberIndices": [
+        52
+      ],
+      "score": 19.35,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
       "representativeIndex": 53,
       "memberIndices": [
         53
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 19.3375,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
-      "representativeIndex": 55,
+      "representativeIndex": 61,
       "memberIndices": [
-        55
+        61
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
-    },
-    {
-      "representativeIndex": 56,
-      "memberIndices": [
-        56
-      ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
-    },
-    {
-      "representativeIndex": 57,
-      "memberIndices": [
-        57
-      ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
-    },
-    {
-      "representativeIndex": 59,
-      "memberIndices": [
-        59
-      ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 19.2375,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
       "representativeIndex": 64,
       "memberIndices": [
         64
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 19.2,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
       "representativeIndex": 65,
       "memberIndices": [
         65
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 19.1875,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 67,
+      "memberIndices": [
+        67
+      ],
+      "score": 19.1625,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
       "representativeIndex": 68,
       "memberIndices": [
         68
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 19.15,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
       "representativeIndex": 69,
       "memberIndices": [
         69
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
-    },
-    {
-      "representativeIndex": 70,
-      "memberIndices": [
-        70
-      ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 19.1375,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
       "representativeIndex": 71,
       "memberIndices": [
         71
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 19.1125,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 72,
+      "memberIndices": [
+        72
+      ],
+      "score": 19.1,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
       "representativeIndex": 73,
       "memberIndices": [
         73
       ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The cultural significance of Bollywood and its influence on society is highlighted through the life of Vithabhai Narayangaonkar."
+      "score": 19.0875,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
     },
     {
-      "representativeIndex": 17,
+      "representativeIndex": 76,
       "memberIndices": [
-        17
+        76
       ],
-      "score": 19.78481012658228,
+      "score": 19.05,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 77,
+      "memberIndices": [
+        77
+      ],
+      "score": 19.0375,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 78,
+      "memberIndices": [
+        78
+      ],
+      "score": 19.025,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 79,
+      "memberIndices": [
+        79
+      ],
+      "score": 19.0125,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 80,
+      "memberIndices": [
+        80
+      ],
+      "score": 19,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
@@ -872,14 +1057,14 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 81381,
+      "latencyMs": 15909,
       "usage": {
-        "inputTokens": 7157,
-        "outputTokens": 4138,
-        "totalTokens": 11295
+        "inputTokens": 7435,
+        "outputTokens": 1102,
+        "totalTokens": 8537
       },
-      "estimatedCostUsd": 0.0035563499999999994,
-      "returnedCount": 78,
+      "estimatedCostUsd": 0.0017764499999999997,
+      "returnedCount": 24,
       "acceptedCount": 30
     },
     {
@@ -888,13 +1073,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 22475,
+      "latencyMs": 24196,
       "usage": {
-        "inputTokens": 1252,
-        "outputTokens": 1205,
-        "totalTokens": 2457
+        "inputTokens": 1272,
+        "outputTokens": 1350,
+        "totalTokens": 2622
       },
-      "estimatedCostUsd": 0.0009107999999999999,
+      "estimatedCostUsd": 0.0010008,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -904,13 +1089,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 22881,
+      "latencyMs": 20773,
       "usage": {
-        "inputTokens": 1299,
-        "outputTokens": 1325,
-        "totalTokens": 2624
+        "inputTokens": 1152,
+        "outputTokens": 1188,
+        "totalTokens": 2340
       },
-      "estimatedCostUsd": 0.00098985,
+      "estimatedCostUsd": 0.0008856,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -920,13 +1105,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 17031,
+      "latencyMs": 21887,
       "usage": {
-        "inputTokens": 941,
-        "outputTokens": 1150,
-        "totalTokens": 2091
+        "inputTokens": 1215,
+        "outputTokens": 1158,
+        "totalTokens": 2373
       },
-      "estimatedCostUsd": 0.00083115,
+      "estimatedCostUsd": 0.00087705,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -936,13 +1121,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 63062,
+      "latencyMs": 74733,
       "usage": {
-        "inputTokens": 1958,
-        "outputTokens": 2889,
-        "totalTokens": 4847
+        "inputTokens": 2168,
+        "outputTokens": 3005,
+        "totalTokens": 5173
       },
-      "estimatedCostUsd": 0.0020271,
+      "estimatedCostUsd": 0.0021282,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -952,13 +1137,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 59342,
+      "latencyMs": 43358,
       "usage": {
-        "inputTokens": 2120,
-        "outputTokens": 2830,
-        "totalTokens": 4950
+        "inputTokens": 1849,
+        "outputTokens": 2749,
+        "totalTokens": 4598
       },
-      "estimatedCostUsd": 0.002016,
+      "estimatedCostUsd": 0.0019267499999999999,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -968,25 +1153,25 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 55345,
+      "latencyMs": 53417,
       "usage": {
-        "inputTokens": 1589,
-        "outputTokens": 2688,
-        "totalTokens": 4277
+        "inputTokens": 1884,
+        "outputTokens": 3214,
+        "totalTokens": 5098
       },
-      "estimatedCostUsd": 0.0018511499999999998,
+      "estimatedCostUsd": 0.002211,
       "returnedCount": 10,
       "acceptedCount": 10
     }
   ],
-  "generatedAt": "2026-11-28T06:07:17.464Z",
+  "generatedAt": "2026-11-28T18:05:59.911Z",
   "cost": {
     "currency": "USD",
-    "estimatedTotalUsd": 0.0121824,
+    "estimatedTotalUsd": 0.010805849999999999,
     "complete": true,
-    "inputTokens": 16316,
-    "outputTokens": 16225,
-    "totalTokens": 32541,
+    "inputTokens": 16975,
+    "outputTokens": 13766,
+    "totalTokens": 30741,
     "inputUsdPerMillion": 0.15,
     "outputUsdPerMillion": 0.6
   },
@@ -995,154 +1180,154 @@
       "storyCount": 30,
       "stories": [
         {
+          "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "source": "New York Times",
+          "title_en": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "source": "The Guardian",
+          "title_en": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade"
+        },
+        {
+          "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Afghanistan: Several killed in blast near middle school"
+        },
+        {
           "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
           "source": "New York Times",
           "title_en": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "El Nino-linked deluges flood cities in Peru, Ecuador"
+          "title_en": "Dozens reported killed in series of Myanmar air attacks"
         },
         {
-          "link": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-          "source": "New York Times",
-          "title_en": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules"
+          "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Argentina loses bid to stop Falklands oil project, vows to continue"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "‘Last local militant’: India declares victory but Kashmir’s rebels adapt"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-          "source": "New York Times",
-          "title_en": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?"
-        },
-        {
-          "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+          "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
           "source": "The Guardian",
-          "title_en": "Victorian election 2026 live updates: polls point to Coalition win over Labor in state election results"
+          "title_en": "Department for Work and Pensions confirms cyber-attack on its systems"
         },
         {
-          "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Albania: Clashes erupt at anti-government protest in Tirana"
+        },
+        {
+          "link": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
+          "source": "The Guardian",
+          "title_en": "US regulators eye kratom as overdose deaths mount"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Iran points to Europe’s war role after Italians killed in Kuwait strike"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+          "source": "New York Times",
+          "title_en": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond"
+        },
+        {
+          "link": "https://www.euronews.com/2026/11/28/openai-and-apple-accuse-each-other-of-committing-trade-secret-theft-openai-countersues",
+          "source": "Euronews",
+          "title_en": "OpenAI and Apple accuse each other of committing trade secret theft, OpenAI countersues"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
+          "source": "The Guardian",
+          "title_en": "Google told to cease building Belgian datacentre over lack of planning permit"
+        },
+        {
+          "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time"
+        },
+        {
+          "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut"
+        },
+        {
+          "link": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
+          "source": "New York Times",
+          "title_en": "Why Russia Is Erasing Stalin’s Crimes"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+          "source": "The Guardian",
+          "title_en": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC"
+          "title_en": "Being scammed is 'such a challenge to overcome'"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
+          "link": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html",
           "source": "New York Times",
-          "title_en": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts"
+          "title_en": "California Cities Are Adding Extra Insurance Against El Niño"
         },
         {
-          "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.dw.com/en/germany-news-leftist-bsw-rules-out-limiting-ties-with-far-right-afd/live-80084280?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Germany news: Leftist BSW rules out limiting ties with far-right AfD"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+          "source": "New York Times",
+          "title_en": "A.I. Has Upended Math. Is Physics Next?"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+          "source": "The Guardian",
+          "title_en": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
+          "source": "The Guardian",
+          "title_en": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
+          "source": "New York Times",
+          "title_en": "It’s Boom Times for Old TV Shows. New TV, Not So Much."
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/c9p83xpeegz8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "Eight killed in Peruvian military helicopter crash"
+          "title_en": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines"
         },
         {
-          "link": "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
-          "source": "The Block",
-          "title_en": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/the-split-second-teamwork-behind-an-f1-pit-stop?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "The split-second teamwork behind an F1 pit stop"
-        },
-        {
-          "link": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
+          "link": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
           "source": "The Guardian",
-          "title_en": "La succession: France’s wealthiest family said to be battling over who will take over LVMH"
+          "title_en": "Counter-terrorism police watching far-right group who pose as security guards"
         },
         {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/behind-indias-iit-dream-student-suicides-and-gaps-in-support?traffic_source=rss",
+          "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Behind India’s IIT dream: Student suicides and gaps in support"
+          "title_en": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed"
         },
         {
-          "link": "https://www.theguardian.com/us-news/2026/nov/27/biden-promise-me-america-memoir-sales-fall-short",
+          "link": "https://www.euronews.com/video/2026/11/28/latest-news-bulletin-november-28th-2026-evening",
+          "source": "Euronews",
+          "title_en": "Latest news bulletin | November 28th, 2026 – Evening"
+        },
+        {
+          "link": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
           "source": "The Guardian",
-          "title_en": "Sales for Biden memoir fall far short of books by Obama and Clinton"
+          "title_en": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit"
         },
         {
-          "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
+          "link": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
           "source": "The Guardian",
-          "title_en": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/27/world/middleeast/egypt-journalist-trial-lina-attalah-mada-masr.html",
-          "source": "New York Times",
-          "title_en": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
-          "source": "New York Times",
-          "title_en": "Princess Kate’s Cancer Documentary ‘Heal’: 3 Takeaways"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Nigeria's 'ultimate hard man' who become an online meme"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "The Indian 'Tamasha queen' whose fans paid for a show that never happened"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "At least eight found dead on migrant boat off Spain’s Canary Islands"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "US disables ship attempting to breach Iran blockade"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html",
-          "source": "New York Times",
-          "title_en": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Behind China's spectacular rise, voices who defied it say they are being drowned out"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/activists-of-rhythm-fighting-spains-far-right-through-art?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "‘Activists of rhythm’: Fighting Spain’s far-right through art"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-          "source": "New York Times",
-          "title_en": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War"
-        },
-        {
-          "link": "https://www.theguardian.com/uk-news/2026/nov/27/elderly-scrooge-severs-neighbours-christmas-lights-in-mobility-scooter-raid",
-          "source": "The Guardian",
-          "title_en": "Elderly ‘Scrooge’ severs neighbour’s Christmas lights in mobility-scooter raid"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-          "source": "The Guardian",
-          "title_en": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament"
-        },
-        {
-          "link": "https://www.aljazeera.com/economy/2026/11/27/why-are-families-going-hungry-in-northern-yemen-even-where-food-is-on-sale?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Why are families going hungry in northern Yemen even where food is on sale?"
+          "title_en": "EPA finds no elevated lead levels in drinking water following Iowa explosion"
         }
       ]
     },
@@ -1150,59 +1335,59 @@
       "storyCount": 10,
       "stories": [
         {
+          "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+          "source": "New York Times",
+          "title_en": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+          "source": "The Guardian",
+          "title_en": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade"
+        },
+        {
+          "link": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Afghanistan: Several killed in blast near middle school"
+        },
+        {
           "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
           "source": "New York Times",
           "title_en": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "El Nino-linked deluges flood cities in Peru, Ecuador"
+          "title_en": "Dozens reported killed in series of Myanmar air attacks"
         },
         {
-          "link": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-          "source": "New York Times",
-          "title_en": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules"
+          "link": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Argentina loses bid to stop Falklands oil project, vows to continue"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "‘Last local militant’: India declares victory but Kashmir’s rebels adapt"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-          "source": "New York Times",
-          "title_en": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?"
-        },
-        {
-          "link": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
+          "link": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
           "source": "The Guardian",
-          "title_en": "Victorian election 2026 live updates: polls point to Coalition win over Labor in state election results"
+          "title_en": "Department for Work and Pensions confirms cyber-attack on its systems"
         },
         {
-          "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC"
+          "link": "https://www.dw.com/en/albania-clashes-erupt-at-anti-government-protest-in-tirana/a-80086581?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Albania: Clashes erupt at anti-government protest in Tirana"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
+          "link": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
+          "source": "The Guardian",
+          "title_en": "US regulators eye kratom as overdose deaths mount"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
-          "source": "New York Times",
-          "title_en": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Eight killed in Peruvian military helicopter crash"
+          "title_en": "Iran points to Europe’s war role after Italians killed in Kuwait strike"
         }
       ],
       "contentHashes": {
-        "ru": "a6a7d39d5ad4202bad5cfcf02719ccadec5c0cecd7a910e9d3bacbb0c94aea55",
-        "en": "d6b6fc2e81866fb51ce7f88f0946d6adbaa3c3e69f15cfcde9b816d411ab61d0"
+        "ru": "63545fefcf7ebb4781a49f3d4e159d31b5a86b943d0e4b1101b7070f83d5569c",
+        "en": "dc06d47f9ef35078a216e4cab6012e5bf4edac3604dc8971bfa9cae76cacbe02"
       }
     }
   }
