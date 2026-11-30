@@ -1,735 +1,1051 @@
 {
   "model": "gpt-4o-mini",
-  "periodHours": 11.931855833333334,
-  "poolSize": 88,
+  "periodHours": 11.93556888888889,
+  "poolSize": 149,
   "candidateCount": 80,
   "maxStories": 30,
   "telegramTopN": 10,
   "candidates": [
     {
       "index": 1,
-      "title": "Warm hub expecting more users after energy bill rise",
+      "title": "Rail services hit and roads closed by flooding as heavy rain sweeps in",
       "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 2,
-      "title": "Spain election exposes deep divisions over Sanchez’s legacy",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss"
+      "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – UK politics live",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates"
     },
     {
       "index": 3,
-      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss"
+      "title": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial: What to Know",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
     },
     {
       "index": 4,
-      "title": "Saudi Warplanes and Cardamom Tea",
+      "title": "Jensen Huang in the Hot Seat",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html"
+      "link": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html"
     },
     {
       "index": 5,
-      "title": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss"
+      "title": "North Carolina police investigated after video shows woman dragged from home",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged"
     },
     {
       "index": 6,
-      "title": "Yemen president to continue military operations ‘until Houthis defeated’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss"
+      "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates"
     },
     {
       "index": 7,
-      "title": "One Nation, a Greens-Labor bloc and a socialist? What the Victorian election results mean for the upper house",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb"
+      "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
     },
     {
       "index": 8,
-      "title": "North Korean leader Kim Jong-un to head to China on state visit",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit"
+      "title": "Nvidia touts new export control as Huang readies for US Congress hearings",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings?traffic_source=rss"
     },
     {
       "index": 9,
-      "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html"
+      "title": "East Midlands Railway to enter public ownership in May",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 10,
-      "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
+      "title": "How Many Species Still Exist?",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html"
+      "link": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html"
     },
     {
       "index": 11,
-      "title": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html"
+      "title": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss"
     },
     {
       "index": 12,
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+      "title": "Outages and digital pandemics: Preventing the next digital crisis",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis"
     },
     {
       "index": 13,
-      "title": "Mahmood’s migration changes will punish exploited care workers, says union chief",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief"
+      "title": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html"
     },
     {
       "index": 14,
-      "title": "More than 6 million UK adults would refuse vaccinations, study suggests",
+      "title": "Far-right Vox vows to be ‘decisive force’ in Spain’s future as Sánchez stands down",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/society/2026/nov/30/millions-of-uk-adults-would-refuse-vaccinations-study-suggests"
+      "link": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down"
     },
     {
       "index": 15,
-      "title": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears",
+      "title": "BBC boss says it faces ‘spiral of decline’ under current funding model",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb"
+      "link": "https://www.theguardian.com/media/2026/nov/30/bbc-boss-spiral-decline-funding-model-licence-fee-matt-brittin"
     },
     {
       "index": 16,
-      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss"
+      "title": "Bristol men groomed and sexually exploited vulnerable girls, jury told",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/nov/30/bristol-men-groomed-and-sexually-exploited-vulnerable-girls-jury-told"
     },
     {
       "index": 17,
-      "title": "Spain swings to the right, handing Vox kingmaker role",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss"
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 18,
-      "title": "Pakistani astronaut returns from China's space station",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-rdf"
+      "title": "Estonia prepares to close Russian border crossings, deepening rift",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss"
     },
     {
       "index": 19,
-      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge"
+      "title": "What is Ireland’s ‘triple lock’ on military neutrality?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss"
     },
     {
       "index": 20,
-      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "title": "Flights resume at Edinburgh Airport after EasyJet plane incident",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 21,
+      "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss"
+    },
+    {
+      "index": 22,
+      "title": "Latest news bulletin | November 30th, 2026 – Evening",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/11/30/latest-news-bulletin-november-30th-2026-evening"
+    },
+    {
+      "index": 23,
+      "title": "US energy projects are getting dirtier as House considers fast-track approvals",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters"
+    },
+    {
+      "index": 24,
+      "title": "California Cities Are Adding Extra Insurance Against El Niño",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html"
+    },
+    {
+      "index": 25,
+      "title": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html"
+    },
+    {
+      "index": 26,
+      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss"
+    },
+    {
+      "index": 27,
+      "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value"
+    },
+    {
+      "index": 28,
+      "title": "Unions Put Health Care Atop Wish List for Democrats in Congress",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html"
+    },
+    {
+      "index": 29,
+      "title": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss"
+    },
+    {
+      "index": 30,
+      "title": "Former President of France Loses Appeal in Graft Case",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html"
+    },
+    {
+      "index": 31,
+      "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105"
+    },
+    {
+      "index": 32,
+      "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
+    },
+    {
+      "index": 33,
+      "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news-analysis/2026/11/30/will-pakistans-troops-be-drawn-into-saudi-arabias-conflict-in-yemen?traffic_source=rss"
+    },
+    {
+      "index": 34,
+      "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html"
+    },
+    {
+      "index": 35,
+      "title": "Modi government advances bid to expand parliament, set quota for women",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss"
+    },
+    {
+      "index": 36,
+      "title": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss"
+    },
+    {
+      "index": 37,
+      "title": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/business/nvidia-compliance-officer-chips.html"
+    },
+    {
+      "index": 38,
+      "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
+    },
+    {
+      "index": 39,
+      "title": "GCSE exam time to be cut by three hours in England under curriculum overhaul",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education"
+    },
+    {
+      "index": 40,
+      "title": "Ulf Kristersson re-elected as Swedish prime minister despite losing election",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support"
+    },
+    {
+      "index": 41,
+      "title": "Some Scots in higher council tax bands to get £100 energy payment",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 42,
+      "title": "Ulay: From art heist to performance art",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/ulay-from-art-heist-to-performance-art/a-80100012?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 43,
+      "title": "ICE agent dragged man from California grocery store like ‘a dog’, witness says",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/ice-dragged-man-california"
+    },
+    {
+      "index": 44,
+      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
+    },
+    {
+      "index": 45,
+      "title": "Germany: Trier shuts Christmas market over security threat",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/germany-trier-shuts-christmas-market-over-security-threat/a-80099995?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 46,
+      "title": "Spain's new PM Feijoo: A steady hand with a balancing act",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 47,
+      "title": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/markets/2026-11-30-defi-development-sol-treasury-12-weeks-chad-448106"
+    },
+    {
+      "index": 48,
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
+    },
+    {
+      "index": 49,
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 50,
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 51,
+      "title": "Spain's likely new leader looks to his right as coalition looms",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 52,
+      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss"
+    },
+    {
+      "index": 53,
+      "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss"
+    },
+    {
+      "index": 54,
+      "title": "Abstentions and realignment: Why BSW and FDP are dropping the 'firewall' against the far-right AfD",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/abstentions-and-realignment-why-bsw-and-fdp-are-dropping-the-firewall-against-the-far-right-afd/a-80099605?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 55,
+      "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss"
+    },
+    {
+      "index": 56,
+      "title": "Pedro Sánchez resigns as leader of Spain’s Socialist party after election defeat – as it happened",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/live/2026/nov/30/spain-conservative-far-right-alberto-nunez-feijoo-vox-pedro-sanchez-europe-latest-news"
+    },
+    {
+      "index": 57,
+      "title": "Will exiled Sheikh Hasina return to Bangladesh in December?",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/will-exiled-sheikh-hasina-return-to-bangladesh-in-december/a-80098599?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 58,
+      "title": "Kabayel defends title — but wants call from Chancellor",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/kabayel-defends-title-but-wants-call-from-chancellor/a-80098784?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 59,
+      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "index": 21,
-      "title": "North Korean Leader Kim Jong Un to Visit China",
+      "index": 60,
+      "title": "Why A.I. Is Pitting Schools Against Google",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+      "link": "https://www.nytimes.com/2026/11/30/podcasts/the-daily/ai-gemini-schools-remove-google-search.html"
     },
     {
-      "index": 22,
-      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss"
-    },
-    {
-      "index": 23,
-      "title": "Indonesians demand justice after teen dies in alleged bullying attack",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss"
-    },
-    {
-      "index": 24,
-      "title": "Robot dogs join the fight against Haitian gangs",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss"
-    },
-    {
-      "index": 25,
-      "title": "Kim Jong Un to visit China, says state media",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 26,
-      "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+      "index": 61,
+      "title": "Xi Jinping invites Kim Jong-un to China for state visit",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe"
+      "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
     },
     {
-      "index": 27,
-      "title": "A.I. Is His Wingman",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html"
+      "index": 62,
+      "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf"
     },
     {
-      "index": 28,
-      "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 29,
-      "title": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed, inquiry told",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost"
-    },
-    {
-      "index": 30,
-      "title": "Jess Wilson sworn in as Victoria’s 51st premier after historic election victory",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics"
-    },
-    {
-      "index": 31,
-      "title": "Israel to seek death penalty for Palestinian in first case under new law",
+      "index": 63,
+      "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss"
+      "link": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss"
     },
     {
-      "index": 32,
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+      "index": 64,
+      "title": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095"
     },
     {
-      "index": 33,
-      "title": "Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html"
+      "index": 65,
+      "title": "Baby boomers flood into retirement – How to save Germany's pension system",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/baby-boomers-flood-into-retirement-how-to-save-germany-s-pension-system/a-80096866?maca=en-rss-en-all-1573-rdf"
     },
     {
-      "index": 34,
-      "title": "ICE agent drags man out of shop, sprays people trying to intervene",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss"
-    },
-    {
-      "index": 35,
+      "index": 66,
       "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
     },
     {
-      "index": 36,
-      "title": "A.I. Has Upended Math. Is Physics Next?",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html"
-    },
-    {
-      "index": 37,
-      "title": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china"
-    },
-    {
-      "index": 38,
-      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss"
-    },
-    {
-      "index": 39,
-      "title": "Flights delayed across US on one of busiest travel days of the year",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 40,
-      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss"
-    },
-    {
-      "index": 41,
-      "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
-    },
-    {
-      "index": 42,
-      "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb"
-    },
-    {
-      "index": 43,
-      "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss"
-    },
-    {
-      "index": 44,
-      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 45,
-      "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss"
-    },
-    {
-      "index": 46,
-      "title": "How Gambian women turn plastic waste into livelihoods",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss"
-    },
-    {
-      "index": 47,
-      "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss"
-    },
-    {
-      "index": 48,
-      "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 49,
-      "title": "What's a tax code? And why you should check yours",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 50,
-      "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england"
-    },
-    {
-      "index": 51,
-      "title": "Triumph of the right in Spain will send shockwaves across Europe",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe"
-    },
-    {
-      "index": 52,
-      "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
-    },
-    {
-      "index": 53,
-      "title": "Pedro Sanchez concedes defeat in Spanish election",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pedro-sanchez-concedes-defeat-in-spanish-election?traffic_source=rss"
-    },
-    {
-      "index": 54,
-      "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
-    },
-    {
-      "index": 55,
-      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 56,
-      "title": "Spain’s conservative People’s Party celebrates election victory",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss"
-    },
-    {
-      "index": 57,
-      "title": "Spain's conservatives and far-right win general election",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 58,
-      "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss"
-    },
-    {
-      "index": 59,
-      "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss"
-    },
-    {
-      "index": 60,
-      "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal"
-    },
-    {
-      "index": 61,
-      "title": "Turnout reaches levels rarely seen in 50 years.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout"
-    },
-    {
-      "index": 62,
-      "title": "Spain's conservative party wins, but will need far-right to govern",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives"
-    },
-    {
-      "index": 63,
-      "title": "Communities say race for Congo's cobalt is poisoning their lives",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives"
-    },
-    {
-      "index": 64,
-      "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america"
-    },
-    {
-      "index": 65,
-      "title": "Spanish general election 2026: live results",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
-    },
-    {
-      "index": 66,
-      "title": "Bukele threatens Haitian gang members if they do not surrender",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss"
-    },
-    {
       "index": 67,
-      "title": "Here’s the latest.",
+      "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest"
+      "link": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html"
     },
     {
       "index": 68,
-      "title": "Spain’s rightwing parties win majority, ending Sánchez era",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory"
+      "title": "Heavy snowfall causes travel chaos and power outages across Bulgaria",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/11/30/heavy-snowfall-causes-travel-chaos-and-power-outages-across-bulgaria"
     },
     {
       "index": 69,
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
     },
     {
       "index": 70,
-      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626"
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 71,
-      "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
+      "title": "Russia extends gas supply deal with Türkiye as EU phases out Russian imports",
       "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation"
+      "link": "https://www.euronews.com/2026/11/30/russia-extends-gas-supply-deal-with-turkiye-as-eu-phases-out-russian-imports"
     },
     {
       "index": 72,
-      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+      "title": "Cryptographer says forthcoming Anthropic result does not appear to affect Bitcoin or Ethereum",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079"
     },
     {
       "index": 73,
-      "title": "Egypt football fans pay tribute to victims of road tragedy",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss"
+      "title": "Companies ‘aggressively promoting’ whole-body MRI scans could breach Australian advertising rules",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/01/whole-body-mri-scans-companies-aggressively-promoting-could-breach-australian-advertising-rules-ntwnfb"
     },
     {
       "index": 74,
-      "title": "Harry Styles fan injured after falling from balcony at concert",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+      "title": "Kent pupil referred to Prevent after singing Irish protest song at school",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly"
     },
     {
       "index": 75,
-      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss"
+      "title": "Erdogan's jailed rival gets degree from Belgium to run for president",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/erdogan-s-jailed-rival-gets-degree-from-belgium-to-run-for-president/a-80097505?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 76,
-      "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+      "title": "Santiago Abascal: Spain’s far-right leader with an ‘iron grip’ on Vox",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss"
     },
     {
       "index": 77,
-      "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf"
+      "title": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html"
     },
     {
       "index": 78,
-      "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+      "title": "Old Acropolis Museum reopens in Athens for ‘dialogue between past and present’",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/nov/30/old-acropolis-museum-reopens-athens-contemporary-art-antiquities"
     },
     {
       "index": 79,
-      "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
+      "title": "OSCE seeks to elect its presidency amid war and mistrust",
       "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa"
+      "link": "https://www.euronews.com/2026/11/30/osce-seeks-to-elect-its-presidency-amid-war-and-mistrust"
     },
     {
       "index": 80,
-      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622"
+      "title": "Video emerges of arrested French athletes waving flag on Chile's Atacama Giant hill",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/11/30/video-emerges-of-arrested-french-athletes-waving-flag-on-chiles-atacama-giant-hill"
     }
   ],
   "clusters": [
     {
-      "representativeIndex": 41,
+      "representativeIndex": 3,
       "memberIndices": [
-        41,
-        53,
-        54,
-        57,
-        68
-      ],
-      "score": 95,
-      "category": "politics",
-      "rationale": "The election results in Spain mark a significant shift in the political landscape, potentially influencing the future of European politics."
-    },
-    {
-      "representativeIndex": 79,
-      "memberIndices": [
-        79,
-        3,
-        12,
-        69
-      ],
-      "score": 90,
-      "category": "conflict",
-      "rationale": "The deadly attacks in Ukraine highlight the ongoing humanitarian crisis and the severe impact of the conflict on civilians."
-    },
-    {
-      "representativeIndex": 6,
-      "memberIndices": [
-        6,
-        4
+        3
       ],
       "score": 85,
-      "category": "conflict",
-      "rationale": "The ongoing military operations in Yemen represent a critical humanitarian crisis with global implications."
-    },
-    {
-      "representativeIndex": 10,
-      "memberIndices": [
-        10,
-        17,
-        38,
-        62
-      ],
-      "score": 80,
-      "category": "politics",
-      "rationale": "The rise of far-right parties in Spain signals a concerning trend in European politics that could reshape governance across the continent."
-    },
-    {
-      "representativeIndex": 9,
-      "memberIndices": [
-        9,
-        30
-      ],
-      "score": 75,
-      "category": "politics",
-      "rationale": "India's parliamentary expansion plan is a significant political move that could enhance representation and influence gender equality."
-    },
-    {
-      "representativeIndex": 1,
-      "memberIndices": [
-        1,
-        20
-      ],
-      "score": 70,
-      "category": "economy",
-      "rationale": "The expected rise in energy bills is a pressing economic issue affecting millions, prompting discussions on energy affordability."
-    },
-    {
-      "representativeIndex": 14,
-      "memberIndices": [
-        14,
-        48
-      ],
-      "score": 65,
-      "category": "health",
-      "rationale": "The significant number of adults refusing vaccinations poses a public health risk that could undermine community immunity."
-    },
-    {
-      "representativeIndex": 18,
-      "memberIndices": [
-        18
-      ],
-      "score": 60,
-      "category": "science",
-      "rationale": "The return of a Pakistani astronaut from China's space station marks a milestone in international space collaboration."
-    },
-    {
-      "representativeIndex": 43,
-      "memberIndices": [
-        43
-      ],
-      "score": 55,
       "category": "law",
-      "rationale": "The passage of gambling restrictions in Argentina reflects changing political dynamics and societal concerns over gambling."
-    },
-    {
-      "representativeIndex": 13,
-      "memberIndices": [
-        13
-      ],
-      "score": 50,
-      "category": "society",
-      "rationale": "The migration changes in the UK highlight ongoing issues related to labor rights and the treatment of vulnerable workers."
-    },
-    {
-      "representativeIndex": 19,
-      "memberIndices": [
-        19
-      ],
-      "score": 45,
-      "category": "society",
-      "rationale": "The rise in copper thefts from sacred sites in Japan underscores the intersection of crime and cultural heritage."
-    },
-    {
-      "representativeIndex": 24,
-      "memberIndices": [
-        24
-      ],
-      "score": 40,
-      "category": "conflict",
-      "rationale": "The use of robot dogs in Haiti's fight against gangs represents a novel approach to addressing security challenges."
-    },
-    {
-      "representativeIndex": 32,
-      "memberIndices": [
-        32,
-        78
-      ],
-      "score": 35,
-      "category": "law",
-      "rationale": "Rodrigo Duterte's trial at the ICC is a landmark case that raises important questions about international law and accountability."
-    },
-    {
-      "representativeIndex": 46,
-      "memberIndices": [
-        46
-      ],
-      "score": 30,
-      "category": "society",
-      "rationale": "The innovative efforts of Gambian women to turn plastic waste into livelihoods highlight grassroots solutions to environmental issues."
-    },
-    {
-      "representativeIndex": 8,
-      "memberIndices": [
-        8,
-        21,
-        25
-      ],
-      "score": 25,
-      "category": "world",
-      "rationale": "Kim Jong-un's state visit to China signifies ongoing diplomatic relations and regional geopolitical dynamics."
-    },
-    {
-      "representativeIndex": 39,
-      "memberIndices": [
-        39
-      ],
-      "score": 20,
-      "category": "disaster",
-      "rationale": "Flight delays across the US during a busy travel period illustrate the challenges of managing transportation logistics."
-    },
-    {
-      "representativeIndex": 66,
-      "memberIndices": [
-        66
-      ],
-      "score": 15,
-      "category": "conflict",
-      "rationale": "The Salvadoran president's threats against gangs reflect ongoing violence and instability in the region."
-    },
-    {
-      "representativeIndex": 75,
-      "memberIndices": [
-        75
-      ],
-      "score": 10,
-      "category": "sport",
-      "rationale": "Kimi Antonelli's victory in the Qatar Grand Prix showcases emerging talent in Formula 1."
-    },
-    {
-      "representativeIndex": 70,
-      "memberIndices": [
-        70
-      ],
-      "score": 5,
-      "category": "technology",
-      "rationale": "The investment trends in robotics versus crypto highlight shifting priorities in the tech industry."
-    },
-    {
-      "representativeIndex": 27,
-      "memberIndices": [
-        27
-      ],
-      "score": 5,
-      "category": "technology",
-      "rationale": "The use of AI in personal relationships raises questions about technology's role in human interactions."
-    },
-    {
-      "representativeIndex": 11,
-      "memberIndices": [
-        11
-      ],
-      "score": 5,
-      "category": "culture",
-      "rationale": "The unique story of a filmmaker's deception in Denmark reflects the intersection of art and reality."
-    },
-    {
-      "representativeIndex": 2,
-      "memberIndices": [
-        2
-      ],
-      "score": 19.975,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 5,
-      "memberIndices": [
-        5
-      ],
-      "score": 19.9375,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
+      "rationale": "Duterte's trial at the ICC represents a significant moment in international law regarding human rights abuses."
     },
     {
       "representativeIndex": 7,
       "memberIndices": [
         7
       ],
-      "score": 19.9125,
+      "score": 80,
+      "category": "politics",
+      "rationale": "Trump's ongoing peace efforts in Gaza are critical to Middle Eastern geopolitics and stability."
+    },
+    {
+      "representativeIndex": 29,
+      "memberIndices": [
+        29
+      ],
+      "score": 75,
+      "category": "conflict",
+      "rationale": "Zelenskyy's interview could signal a pivotal moment in the ongoing Russia-Ukraine conflict."
+    },
+    {
+      "representativeIndex": 36,
+      "memberIndices": [
+        36
+      ],
+      "score": 75,
+      "category": "conflict",
+      "rationale": "Israel's approval of a foreign force in Gaza highlights escalating tensions and international involvement in the conflict."
+    },
+    {
+      "representativeIndex": 49,
+      "memberIndices": [
+        49
+      ],
+      "score": 70,
+      "category": "politics",
+      "rationale": "The shift in Spain's political landscape with the resignation of Sánchez marks a significant change in governance."
+    },
+    {
+      "representativeIndex": 50,
+      "memberIndices": [
+        50
+      ],
+      "score": 70,
+      "category": "law",
+      "rationale": "Sarkozy's legal battles over campaign financing reflect ongoing issues of corruption in politics."
+    },
+    {
+      "representativeIndex": 18,
+      "memberIndices": [
+        18
+      ],
+      "score": 65,
+      "category": "politics",
+      "rationale": "Estonia's decision to close Russian border crossings underscores rising tensions in Eastern Europe."
+    },
+    {
+      "representativeIndex": 4,
+      "memberIndices": [
+        4,
+        8
+      ],
+      "score": 60,
+      "category": "technology",
+      "rationale": "Nvidia's congressional hearings are crucial for understanding the implications of AI technology on global security."
+    },
+    {
+      "representativeIndex": 17,
+      "memberIndices": [
+        17
+      ],
+      "score": 60,
+      "category": "disaster",
+      "rationale": "The DWP cyber attack raises concerns about the vulnerability of critical infrastructure to digital threats."
+    },
+    {
+      "representativeIndex": 1,
+      "memberIndices": [
+        1
+      ],
+      "score": 55,
+      "category": "disaster",
+      "rationale": "Severe flooding disrupting transport in the UK highlights the increasing impact of climate-related disasters."
+    },
+    {
+      "representativeIndex": 19,
+      "memberIndices": [
+        19
+      ],
+      "score": 55,
+      "category": "politics",
+      "rationale": "Ireland's military neutrality reforms could reshape its role in international peacekeeping."
+    },
+    {
+      "representativeIndex": 11,
+      "memberIndices": [
+        11,
+        34
+      ],
+      "score": 50,
+      "category": "law",
+      "rationale": "The conviction of MEP Rima Hassan for glorifying terrorism raises important questions about free speech and political expression."
+    },
+    {
+      "representativeIndex": 28,
+      "memberIndices": [
+        28
+      ],
+      "score": 50,
+      "category": "health",
+      "rationale": "Labor leaders' focus on health care reform reflects ongoing challenges in the U.S. healthcare system."
+    },
+    {
+      "representativeIndex": 12,
+      "memberIndices": [
+        12
+      ],
+      "score": 50,
+      "category": "technology",
+      "rationale": "The Global Digital Resilience Forum addresses critical issues of cybersecurity in an increasingly digital world."
+    },
+    {
+      "representativeIndex": 68,
+      "memberIndices": [
+        68
+      ],
+      "score": 50,
+      "category": "disaster",
+      "rationale": "Heavy snowfall causing chaos in Bulgaria illustrates the impact of extreme weather events."
+    },
+    {
+      "representativeIndex": 77,
+      "memberIndices": [
+        77
+      ],
+      "score": 50,
+      "category": "economy",
+      "rationale": "The rise of Chinese car brands in Argentina signifies a shift in the automotive market and consumer preferences."
+    },
+    {
+      "representativeIndex": 45,
+      "memberIndices": [
+        45
+      ],
+      "score": 45,
+      "category": "disaster",
+      "rationale": "The closure of the Christmas market in Trier due to security threats reflects ongoing concerns about public safety."
+    },
+    {
+      "representativeIndex": 70,
+      "memberIndices": [
+        70
+      ],
+      "score": 45,
+      "category": "society",
+      "rationale": "Ukraine's restrictions on news reporting highlight tensions between national security and press freedom."
+    },
+    {
+      "representativeIndex": 41,
+      "memberIndices": [
+        41
+      ],
+      "score": 40,
+      "category": "economy",
+      "rationale": "Scotland's energy payment initiative aims to alleviate financial pressures on lower-income households."
+    },
+    {
+      "representativeIndex": 39,
+      "memberIndices": [
+        39
+      ],
+      "score": 40,
+      "category": "society",
+      "rationale": "The overhaul of GCSE exams in England reflects significant changes in educational policy."
+    },
+    {
+      "representativeIndex": 62,
+      "memberIndices": [
+        62
+      ],
+      "score": 40,
+      "category": "law",
+      "rationale": "Sarkozy's upheld conviction underscores the ongoing scrutiny of political financing in France."
+    },
+    {
+      "representativeIndex": 61,
+      "memberIndices": [
+        61
+      ],
+      "score": 40,
       "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
+      "rationale": "Kim Jong-un's visit to China could have implications for North Korea's diplomatic relations."
+    },
+    {
+      "representativeIndex": 44,
+      "memberIndices": [
+        44
+      ],
+      "score": 40,
+      "category": "conflict",
+      "rationale": "Prabowo's allegations of a treason plot highlight the political tensions within Indonesia."
+    },
+    {
+      "representativeIndex": 46,
+      "memberIndices": [
+        46
+      ],
+      "score": 40,
+      "category": "politics",
+      "rationale": "Feijoo's rise as Spain's new PM amidst coalition negotiations reflects shifting political dynamics."
+    },
+    {
+      "representativeIndex": 5,
+      "memberIndices": [
+        5
+      ],
+      "score": 35,
+      "category": "society",
+      "rationale": "The investigation into police conduct in North Carolina raises important issues of accountability and civil rights."
+    },
+    {
+      "representativeIndex": 24,
+      "memberIndices": [
+        24
+      ],
+      "score": 35,
+      "category": "climate",
+      "rationale": "California's preparations for El Niño demonstrate proactive measures against climate-related challenges."
+    },
+    {
+      "representativeIndex": 58,
+      "memberIndices": [
+        58
+      ],
+      "score": 35,
+      "category": "sport",
+      "rationale": "Kabayel's boxing victory and advocacy for Kurdish recognition highlight the intersection of sports and social issues."
+    },
+    {
+      "representativeIndex": 26,
+      "memberIndices": [
+        26
+      ],
+      "score": 30,
+      "category": "law",
+      "rationale": "Lebanon's detention of a Syrian general for war crimes reflects ongoing accountability efforts for past atrocities."
+    },
+    {
+      "representativeIndex": 80,
+      "memberIndices": [
+        80
+      ],
+      "score": 30,
+      "category": "culture",
+      "rationale": "The reopening of the Acropolis Museum represents a significant cultural milestone for Greece."
+    },
+    {
+      "representativeIndex": 74,
+      "memberIndices": [
+        74
+      ],
+      "score": 30,
+      "category": "society",
+      "rationale": "The referral of a student to a counter-terrorism program raises concerns about freedom of expression in schools."
+    },
+    {
+      "representativeIndex": 13,
+      "memberIndices": [
+        13
+      ],
+      "score": 25,
+      "category": "politics",
+      "rationale": "The political maneuvering in Turkey reflects ongoing challenges to democracy and governance."
+    },
+    {
+      "representativeIndex": 14,
+      "memberIndices": [
+        14
+      ],
+      "score": 25,
+      "category": "politics",
+      "rationale": "Vox's rise in Spain's political landscape signifies a shift towards far-right policies in Europe."
+    },
+    {
+      "representativeIndex": 2,
+      "memberIndices": [
+        2
+      ],
+      "score": 25,
+      "category": "politics",
+      "rationale": "Burnham's concerns about AI regulation highlight the urgent need for governance in rapidly advancing technology."
+    },
+    {
+      "representativeIndex": 10,
+      "memberIndices": [
+        10
+      ],
+      "score": 25,
+      "category": "science",
+      "rationale": "The ongoing discussion about species extinction emphasizes the urgency of biodiversity conservation."
+    },
+    {
+      "representativeIndex": 22,
+      "memberIndices": [
+        22
+      ],
+      "score": 25,
+      "category": "world",
+      "rationale": "The OSCE's presidency election amidst geopolitical tensions reflects the complexities of international diplomacy."
+    },
+    {
+      "representativeIndex": 37,
+      "memberIndices": [
+        37
+      ],
+      "score": 25,
+      "category": "technology",
+      "rationale": "Nvidia's tightening of chip controls indicates the growing importance of technology regulation."
+    },
+    {
+      "representativeIndex": 55,
+      "memberIndices": [
+        55
+      ],
+      "score": 25,
+      "category": "conflict",
+      "rationale": "The ongoing conflict in Yemen continues to pose significant humanitarian challenges."
+    },
+    {
+      "representativeIndex": 20,
+      "memberIndices": [
+        20
+      ],
+      "score": 20,
+      "category": "disaster",
+      "rationale": "The incident at Edinburgh Airport highlights the importance of safety protocols in aviation."
+    },
+    {
+      "representativeIndex": 25,
+      "memberIndices": [
+        25
+      ],
+      "score": 20,
+      "category": "culture",
+      "rationale": "The story of explorer Ranulph Fiennes reflects the intersection of adventure and personal narrative."
     },
     {
       "representativeIndex": 15,
       "memberIndices": [
         15
       ],
-      "score": 19.8125,
+      "score": 20,
+      "category": "society",
+      "rationale": "The BBC's funding model debate raises important questions about public service media in the digital age."
+    },
+    {
+      "representativeIndex": 30,
+      "memberIndices": [
+        30
+      ],
+      "score": 20,
+      "category": "law",
+      "rationale": "Sarkozy's legal battles reflect ongoing issues of political accountability in France."
+    },
+    {
+      "representativeIndex": 38,
+      "memberIndices": [
+        38
+      ],
+      "score": 20,
+      "category": "world",
+      "rationale": "Kim's visit to China could signal shifts in North Korea's foreign relations."
+    },
+    {
+      "representativeIndex": 63,
+      "memberIndices": [
+        63
+      ],
+      "score": 20,
+      "category": "society",
+      "rationale": "The investigation into football violence in Bulgaria highlights ongoing issues of safety in sports."
+    },
+    {
+      "representativeIndex": 47,
+      "memberIndices": [
+        47
+      ],
+      "score": 20,
+      "category": "economy",
+      "rationale": "The increase in DeFi holdings reflects ongoing trends in the cryptocurrency market."
+    },
+    {
+      "representativeIndex": 72,
+      "memberIndices": [
+        72
+      ],
+      "score": 20,
+      "category": "technology",
+      "rationale": "The cryptographic analysis of blockchain technology highlights ongoing developments in digital security."
+    },
+    {
+      "representativeIndex": 64,
+      "memberIndices": [
+        64
+      ],
+      "score": 20,
+      "category": "economy",
+      "rationale": "Bitmine's acquisition of ETH reflects ongoing trends in the cryptocurrency market."
+    },
+    {
+      "representativeIndex": 48,
+      "memberIndices": [
+        48
+      ],
+      "score": 20,
+      "category": "conflict",
+      "rationale": "Ukraine's military strategy continues to evolve amidst ongoing conflict."
+    },
+    {
+      "representativeIndex": 71,
+      "memberIndices": [
+        71
+      ],
+      "score": 20,
+      "category": "economy",
+      "rationale": "Russia's gas deal with Türkiye reflects ongoing shifts in energy markets."
+    },
+    {
+      "representativeIndex": 59,
+      "memberIndices": [
+        59
+      ],
+      "score": 20,
+      "category": "economy",
+      "rationale": "The Chancellor's advice on energy prices reflects ongoing economic pressures on households."
+    },
+    {
+      "representativeIndex": 66,
+      "memberIndices": [
+        66
+      ],
+      "score": 20,
+      "category": "politics",
+      "rationale": "Feijoo's political rise in Spain reflects ongoing shifts in the European political landscape."
+    },
+    {
+      "representativeIndex": 67,
+      "memberIndices": [
+        67
+      ],
+      "score": 20,
+      "category": "economy",
+      "rationale": "Wall Street's performance highlights ongoing economic challenges in the U.S."
+    },
+    {
+      "representativeIndex": 78,
+      "memberIndices": [
+        78
+      ],
+      "score": 20,
+      "category": "culture",
+      "rationale": "The reopening of the Acropolis Museum represents a significant cultural milestone for Greece."
+    },
+    {
+      "representativeIndex": 54,
+      "memberIndices": [
+        54
+      ],
+      "score": 20,
+      "category": "politics",
+      "rationale": "The potential cooperation with the far-right in Germany reflects ongoing political realignments."
+    },
+    {
+      "representativeIndex": 76,
+      "memberIndices": [
+        76
+      ],
+      "score": 20,
+      "category": "politics",
+      "rationale": "Santiago Abascal's leadership in Vox reflects the rise of far-right politics in Spain."
+    },
+    {
+      "representativeIndex": 52,
+      "memberIndices": [
+        52
+      ],
+      "score": 20,
+      "category": "law",
+      "rationale": "Lebanon's detention of a Syrian general for war crimes reflects ongoing accountability efforts for past atrocities."
+    },
+    {
+      "representativeIndex": 53,
+      "memberIndices": [
+        53
+      ],
+      "score": 20,
+      "category": "politics",
+      "rationale": "Iran's security shake-up indicates a consolidation of power within the regime."
+    },
+    {
+      "representativeIndex": 56,
+      "memberIndices": [
+        56
+      ],
+      "score": 20,
+      "category": "politics",
+      "rationale": "Sánchez's resignation marks a significant shift in Spain's political landscape."
+    },
+    {
+      "representativeIndex": 60,
+      "memberIndices": [
+        60
+      ],
+      "score": 20,
+      "category": "technology",
+      "rationale": "The conflict between schools and Google over AI usage highlights ongoing debates in education."
+    },
+    {
+      "representativeIndex": 73,
+      "memberIndices": [
+        73
+      ],
+      "score": 20,
+      "category": "health",
+      "rationale": "The promotion of whole-body MRI scans raises ethical concerns in medical advertising."
+    },
+    {
+      "representativeIndex": 42,
+      "memberIndices": [
+        42
+      ],
+      "score": 20,
+      "category": "culture",
+      "rationale": "The exhibition on Ulay's work explores the boundaries between art and activism."
+    },
+    {
+      "representativeIndex": 6,
+      "memberIndices": [
+        6
+      ],
+      "score": 19.925,
+      "category": "world",
+      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 9,
+      "memberIndices": [
+        9
+      ],
+      "score": 19.8875,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
@@ -745,11 +1061,11 @@
       "repaired": true
     },
     {
-      "representativeIndex": 22,
+      "representativeIndex": 21,
       "memberIndices": [
-        22
+        21
       ],
-      "score": 19.725,
+      "score": 19.7375,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
@@ -765,31 +1081,11 @@
       "repaired": true
     },
     {
-      "representativeIndex": 26,
+      "representativeIndex": 27,
       "memberIndices": [
-        26
+        27
       ],
-      "score": 19.675,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 28,
-      "memberIndices": [
-        28
-      ],
-      "score": 19.65,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 29,
-      "memberIndices": [
-        29
-      ],
-      "score": 19.6375,
+      "score": 19.6625,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
@@ -805,21 +1101,21 @@
       "repaired": true
     },
     {
-      "representativeIndex": 33,
+      "representativeIndex": 32,
       "memberIndices": [
-        33
+        32
       ],
-      "score": 19.5875,
+      "score": 19.6,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
     },
     {
-      "representativeIndex": 34,
+      "representativeIndex": 33,
       "memberIndices": [
-        34
+        33
       ],
-      "score": 19.575,
+      "score": 19.5875,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
@@ -835,26 +1131,6 @@
       "repaired": true
     },
     {
-      "representativeIndex": 36,
-      "memberIndices": [
-        36
-      ],
-      "score": 19.55,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 37,
-      "memberIndices": [
-        37
-      ],
-      "score": 19.5375,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
       "representativeIndex": 40,
       "memberIndices": [
         40
@@ -865,61 +1141,11 @@
       "repaired": true
     },
     {
-      "representativeIndex": 42,
+      "representativeIndex": 43,
       "memberIndices": [
-        42
+        43
       ],
-      "score": 19.475,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 44,
-      "memberIndices": [
-        44
-      ],
-      "score": 19.45,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 45,
-      "memberIndices": [
-        45
-      ],
-      "score": 19.4375,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 47,
-      "memberIndices": [
-        47
-      ],
-      "score": 19.4125,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 49,
-      "memberIndices": [
-        49
-      ],
-      "score": 19.3875,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 50,
-      "memberIndices": [
-        50
-      ],
-      "score": 19.375,
+      "score": 19.4625,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
@@ -935,91 +1161,11 @@
       "repaired": true
     },
     {
-      "representativeIndex": 52,
+      "representativeIndex": 57,
       "memberIndices": [
-        52
+        57
       ],
-      "score": 19.35,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 55,
-      "memberIndices": [
-        55
-      ],
-      "score": 19.3125,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 56,
-      "memberIndices": [
-        56
-      ],
-      "score": 19.3,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 58,
-      "memberIndices": [
-        58
-      ],
-      "score": 19.275,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 59,
-      "memberIndices": [
-        59
-      ],
-      "score": 19.2625,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 60,
-      "memberIndices": [
-        60
-      ],
-      "score": 19.25,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 61,
-      "memberIndices": [
-        61
-      ],
-      "score": 19.2375,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 63,
-      "memberIndices": [
-        63
-      ],
-      "score": 19.2125,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 64,
-      "memberIndices": [
-        64
-      ],
-      "score": 19.2,
+      "score": 19.2875,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
@@ -1035,81 +1181,31 @@
       "repaired": true
     },
     {
-      "representativeIndex": 67,
+      "representativeIndex": 69,
       "memberIndices": [
-        67
+        69
       ],
-      "score": 19.1625,
+      "score": 19.1375,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
     },
     {
-      "representativeIndex": 71,
+      "representativeIndex": 75,
       "memberIndices": [
-        71
+        75
       ],
-      "score": 19.1125,
+      "score": 19.0625,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
     },
     {
-      "representativeIndex": 72,
+      "representativeIndex": 79,
       "memberIndices": [
-        72
+        79
       ],
-      "score": 19.1,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 73,
-      "memberIndices": [
-        73
-      ],
-      "score": 19.0875,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 74,
-      "memberIndices": [
-        74
-      ],
-      "score": 19.075,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 76,
-      "memberIndices": [
-        76
-      ],
-      "score": 19.05,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 77,
-      "memberIndices": [
-        77
-      ],
-      "score": 19.0375,
-      "category": "world",
-      "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
-      "repaired": true
-    },
-    {
-      "representativeIndex": 80,
-      "memberIndices": [
-        80
-      ],
-      "score": 19,
+      "score": 19.0125,
       "category": "world",
       "rationale": "Model omitted this catalog item; retained as a low-priority singleton.",
       "repaired": true
@@ -1122,14 +1218,14 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 16424,
+      "latencyMs": 48038,
       "usage": {
-        "inputTokens": 7222,
-        "outputTokens": 890,
-        "totalTokens": 8112
+        "inputTokens": 7509,
+        "outputTokens": 2478,
+        "totalTokens": 9987
       },
-      "estimatedCostUsd": 0.0016173,
-      "returnedCount": 21,
+      "estimatedCostUsd": 0.00261315,
+      "returnedCount": 65,
       "acceptedCount": 30
     },
     {
@@ -1138,13 +1234,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 17112,
+      "latencyMs": 17311,
       "usage": {
-        "inputTokens": 1210,
-        "outputTokens": 1101,
-        "totalTokens": 2311
+        "inputTokens": 791,
+        "outputTokens": 1140,
+        "totalTokens": 1931
       },
-      "estimatedCostUsd": 0.0008421,
+      "estimatedCostUsd": 0.00080265,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -1154,13 +1250,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 15647,
+      "latencyMs": 25891,
       "usage": {
-        "inputTokens": 1093,
-        "outputTokens": 1103,
-        "totalTokens": 2196
+        "inputTokens": 917,
+        "outputTokens": 1120,
+        "totalTokens": 2037
       },
-      "estimatedCostUsd": 0.00082575,
+      "estimatedCostUsd": 0.0008095499999999999,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -1170,13 +1266,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 16340,
+      "latencyMs": 19215,
       "usage": {
-        "inputTokens": 1044,
-        "outputTokens": 1232,
-        "totalTokens": 2276
+        "inputTokens": 1148,
+        "outputTokens": 1374,
+        "totalTokens": 2522
       },
-      "estimatedCostUsd": 0.0008958,
+      "estimatedCostUsd": 0.0009965999999999998,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -1186,13 +1282,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 44870,
+      "latencyMs": 37890,
       "usage": {
-        "inputTokens": 1868,
-        "outputTokens": 3001,
-        "totalTokens": 4869
+        "inputTokens": 1472,
+        "outputTokens": 2551,
+        "totalTokens": 4023
       },
-      "estimatedCostUsd": 0.0020808,
+      "estimatedCostUsd": 0.0017514,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -1202,13 +1298,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 44678,
+      "latencyMs": 39601,
       "usage": {
-        "inputTokens": 1707,
-        "outputTokens": 2875,
-        "totalTokens": 4582
+        "inputTokens": 1559,
+        "outputTokens": 2693,
+        "totalTokens": 4252
       },
-      "estimatedCostUsd": 0.00198105,
+      "estimatedCostUsd": 0.0018496499999999998,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -1218,25 +1314,25 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 52331,
+      "latencyMs": 40773,
       "usage": {
-        "inputTokens": 1747,
-        "outputTokens": 3381,
-        "totalTokens": 5128
+        "inputTokens": 2041,
+        "outputTokens": 2770,
+        "totalTokens": 4811
       },
-      "estimatedCostUsd": 0.00229065,
+      "estimatedCostUsd": 0.00196815,
       "returnedCount": 10,
       "acceptedCount": 10
     }
   ],
-  "generatedAt": "2026-11-30T06:05:16.598Z",
+  "generatedAt": "2026-11-30T18:05:41.787Z",
   "cost": {
     "currency": "USD",
-    "estimatedTotalUsd": 0.01053345,
+    "estimatedTotalUsd": 0.01079115,
     "complete": true,
-    "inputTokens": 15891,
-    "outputTokens": 13583,
-    "totalTokens": 29474,
+    "inputTokens": 15437,
+    "outputTokens": 14126,
+    "totalTokens": 29563,
     "inputUsdPerMillion": 0.15,
     "outputUsdPerMillion": 0.6
   },
@@ -1245,154 +1341,154 @@
       "storyCount": 30,
       "stories": [
         {
-          "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+          "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
           "source": "New York Times",
-          "title_en": "Pedro Sánchez Loses Re-Election in Spain to Conservatives"
+          "title_en": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial"
         },
         {
-          "link": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
-          "source": "Euronews",
-          "title_en": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa"
+          "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+          "source": "New York Times",
+          "title_en": "Held Back on Gaza Deal, Trump Convenes Board of Peace"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Yemen president to continue military operations ‘until Houthis defeated’"
+          "title_en": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?"
         },
         {
-          "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
-          "source": "New York Times",
-          "title_en": "Vox Party Gains as Spain Swings Right, Testing European Politics"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’"
         },
         {
-          "link": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
-          "source": "New York Times",
-          "title_en": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "Warm hub expecting more users after energy bill rise"
+          "title_en": "Spain's right wing seeks coalition as PM resigns as party leader over election loss"
         },
         {
-          "link": "https://www.theguardian.com/society/2026/nov/30/millions-of-uk-adults-would-refuse-vaccinations-study-suggests",
-          "source": "The Guardian",
-          "title_en": "More than 6 million UK adults would refuse vaccinations, study suggests"
+          "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Court rejects Sarkozy appeal in Libya campaign financing case"
         },
         {
-          "link": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-rdf",
+          "link": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Estonia prepares to close Russian border crossings, deepening rift"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+          "source": "New York Times",
+          "title_en": "Jensen Huang in the Hot Seat"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "DWP cyber attack likely carried out using AI, says Burnham"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Rail services hit and roads closed by flooding as heavy rain sweeps in"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/11/30/what-is-irelands-triple-lock-on-military-neutrality?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "What is Ireland’s ‘triple lock’ on military neutrality?"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/mep-rima-hassan-convicted-of-glorifying-terrorism-in-social-media-post?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "MEP Rima Hassan convicted of glorifying ‘terrorism’ in social media post"
+        },
+        {
+          "link": "https://www.euronews.com/2026/11/30/outages-and-digital-pandemics-preventing-the-next-digital-crisis",
+          "source": "Euronews",
+          "title_en": "Outages and digital pandemics: Preventing the next digital crisis"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html",
+          "source": "New York Times",
+          "title_en": "Unions Put Health Care Atop Wish List for Democrats in Congress"
+        },
+        {
+          "link": "https://www.euronews.com/video/2026/11/30/heavy-snowfall-causes-travel-chaos-and-power-outages-across-bulgaria",
+          "source": "Euronews",
+          "title_en": "Heavy snowfall causes travel chaos and power outages across Bulgaria"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/11/30/business/chinese-electric-vehicles-argentina.html",
+          "source": "New York Times",
+          "title_en": "‘Cars Are Cheaper Now’: How Chinese Brands Are Shaking Up Argentina"
+        },
+        {
+          "link": "https://www.dw.com/en/germany-trier-shuts-christmas-market-over-security-threat/a-80099995?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
-          "title_en": "Pakistani astronaut returns from China's space station"
+          "title_en": "Germany: Trier shuts Christmas market over security threat"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Why Argentina’s Congress passed gambling restrictions after years of delay"
-        },
-        {
-          "link": "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief",
-          "source": "The Guardian",
-          "title_en": "Mahmood’s migration changes will punish exploited care workers, says union chief"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
-          "source": "The Guardian",
-          "title_en": "Copper thieves target Japan’s temples and shrines as metal prices surge"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Robot dogs join the fight against Haitian gangs"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "What you need to know about Rodrigo Duterte’s historic ICC trial"
+          "title_en": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
+          "link": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+          "source": "The Guardian",
+          "title_en": "GCSE exam time to be cut by three hours in England under curriculum overhaul"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Some Scots in higher council tax bands to get £100 energy payment"
+        },
+        {
+          "link": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+          "source": "NPR",
+          "title_en": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot"
+        },
+        {
+          "link": "https://www.dw.com/en/spain-s-new-pm-feijoo-a-steady-hand-with-a-balancing-act/a-80099067?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Spain's new PM Feijoo: A steady hand with a balancing act"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+          "source": "The Guardian",
+          "title_en": "Xi Jinping invites Kim Jong-un to China for state visit"
+        },
+        {
+          "link": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term"
+        },
+        {
+          "link": "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged",
+          "source": "The Guardian",
+          "title_en": "North Carolina police investigated after video shows woman dragged from home"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/11/28/climate/el-nino-floods-california-insurance.html",
+          "source": "New York Times",
+          "title_en": "California Cities Are Adding Extra Insurance Against El Niño"
+        },
+        {
+          "link": "https://www.dw.com/en/kabayel-defends-title-but-wants-call-from-chancellor/a-80098784?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Kabayel defends title — but wants call from Chancellor"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "How Gambian women turn plastic waste into livelihoods"
+          "title_en": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks"
         },
         {
-          "link": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
+          "link": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
+          "source": "The Guardian",
+          "title_en": "Kent pupil referred to Prevent after singing Irish protest song at school"
+        },
+        {
+          "link": "https://www.euronews.com/2026/11/30/video-emerges-of-arrested-french-athletes-waving-flag-on-chiles-atacama-giant-hill",
           "source": "Euronews",
-          "title_en": "North Korean leader Kim Jong-un to head to China on state visit"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Flights delayed across US on one of busiest travel days of the year"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spain-election-exposes-deep-divisions-over-sanchezs-legacy?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Spain election exposes deep divisions over Sanchez’s legacy"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Running out of road: The rise and fall of Spain’s Pedro Sanchez"
-        },
-        {
-          "link": "https://www.theguardian.com/australia-news/2026/nov/30/what-victorian-election-results-mean-for-upper-house-legislative-council-one-nation-ntwnfb",
-          "source": "The Guardian",
-          "title_en": "One Nation, a Greens-Labor bloc and a socialist? What the Victorian election results mean for the upper house"
-        },
-        {
-          "link": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
-          "source": "The Guardian",
-          "title_en": "Beau Lamarre-Condon’s mother visited son in jail more than 80 times and spoke with him ‘in code’, court hears"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "PNG leader says he closed Taiwan office to win China’s UN backing"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/indonesians-demand-justice-after-teen-dies-in-alleged-bullying-attack?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Indonesians demand justice after teen dies in alleged bullying attack"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
-          "source": "The Guardian",
-          "title_en": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years"
-        },
-        {
-          "link": "https://www.theguardian.com/australia-news/2026/nov/30/snowy-hydro-inquiry-expansion-blow-out-cost",
-          "source": "The Guardian",
-          "title_en": "Snowy Hydro warned government of ‘significant pressure’ on cost six months before blowout disclosed"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Israel to seek death penalty for Palestinian in first case under new law"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/25/travel/bhutan-travel.html",
-          "source": "New York Times",
-          "title_en": "Traveling to Bhutan in 2026: Wood-Fired Pizzas and Monks With Cellphones"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "ICE agent drags man out of shop, sprays people trying to intervene"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-          "source": "New York Times",
-          "title_en": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?"
+          "title_en": "Video emerges of arrested French athletes waving flag on Chile's Atacama Giant hill"
         }
       ]
     },
@@ -1400,59 +1496,59 @@
       "storyCount": 10,
       "stories": [
         {
-          "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+          "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
           "source": "New York Times",
-          "title_en": "Pedro Sánchez Loses Re-Election in Spain to Conservatives"
+          "title_en": "Former President Duterte of Philippines Pleads Not Guilty at ICC Trial"
         },
         {
-          "link": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
-          "source": "Euronews",
-          "title_en": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa"
+          "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+          "source": "New York Times",
+          "title_en": "Held Back on Gaza Deal, Trump Convenes Board of Peace"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/is-russia-ukraine-deal-closer-after-zelenskyys-al-jazeera-interview?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Yemen president to continue military operations ‘until Houthis defeated’"
+          "title_en": "Is Russia-Ukraine deal closer after Zelenskyy’s Al Jazeera interview?"
         },
         {
-          "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
-          "source": "New York Times",
-          "title_en": "Vox Party Gains as Spain Swings Right, Testing European Politics"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/jerusalem-daily-israel-approves-foreign-force-in-gaza-to-disarm?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Jerusalem Daily: Israel approves foreign force in Gaza to ‘disarm Hamas’"
         },
         {
-          "link": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
-          "source": "New York Times",
-          "title_en": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "Warm hub expecting more users after energy bill rise"
+          "title_en": "Spain's right wing seeks coalition as PM resigns as party leader over election loss"
         },
         {
-          "link": "https://www.theguardian.com/society/2026/nov/30/millions-of-uk-adults-would-refuse-vaccinations-study-suggests",
-          "source": "The Guardian",
-          "title_en": "More than 6 million UK adults would refuse vaccinations, study suggests"
+          "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Court rejects Sarkozy appeal in Libya campaign financing case"
         },
         {
-          "link": "https://www.dw.com/en/pakistani-astronaut-returns-from-china-s-space-station/a-80093840?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "Pakistani astronaut returns from China's space station"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Why Argentina’s Congress passed gambling restrictions after years of delay"
+          "title_en": "Estonia prepares to close Russian border crossings, deepening rift"
         },
         {
-          "link": "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief",
-          "source": "The Guardian",
-          "title_en": "Mahmood’s migration changes will punish exploited care workers, says union chief"
+          "link": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+          "source": "New York Times",
+          "title_en": "Jensen Huang in the Hot Seat"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "DWP cyber attack likely carried out using AI, says Burnham"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Rail services hit and roads closed by flooding as heavy rain sweeps in"
         }
       ],
       "contentHashes": {
-        "ru": "4361675e300fdc19b964bbcd4c7477e4d2c3515e6c6b054f62b919508e8f8731",
-        "en": "93f8f9a5d7607425916daf6e85a48c7cd4ecb5b782a67762f9feeef72612614c"
+        "ru": "6518ac4e7f2738a84e5acf7d3cdf4c8f231b378cf0230a7bda68ca98d4f4b169",
+        "en": "206e7bd3c5fa5e2b1d2bb81fb1ed691c780b23ab93eb437b80c30f395789a1a5"
       }
     }
   }
