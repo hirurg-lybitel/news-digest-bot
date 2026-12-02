@@ -1,179 +1,131 @@
 {
-  "generatedAt": "2026-12-01T18:05:15.637Z",
-  "date": "2026-12-01",
-  "slot": "evening",
-  "periodHours": 11.942137777777777,
+  "generatedAt": "2026-12-02T06:04:26.242Z",
+  "date": "2026-12-02",
+  "slot": "morning",
+  "periodHours": 11.936590833333334,
   "intro": {
     "ru": "Главные мировые события за последние несколько часов — 30 коротких новостей.",
     "en": "The latest major world events in 30 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "ООН сообщает, что Израиль и Хезболла могли совершить военные преступления в конфликте в Ливане",
-        "en": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict"
+        "ru": "Уоррен Баффет: Необычный миллиардер",
+        "en": "Warren Buffett: Not your average billionaire"
       },
       "summary": {
-        "ru": "Израиль отверг отчет как предвзятый, заявив, что послание от офиса ООН по правам человека заключается в том, что «терроризм приносит плоды».",
-        "en": "Israel rejects the report as biased, stating that the message from the UN human rights office is that 'terrorism pays'."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Организация Объединенных Наций опубликовала отчет, в котором утверждается, что как Израиль, так и Хезболла могли совершить военные преступления в ходе конфликта в Ливане. В ответ на это Израиль отверг отчет, назвав его предвзятым и утверждая, что послание от офиса ООН по правам человека заключается в том, что «терроризм приносит плоды». \n\nИзраильские власти подчеркивают, что действия их армии направлены на защиту граждан и борьбу с терроризмом. В то же время, критики указывают на необходимость независимого расследования, чтобы установить факты и ответственность за возможные нарушения прав человека. \n\nКонфликт в Ливане продолжает оставаться напряженным, и международное сообщество призывает к деэскалации и мирному разрешению ситуации.",
-        "en": "The United Nations has released a report claiming that both Israel and Hezbollah may have committed war crimes during the conflict in Lebanon. In response, Israel rejected the report as biased, stating that the message from the UN human rights office is that 'terrorism pays'. \n\nIsraeli officials emphasize that their military actions are aimed at protecting civilians and combating terrorism. Meanwhile, critics point to the need for an independent investigation to establish facts and accountability for potential human rights violations. \n\nThe conflict in Lebanon remains tense, and the international community is urging for de-escalation and a peaceful resolution of the situation."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/OON-soobshchaet-chto-Izrail-i-Hezbolla-mogli-sovershit-voennye-prestupleniya-v-konflikte-v-Livane-12-01",
-        "en": "https://telegra.ph/UN-says-Israel-and-Hezbollah-may-have-committed-war-crimes-in-Lebanon-conflict-12-01-2"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Более 220 мигрантов погибли после крушения лодки у берегов Мавритании, сообщает чиновник",
-        "en": "More than 220 migrants die after boat capsizes off Mauritania, official says"
-      },
-      "summary": {
-        "ru": "Это последняя из серии трагедий на опасном миграционном маршруте к Канарским островам Испании.",
-        "en": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "Более 220 мигрантов погибли после того, как их лодка перевернулась у берегов Мавритании. Это происшествие стало последней из серии трагедий на опасном миграционном маршруте к Канарским островам Испании. \n\nМиграция через этот маршрут часто сопряжена с большими рисками, и многие люди пытаются достичь Европы в поисках лучшей жизни. Однако условия на море могут быть крайне опасными, и такие инциденты, к сожалению, становятся все более частыми. \n\nМеждународные организации продолжают призывать к улучшению условий для мигрантов и к более эффективным мерам по предотвращению трагедий на море.",
-        "en": "More than 220 migrants have died after their boat capsized off the coast of Mauritania. This incident is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands. \n\nMigration along this route is often fraught with significant risks, as many people seek to reach Europe for a better life. However, conditions at sea can be extremely perilous, and such incidents are unfortunately becoming more frequent. \n\nInternational organizations continue to call for improved conditions for migrants and more effective measures to prevent tragedies at sea."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Bolee-220-migrantov-pogibli-posle-krusheniya-lodki-u-beregov-Mavritanii-soobshchaet-chinovnik-12-01",
-        "en": "https://telegra.ph/More-than-220-migrants-die-after-boat-capsizes-off-Mauritania-official-says-12-01-3"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Резиденция британского посла в Киеве повреждена в результате «безрассудной атаки России», говорит премьер-министр Великобритании",
-        "en": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says"
-      },
-      "summary": {
-        "ru": "Россия нанесла волну смертоносных ракетных ударов по украинским городам, резиденция посла Великобритании в Киеве была повреждена. Премьер-министр Нидерландов заявил, что Россия «не справляется» в войне против Украины.",
-        "en": "Russia has launched a wave of deadly missile attacks on Ukrainian cities, damaging the UK ambassador’s Kyiv residence. The Dutch Prime Minister stated that Russia is 'not doing well' in its war against Ukraine."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Россия нанесла волну смертоносных ракетных ударов по украинским городам, в результате чего была повреждена резиденция посла Великобритании в Киеве. Премьер-министр Нидерландов заявил, что Россия «не справляется» в своей войне против Украины. \n\nЭти удары стали частью более широкой стратегии России, направленной на дестабилизацию Украины и нанесение ущерба ее инфраструктуре. Повреждение дипломатической резиденции подчеркивает растущую угрозу, с которой сталкиваются иностранные дипломаты в регионе. \n\nМеждународное сообщество продолжает осуждать действия России и призывает к ответственности за нарушения международного права.",
-        "en": "Russia has launched a wave of deadly missile attacks on Ukrainian cities, damaging the UK ambassador’s residence in Kyiv. The Dutch Prime Minister stated that Russia is 'not doing well' in its war against Ukraine. \n\nThese strikes are part of a broader strategy by Russia aimed at destabilizing Ukraine and damaging its infrastructure. The damage to a diplomatic residence highlights the growing threat faced by foreign diplomats in the region. \n\nThe international community continues to condemn Russia's actions and calls for accountability for violations of international law."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Rezidenciya-britanskogo-posla-v-Kieve-povrezhdena-v-rezultate-bezrassudnoj-ataki-Rossii-govorit-premer-ministr-Velikobritanii-12-01",
-        "en": "https://telegra.ph/British-ambassadors-Kyiv-residence-damaged-by-reckless-Russian-attack-UK-PM-says-12-01"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/politics/2026/dec/01/it-puts-us-back-in-the-game-meat-exporter-says-eu-reset-to-save-firm-13m-a-year",
-      "source": "The Guardian",
-      "title": {
-        "ru": "«Это возвращает нас в игру»: мясной экспортер говорит, что перезагрузка ЕС сэкономит фирме £1,3 млн в год",
-        "en": "‘It puts us back in the game’: meat exporter says EU reset to save firm £1.3m a year"
-      },
-      "summary": {
-        "ru": "Тоби Овенс из Broughton Transport сообщил депутатам, что новая сделка сократит его бумажную работу с пяти часов до двух минут для каждой машины с говядиной, отправляемой во Францию.",
-        "en": "Toby Ovens of Broughton Transport told MPs that the new deal will cut his paperwork from five hours to two minutes for every truck of beef he sends to France."
+        "ru": "Американский магнат и филантроп Уоррен Баффет скончался в возрасте 96 лет после десятилетий карьеры в инвестициях и бизнесе.",
+        "en": "US magnate and philanthropist Warren Buffett died aged 96 after a decades-long investing and business career."
       },
       "category": {
         "ru": "Экономика",
         "en": "Economy"
       },
       "longBody": {
-        "ru": "Тоби Овенс из компании Broughton Transport сообщил депутатам, что новая сделка с ЕС значительно упростит процесс экспорта мяса. По его словам, бумажная работа сократится с пяти часов до двух минут для каждой машины с говядиной, отправляемой во Францию. \n\nЭто упрощение не только ускорит процесс, но и снизит затраты на экспорт до 1,3 миллиона фунтов стерлингов в год. Овенс отметил, что такая оптимизация позволит его компании более эффективно работать на рынке. \n\nНовая сделка с ЕС рассматривается как важный шаг для британских экспортеров, стремящихся адаптироваться к изменениям после Brexit.",
-        "en": "Toby Ovens of Broughton Transport told MPs that a new deal with the EU will significantly simplify the meat export process. He stated that paperwork will be reduced from five hours to just two minutes for every truck of beef sent to France. \n\nThis simplification will not only speed up the process but also reduce export costs by up to £1.3 million a year. Ovens highlighted that such optimization will allow his company to operate more efficiently in the market. \n\nThe new deal with the EU is seen as an important step for British exporters looking to adapt to changes following Brexit."
+        "ru": "Уоррен Баффет, известный американский магнат и филантроп, скончался в возрасте 96 лет. Его карьера в инвестициях и бизнесе охватывает несколько десятилетий, в течение которых он стал одним из самых богатых людей на планете.\n\nБаффет был не только успешным инвестором, но и уважаемым общественным деятелем, который активно занимался благотворительностью. Его подход к инвестициям и философия бизнеса вдохновили множество людей по всему миру.\n\nСмерть Баффета оставляет значительное наследие в мире финансов и бизнеса, а его влияние будет ощущаться еще долгое время.",
+        "en": "Warren Buffett, the renowned American magnate and philanthropist, has died at the age of 96. His career in investing and business spans several decades, during which he became one of the wealthiest individuals on the planet.\n\nBuffett was not only a successful investor but also a respected public figure who was actively involved in philanthropy. His investment strategies and business philosophy have inspired countless individuals around the globe.\n\nBuffett's passing leaves a significant legacy in the world of finance and business, and his influence will be felt for many years to come."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/EHto-vozvrashchaet-nas-v-igru-myasnoj-ehksporter-govorit-chto-perezagruzka-ES-sehkonomit-firme-13-mln-v-god-12-01",
-        "en": "https://telegra.ph/It-puts-us-back-in-the-game-meat-exporter-says-EU-reset-to-save-firm-13m-a-year-12-01"
+        "ru": "https://telegra.ph/Uorren-Baffet-Neobychnyj-milliarder-12-02",
+        "en": "https://telegra.ph/Warren-Buffett-Not-your-average-billionaire-12-02"
       }
     },
     {
-      "link": "https://www.dw.com/en/spain-how-the-far-right-vox-party-plans-to-roll-back-liberal-policies/a-80109594?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
+      "link": "https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote",
+      "source": "The Guardian",
       "title": {
-        "ru": "Испания: Как партия крайнего правого Vox планирует откатить либеральные политики",
-        "en": "Spain: How the far-right Vox party plans to roll back liberal policies"
+        "ru": "Папуа — Новая Гвинея отвергла заявку Бугенвиля на независимость",
+        "en": "Papua New Guinea rejects Bougainville’s bid for independence"
       },
       "summary": {
-        "ru": "С сильной риторикой по вопросам иммиграции, культуры и прав ЛГБТ, Vox следует знакомому политическому шаблону.",
-        "en": "With strong rhetoric on immigration, culture, and LGBTQ rights, Vox follows a familiar political template."
+        "ru": "Парламент Папуа — Новой Гвинеи отклонил заявку Бугенвиля на независимость, несмотря на то, что 97,7% жителей проголосовали за это на референдуме в 2019 году.",
+        "en": "Papua New Guinea's parliament has rejected Bougainville’s bid for independence, despite 97.7% of residents voting for it in a 2019 referendum."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "Партия Vox в Испании, известная своей сильной риторикой по вопросам иммиграции, культуры и прав ЛГБТ, планирует откатить либеральные политики. Их подход следует знакомому политическому шаблону, который уже наблюдается в других странах. \n\nКак вероятный младший партнер в коалиции, Vox будет определять приоритеты и степень своего влияния на правительство. Это вызывает опасения среди сторонников прав человека и либеральных ценностей. \n\nПартия уже заявила о намерении внести изменения в существующие законы, что может привести к значительным социальным последствиям в стране.",
-        "en": "The Vox party in Spain, known for its strong rhetoric on immigration, culture, and LGBTQ rights, plans to roll back liberal policies. Their approach follows a familiar political template that has been observed in other countries. \n\nAs a likely junior coalition partner, Vox will determine priorities and the extent of its influence on the government. This raises concerns among supporters of human rights and liberal values. \n\nThe party has already expressed intentions to amend existing laws, which could lead to significant social consequences in the country."
+        "ru": "Парламент Папуа — Новой Гвинеи отклонил заявку Бугенвиля на независимость, несмотря на то, что 97,7% жителей проголосовали за это на референдуме в 2019 году. Это решение стало результатом многолетних усилий Бугенвиля добиться отделения от Папуа — Новой Гвинеи.\n\nСогласно результатам референдума, жители Бугенвиля, которые составляют около 300,000 человек, выразили явное желание стать независимыми. Однако парламент страны не поддержал эту инициативу, что вызвало разочарование среди сторонников независимости.\n\nОтказ парламента ратифицировать референдум подчеркивает сложные политические и культурные отношения между Бугенвилем и остальной частью Папуа — Новой Гвинеи.",
+        "en": "Papua New Guinea's parliament has rejected Bougainville’s bid for independence, despite 97.7% of residents voting for it in a 2019 referendum. This decision comes after decades of efforts by Bougainville to secede from Papua New Guinea.\n\nAccording to the referendum results, the residents of Bougainville, numbering around 300,000, expressed a clear desire for independence. However, the country's parliament did not support this initiative, leading to disappointment among independence supporters.\n\nThe parliament's refusal to ratify the referendum highlights the complex political and cultural relations between Bougainville and the rest of Papua New Guinea."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Ispaniya-Kak-partiya-krajnego-pravogo-Vox-planiruet-otkatit-liberalnye-politiki-12-01",
-        "en": "https://telegra.ph/Spain-How-the-far-right-Vox-party-plans-to-roll-back-liberal-policies-12-01"
+        "ru": "https://telegra.ph/Papua--Novaya-Gvineya-otvergla-zayavku-Bugenvilya-na-nezavisimost-12-02",
+        "en": "https://telegra.ph/Papua-New-Guinea-rejects-Bougainvilles-bid-for-independence-12-02"
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/01/california-los-angeles-storm-weather-updates",
-      "source": "The Guardian",
+      "link": "https://www.dw.com/en/california-storm-at-least-one-person-missing-feared-dead/a-80112786?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
       "title": {
-        "ru": "Калифорния готовится к «угрожающим жизни» внезапным наводнениям, так как шторм обрушивается на район Лос-Анджелеса",
-        "en": "California braces for ‘life-threatening’ flash flooding as storm pummels Los Angeles area"
+        "ru": "Шторм в Калифорнии: По меньшей мере один человек пропал без вести",
+        "en": "California storm: At least one person missing, feared dead"
       },
       "summary": {
-        "ru": "Части южной Калифорнии уже видят как минимум один дюйм дождя в час, так как метеорологические службы США предупреждают о опасных внезапных наводнениях.",
-        "en": "Parts of southern California are already seeing at least one inch of rain an hour as US weather agencies warn of dangerous flash flooding."
+        "ru": "Миллионы жителей Южной Калифорнии получили предупреждения о наводнениях, дороги закрыты из-за обрушений и быстротекущей воды. По меньшей мере один человек считается погибшим.",
+        "en": "Millions of residents of southern California were under flood warnings as rockslides and fast-moving water closed roads, with at least one person feared dead."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "Части южной Калифорнии уже сталкиваются с сильными дождями, достигающими как минимум одного дюйма в час, в то время как метеорологические службы США предупреждают о возможных опасных внезапных наводнениях. \n\nШторм, обрушившийся на регион, угрожает вызвать «жизненно опасные» условия, и власти принимают меры предосторожности. Школьный округ Лос-Анджелеса объявил, что школы останутся открытыми, но некоторые будут временно перемещены для обеспечения безопасности. \n\nМестные жители призваны быть осторожными и следить за предупреждениями о погоде, так как ситуация может ухудшиться в ближайшие дни.",
-        "en": "Parts of southern California are already experiencing heavy rainfall of at least one inch per hour, as US weather agencies warn of potential dangerous flash flooding. \n\nThe storm hitting the region threatens to create 'life-threatening' conditions, and authorities are taking precautionary measures. The Los Angeles Unified School District announced that schools will remain open, but some will be temporarily relocated for safety. \n\nResidents are urged to exercise caution and stay informed about weather warnings, as the situation may worsen in the coming days."
+        "ru": "Миллионы жителей Южной Калифорнии находятся под предупреждениями о наводнениях, так как обрушившиеся камни и быстро текущая вода закрыли дороги. По меньшей мере один человек считается погибшим в результате стихии.\n\nСитуация в регионе усугубляется сильными дождями, которые привели к экстренным мерам, включая спасательные операции. Местные власти продолжают следить за развитием событий и призывают жителей соблюдать осторожность.\n\nПогодные условия остаются нестабильными, и ожидаются дальнейшие осадки, что может привести к новым инцидентам и угрозам для безопасности.",
+        "en": "Millions of residents of southern California are under flood warnings as rockslides and fast-moving water have closed roads. At least one person is feared dead as a result of the storm.\n\nThe situation in the region is exacerbated by heavy rainfall, which has led to emergency measures, including rescue operations. Local authorities continue to monitor the situation and urge residents to exercise caution.\n\nWeather conditions remain unstable, with further precipitation expected, which could lead to additional incidents and safety threats."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Kaliforniya-gotovitsya-k-ugrozhayushchim-zhizni-vnezapnym-navodneniyam-tak-kak-shtorm-obrushivaetsya-na-rajon-Los-Andzhelesa-12-01",
-        "en": "https://telegra.ph/California-braces-for-life-threatening-flash-flooding-as-storm-pummels-Los-Angeles-area-12-01"
+        "ru": "https://telegra.ph/SHtorm-v-Kalifornii-Po-menshej-mere-odin-chelovek-propal-bez-vesti-12-02",
+        "en": "https://telegra.ph/California-storm-At-least-one-person-missing-feared-dead-12-02-2"
       }
     },
     {
-      "link": "https://www.aljazeera.com/economy/2026/12/1/uk-unveils-new-strategy-to-boost-private-investment-in-defence?traffic_source=rss",
+      "link": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Великобритания представляет новую стратегию для увеличения частных инвестиций в оборону",
-        "en": "UK unveils new strategy to boost private investment in defence"
+        "ru": "Модели OpenAI прошли самый сложный тест кибербезопасности в Великобритании",
+        "en": "OpenAI models beat UK’s toughest-ever cybersecurity test"
       },
       "summary": {
-        "ru": "Меры включают упрощение получения кредитов для оборонных и двойных компаний.",
-        "en": "Measures include making it easier for defence and dual-use companies to take out loans."
+        "ru": "Институт безопасности ИИ сообщает, что GPT-6.2 Astra и GPT-6 Astra могут преодолеть лучшие практики кибербезопасности.",
+        "en": "AI Security Institute says GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures."
       },
       "category": {
-        "ru": "Политика",
-        "en": "Politics"
+        "ru": "Технологии",
+        "en": "Technology"
       },
       "longBody": {
-        "ru": "Великобритания представила новую стратегию, направленную на стимулирование частных инвестиций в оборону. Основные меры включают упрощение получения кредитов для оборонных и двойных компаний. \n\nЭта инициатива направлена на укрепление оборонной промышленности страны и привлечение большего количества инвестиций в этот сектор. Ожидается, что упрощение финансовых процедур поможет компаниям быстрее реагировать на вызовы и потребности в области безопасности. \n\nПравительство подчеркивает важность поддержки оборонных технологий и инноваций для обеспечения национальной безопасности.",
-        "en": "The UK has unveiled a new strategy aimed at boosting private investment in defense. Key measures include making it easier for defense and dual-use companies to take out loans. \n\nThis initiative is designed to strengthen the country's defense industry and attract more investment into this sector. It is expected that simplifying financial procedures will help companies respond more quickly to security challenges and needs. \n\nThe government emphasizes the importance of supporting defense technologies and innovations to ensure national security."
+        "ru": "Институт безопасности ИИ сообщил, что модели GPT-6.2 Astra и GPT-6 Astra способны преодолевать лучшие практики кибербезопасности. Это открытие подчеркивает растущую обеспокоенность по поводу безопасности в области искусственного интеллекта.\n\nЭти модели демонстрируют высокий уровень эффективности в тестах на кибербезопасность, что вызывает вопросы о том, как можно защитить системы от потенциальных угроз со стороны ИИ. Эксперты призывают к разработке новых мер для обеспечения безопасности.\n\nДанное исследование также поднимает важные вопросы о роли ИИ в будущем кибербезопасности и необходимости постоянного мониторинга и адаптации к новым вызовам.",
+        "en": "The AI Security Institute has reported that the models GPT-6.2 Astra and GPT-6 Astra can defeat best-practice cybersecurity measures. This finding highlights the growing concerns regarding security in the field of artificial intelligence.\n\nThese models demonstrate a high level of effectiveness in cybersecurity tests, raising questions about how to protect systems from potential threats posed by AI. Experts are calling for the development of new measures to ensure security.\n\nThis research also raises important questions about the role of AI in the future of cybersecurity and the need for ongoing monitoring and adaptation to new challenges."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Velikobritaniya-predstavlyaet-novuyu-strategiyu-dlya-uvelicheniya-chastnyh-investicij-v-oboronu-12-01",
-        "en": "https://telegra.ph/UK-unveils-new-strategy-to-boost-private-investment-in-defence-12-01"
+        "ru": "https://telegra.ph/Modeli-OpenAI-proshli-samyj-slozhnyj-test-kiberbezopasnosti-v-Velikobritanii-12-02",
+        "en": "https://telegra.ph/OpenAI-models-beat-UKs-toughest-ever-cybersecurity-test-12-02"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Иран угрожает экспортам нефти в Персидском заливе",
+        "en": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal"
+      },
+      "summary": {
+        "ru": "Спикер парламента Ирана предупреждает о последствиях, если США не снимут блокаду иранских портов.",
+        "en": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Спикер парламента Ирана предупредил о возможных последствиях, если США не снимут блокаду иранских портов. Это заявление сделано на фоне напряженных отношений между Ираном и Соединенными Штатами.\n\nИран продолжает настаивать на необходимости снятия санкций, которые, по его мнению, наносят ущерб экономике страны. Спикер парламента подчеркивает, что дальнейшие действия могут быть предприняты, если ситуация не изменится.\n\nДанная угроза подчеркивает сложность дипломатических отношений в регионе и необходимость поиска путей для разрешения конфликта.",
+        "en": "Iran's parliament speaker has warned of potential retaliation unless the US lifts its blockade of Iranian ports. This statement comes amid heightened tensions between Iran and the United States.\n\nIran continues to insist on the need for the lifting of sanctions, which it believes are damaging the country's economy. The parliament speaker emphasizes that further actions may be taken if the situation does not change.\n\nThis threat underscores the complexity of diplomatic relations in the region and the need to find pathways for conflict resolution."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Iran-ugrozhaet-ehksportam-nefti-v-Persidskom-zalive-12-02",
+        "en": "https://telegra.ph/Iran-threatens-Gulf-oil-exports-as-Trump-says-hes-not-looking-for-a-deal-12-02"
       }
     },
     {
@@ -184,7 +136,7 @@
         "en": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu"
       },
       "summary": {
-        "ru": "Гади Эйзенкот заявил, что достиг соглашений о коалиции с партиями, противостоящими премьер-министру Биньямину Нетаньяху.",
+        "ru": "Гади Эйзенкот заявил, что достиг соглашений с партиями, выступающими против премьер-министра Биньямина Нетаньяху.",
         "en": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu."
       },
       "category": {
@@ -192,387 +144,435 @@
         "en": "Politics"
       },
       "longBody": {
-        "ru": "Гади Эйзенкот заявил, что достиг соглашений о коалиции с партиями, противостоящими премьер-министру Биньямину Нетаньяху. Это заявление может привести к значительным изменениям в израильской политике. \n\nОжидается, что голосование и переход власти могут произойти в ближайшие дни, что создаст новые политические реалии в стране. Эйзенкот, ранее служивший начальником Генерального штаба, имеет опыт, который может помочь ему в управлении коалицией. \n\nПолитические наблюдатели внимательно следят за развитием событий, так как это может повлиять на внутренние и внешние отношения Израиля.",
-        "en": "Gadi Eisenkot has stated that he has struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. This announcement could lead to significant changes in Israeli politics. \n\nA vote and a transition of power could come within days, creating new political realities in the country. Eisenkot, a former chief of staff, has the experience that may assist him in managing the coalition. \n\nPolitical observers are closely monitoring the developments, as this could impact Israel's internal and external relations."
+        "ru": "Гади Эйзенкот заявил, что ему удалось достичь соглашений с партиями, выступающими против премьер-министра Биньямина Нетаньяху. Это заявление сделано на фоне политической нестабильности в Израиле.\n\nЭйзенкот, который ранее занимал пост начальника Генштаба, теперь стремится сформировать новое правительство, которое может привести к смене власти в стране. Ожидается, что голосование и переход власти могут состояться в ближайшие дни.\n\nЭти события подчеркивают текущую политическую динамику в Израиле и возможные изменения в руководстве страны.",
+        "en": "Gadi Eisenkot has stated that he has struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. This announcement comes amid political instability in Israel.\n\nEisenkot, who previously served as Chief of Staff, is now seeking to form a new government that could lead to a change of power in the country. A vote and a transition of power could take place within days.\n\nThese developments highlight the current political dynamics in Israel and the potential changes in the country's leadership."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Izrailskij-EHjzenkot-gotov-sformirovat-novoe-pravitelstvo-bez-Netanyahu-12-01",
-        "en": "https://telegra.ph/Israels-Eisenkot-Poised-to-Form-New-Government-Without-Netanyahu-12-01"
+        "ru": "https://telegra.ph/Izrailskij-EHjzenkot-gotov-sformirovat-novoe-pravitelstvo-bez-Netanyahu-12-02",
+        "en": "https://telegra.ph/Israels-Eisenkot-Poised-to-Form-New-Government-Without-Netanyahu-12-02"
       }
     },
     {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/al-jazeera-visits-tehran-market-as-currency-hits-record-low?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/02/rape-myths-new-bill-uk-judges-warn-juries",
+      "source": "The Guardian",
       "title": {
-        "ru": "Al Jazeera посещает рынок в Тегеране, так как валюта достигает рекордного минимума",
-        "en": "Al Jazeera visits Tehran market as currency hits record low"
+        "ru": "Судьи в Великобритании должны будут предупреждать жюри о мифах о rape",
+        "en": "Judges in UK would need to warn juries against misleading rape myths under new bill"
       },
       "summary": {
-        "ru": "Валюта Ирана достигла рекордного минимума в 3 миллиона за доллар США.",
-        "en": "Iran's currency has hit a record low of 3 million against the US dollar."
+        "ru": "Предлагаемые изменения требуют от судей предупреждать жюри о мифах о rape во время судебных процессов по сексуальным преступлениям.",
+        "en": "Proposed changes will require judges in the UK to warn juries not to be misled by rape myths during sex offence trials."
       },
       "category": {
-        "ru": "Экономика",
-        "en": "Economy"
+        "ru": "Право",
+        "en": "Law"
       },
       "longBody": {
-        "ru": "Иранская валюта достигла рекордного минимума в 3 миллиона за доллар США. Это падение отражает экономические трудности, с которыми сталкивается страна. \n\nМестные рынки испытывают давление из-за инфляции и экономических санкций, что приводит к ухудшению жизненных условий для многих иранцев. \n\nЭкономические эксперты предупреждают, что такая нестабильность может привести к дальнейшим социальным и политическим проблемам в стране.",
-        "en": "Iran's currency has hit a record low of 3 million against the US dollar. This decline reflects the economic difficulties facing the country. \n\nLocal markets are under pressure from inflation and economic sanctions, leading to deteriorating living conditions for many Iranians. \n\nEconomic experts warn that such instability could lead to further social and political issues within the country."
+        "ru": "Предлагаемые изменения в законодательстве требуют от судей в Великобритании предупреждать жюри о мифах о rape во время судебных процессов по сексуальным преступлениям. Эти меры направлены на улучшение справедливости в судебной системе.\n\nИзменения были предложены после того, как судебная система усилила свои рекомендации в свете высокопрофильного дела Рассела Бренда. Правительство стремится закрепить эти изменения на законодательном уровне, чтобы они применялись во всех судах.\n\nДанная инициатива подчеркивает важность борьбы с предвзятостью и недопониманием в судебных процессах, связанных с сексуальными преступлениями.",
+        "en": "Proposed changes in legislation will require judges in the UK to warn juries not to be misled by rape myths during sex offence trials. These measures aim to improve fairness in the judicial system.\n\nThe changes were proposed after the judiciary strengthened its guidance in the wake of the high-profile Russell Brand trial. The government seeks to enshrine these changes in law to ensure they are applied across all courts.\n\nThis initiative highlights the importance of combating bias and misunderstanding in judicial processes related to sexual offences."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Al-Jazeera-poseshchaet-rynok-v-Tegerane-tak-kak-valyuta-dostigaet-rekordnogo-minimuma-12-01",
-        "en": "https://telegra.ph/Al-Jazeera-visits-Tehran-market-as-currency-hits-record-low-12-01"
+        "ru": "https://telegra.ph/Sudi-v-Velikobritanii-dolzhny-budut-preduprezhdat-zhyuri-o-mifah-o-rape-12-02",
+        "en": "https://telegra.ph/Judges-in-UK-would-need-to-warn-juries-against-misleading-rape-myths-under-new-bill-12-02"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
       "source": "New York Times",
       "title": {
-        "ru": "Си сигнализирует о более тесных связях с Кимом на фоне наклона Северной Кореи к России",
-        "en": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia"
+        "ru": "Израиль, вероятно, совершил военные преступления в Ливане, говорит ООН",
+        "en": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says"
       },
       "summary": {
-        "ru": "Лидеры Северной Кореи и Китая провели встречу в Пекине, где Си Цзиньпин призвал к новым высотам дружбы между долгосрочными партнерами.",
-        "en": "The leaders of North Korea and China held a meeting in Beijing, with Xi Jinping calling for the friendship between the long-term partners to reach new heights."
+        "ru": "Доклад ООН предполагает, что в конфликте Израиля с Хезболлой обе стороны могли действовать незаконно.",
+        "en": "A United Nations report suggests that in Israel’s conflict with Hezbollah, both sides may have acted unlawfully."
       },
       "category": {
-        "ru": "Мир",
-        "en": "World"
+        "ru": "Конфликт",
+        "en": "Conflict"
       },
       "longBody": {
-        "ru": "Лидеры Северной Кореи и Китая провели встречу в Пекине, где Си Цзиньпин призвал к новым высотам дружбы между долгосрочными партнерами. Это событие подчеркивает укрепление связей между двумя странами на фоне глобальных изменений. \n\nСотрудничество между Северной Кореей и Китаем становится все более важным в свете международной политики и экономических вызовов. Ожидается, что это укрепление отношений повлияет на динамику в регионе. \n\nАналитики продолжают следить за развитием событий, так как это может иметь последствия для безопасности и стабильности в Восточной Азии.",
-        "en": "The leaders of North Korea and China held a meeting in Beijing, with Xi Jinping calling for the friendship between the long-term partners to reach new heights. This event highlights the strengthening ties between the two countries amid global changes. \n\nCooperation between North Korea and China is becoming increasingly important in light of international politics and economic challenges. It is expected that this strengthening of relations will influence the dynamics in the region. \n\nAnalysts continue to monitor developments, as this may have implications for security and stability in East Asia."
+        "ru": "Доклад ООН предполагает, что в конфликте Израиля с Хезболлой обе стороны могли действовать незаконно. Это заявление вызывает обеспокоенность в международном сообществе и подчеркивает необходимость дальнейшего расследования.\n\nИзраиль отверг обвинения, выдвинутые в докладе, и продолжает настаивать на своей правоте в конфликте. Тем не менее, выводы ООН могут повлиять на международные отношения и восприятие конфликта.\n\nДанная ситуация подчеркивает сложность и многогранность конфликта, а также необходимость поиска мирного разрешения.",
+        "en": "A United Nations report suggests that in Israel’s conflict with Hezbollah, both sides may have acted unlawfully. This statement raises concerns in the international community and underscores the need for further investigation.\n\nIsrael has rejected the claims made in the report and continues to assert its position in the conflict. However, the UN findings may impact international relations and perceptions of the conflict.\n\nThis situation highlights the complexity and multifaceted nature of the conflict, as well as the need for a peaceful resolution."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Si-signaliziruet-o-bolee-tesnyh-svyazyah-s-Kimom-na-fone-naklona-Severnoj-Korei-k-Rossii-12-01",
-        "en": "https://telegra.ph/Xi-Signals-Closer-Ties-With-Kim-Amid-North-Koreas-Tilt-Toward-Russia-12-01"
+        "ru": "https://telegra.ph/Izrail-veroyatno-sovershil-voennye-prestupleniya-v-Livane-govorit-OON-12-02",
+        "en": "https://telegra.ph/Israel-Likely-Committed-War-Crimes-in-Lebanon-During-War-With-Hezbollah-UN-Investigation-Says-12-02"
       }
     },
     {
-      "link": "https://www.euronews.com/video/2026/12/01/temperatures-plunge-to-14c-in-sofia-as-snow-blankets-the-city",
-      "source": "Euronews",
+      "link": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+      "source": "New York Times",
       "title": {
-        "ru": "Температура в Софии упала до -14°C, город накрыл снег",
-        "en": "Temperatures plunge to -14°C in Sofia as snow blankets the city"
+        "ru": "Букелизация Америки",
+        "en": "The Bukeleization of the Americas"
       },
       "summary": {
-        "ru": "Жители Софии наслаждаются катанием на санках и прогулками по снегу, так как Болгария переживает сильные холода.",
-        "en": "Residents enjoy sledding and snowy walks in Sofia as Bulgaria experiences a severe cold spell."
+        "ru": "Почему президент Сальвадора является одним из самых популярных лидеров в Западном полушарии?",
+        "en": "Why is the president of El Salvador one of the most popular leaders in the Western Hemisphere?"
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Президент Сальвадора, Наибукеле, стал одним из самых популярных лидеров в Западном полушарии благодаря своей политике и реформам. Его подход к управлению страной привлек внимание как внутри страны, так и за ее пределами.\n\nПопулярность Букея объясняется его решительными действиями в борьбе с преступностью и коррупцией, а также экономическими реформами, направленными на улучшение жизни граждан. Эти меры вызвали как поддержку, так и критику со стороны различных групп.\n\nВопрос о том, как его политика повлияет на будущее страны и региона, остается актуальным и вызывает интерес у аналитиков и политиков.",
+        "en": "President Nayib Bukele of El Salvador has become one of the most popular leaders in the Western Hemisphere due to his policies and reforms. His approach to governing the country has garnered attention both domestically and internationally.\n\nBukele's popularity is attributed to his decisive actions in combating crime and corruption, as well as economic reforms aimed at improving the lives of citizens. These measures have sparked both support and criticism from various groups.\n\nThe question of how his policies will impact the future of the country and the region remains pertinent and is of interest to analysts and politicians."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Bukelizaciya-Ameriki-12-02",
+        "en": "https://telegra.ph/The-Bukeleization-of-the-Americas-12-02"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/2/bulldozer-at-glacial-lake-kashmiris-protest-india-building-himalayan-road?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Протесты в Кашмире против строительства дороги в Гималаях",
+        "en": "Bulldozer at glacial lake: Kashmiris protest India building Himalayan road"
+      },
+      "summary": {
+        "ru": "Экскавация рядом с озером Шешнаг вызывает опасения по поводу экологического разрушения в связи с инфраструктурными проектами Индии.",
+        "en": "Excavation near Sheshnag Lake sparks fears of ecological destruction as India pushes through infrastructure projects."
       },
       "category": {
         "ru": "Климат",
         "en": "Climate"
       },
       "longBody": {
-        "ru": "София, столица Болгарии, переживает сильные морозы, температура опустилась до -14°C. Жители города наслаждаются зимними развлечениями, такими как катание на санках и прогулки по заснеженным улицам. Снег покрыл город, создавая живописные пейзажи и атмосферу зимней сказки.\n\nНесмотря на холод, многие семьи выходят на улицы, чтобы насладиться зимними видами спорта и активным отдыхом. Дети с радостью катаются на санках, а взрослые гуляют по паркам, наслаждаясь свежим воздухом и зимними радостями. Это время года приносит особое удовольствие и радость в жизнь горожан.",
-        "en": "Sofia, the capital of Bulgaria, is experiencing severe cold, with temperatures plunging to -14°C. Residents are enjoying winter activities such as sledding and walking through the snow-covered streets. The snow has blanketed the city, creating picturesque landscapes and a winter wonderland atmosphere.\n\nDespite the cold, many families are venturing outdoors to enjoy winter sports and active recreation. Children are happily sledding, while adults stroll through parks, savoring the fresh air and winter joys. This time of year brings a special delight and joy to the lives of the city's inhabitants."
+        "ru": "Экскавация рядом с озером Шешнаг в Кашмире вызвала протесты местных жителей против инфраструктурных проектов Индии. Местные жители выражают опасения по поводу возможного экологического разрушения и негативного влияния на окружающую среду.\n\nПротестующие утверждают, что строительство дороги может нанести ущерб экосистеме региона, которая уже страдает от различных экологических проблем. Они требуют остановить работы и провести экологическую оценку.\n\nЭти события подчеркивают важность учета экологических аспектов в процессе принятия решений о развитии инфраструктуры.",
+        "en": "Excavation near Sheshnag Lake in Kashmir has sparked protests from local residents against India's infrastructure projects. Locals express concerns about potential ecological destruction and negative impacts on the environment.\n\nProtesters argue that the road construction could harm the region's ecosystem, which is already suffering from various environmental issues. They are calling for a halt to the work and for an environmental assessment to be conducted.\n\nThese events highlight the importance of considering ecological aspects in the decision-making process regarding infrastructure development."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Protesty-v-Kashmire-protiv-stroitelstva-dorogi-v-Gimalayah-12-02",
+        "en": "https://telegra.ph/Bulldozer-at-glacial-lake-Kashmiris-protest-India-building-Himalayan-road-12-02"
       }
     },
     {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-promised-democrats-would-remain-united-to-fight-for-the-ame?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Чак Шумер пообещал, что демократы останутся «единственными» в борьбе за Америку",
-        "en": "Chuck Schumer promised Democrats would remain “united” to fight for America"
-      },
-      "summary": {
-        "ru": "Чак Шумер пообещал, что демократы останутся «единственными» в борьбе, выиграв выборы на пост лидера большинства в Сенате США.",
-        "en": "Chuck Schumer promised Democrats would remain “united” to fight as he won his bid for US Senate Majority Leader."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Чак Шумер, избранный лидером большинства в Сенате США, пообещал, что демократы останутся «единственными» в своей борьбе за интересы Америки. Его победа на выборах укрепила его позицию в партии и среди избирателей, которые ожидают единства и решительности от демократов.\n\nШумер подчеркнул важность сплоченности в рядах демократов, особенно в свете предстоящих политических вызовов. Он призвал своих коллег работать вместе, чтобы продвигать законопроекты и инициативы, которые будут полезны для граждан страны. Его обещание о единстве звучит как сигнал о том, что партия готова к активным действиям.",
-        "en": "Chuck Schumer, elected as the US Senate Majority Leader, promised that Democrats would remain “united” in their fight for America’s interests. His victory in the elections has solidified his position within the party and among voters who expect unity and determination from Democrats.\n\nSchumer emphasized the importance of cohesion among Democrats, especially in light of upcoming political challenges. He urged his colleagues to work together to advance legislation and initiatives that would benefit the citizens of the country. His promise of unity serves as a signal that the party is prepared for active engagement."
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/uk-news/2026/dec/01/tory-amendment-risks-scuppering-northern-ireland-troubles-legislation",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Поправка Тори угрожает сорвать законопроект о наследии конфликтов в Северной Ирландии",
-        "en": "Tory amendment risks scuppering Northern Ireland Troubles legislation"
-      },
-      "summary": {
-        "ru": "Семьи, потерявшие близких, заявляют, что дальнейшая задержка в Палате лордов причинит «неисчислимый ущерб» выжившим.",
-        "en": "Bereaved families say any further delay in the House of Lords will cause ‘incalculable damage’ to survivors."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      },
-      "longBody": {
-        "ru": "Семьи, потерявшие близких в ходе конфликтов в Северной Ирландии, выразили обеспокоенность по поводу возможных задержек в Палате лордов, которые могут причинить «неисчислимый ущерб» выжившим. Обсуждение поправок, предложенных Консервативной партией, вызывает опасения, что они могут затянуть процесс принятия законопроекта о наследии конфликтов.\n\nПалата общин уже приняла законопроект о наследии, однако новые поправки могут привести к необходимости дополнительных консультаций и, как следствие, к затягиванию сроков. Это вызывает недовольство у тех, кто надеется на справедливость и восстановление после трагедий, пережитых в прошлом.",
-        "en": "Families who lost loved ones during the conflicts in Northern Ireland expressed concern over potential delays in the House of Lords that could cause ‘incalculable damage’ to survivors. The discussion of amendments proposed by the Conservative Party raises fears that they may prolong the process of passing the legacy bill.\n\nThe House of Commons has already passed the legacy bill, but new amendments could necessitate further consultations, resulting in delays. This situation is causing dissatisfaction among those who hope for justice and restoration following the tragedies experienced in the past."
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/1/swiss-court-increases-jail-term-for-former-gambian-interior-minister?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Швейцария приговорила бывшего министра Гамбии к пожизненному заключению за преступления против человечности",
-        "en": "Switzerland jails Gambian ex-minister for life for crimes against humanity"
-      },
-      "summary": {
-        "ru": "Дело было возбуждено самим Усманом Сонко, который обжаловал решение о 20-летнем тюремном сроке в 2024 году.",
-        "en": "The case was brought by Ousman Sonko himself, who was appealing a decision to sentence him to 20 years in jail in 2024."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      },
-      "longBody": {
-        "ru": "Швейцария приговорила бывшего министра Гамбии Усмана Сонко к пожизненному заключению за преступления против человечности. Это решение стало результатом судебного разбирательства, инициированного самим Сонко, который ранее обжаловал 20-летний срок тюремного заключения, назначенный ему в 2024 году.\n\nСонко был обвинен в серьезных нарушениях прав человека во время своего пребывания на посту министра. Судебный процесс привлек внимание международного сообщества, подчеркивая важность ответственности за преступления против человечности и защиту прав жертв.",
-        "en": "Switzerland sentenced former Gambian minister Ousman Sonko to life imprisonment for crimes against humanity. This decision came as a result of legal proceedings initiated by Sonko himself, who previously appealed a 20-year prison sentence handed down in 2024.\n\nSonko was accused of serious human rights violations during his tenure as a minister. The trial attracted international attention, highlighting the importance of accountability for crimes against humanity and the protection of victims' rights."
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/politics/live/2026/dec/01/labour-lisa-nandy-huw-edwards-andy-burnham-ai-uk-politics-latest-news",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Бывший глава Ofcom осуждает «нападение» на документальный фильм Хью Эдвардса",
-        "en": "Former Ofcom chief condemns ‘pile-on’ over Huw Edwards documentary"
-      },
-      "summary": {
-        "ru": "Channel 4 ранее ответила министру культуры, заявив, что общественность заинтересована в «противостоянии Эдвардсу».",
-        "en": "Channel 4 earlier responded to culture secretary by saying there is public interest in ‘confronting [Edwards] with what he did’."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      },
-      "longBody": {
-        "ru": "Бывший глава Ofcom осудил «нападение» на документальный фильм о Хью Эдвардсе, который вызвал широкий общественный резонанс. Channel 4 ранее ответила министру культуры, заявив, что общественность заинтересована в «противостоянии Эдвардсу» и выяснении обстоятельств его действий.\n\nСитуация вокруг документального фильма продолжает развиваться, и общественные дебаты о роли медиа и ответственности журналистов становятся все более актуальными. Министр культуры не успела подробно обсудить этот вопрос в своих интервью, но он остается в центре внимания общественности и СМИ.",
-        "en": "The former head of Ofcom condemned the ‘pile-on’ regarding the documentary about Huw Edwards, which has sparked widespread public interest. Channel 4 previously responded to the culture secretary by stating that there is public interest in ‘confronting [Edwards] with what he did’ and clarifying the circumstances surrounding his actions.\n\nThe situation surrounding the documentary continues to evolve, and public debates about the role of media and journalist accountability are becoming increasingly relevant. The culture secretary did not have the opportunity to discuss this matter in detail during her interviews, but it remains a focal point for the public and the media."
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/oscar-winner-michael-caine-dies-aged-93/a-80110632?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Лауреат Оскара Майкл Кейн скончался в возрасте 93 лет",
-        "en": "Oscar winner Michael Caine dies aged 93"
-      },
-      "summary": {
-        "ru": "Майкл Кейн, британский актер, ставший известным благодаря фильмам «Алфи» и «Итальянская работа», скончался в возрасте 93 лет.",
-        "en": "Michael Caine, the British actor who rose to fame in Alfie and The Italian Job, has died at 93."
-      },
-      "category": {
-        "ru": "Культура",
-        "en": "Culture"
-      },
-      "longBody": {
-        "ru": "Британский актер Майкл Кейн, известный по фильмам «Алфи» и «Итальянская работа», скончался в возрасте 93 лет. Кейн оставил значительное наследие в киноиндустрии, выиграв два Оскара и сыграв Альфреда в трилогии Кристофера Нолана о Темном Рыцаре.\n\nЕго карьера охватывает более семи десятилетий, и он стал иконой британского кино. Кейн был известен не только своими ролями, но и своим уникальным стилем и харизмой, которые сделали его любимцем публики. Его смерть оставила глубокий след в сердцах поклонников и коллег по индустрии.",
-        "en": "British actor Michael Caine, known for films like Alfie and The Italian Job, has passed away at the age of 93. Caine leaves behind a significant legacy in the film industry, having won two Oscars and portrayed Alfred in Christopher Nolan’s Dark Knight trilogy.\n\nHis career spans over seven decades, and he became an icon of British cinema. Caine was known not only for his roles but also for his unique style and charisma, which made him a beloved figure among audiences. His death has left a profound impact on the hearts of fans and colleagues in the industry."
-      }
-    },
-    {
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
-      "source": "The Block",
-      "title": {
-        "ru": "52-недельные минимумы; последний стоящий участник",
-        "en": "52 Week Lows; Last Bidder Standing"
-      },
-      "summary": {
-        "ru": "Общая капитализация криптовалюты достигла 52-недельного минимума в $2.19 трлн, снизившись с $3.18 трлн год назад.",
-        "en": "Crypto’s total market capitalization has hit a 52-week low, now at $2.19 trillion, down from $3.18 trillion a year ago."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      },
-      "longBody": {
-        "ru": "Общая капитализация криптовалюты достигла 52-недельного минимума, составив 2,19 трлн долларов, что является значительным снижением по сравнению с 3,18 трлн долларов год назад. Этот спад отражает текущие тенденции на рынке криптовалют и обеспокоенность инвесторов.\n\nБиткойн, крупнейший актив в этой категории, теперь составляет 1,2 трлн долларов от общей капитализации. Снижение капитализации произошло после кратковременного восстановления летом, когда общая капитализация временно возросла. Инвесторы продолжают следить за изменениями на рынке и возможными последствиями для будущего криптовалют.",
-        "en": "Crypto’s total market capitalization has hit a 52-week low, now at $2.19 trillion, which marks a significant decrease from $3.18 trillion a year ago. This decline reflects current trends in the cryptocurrency market and investor concerns.\n\nBitcoin, the largest asset in this category, now accounts for $1.2 trillion of the total market capitalization. The drop in capitalization follows a brief recovery over the summer when total market capitalization temporarily rose. Investors continue to monitor market changes and potential implications for the future of cryptocurrencies."
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+      "link": "https://www.nytimes.com/video/business/100000011316084/how-nvidias-ai-chips-were-smuggled-into-china.html",
       "source": "New York Times",
       "title": {
-        "ru": "Искусственный интеллект еще не взломал шифрование, но приближается к этому",
-        "en": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer."
+        "ru": "Как чипы ИИ Nvidia были контрабандой ввезены в Китай",
+        "en": "How Nvidia’s A.I. Chips Were Smuggled Into China"
       },
       "summary": {
-        "ru": "На фоне слухов о том, что Anthropic взломал шифровальные коды, обеспечивающие безопасность данных, компания объявила лишь о «теоретическом» прорыве.",
-        "en": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough."
+        "ru": "Чипы ИИ Nvidia попали в Китай, несмотря на заявление генерального директора Дженсена Хуана о том, что их слишком сложно контрабандой ввезти.",
+        "en": "Nvidia's A.I. chips reached China despite CEO Jensen Huang's claim that they were too big to smuggle."
       },
       "category": {
         "ru": "Технологии",
         "en": "Technology"
       },
       "longBody": {
-        "ru": "На фоне слухов о том, что компания Anthropic смогла взломать шифровальные коды, обеспечивающие безопасность данных, она объявила лишь о «теоретическом» прорыве. Это заявление вызвало интерес и беспокойство в сфере технологий и безопасности данных.\n\nНесмотря на отсутствие конкретных подтверждений, обсуждение возможностей искусственного интеллекта в области шифрования становится все более актуальным. Эксперты подчеркивают важность защиты данных и необходимость дальнейших исследований в этой области, чтобы предотвратить потенциальные угрозы безопасности.",
-        "en": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough. This statement has sparked interest and concern in the fields of technology and data security.\n\nDespite the lack of concrete confirmations, discussions about the capabilities of artificial intelligence in encryption are becoming increasingly relevant. Experts emphasize the importance of data protection and the need for further research in this area to prevent potential security threats."
+        "ru": "Чипы искусственного интеллекта компании Nvidia, несмотря на заявления генерального директора Дженсена Хуана о том, что их слишком сложно контрабандой ввезти, все же оказались в Китае. Это вызывает вопросы о том, как такие крупные устройства могли быть доставлены в страну, учитывая строгие ограничения на экспорт технологий в Китай.",
+        "en": "Nvidia's A.I. chips have made their way to China, despite CEO Jensen Huang's claims that they were too large to smuggle. This raises questions about how such significant devices could be delivered to the country, given the strict export restrictions on technology to China. \n\nАнализируя ситуацию, эксперты указывают на возможные пути обхода ограничений и на то, как компании могут адаптироваться к меняющимся условиям международной торговли. Это также поднимает вопросы о соблюдении правил и о том, как компании управляют своими цепочками поставок в условиях глобальных напряжений. \n\nВ свете этих событий, важно следить за дальнейшими шагами Nvidia и других технологических компаний, а также за реакцией правительств на подобные инциденты."
       }
     },
     {
-      "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-      "source": "The Block",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "title": {
-        "ru": "Fidelity подтверждает подачу заявки на фонд Hyperliquid, молчит о планах ETF HYPE",
-        "en": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans"
+        "ru": "От Омахи до укулеле: чем миллиардер Баффет отличается от супербогатых",
+        "en": "From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich"
       },
       "summary": {
-        "ru": "Fidelity подтвердила регистрацию траста в Делавэре для Fidelity Hyperliquid Fund 19 ноября, но отказалась сообщить, появится ли ETF HYPE.",
-        "en": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on Nov. 19 but declined to say if a spot HYPE ETF is coming."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      },
-      "longBody": {
-        "ru": "Компания Fidelity подтвердила регистрацию траста в Делавэре для Fidelity Hyperliquid Fund 19 ноября, однако отказалась комментировать, появится ли ETF HYPE. Это заявление вызвало интерес среди инвесторов и аналитиков, которые следят за развитием рынка ETF.\n\nРегистрация траста является важным шагом для Fidelity, однако отсутствие информации о возможном запуске ETF HYPE оставляет вопросы. Инвесторы остаются в ожидании дальнейших новостей и решений компании, которые могут повлиять на рынок.",
-        "en": "Fidelity confirmed it registered a Delaware trust for Fidelity Hyperliquid Fund on November 19 but declined to comment on whether a spot HYPE ETF is coming. This announcement has generated interest among investors and analysts who are monitoring developments in the ETF market.\n\nThe registration of the trust is an important step for Fidelity, but the lack of information regarding the potential launch of the HYPE ETF leaves questions unanswered. Investors are awaiting further news and decisions from the company that could impact the market."
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Катар заявляет, что пытается возобновить переговоры между США и Ираном",
-        "en": "Qatar says it’s trying to revive US-Iran talks"
-      },
-      "summary": {
-        "ru": "Министерство иностранных дел Катара заявило, что работает над возобновлением переговоров между США и Ираном.",
-        "en": "Qatar’s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Министерство иностранных дел Катара заявило, что работает над возобновлением переговоров между США и Ираном. Это заявление подчеркивает активную роль Катара в международной дипломатии и его стремление к разрешению конфликтов в регионе.\n\nВозобновление переговоров между двумя странами может привести к улучшению отношений и снижению напряженности в регионе. Катар продолжает выступать посредником в важных международных вопросах, что подчеркивает его значимость на мировой арене.",
-        "en": "Qatar’s Ministry of Foreign Affairs has said that it is working to revive talks between the US and Iran. This statement highlights Qatar's active role in international diplomacy and its commitment to resolving conflicts in the region.\n\nThe revival of negotiations between the two countries could lead to improved relations and a reduction in regional tensions. Qatar continues to act as a mediator in important international issues, underscoring its significance on the global stage."
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/01/hundreds-of-trucks-stuck-at-russian-latvian-border-after-estonia-closes-crossing",
-      "source": "Euronews",
-      "title": {
-        "ru": "Сотни грузовиков застряли на российско-латвийской границе после закрытия перехода Эстонией",
-        "en": "Hundreds of trucks stuck at Russian-Latvian border after Estonia closes crossing"
-      },
-      "summary": {
-        "ru": "Эстония оставалась одним из немногих оставшихся наземных связей между Россией и Европейским Союзом после закрытия границы с Финляндией в декабре 2023 года.",
-        "en": "Estonia has been one of the few remaining overland links between Russia and the European Union after Finland closed its border in December 2023."
+        "ru": "Простой подход Баффета к жизни и бизнесу выделяет его среди сверстников в мире финансов и среди супербогатых.",
+        "en": "Buffett's plainspoken approach to life and business sets him apart from his peers in finance and among the super-rich."
       },
       "category": {
         "ru": "Общество",
         "en": "Society"
       },
       "longBody": {
-        "ru": "Эстония оставалась одним из немногих оставшихся наземных связей между Россией и Европейским Союзом после закрытия границы с Финляндией в декабре 2023 года. Это решение Финляндии привело к значительным изменениям в транспортных потоках между двумя регионами.\n\nНедавние события на российско-латвийской границе показали, что сотни грузовиков застряли, ожидая возможности пересечения. Закрытие границы Эстонией добавляет дополнительные сложности для грузоперевозчиков, которые полагались на этот маршрут.\n\nВ условиях растущей напряженности между Россией и Западом, закрытие границ и ограничение транспортных связей становятся все более актуальными. Это также подчеркивает необходимость поиска альтернативных маршрутов для обеспечения торговли и логистики.",
-        "en": "Estonia has been one of the few remaining overland links between Russia and the European Union after Finland closed its border in December 2023. This decision by Finland has led to significant changes in transportation flows between the two regions.\n\nRecent events at the Russian-Latvian border have shown that hundreds of trucks are stuck, waiting for the opportunity to cross. Estonia's closure of its border adds further complications for freight carriers who relied on this route.\n\nAmid rising tensions between Russia and the West, border closures and restrictions on transportation links are becoming increasingly relevant. This also highlights the need for finding alternative routes to ensure trade and logistics."
+        "ru": "Уоррен Баффет, известный миллиардер, выделяется среди своих сверстников благодаря своему простому подходу к жизни и бизнесу. Его философия управления финансами и инвестициями отличается от привычных методов, что делает его уникальным в мире супербогатых.",
+        "en": "Warren Buffett, the renowned billionaire, stands out among his peers due to his plainspoken approach to life and business. His philosophy of managing finances and investments deviates from conventional methods, making him unique in the world of the super-rich. \n\nБаффет известен своей способностью сохранять скромность и практичность, что привлекает внимание как инвесторов, так и широкой публики. Его советы и жизненные уроки, такие как необходимость быть осторожным с деньгами и избегать излишних рисков, остаются актуальными и востребованными. \n\nТаким образом, Баффет продолжает вдохновлять новое поколение предпринимателей и инвесторов, подчеркивая важность здравого смысла и долгосрочного планирования."
       }
     },
     {
-      "link": "https://www.euronews.com/video/2026/12/01/italys-jet-leg-and-frances-syssy-win-breakdance-world-final-in-toronto",
-      "source": "Euronews",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Итальянская группа Jet Leg и французская Syssy победили на мировом финале брейкданса в Торонто",
-        "en": "Italy's Jet Leg and France's Syssy win breakdance world final in Toronto"
+        "ru": "Ливанский солдат убит во время протестов против Хезболлы",
+        "en": "Lebanese soldier killed during Hezbollah protests"
       },
       "summary": {
-        "ru": "Итальянская группа Jet Leg и французская Syssy выиграли финал Red Bull BC One в Торонто, радуя 3000 зрителей и создавая предпосылки для Cape Town 2027.",
-        "en": "Italy’s Jet Leg and France’s Syssy won the Red Bull BC One World Final in Toronto, thrilling 3,000 fans and setting the stage for Cape Town 2027."
+        "ru": "Ливанский солдат был убит во время протестов против решения правительства привлечь к ответственности 13 человек.",
+        "en": "A Lebanese soldier was killed amid protests against the government's decision to prosecute 13 people."
       },
       "category": {
-        "ru": "Культура",
-        "en": "Culture"
+        "ru": "Конфликт",
+        "en": "Conflict"
       },
       "longBody": {
-        "ru": "Итальянская группа Jet Leg и французская Syssy выиграли финал Red Bull BC One в Торонто, радуя 3000 зрителей. Это событие стало важной вехой в мире брейкданса, демонстрируя высокий уровень мастерства участников.\n\nФинал собрал множество поклонников, которые пришли поддержать своих любимцев. Выступления были наполнены энергией и креативностью, что сделало этот вечер незабываемым.\n\nПобеда Jet Leg и Syssy также создает предпосылки для будущих мероприятий, таких как Cape Town 2027, где брейкданс будет продолжать развиваться и привлекать внимание зрителей по всему миру.",
-        "en": "Italy’s Jet Leg and France’s Syssy won the Red Bull BC One World Final in Toronto, thrilling 3,000 fans. This event marked an important milestone in the world of breakdancing, showcasing the high skill level of the participants.\n\nThe final attracted many fans who came to support their favorites. The performances were filled with energy and creativity, making the evening unforgettable.\n\nThe victory of Jet Leg and Syssy also sets the stage for future events, such as Cape Town 2027, where breakdancing will continue to evolve and attract attention from audiences worldwide."
+        "ru": "Во время протестов в Ливане был убит солдат, что стало следствием недовольства граждан решением правительства привлечь к ответственности 13 человек. Эти события подчеркивают нарастающее напряжение в стране, где протесты становятся все более частыми.",
+        "en": "A Lebanese soldier was killed amid protests against the government's decision to prosecute 13 individuals. These events highlight the growing tension in the country, where protests are becoming increasingly frequent. \n\nСитуация в Ливане остается напряженной, и протестующие выражают свое недовольство действиями правительства, что может привести к дальнейшим конфликтам. Правительство сталкивается с критикой за свою неспособность справиться с экономическими и социальными проблемами, что только усугубляет ситуацию. \n\nЭти протесты отражают более широкие проблемы в стране и поднимают вопросы о будущем стабильности Ливана."
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
+      "link": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Индианский дальнобойщик документирует жизнь жены под властью Талибана",
+        "en": "The Indiana Trucker Documenting Life as a Wife Under the Taliban"
+      },
+      "summary": {
+        "ru": "Александра Сундукаха поехала в Афганистан ради любви и использует свой TikTok, чтобы показать «хорошие вещи» в проблемной стране.",
+        "en": "Alexandrah Sundouqah went to Afghanistan for love and uses her TikTok to showcase 'good things' in a troubled country."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      },
+      "longBody": {
+        "ru": "Александра Сундукаха, отправившаяся в Афганистан ради любви, использует свою платформу в TikTok, чтобы показать 'хорошие вещи' в стране, которая сталкивается с серьезными вызовами. Ее контент вызывает споры о том, насколько она действительно отражает реальность жизни под властью Талибана.",
+        "en": "Alexandrah Sundouqah, who traveled to Afghanistan for love, uses her TikTok platform to showcase 'good things' in a country facing significant challenges. Her content sparks debates about how accurately she reflects the reality of life under Taliban rule. \n\nСундукаха стремится представить более позитивные аспекты жизни в Афганистане, что вызывает критику со стороны тех, кто считает, что она игнорирует серьезные проблемы, с которыми сталкиваются местные жители. Это поднимает вопросы о том, как социальные сети могут формировать восприятие стран и культур. \n\nТаким образом, ее история становится не только личной, но и частью более широкой дискуссии о том, как мы понимаем и представляем сложные ситуации в мире."
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/australia-news/2026/dec/02/football-queensland-kids-soccer-gate-fee-review-grassroots-clubs",
       "source": "The Guardian",
       "title": {
-        "ru": "«Тяжелая ответственность»: Чак Шумер обещает бороться с «темной тенью Трампа» после победы на выборах лидера Сената — в прямом эфире",
-        "en": "‘A heavy responsibility’: Chuck Schumer vows to fight ‘dark cloud of Trump’ after winning Senate majority leader — live"
+        "ru": "Бунт клубов, вызванный сборами за вход в $5, завершился, так как Футбольная Квинсленда согласилась на пересмотр",
+        "en": "Club revolt sparked by $5 gate fees ends as Football Queensland agrees to review"
       },
       "summary": {
-        "ru": "Демократический сенатор из Нью-Йорка отразил вызов прогрессивного Криса Ван Холлена, чтобы второй раз занять пост лидера большинства.",
-        "en": "Democratic senator from New York fended off a challenge from progressive Chris Van Hollen to serve as majority leader for a second time."
+        "ru": "Бунт клубов закончился после того, как Футбольная Квинсленда согласилась провести независимый обзор своей работы.",
+        "en": "The club revolt ended as Football Queensland agreed to commission an independent review of its operations."
       },
       "category": {
-        "ru": "Мир",
-        "en": "World"
+        "ru": "Спорт",
+        "en": "Sport"
       },
       "longBody": {
-        "ru": "Демократический сенатор из Нью-Йорка Чак Шумер отразил вызов прогрессивного Криса Ван Холлена, чтобы второй раз занять пост лидера большинства в Сенате. Это событие произошло на фоне изменений в политическом ландшафте США.\n\nШумер, который уже занимал эту должность, вновь подтвердил свою роль в управлении Сенатом, что может оказать влияние на дальнейшую политику Демократической партии. Его переизбрание подчеркивает важность единства в партии в условиях предстоящих выборов.\n\nСекретное голосование, в отличие от открытых голосований в других палатах, добавляет элемент конфиденциальности в процесс выбора лидеров, что может повлиять на динамику внутри партии.",
-        "en": "Democratic senator from New York Chuck Schumer fended off a challenge from progressive Chris Van Hollen to serve as majority leader for a second time. This event occurred against the backdrop of changes in the political landscape of the United States.\n\nSchumer, who has previously held this position, reaffirmed his role in leading the Senate, which may influence the future policies of the Democratic Party. His reelection highlights the importance of unity within the party in light of upcoming elections.\n\nThe secret voting process, unlike open votes in other chambers, adds an element of confidentiality to the leadership selection process, which may affect the dynamics within the party."
+        "ru": "Бунт футбольных клубов в Квинсленде завершился после того, как Футбольная ассоциация согласилась провести независимый обзор своей работы. Это решение было принято после месяцев жалоб клубов на отсутствие прозрачности и высокие сборы.",
+        "en": "The revolt of football clubs in Queensland ended after the governing body agreed to commission an independent review of its operations. This decision came after months of complaints from clubs regarding a lack of transparency and high fees. \n\nПредставители клубов выразили надежду, что независимый обзор приведет к улучшению условий для игроков и клубов, а также к более открытому управлению. Это событие подчеркивает важность диалога между спортивными организациями и их участниками. \n\nВ результате, клубы, представляющие сотни тысяч игроков, могут ожидать изменений, которые помогут улучшить ситуацию в местном футболе."
       }
     },
     {
-      "link": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+      "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Приближение немецкой крайней правой партии к власти: шефы разведки защищают национальные секреты",
+        "en": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets"
+      },
+      "summary": {
+        "ru": "С приближением крайней правой партии к власти в Германии, чиновники усложняют расследования экстремизма.",
+        "en": "With the far right nearing power in Germany, officials are making it harder for its leaders to obstruct extremism investigations."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "С приближением крайней правой партии к власти в Германии, чиновники принимают меры для усложнения расследований экстремизма. Это происходит на фоне растущей обеспокоенности по поводу влияния правых группировок на политическую ситуацию в стране.",
+        "en": "With the far right nearing power in Germany, officials are taking steps to make it harder for its leaders to obstruct extremism investigations. This comes amid growing concerns about the influence of right-wing groups on the political landscape in the country. \n\nЧиновники подчеркивают важность поддержания правопорядка и защиты демократических ценностей, особенно в условиях, когда крайние правые силы начинают набирать популярность. Это создает напряженность между правительством и оппозиционными группами, которые могут использовать эти изменения в своих интересах. \n\nТаким образом, ситуация в Германии требует внимательного наблюдения, так как она может повлиять на будущее политической стабильности в стране."
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "План трансформации парламента Индии прошел первое испытание",
+        "en": "Plan to Transform India’s Parliament Passes Its First Test"
+      },
+      "summary": {
+        "ru": "Законопроект, представляющий собой крупнейшую реформу за полвека, увеличит нижнюю палату и выделит треть мест для женщин.",
+        "en": "The bill, the biggest overhaul in half a century, will enlarge the lower house and allocate one-third of seats to women."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      },
+      "longBody": {
+        "ru": "Законопроект, представляющий собой крупнейшую реформу за полвека, прошел первое голосование в Индии. Он предполагает увеличение нижней палаты парламента и выделение одной трети мест для женщин, что является значительным шагом к улучшению представительства.",
+        "en": "The bill, representing the largest overhaul in half a century, has passed its first vote in India. It proposes to enlarge the lower house of parliament and allocate one-third of seats to women, marking a significant step towards improving representation. \n\nЭта реформа может изменить политический ландшафт страны, предоставив женщинам больше возможностей для участия в принятии решений. Поддержка этой инициативы свидетельствует о стремлении к равенству и инклюзивности в индийской политике. \n\nТаким образом, законопроект может стать важным шагом к более справедливому и представленному парламенту в Индии."
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Саудовская Аравия и Катар подписали соглашение о сотрудничестве в области обороны",
+        "en": "Saudi Arabia, Qatar sign defence cooperation agreement"
+      },
+      "summary": {
+        "ru": "Соглашение будет способствовать «оборонному партнерству и улучшенной совместной координации», заявил министр.",
+        "en": "The pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', the minister said."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Саудовская Аравия и Катар подписали соглашение о сотрудничестве в области обороны, которое, по словам министра, будет способствовать 'оборонному партнерству и улучшенной совместной координации'. Это соглашение подчеркивает растущее сотрудничество между двумя странами в области безопасности.",
+        "en": "Saudi Arabia and Qatar have signed a defense cooperation agreement, which, according to the minister, will contribute to the 'defense partnership and enhanced joint coordination.' This agreement underscores the growing collaboration between the two countries in matters of security. \n\nСоглашение может привести к более тесному взаимодействию в области обороны и безопасности, что важно в свете региональных угроз. Ожидается, что это сотрудничество поможет обеим странам лучше справляться с вызовами в области безопасности. \n\nТаким образом, подписание этого соглашения может стать важным шагом к укреплению отношений между Саудовской Аравией и Катаром."
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Канада раскрывает, что 125,000 файлов по глобальным делам были скомпрометированы в результате кибератак",
+        "en": "Canada reveals 125,000 global affairs files were breached in cyberattacks"
+      },
+      "summary": {
+        "ru": "Официальные лица обвинили «злонамеренных актеров», использующих инструменты с поддержкой ИИ, но дальнейшие детали пока не раскрыты.",
+        "en": "Officials blamed 'malicious actors' using AI-enabled tools for the breach, but further details have yet to be released."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Канада сообщила о том, что 125,000 файлов в области глобальных дел были скомпрометированы в результате кибератак. Официальные лица обвинили 'злонамеренных актеров', использующих инструменты с поддержкой ИИ, однако дальнейшие детали пока не раскрыты.",
+        "en": "Canada has revealed that 125,000 global affairs files were compromised in cyberattacks. Officials blamed 'malicious actors' using AI-enabled tools for the breach, but further details have yet to be released. \n\nЭти кибератаки подчеркивают уязвимость государственных систем и важность обеспечения кибербезопасности. Ожидается, что правительство примет меры для защиты данных и предотвращения подобных инцидентов в будущем. \n\nТаким образом, ситуация требует внимательного анализа и разработки стратегий для повышения устойчивости к киберугрозам."
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/australia-news/2026/dec/02/lanlan-yang-high-profile-sydney-chinese-heiress-pleads-guilty-dangerous-driving-rolls-royce-crash-ntwnfb",
       "source": "The Guardian",
       "title": {
-        "ru": "«Ужасный глаз»: рождественские украшения в Сан-Паулу вызвали общественное недовольство",
-        "en": "‘Ghastly eyesore’: São Paulo’s Christmas decorations spark public outcry"
+        "ru": "Ланлан Ян признала вину в пьяном ДТП в Сиднее с Rolls Royce за $1.5 млн, в результате которого пострадал водитель Кайла Сандилендса",
+        "en": "Lanlan Yang admits drunken Sydney crash of $1.5m Rolls Royce that injured Kyle Sandilands’ driver"
       },
       "summary": {
-        "ru": "Мэр был вынужден приказать убрать неэстетичные праздничные украшения в крупнейшем городе Бразилии после общественного возмущения.",
-        "en": "The mayor was forced to order the removal of unsightly festive displays in Brazil’s largest city after public outcry."
+        "ru": "Сиднейская женщина признала, что была пьяна, когда разбила свой Rolls-Royce, оставив водителя Сандилендса с серьезными травмами.",
+        "en": "A Sydney woman admitted she was drunk when she crashed her $1.5m Rolls-Royce, injuring Kyle Sandilands' driver."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      },
+      "longBody": {
+        "ru": "Жительница Сиднея признала, что была пьяна, когда разбила свой Rolls-Royce стоимостью 1,5 миллиона долларов, в результате чего пострадал водитель радиоведущего Кайла Сандилендса. Это происшествие привлекло внимание общественности и стало предметом обсуждения в СМИ.",
+        "en": "A Sydney woman admitted she was drunk when she crashed her $1.5 million Rolls-Royce, injuring Kyle Sandilands' driver. This incident has drawn public attention and become a topic of discussion in the media. \n\nПосле признания вины, полиция отозвала оставшиеся обвинения, что подчеркивает сложность дел, связанных с высокопрофильными фигурами. Общество обсуждает вопросы ответственности и последствий таких действий. \n\nТаким образом, это происшествие поднимает важные вопросы о безопасности на дорогах и последствиях вождения в нетрезвом состоянии."
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Японский журналист, любивший Россию, теперь задержан по обвинению в шпионаже",
+        "en": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges"
+      },
+      "summary": {
+        "ru": "Коллеги описывают Юки Имая как преданного репортера с глубокой любовью к русской культуре и истории. Он был задержан в октябре, что отделило его от жены и дочери.",
+        "en": "Colleagues describe Yuki Imai as a dedicated reporter with a deep affection for Russian culture and history. He was detained in October, separating him from his wife and daughter."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      },
+      "longBody": {
+        "ru": "Юки Имая, японский журналист, известный своей преданностью репортажам и любовью к русской культуре, был задержан в октябре. Его коллеги подчеркивают, что его работа всегда отличалась глубоким уважением к России и ее истории.\n\nЗадержание Имая стало неожиданным событием, которое вызвало беспокойство среди его друзей и семьи. Он был отделен от своей жены и дочери, что добавляет эмоциональной нагрузки к уже сложной ситуации.\n\nМногие в журналистском сообществе выражают поддержку Имаю и надеются на его скорейшее освобождение, подчеркивая важность свободы слова и защиты прав журналистов.",
+        "en": "Yuki Imai, a Japanese journalist known for his dedication to reporting and love for Russian culture, was detained in October. His colleagues emphasize that his work has always been marked by a deep respect for Russia and its history.\n\nImai's detention has come as a shock, raising concerns among his friends and family. He has been separated from his wife and daughter, adding emotional strain to an already difficult situation.\n\nMany in the journalism community are expressing support for Imai and hoping for his swift release, highlighting the importance of freedom of speech and the protection of journalists' rights."
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Глобальное потепление пересекло зловещее рубеж. По крайней мере, на несколько дней.",
+        "en": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least."
+      },
+      "summary": {
+        "ru": "Средние глобальные температуры превысили 2 градуса Цельсия выше доиндустриальных уровней на протяжении почти двух недель, что не имеет современного прецедента.",
+        "en": "Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent."
+      },
+      "category": {
+        "ru": "Климат",
+        "en": "Climate"
+      },
+      "longBody": {
+        "ru": "Средние глобальные температуры на планете превысили 2 градуса Цельсия выше доиндустриальных уровней на протяжении почти двух недель. Это событие не имеет современного прецедента и вызывает серьезные опасения среди ученых и экологов.\n\nПериод, когда температуры находятся на таком уровне, подчеркивает необходимость срочных мер по борьбе с изменением климата. Эксперты предупреждают, что такие колебания могут иметь долгосрочные последствия для экосистем и человеческой жизни.\n\nМировое сообщество продолжает обсуждать возможные решения для снижения температуры и предотвращения дальнейшего ухудшения климатической ситуации.",
+        "en": "Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks. This unprecedented event raises serious concerns among scientists and environmentalists.\n\nThe period of such elevated temperatures underscores the urgent need for action against climate change. Experts warn that such fluctuations could have long-term consequences for ecosystems and human life.\n\nThe global community continues to discuss potential solutions to lower temperatures and prevent further deterioration of the climate situation."
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Мигрантское судно из Сенегала перевернулось у берегов Мавритании, погибли как минимум 100 человек",
+        "en": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100"
+      },
+      "summary": {
+        "ru": "Судно с сотнями мигрантов, пытавшихся добраться до Европы, перевернулось у берегов Мавритании, сообщили официальные лица.",
+        "en": "A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "У берегов Мавритании перевернулось судно с сотнями мигрантов, пытавшихся добраться до Европы. Официальные лица сообщают о том, что, по предварительным данным, погибли как минимум 100 человек.\n\nЭто трагическое происшествие подчеркивает опасности, с которыми сталкиваются мигранты, стремящиеся к лучшей жизни. Множество людей рискуют своими жизнями, отправляясь в опасные путешествия через море.\n\nМеждународные организации призывают к более эффективным мерам по обеспечению безопасности мигрантов и предотвращению подобных катастроф в будущем.",
+        "en": "A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania. Officials report that at least 100 people are believed to have died in the incident.\n\nThis tragic event highlights the dangers faced by migrants seeking a better life. Many individuals risk their lives by embarking on perilous journeys across the sea.\n\nInternational organizations are calling for more effective measures to ensure the safety of migrants and to prevent such disasters in the future."
+      }
+    },
+    {
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+      "source": "The Block",
+      "title": {
+        "ru": "Биткойн-ETF теряют рекордные 6,2 миллиарда долларов в ноябре, Fidelity подтверждает траст Hyperliquid Fund и другое",
+        "en": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more"
+      },
+      "summary": {
+        "ru": "В сегодняшнем информационном бюллетене биткойн-ETF теряют рекордные 6,2 миллиарда долларов в месячных оттоках; Fidelity подтверждает подачу документов на траст Hyperliquid Fund; и другое.",
+        "en": "In today's newsletter, bitcoin ETFs see record $6.2 billion in monthly outflows; Fidelity confirms Hyperliquid Fund trust filing; and more."
       },
       "category": {
         "ru": "Мир",
         "en": "World"
       },
       "longBody": {
-        "ru": "Мэр Сан-Паулу был вынужден приказать убрать неэстетичные праздничные украшения в крупнейшем городе Бразилии после общественного возмущения. Эти украшения, установленные на главной авеню города, вызвали негативную реакцию у жителей.\n\nОбщественные прокуроры начали расследование после того, как жители заметили, что праздничные украшения были выполнены неаккуратно и не соответствовали ожиданиям. Это событие подчеркивает важность общественного мнения в вопросах городского дизайна и эстетики.\n\nУдаление украшений стало необходимым шагом для восстановления доверия к городской администрации и улучшения имиджа города в преддверии праздников.",
-        "en": "The mayor of São Paulo was forced to order the removal of unsightly festive displays in Brazil’s largest city after public outcry. These decorations, placed along the city's main avenue, sparked negative reactions from residents.\n\nPublic prosecutors launched an investigation after residents noticed that the festive displays were poorly made and did not meet expectations. This event highlights the importance of public opinion in matters of urban design and aesthetics.\n\nThe removal of the decorations became a necessary step to restore trust in the city administration and improve the city's image ahead of the holiday season."
+        "ru": "В ноябре биткойн-ETF столкнулись с рекордными оттоками в размере 6,2 миллиарда долларов. Это событие подчеркивает нестабильность криптовалютного рынка и растущие опасения инвесторов.\n\nКроме того, Fidelity подтвердила подачу документов на траст Hyperliquid Fund, что может изменить динамику рынка. Инвесторы внимательно следят за развитием событий, поскольку это может повлиять на будущее криптовалютных фондов.\n\nСитуация на рынке биткойнов продолжает оставаться напряженной, и эксперты прогнозируют дальнейшие колебания в ближайшие месяцы.",
+        "en": "In November, bitcoin ETFs experienced record outflows totaling $6.2 billion. This event underscores the volatility of the cryptocurrency market and growing concerns among investors.\n\nAdditionally, Fidelity has confirmed the filing for the Hyperliquid Fund trust, which could alter market dynamics. Investors are closely monitoring developments, as this may impact the future of cryptocurrency funds.\n\nThe situation in the bitcoin market remains tense, and experts predict further fluctuations in the coming months."
       }
     },
     {
-      "link": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer",
+      "link": "https://www.theguardian.com/lifeandstyle/audio/2026/dec/02/ed-balls-broadcaster-and-former-politician-podcast",
       "source": "The Guardian",
       "title": {
-        "ru": "Кредиторы Thames Water предложили £10 млрд «окончательное» спасительное предложение",
-        "en": "Thames Water creditors put forward £10bn ‘final’ rescue offer"
+        "ru": "Эд Боллс, телеведущий и бывший политик – подкаст",
+        "en": "Ed Balls, broadcaster and former politician – podcast"
       },
       "summary": {
-        "ru": "Кредиторы обещают списать £6,4 млрд, что составляет около 40% их долга, и предложить правительственную «золотую акцию».",
-        "en": "Creditors pledge to write off £6.4bn, about 40% of their debt, as well as offering a government ‘golden share’."
+        "ru": "Эд Боллс говорит о потере своего парламентского места, любви к Йветт Купер и о том, как быть неловким отцом. На этой неделе в Comfort Eating Сиобхан Максуини присоединяется к Эду Боллсу.",
+        "en": "Ed Balls on losing his parliamentary seat, falling in love with Yvette Cooper and being an embarrassing dad. This week on Comfort Eating, Siobhán McSweeney is joined by Ed Balls."
       },
       "category": {
         "ru": "Мир",
         "en": "World"
       },
       "longBody": {
-        "ru": "Кредиторы Thames Water представили свое финальное предложение по спасению компании на сумму 10 миллиардов фунтов стерлингов после месяцев переговоров. Это предложение включает списание 6,4 миллиарда фунтов, что составляет около 40% их долга.\n\nКредиторы также предлагают правительственную «золотую акцию», что может помочь избежать вмешательства государства в управление компанией. Это предложение нацелено на то, чтобы обеспечить финансовую стабильность крупнейшей водной компании в Великобритании.\n\nВ случае успешного завершения сделки, Thames Water получит инвестиции в размере 3,5 миллиарда фунтов и доступ к более чем 6,5 миллиарда фунтов нового долга, что может значительно улучшить ее финансовое положение.",
-        "en": "Thames Water’s creditors have revealed their final £10bn rescue offer for the stricken utility after months of talks. This proposal includes writing off £6.4bn, about 40% of their debt.\n\nCreditors are also offering a government ‘golden share’, which could help avoid state intervention in the management of the company. This offer aims to ensure the financial stability of the largest water company in the UK.\n\nIf the deal is successfully completed, Thames Water would receive an equity investment of £3.5bn and access to more than £6.5bn in new debt, which could significantly improve its financial situation."
+        "ru": "Эд Боллс, известный телеведущий и бывший политик, поделился своими мыслями о потере своего парламентского места и о том, как он влюбился в Йветт Купер. В новом эпизоде подкаста Comfort Eating он также рассказывает о том, как быть неловким отцом.\n\nБоллс делится личными историями, которые показывают его уязвимость и человечность. Его откровенные размышления о жизни после политики и о семейных отношениях находят отклик у слушателей.\n\nЭтот эпизод подкаста предлагает уникальный взгляд на жизнь известного человека вне политической арены.",
+        "en": "Ed Balls, a well-known broadcaster and former politician, shared his thoughts on losing his parliamentary seat and falling in love with Yvette Cooper. In a new episode of the podcast Comfort Eating, he also discusses what it means to be an embarrassing dad.\n\nBalls shares personal stories that reveal his vulnerability and humanity. His candid reflections on life after politics and family relationships resonate with listeners.\n\nThis episode of the podcast offers a unique insight into the life of a public figure outside the political arena."
       }
     },
     {
-      "link": "https://www.dw.com/en/slopaganda-is-named-the-oxford-word-of-the-year-reflecting-ai-disinformation-fears-and-awareness/a-80106529?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
+      "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "title": {
-        "ru": "«Слопаганда» названа словом года по версии Оксфорда, отражая опасения и осведомленность о дезинформации с использованием ИИ",
-        "en": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness"
+        "ru": "Республиканцы утверждают, что Дженсен Хуанг уклонялся от ответов на слушаниях и проявлял 'умышленную слепоту' в скандале со шпионажем Китая",
+        "en": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal"
       },
       "summary": {
-        "ru": "«Слопаганда» в современном использовании объединяет идеи «сопливого» контента и пропаганды. Оксфордский университет заявил, что награда отражает не только опасения, но и растущую общественную осведомленность.",
-        "en": "\"Slopaganda,\" in its modern usage, marries the ideas of AI \"slop\" content and propaganda, reflecting growing public awareness."
+        "ru": "Генеральный директор Nvidia был допрошен законодателями в течение около 12 часов по событиям, которые привели к его недолгому уходу из компании.",
+        "en": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company."
       },
       "category": {
         "ru": "Мир",
         "en": "World"
       },
       "longBody": {
-        "ru": "Слово «слопаганда» было выбрано Оксфордским университетом как слово года, отражая опасения по поводу дезинформации, связанной с искусственным интеллектом. Это слово объединяет идеи «сопливого» контента и пропаганды, что подчеркивает растущую общественную осведомленность.\n\nНаграда за это слово не только указывает на проблемы, связанные с дезинформацией, но и на важность критического мышления в эпоху цифровых технологий. Обсуждение «слопаганды» становится все более актуальным в свете недавних событий в мире.\n\nВыбор этого термина также подчеркивает необходимость повышения осведомленности о влиянии технологий на общественное мнение и информацию.",
-        "en": "The term \"slopaganda\" has been named Oxford University’s Word of the Year, reflecting concerns about AI-related disinformation. This term marries the ideas of AI \"slop\" content and propaganda, emphasizing growing public awareness.\n\nThe award for this word not only points to issues related to disinformation but also highlights the importance of critical thinking in the digital age. The discussion around \"slopaganda\" is becoming increasingly relevant in light of recent events worldwide.\n\nThe selection of this term also underscores the need for raising awareness about the impact of technology on public opinion and information."
+        "ru": "Генеральный директор Nvidia, Дженсен Хуанг, был допрошен законодателями в течение около 12 часов по вопросам, связанным с его краткосрочным уходом из компании. Этот допрос стал частью расследования, касающегося его роли в недавнем скандале, связанном с шпионажем.",
+        "en": "Nvidia CEO Jensen Huang was questioned by lawmakers for about 12 hours regarding his brief departure from the company. This questioning is part of an investigation concerning his role in a recent espionage scandal."
       }
     },
     {
       "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Дженсен Хуанг говорит Конгрессу США, что не считает, что передал конфиденциальную информацию предполагаемому шпиону из Китая",
+        "ru": "Дженсен Хуанг говорит Конгрессу США, что не считает, что передал конфиденциальную информацию предполагаемому шпиону Китая",
         "en": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
       },
       "summary": {
@@ -584,68 +584,68 @@
         "en": "World"
       },
       "longBody": {
-        "ru": "Генеральный директор Nvidia, Дженсен Хуанг, столкнулся с вопросами от членов двух конгрессных комитетов на Капитолийском холме. Эти вопросы касаются его взаимодействия с предполагаемым шпионом из Китая, что вызывает обеспокоенность среди законодателей.\n\nСитуация подчеркивает важность прозрачности и ответственности в сфере высоких технологий, особенно в свете растущих опасений по поводу безопасности данных и шпионской деятельности. Хуанг должен был объяснить свои действия и взаимодействия, чтобы развеять подозрения.\n\nДанный случай также поднимает вопросы о том, как компании в сфере технологий должны взаимодействовать с правительственными органами и обеспечивать безопасность своих операций.",
-        "en": "Nvidia CEO Jensen Huang is facing questions from members of two congressional committees on Capitol Hill. These inquiries relate to his interactions with an alleged Chinese spy, raising concerns among lawmakers.\n\nThe situation underscores the importance of transparency and accountability in the tech sector, especially in light of growing concerns about data security and espionage. Huang was expected to clarify his actions and interactions to dispel suspicions.\n\nThis case also raises questions about how tech companies should engage with government entities and ensure the security of their operations."
+        "ru": "Дженсен Хуанг, генеральный директор Nvidia, столкнулся с вопросами от членов двух конгрессных комитетов на Капитолийском холме. Его показания касаются обвинений в передаче чувствительной информации предполагаемому шпиону из Китая.",
+        "en": "Jensen Huang, the CEO of Nvidia, is facing questions from members of two congressional committees on Capitol Hill. His testimony relates to allegations of providing sensitive information to an alleged Chinese spy."
       }
     },
     {
-      "link": "https://www.euronews.com/video/2026/12/01/latest-news-bulletin-december-1st-2026-evening",
-      "source": "Euronews",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Последние новости | 1 декабря 2026 года – вечер",
-        "en": "Latest news bulletin | December 1st, 2026 – Evening"
+        "ru": "Американские законодатели реагируют на закрытое свидетельство Дженсена Хуанга",
+        "en": "US lawmakers react to Jensen Huang closed-door testimony"
       },
       "summary": {
-        "ru": "Подводите итоги самых важных событий из Европы и других регионов 1 декабря 2026 года — последние новости, экстренные сообщения, мир, бизнес, развлечения, политика, культура, путешествия.",
-        "en": "Catch up with the most important stories from around Europe and beyond this December 1st, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
+        "ru": "Генеральный директор Nvidia Дженсен Хуанг был подвергнут жесткому допросу американскими законодателями на 11-часовой закрытой сессии на Капитолийском холме.",
+        "en": "Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill."
       },
       "category": {
         "ru": "Мир",
         "en": "World"
       },
       "longBody": {
-        "ru": "1 декабря 2026 года подводятся итоги самых важных событий из Европы и других регионов. Это время для анализа последних новостей, экстренных сообщений и ключевых событий в мире бизнеса, политики, культуры и путешествий.\n\nВ этот день освещаются как глобальные, так и местные события, которые оказывают влияние на общество. Актуальные темы включают экономические изменения, политические кризисы и культурные достижения.\n\nОбзор новостей помогает читателям оставаться в курсе событий и понимать, как они могут повлиять на их жизнь и окружение.",
-        "en": "On December 1st, 2026, a summary of the most important events from Europe and beyond is compiled. This is a time for analyzing the latest news, breaking news, and key events in the world of business, politics, culture, and travel.\n\nOn this day, both global and local events that impact society are highlighted. Current topics include economic changes, political crises, and cultural achievements.\n\nThe news overview helps readers stay informed about events and understand how they may affect their lives and surroundings."
+        "ru": "Дженсен Хуанг, генеральный директор Nvidia, подвергся жесткому допросу американскими законодателями в ходе 11-часовой закрытой сессии на Капитолийском холме. Этот допрос касается его возможной связи с шпионским скандалом, который привлек внимание общественности.",
+        "en": "Nvidia CEO Jensen Huang has been grilled by US lawmakers in an 11-hour long closed-door session on Capitol Hill. This questioning pertains to his potential involvement in a spy scandal that has drawn public attention."
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Хаким Джеффрис говорит, что у демократов в Палате представителей есть серьезные опасения по поводу законопроекта о разрешениях",
-        "en": "Hakeem Jeffries says House Democrats have deep concerns over permitting bill"
-      },
-      "summary": {
-        "ru": "Опасения по поводу закона, принятого Сенатом для ускорения энергетических проектов, касаются племенной суверенности и ограничений на юридические иски.",
-        "en": "Fears over Senate-passed law to speed up energy projects concern tribal sovereignty and limits to legal challenges."
-      },
-      "category": {
-        "ru": "Мир",
-        "en": "World"
-      },
-      "longBody": {
-        "ru": "Лидер демократов в Палате представителей Хаким Джеффрис выразил глубокие опасения по поводу закона, принятого Сенатом для ускорения энергетических проектов. Эти опасения касаются вопросов племенной суверенности и ограничений на юридические иски.\n\nДжеффрис отметил, что большинство демократов в Палате представителей обеспокоены последствиями этого законопроекта, который может значительно изменить правила в области энергетики. Обсуждение этого законопроекта ожидается на предстоящем голосовании.\n\nВопросы, поднятые Джеффрисом, подчеркивают важность учета интересов различных групп населения при принятии решений о законодательстве в сфере энергетики.",
-        "en": "House Democratic leader Hakeem Jeffries has expressed deep concerns over a Senate-passed law aimed at speeding up energy projects. These concerns relate to issues of tribal sovereignty and limits on legal challenges.\n\nJeffries noted that most House Democrats are worried about the implications of this bill, which could significantly alter the rules in the energy sector. Discussion of this bill is expected during the upcoming vote.\n\nThe issues raised by Jeffries highlight the importance of considering the interests of various groups when making legislative decisions in the energy sector."
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+      "link": "https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html",
       "source": "New York Times",
       "title": {
-        "ru": "Получит ли Израиль нового премьер-министра или будут новые удары по Ирану?",
-        "en": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?"
+        "ru": "Обзор: даже с огненной Розамунд Пайк, 'Inter Alia' не оправдывает ожиданий",
+        "en": "Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires"
       },
       "summary": {
-        "ru": "Премьер-министр Биньямин Нетаньяху пытается добиться нового удара по Ирану. Гади Эйзенкот пытается свергнуть Нетаньяху до того, как он сможет это сделать.",
-        "en": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran, while Gadi Eisenkot is trying to oust him before he can."
+        "ru": "В этом громком, но инертном лондонском спектакле актриса играет судью, которая за пределами своего зала суда должна справляться с обвинениями против своего сына.",
+        "en": "In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son."
       },
       "category": {
         "ru": "Мир",
         "en": "World"
       },
       "longBody": {
-        "ru": "Премьер-министр Израиля Биньямин Нетаньяху пытается добиться нового удара по Ирану, в то время как Гади Эйзенкот стремится свергнуть его до того, как это произойдет. Эта ситуация создает напряженность в израильской политике и вызывает опасения по поводу возможных последствий для региона.\n\nНетаньяху, находясь у власти, продолжает продвигать агрессивную внешнюю политику в отношении Ирана, что может привести к эскалации конфликта. Эйзенкот, в свою очередь, пытается заручиться поддержкой, чтобы остановить действия Нетаньяху.\n\nКонфликт внутри израильского правительства подчеркивает сложность политической ситуации в стране и необходимость поиска компромиссов для обеспечения стабильности.",
-        "en": "Prime Minister Benjamin Netanyahu is trying to push for a new attack on Iran, while Gadi Eisenkot is attempting to oust him before this can happen. This situation creates tension in Israeli politics and raises concerns about potential consequences for the region.\n\nNetanyahu, while in power, continues to promote an aggressive foreign policy towards Iran, which could lead to an escalation of conflict. Eisenkot, on the other hand, is seeking support to halt Netanyahu's actions.\n\nThe conflict within the Israeli government highlights the complexity of the political situation in the country and the need for compromises to ensure stability."
+        "ru": "В новом спектакле «Inter Alia» актриса Розамунд Пайк исполняет роль судьи, которая сталкивается с обвинениями против своего сына. Несмотря на яркие выступления, спектакль получил смешанные отзывы и был охарактеризован как громкий, но инертный.",
+        "en": "In the new play 'Inter Alia,' actress Rosamund Pike plays a judge who must contend with accusations against her son. Despite strong performances, the play has received mixed reviews and has been described as loud but inert."
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/11/26/business/energy-environment/vertical-data-center-kansas-city.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Разработчик центров обработки данных хотел строить вверх, а не вширь. Канзас-Сити сказал 'нет'",
+        "en": "Data Center Developer Wanted to Build Up, Not Out. Kansas City Said No."
+      },
+      "summary": {
+        "ru": "Установки, которые обеспечивают потребности ИИ и других больших данных, пользуются высоким спросом, но широко презираются. Некоторые разработчики пытаются строить их вверх, а не вширь.",
+        "en": "The facilities that power A.I. and other big data needs are in high demand but widely despised. Some developers are trying to build them up instead of out."
+      },
+      "category": {
+        "ru": "Мир",
+        "en": "World"
+      },
+      "longBody": {
+        "ru": "Разработчики центров обработки данных, обеспечивающих потребности ИИ и больших данных, сталкиваются с растущими трудностями в получении разрешений на строительство. В то время как спрос на такие установки высок, местные власти в Канзас-Сити отказали в разрешении на строительство вверх, что вызывает дополнительные вопросы о будущем таких проектов.",
+        "en": "Developers of data centers that cater to the needs of AI and big data are facing increasing difficulties in obtaining construction permits. While the demand for such facilities is high, local authorities in Kansas City have denied permission to build upwards, raising further questions about the future of such projects."
       }
     }
   ]
