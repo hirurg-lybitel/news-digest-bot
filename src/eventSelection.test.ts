@@ -177,6 +177,27 @@ test("preserves different case outcomes, election rounds and mission IDs", () =>
   ]);
 });
 
+test("merges reports of the same exchange at Nvidia's Senate hearing", () => {
+  const candidates = [
+    {
+      ...item(1),
+      title: "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+      summary: "Lawmakers accuse the Nvidia CEO of endangering US national security through an affair with a suspected spy.",
+    },
+    { ...item(2), title: "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing" },
+    { ...item(3), title: "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony" },
+    { ...item(4), title: "Jensen Huang to be questioned about affair with Alice Huang at upcoming Senate hearing" },
+    { ...item(5), title: "Jensen Huang questioned about Nvidia chip exports at Senate hearing" },
+    { ...item(6), title: "Jensen Huang questioned about affair with Alice Huang at a second Senate hearing" },
+  ];
+  const clusters = repairClusters(candidates.map((_, index) => cluster(index + 1)), candidates.length);
+  const merged = mergeDuplicateClusters(clusters, candidates);
+
+  assert.deepEqual(merged.map(group => group.memberIndices), [[1], [2, 3], [4], [5], [6]]);
+  assert.equal(merged[1]?.representativeIndex, 2);
+  assert.equal(merged[1]?.score, clusters[1]?.score);
+});
+
 test("retries when cluster repair leaves no usable events and fails after two attempts", async (t) => {
   t.mock.method(config, "useOpenAiProxy", () => true);
   t.mock.method(config, "openaiApiKey", () => "test");

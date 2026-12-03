@@ -91,6 +91,18 @@ function electionKey(title: string): EventKey | undefined {
   };
 }
 
+function senateTestimonyKey(title: string): EventKey | undefined {
+  const hearing = /\bjensen huang\b/.test(title)
+    && /\bsenate (?:committee )?(?:hearing|testimony)\b/.test(title);
+  const discussedRelationship = /\b(?:admits?|admitted|acknowledges?|acknowledged|grilled|questioned)\b/.test(title)
+    && /\b(?:affair|(?:sexual|romantic) relationship)\b/.test(title)
+    && /\b(?:alice huang|nvidia employee)\b/.test(title);
+  const differentHearing = /\b(?:upcoming|will|to be questioned)\b|\b(?:another|next|second) (?:senate (?:committee )?)?hearing\b/.test(title);
+  if (!hearing || !discussedRelationship || differentHearing) return undefined;
+
+  return { action: "senate testimony", subject: "jensen huang relationship with alice huang" };
+}
+
 function comparableArticle(item: NewsItem) {
   const title = normalize(item.title.replace(HEADLINE_PREFIX, ""));
   const context = `${title} ${normalize(item.summary)}`;
@@ -98,7 +110,8 @@ function comparableArticle(item: NewsItem) {
     url: articleUrlKey(item.link),
     title,
     titleWordCount: title.split(" ").filter(word => !GENERIC_WORDS.test(word)).length,
-    event: spaceflightKey(title, context) ?? courtKey(title, context) ?? electionKey(title),
+    event: spaceflightKey(title, context) ?? courtKey(title, context) ?? electionKey(title)
+      ?? senateTestimonyKey(title),
   };
 }
 

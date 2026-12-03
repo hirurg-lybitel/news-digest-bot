@@ -4,8 +4,8 @@
   "slot": "evening",
   "periodHours": 4.015101388888889,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 22 коротких новостей.",
-    "en": "The latest major world events in 22 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 21 короткая новость.",
+    "en": "The latest major world events in 21 concise stories."
   },
   "stories": [
     {
@@ -374,7 +374,13 @@
       "category": {
         "ru": "Общество",
         "en": "Society"
-      }
+      },
+      "additionalSources": [
+        {
+          "source": "New York Times",
+          "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html"
+        }
+      ]
     },
     {
       "link": "https://www.npr.org/2026/12/03/nx-s1-6012022-e1/luxury-development-planned-on-land-some-albanians-say-is-theirs-not-jared-kushners",
@@ -402,22 +408,6 @@
       "summary": {
         "ru": "Некоммерческая организация сообщает, что преступные группы присутствуют в 423 из 773 городов региона, удвоившись за последние три года.",
         "en": "Nonprofit states that criminal groups have a presence in 423 of the region's 773 cities, doubling over the last three years."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Дженсен Хуанг подвергся допросу о романе с Элис Хуанг на слушаниях в Сенате",
-        "en": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony"
-      },
-      "summary": {
-        "ru": "Генеральный директор Nvidia раскрыл новые детали своих отношений с Элис Хуанг, которую американские чиновники считают активом китайской разведки.",
-        "en": "The CEO of Nvidia revealed new details about his relationship with Alice Huang, whom U.S. officials believe to be an asset for Chinese intelligence."
       },
       "category": {
         "ru": "Общество",
