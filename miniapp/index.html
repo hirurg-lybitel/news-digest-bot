@@ -25,17 +25,27 @@
         <p id="intro" class="intro"></p>
       </header>
 
-      <section id="feed" class="feed">
-        <section class="filters">
-          <h2 id="filter-category-label" class="filter-label">Category</h2>
-          <div id="category-filters" class="chip-row"></div>
-          <h2 id="filter-source-label" class="filter-label">Source</h2>
-          <div id="source-filters" class="chip-row"></div>
+      <main id="feed" class="feed">
+        <section id="top-stories" class="top-stories hidden" aria-labelledby="top-stories-label">
+          <h2 id="top-stories-label" class="top-stories-label">Top stories</h2>
+          <ul id="top-stories-list" class="top-stories-list"></ul>
         </section>
+        <details id="filters" class="filters hidden">
+          <summary class="filters-summary">
+            <span id="filters-label">Filters</span>
+            <span id="filters-active" class="filters-active"></span>
+          </summary>
+          <div class="filters-content">
+            <h2 id="filter-category-label" class="filter-label">Category</h2>
+            <div id="category-filters" class="chip-row"></div>
+            <h2 id="filter-source-label" class="filter-label">Source</h2>
+            <div id="source-filters" class="chip-row"></div>
+          </div>
+        </details>
 
-        <main id="stories" class="stories"></main>
+        <div id="stories" class="stories"></div>
         <p id="empty" class="empty hidden">No stories match the filters.</p>
-      </section>
+      </main>
 
       <section id="detail" class="detail hidden" aria-live="polite">
         <button type="button" id="detail-back" class="detail-back">← Back</button>
@@ -47,6 +57,10 @@
           <h2 id="detail-title" class="card-title"></h2>
           <div id="detail-body" class="detail-body"></div>
           <a id="detail-link" class="card-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+          <div id="detail-sources" class="detail-sources hidden">
+            <h3 id="detail-sources-label" class="filter-label">Other sources</h3>
+            <ul id="detail-sources-list"></ul>
+          </div>
         </article>
       </section>
 

@@ -9,7 +9,13 @@ import {
   type AiCallTelemetry,
 } from "./telemetry.js";
 
-const BATCH_SIZE = 10;
+const LONG_BRIEFING_LIMIT = 10;
+
+type BriefingTarget = {
+  id: number;
+  story: BilingualStory;
+  event: RankedEvent;
+};
 
 const LongCopySchema = z.object({
   id: z.number().int(),
@@ -49,27 +55,19 @@ const responseFormat = {
   },
 };
 
-function buildPrompt(
-  events: RankedEvent[],
-  stories: BilingualStory[],
-  idOffset: number,
-): string {
-  const byLink = new Map(stories.map((story) => [story.link, story]));
-  const payload = events.map((event, index) => {
-    const story = byLink.get(event.representative.link);
-    return {
-      id: idOffset + index,
-      source: event.representative.source,
-      title: story?.title.en ?? event.representative.title,
-      short_ru: story?.summary.ru ?? "",
-      short_en: story?.summary.en ?? "",
-      rssSummary: event.representative.summary,
-      relatedHeadlines: event.members
-        .filter((item) => item.link !== event.representative.link)
-        .slice(0, 4)
-        .map((item) => item.title),
-    };
-  });
+function buildPrompt(targets: BriefingTarget[]): string {
+  const payload = targets.map(({ id, story, event }) => ({
+    id,
+    source: event.representative.source,
+    title: story.title.en,
+    short_ru: story.summary.ru,
+    short_en: story.summary.en,
+    rssSummary: event.representative.summary,
+    relatedHeadlines: event.members
+      .filter((item) => item.link !== event.representative.link)
+      .slice(0, 4)
+      .map((item) => item.title),
+  }));
 
   return `Write a longer bilingual briefing for each news event below. This is an editorial paraphrase / brief, NOT a full reprint of any article.
 
@@ -85,10 +83,7 @@ ${JSON.stringify(payload)}`;
 }
 
 async function requestLongBodies(
-  events: RankedEvent[],
-  stories: BilingualStory[],
-  idOffset: number,
-  attempt: number,
+  targets: BriefingTarget[],
   calls: AiCallTelemetry[],
 ): Promise<Map<number, { long_ru: string; long_en: string }>> {
   const accepted = new Map<number, { long_ru: string; long_en: string }>();
@@ -107,12 +102,12 @@ async function requestLongBodies(
           content:
             "You write concise bilingual news briefings. Return only the requested JSON. Never omit an input id.",
         },
-        { role: "user", content: buildPrompt(events, stories, idOffset) },
+        { role: "user", content: buildPrompt(targets) },
       ],
     });
     content = result.content;
     const parsed = LongResponseSchema.parse(JSON.parse(content));
-    const allowedIds = new Set(events.map((_, index) => idOffset + index));
+    const allowedIds = new Set(targets.map(({ id }) => id));
 
     for (const row of parsed.stories) {
       if (!allowedIds.has(row.id) || !row.long_ru?.trim() || !row.long_en?.trim()) continue;
@@ -120,7 +115,7 @@ async function requestLongBodies(
     }
 
     calls.push(
-      callTelemetry("longCopy", attempt, result, {
+      callTelemetry("longCopy", 1, result, {
         returnedCount: parsed.stories.length,
         acceptedCount: accepted.size,
       }),
@@ -129,60 +124,40 @@ async function requestLongBodies(
     calls.push(
       result
         ? {
-            ...callTelemetry("longCopy", attempt, result),
+              ...callTelemetry("longCopy", 1, result),
             ok: false,
             error: errorMessage(error),
             ...(content ? { rawPreview: rawPreview(content) } : {}),
           }
         : {
             stage: "longCopy",
-            attempt,
+              attempt: 1,
             ok: false,
             error: errorMessage(error),
             ...(content ? { rawPreview: rawPreview(content) } : {}),
           },
     );
-    console.warn(`[longCopy] batch at offset ${idOffset} failed:`, error);
+    console.warn("[longCopy] request failed:", error);
   }
 
   return accepted;
 }
 
-/**
- * Attach longBody to the first `limit` stories (Mini App + Telegraph) using RankedEvent context.
- */
+/** Generate long briefings for the first ten published stories. */
 export async function attachLongBodies(
   stories: BilingualStory[],
   events: RankedEvent[],
-  limit = config.miniAppTopN,
 ): Promise<{ stories: BilingualStory[]; calls: AiCallTelemetry[] }> {
-  const count = Math.min(limit, stories.length);
-  const targetStories = stories.slice(0, count);
   const eventByLink = new Map(events.map((event) => [event.representative.link, event]));
-  const copies = new Map<number, { long_ru: string; long_en: string }>();
+  const targets = stories.slice(0, LONG_BRIEFING_LIMIT).flatMap((story, id) => {
+    const event = eventByLink.get(story.link);
+    return event ? [{ id, story, event }] : [];
+  });
+  if (targets.length === 0) return { stories, calls: [] };
+
   const calls: AiCallTelemetry[] = [];
-  let callNumber = 0;
-
-  for (let offset = 0; offset < count; offset += BATCH_SIZE) {
-    const batchStories = targetStories.slice(offset, offset + BATCH_SIZE);
-    const batchEvents = batchStories
-      .map((story) => eventByLink.get(story.link))
-      .filter((event): event is RankedEvent => Boolean(event));
-
-    if (batchEvents.length < 1) continue;
-
-    const batch = await requestLongBodies(
-      batchEvents,
-      batchStories,
-      offset,
-      ++callNumber,
-      calls,
-    );
-    for (const [id, copy] of batch) copies.set(id, copy);
-  }
-
+  const copies = await requestLongBodies(targets, calls);
   const enriched = stories.map((story, index) => {
-    if (index >= count) return story;
     const copy = copies.get(index);
     if (!copy) return story;
     return {
@@ -191,7 +166,6 @@ export async function attachLongBodies(
     };
   });
 
-  const accepted = enriched.filter((s, i) => i < count && s.longBody).length;
-  console.log(`[longCopy] attached longBody to ${accepted}/${count} stories`);
+  console.log(`[longCopy] attached longBody to ${copies.size}/${targets.length} stories`);
   return { stories: enriched, calls };
 }

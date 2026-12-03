@@ -63,8 +63,7 @@ export async function summarizeNews(
   let stories = generated.stories;
   const calls = [...selection.calls, ...generated.calls];
 
-  // Long briefings for Mini App detail screens; Telegraph uses the same top-N subset.
-  const longResult = await attachLongBodies(stories, selection.events, config.miniAppTopN);
+  const longResult = await attachLongBodies(stories, selection.events);
   stories = longResult.stories;
   calls.push(...longResult.calls);
 

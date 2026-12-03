@@ -29,6 +29,7 @@ export type DigestResult = {
 export type BilingualStory = {
   link: string;
   source: string;
+  additionalSources?: { source: string; link: string }[];
   title: Record<Locale, string>;
   summary: Record<Locale, string>;
   category: Record<Locale, string>;
@@ -67,6 +68,7 @@ export type EventCluster = {
   category: CategoryKey;
   rationale: string;
   repaired?: boolean;
+  merged?: boolean;
 };
 
 export type RankedEvent = EventCluster & {

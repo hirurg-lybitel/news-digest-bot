@@ -3,27 +3,36 @@ const LABELS = {
     brand: "Суть дня",
     category: "Раздел",
     source: "Источник",
+    topStories: "Главное",
+    filters: "Фильтры",
+    otherSources: "Другие источники",
     all: "Все",
-    readMore: "Читать полностью",
+    readMore: "Читать обзор",
     empty: "Нет новостей по выбранным фильтрам",
     loadError: "Не удалось загрузить дайджест",
     back: "← К ленте",
-    openSource: "Источник →",
+    openSource: "Читать в источнике →",
     dateFmt: "ru-RU",
   },
   en: {
     brand: "Day Essence",
     category: "Category",
     source: "Source",
+    topStories: "Top stories",
+    filters: "Filters",
+    otherSources: "Other sources",
     all: "All",
-    readMore: "Read full story",
+    readMore: "Read briefing",
     empty: "No stories match the filters",
     loadError: "Failed to load digest",
     back: "← Back to feed",
-    openSource: "Source →",
+    openSource: "Read at source →",
     dateFmt: "en-GB",
   },
 };
+
+const TOP_STORY_COUNT = 3;
+const LONG_BRIEFING_LIMIT = 10;
 
 /** @typedef {"ru"|"en"} Locale */
 
@@ -113,32 +122,31 @@ function renderLangSwitch() {
 
 function renderChips(containerId, values, active, onSelect) {
   const container = document.getElementById(containerId);
-  container.innerHTML = "";
+  container.replaceChildren();
 
-  const allChip = document.createElement("button");
-  allChip.type = "button";
-  allChip.className = `chip${active === null ? " active" : ""}`;
-  allChip.textContent = LABELS[locale].all;
-  allChip.onclick = () => onSelect(null);
-  container.appendChild(allChip);
-
-  for (const value of values) {
+  for (const value of [null, ...values]) {
     const chip = document.createElement("button");
     chip.type = "button";
     chip.className = `chip${active === value ? " active" : ""}`;
-    chip.textContent = value;
-    chip.onclick = () => onSelect(value);
+    chip.setAttribute("aria-pressed", String(active === value));
+    chip.textContent = value ?? LABELS[locale].all;
+    chip.onclick = () => {
+      onSelect(value);
+      container.querySelector('[aria-pressed="true"]')?.focus({ preventScroll: true });
+    };
     container.appendChild(chip);
   }
+}
+
+function storySources(story) {
+  return [story.source, ...(story.additionalSources ?? []).map(({ source }) => source)];
 }
 
 function filteredStories() {
   if (!digest) return [];
   return digest.stories.filter((story) => {
-    const cat = story.category[locale];
-    const src = story.source;
-    if (categoryFilter && cat !== categoryFilter) return false;
-    if (sourceFilter && src !== sourceFilter) return false;
+    if (categoryFilter && story.category[locale] !== categoryFilter) return false;
+    if (sourceFilter && !storySources(story).includes(sourceFilter)) return false;
     return true;
   });
 }
@@ -157,6 +165,27 @@ function scrollToTop() {
   tg?.scrollToTop?.();
 }
 
+function storyBriefing(story, index) {
+  return index < LONG_BRIEFING_LIMIT ? story.longBody?.[locale]?.trim() : undefined;
+}
+
+function renderSourceLink(anchor, link) {
+  let url;
+  try {
+    url = new URL(link);
+  } catch {
+    anchor.classList.add("hidden");
+    return;
+  }
+  const isArticle = url.protocol === "https:" || url.protocol === "http:";
+  anchor.classList.toggle("hidden", !isArticle);
+  if (!isArticle) return;
+  anchor.href = url.href;
+  anchor.target = "_blank";
+  anchor.rel = "noopener noreferrer";
+  anchor.textContent = LABELS[locale].openSource;
+}
+
 function showDetail(index) {
   if (!digest || index < 0 || index >= digest.stories.length) {
     showFeed();
@@ -165,7 +194,7 @@ function showDetail(index) {
   detailIndex = index;
   const story = digest.stories[index];
   const labels = LABELS[locale];
-  const bodyText = story.longBody?.[locale] || story.summary[locale];
+  const bodyText = storyBriefing(story, index) || story.summary[locale];
 
   document.getElementById("feed").classList.add("hidden");
   document.getElementById("detail").classList.remove("hidden");
@@ -185,9 +214,25 @@ function showDetail(index) {
   }
 
   const link = document.getElementById("detail-link");
-  link.href = story.link;
-  link.textContent = labels.openSource;
+  renderSourceLink(link, story.link);
   link.blur();
+
+  const additionalSources = story.additionalSources ?? [];
+  const sourcesList = document.getElementById("detail-sources-list");
+  document.getElementById("detail-sources-label").textContent = labels.otherSources;
+  document.getElementById("detail-sources").classList.toggle("hidden", additionalSources.length === 0);
+  sourcesList.replaceChildren();
+  for (const { source, link } of additionalSources) {
+    const item = document.createElement("li");
+    const anchor = document.createElement("a");
+    anchor.className = "card-link";
+    anchor.href = link;
+    anchor.target = "_blank";
+    anchor.rel = "noopener noreferrer";
+    anchor.textContent = source;
+    item.appendChild(anchor);
+    sourcesList.appendChild(item);
+  }
 
   requestAnimationFrame(() => {
     scrollToTop();
@@ -196,12 +241,29 @@ function showDetail(index) {
 }
 
 function renderStories() {
+  const top = document.getElementById("top-stories");
+  const topList = document.getElementById("top-stories-list");
   const list = document.getElementById("stories");
   const empty = document.getElementById("empty");
-  const stories = filteredStories();
+  const hasFilters = categoryFilter !== null || sourceFilter !== null;
+  const featured = hasFilters ? [] : digest.stories.slice(0, TOP_STORY_COUNT);
+  const stories = hasFilters ? filteredStories() : digest.stories.slice(featured.length);
+
+  top.classList.toggle("hidden", featured.length === 0);
+  topList.replaceChildren();
+  featured.forEach((story, index) => {
+    const item = document.createElement("li");
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "top-story";
+    button.textContent = story.title[locale];
+    button.onclick = () => showDetail(index);
+    item.appendChild(button);
+    topList.appendChild(item);
+  });
 
   list.innerHTML = "";
-  empty.classList.toggle("hidden", stories.length > 0);
+  empty.classList.toggle("hidden", stories.length + featured.length > 0);
 
   for (const story of stories) {
     const absoluteIndex = digest.stories.indexOf(story);
@@ -214,13 +276,20 @@ function renderStories() {
       </div>
       <h3 class="card-title">${absoluteIndex + 1}. ${escapeHtml(story.title[locale])}</h3>
       <p class="card-summary">${escapeHtml(story.summary[locale])}</p>
-      <a class="card-link" href="#" role="button">${LABELS[locale].readMore} →</a>
     `;
-    const link = card.querySelector(".card-link");
-    link.onclick = (event) => {
-      event.preventDefault();
-      showDetail(absoluteIndex);
-    };
+    if (storyBriefing(story, absoluteIndex)) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "card-link";
+      button.textContent = `${LABELS[locale].readMore} →`;
+      button.onclick = () => showDetail(absoluteIndex);
+      card.appendChild(button);
+    } else {
+      const link = document.createElement("a");
+      link.className = "card-link";
+      renderSourceLink(link, story.link);
+      card.appendChild(link);
+    }
     list.appendChild(card);
   }
 }
@@ -233,10 +302,6 @@ function escapeHtml(text) {
     .replaceAll('"', "&quot;");
 }
 
-function escapeAttr(text) {
-  return escapeHtml(text).replaceAll("'", "&#39;");
-}
-
 function render() {
   if (!digest) return;
 
@@ -244,6 +309,11 @@ function render() {
   document.getElementById("brand").textContent = labels.brand;
   document.getElementById("date").textContent = formatDate(digest.date);
   document.getElementById("intro").textContent = digest.intro[locale];
+  document.getElementById("top-stories-label").textContent = labels.topStories;
+  document.getElementById("filters").classList.remove("hidden");
+  document.getElementById("filters-label").textContent = labels.filters;
+  document.getElementById("filters-active").textContent =
+    [categoryFilter, sourceFilter].filter(Boolean).join(" · ");
   document.getElementById("filter-category-label").textContent = labels.category;
   document.getElementById("filter-source-label").textContent = labels.source;
   document.getElementById("empty").textContent = labels.empty;
@@ -251,7 +321,7 @@ function render() {
   renderLangSwitch();
 
   const categories = uniqueSorted(digest.stories.map((s) => s.category[locale]));
-  const sources = uniqueSorted(digest.stories.map((s) => s.source));
+  const sources = uniqueSorted(digest.stories.flatMap(storySources));
 
   renderChips("category-filters", categories, categoryFilter, (value) => {
     categoryFilter = value;
@@ -263,7 +333,7 @@ function render() {
     render();
   });
 
-  if (detailIndex != null) {
+  if (detailIndex != null && detailIndex < digest.stories.length) {
     showDetail(detailIndex);
     return;
   }

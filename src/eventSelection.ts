@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { config } from "./config.js";
+import { mergeDuplicateClusters } from "./eventDedup.js";
 import { chatCompletionJson, type ChatJsonResult } from "./openai.js";
 import {
   CATEGORY_KEYS,
@@ -74,7 +75,7 @@ const responseFormat = {
   },
 };
 
-function buildPrompt(items: NewsItem[]): string {
+function buildPrompt(items: NewsItem[], limit: number): string {
   const catalog = items.map((item, index) => ({
     index: index + 1,
     title: item.title,
@@ -83,26 +84,22 @@ function buildPrompt(items: NewsItem[]): string {
     publishedAt: item.publishedAt?.toISOString() ?? null,
   }));
 
-  return `Partition every catalog item into real-world event clusters and rank the events.
+  return `Select up to ${limit} distinct events worth covering in a world news digest.
 
 Rules:
-- Every catalog index 1..${catalog.length} must appear exactly once across all "members" arrays.
+- Prefer events with broad public impact. Return fewer events when the remaining material is routine, narrowly local, or repeats known developments.
+- Use only catalog indices and list each selected index at most once. Leave unselected material out of the response.
 - Articles are the same event when they cover the same incident or decision, even across outlets/formats (article, video, live update, explainer, death-toll update).
-- Choose one representative per cluster: prefer the clearest full article over a short video/update.
-- "representative" must be one of that cluster's "members".
+- Group coverage of each selected event in "members" and choose the clearest article from those members as "representative".
 - Score each event 0..100 for global public importance. Use high scores for major conflicts, geopolitics, disasters, broad economic impact, science/health breakthroughs, and landmark law/policy.
 - category must be one of: ${CATEGORY_KEYS.join(", ")}.
-- rationale is one short, publishable editorial sentence explaining the score/representative choice; do not expose hidden reasoning.
-- Do not select a fixed number here. Return the full partition; code will take the top ${config.miniAppTopN} clusters.
+- rationale is a brief editorial reason for including the event, in up to 12 words.
 
 Catalog:
 ${JSON.stringify(catalog)}`;
 }
 
-/**
- * Makes the model response safe and total. Missing indices become low-scored
- * singleton clusters instead of triggering another expensive full-catalog call.
- */
+/** Keep model-provided clusters with valid, unique members. */
 export function repairClusters(
   raw: RawEventCluster[],
   candidateCount: number,
@@ -130,19 +127,11 @@ export function repairClusters(
     });
   }
 
-  for (let index = 1; index <= candidateCount; index++) {
-    if (assigned.has(index)) continue;
-    clusters.push({
-      representativeIndex: index,
-      memberIndices: [index],
-      score: Math.max(1, 20 - index / candidateCount),
-      category: "world",
-      rationale: "Model omitted this catalog item; retained as a low-priority singleton.",
-      repaired: true,
-    });
-  }
-
   return clusters;
+}
+
+function compareClusters(a: EventCluster, b: EventCluster): number {
+  return b.score - a.score || a.representativeIndex - b.representativeIndex;
 }
 
 export function rankClusters(
@@ -151,11 +140,7 @@ export function rankClusters(
   limit: number,
 ): RankedEvent[] {
   return [...clusters]
-    .sort(
-      (a, b) =>
-        b.score - a.score ||
-        a.representativeIndex - b.representativeIndex,
-    )
+    .sort(compareClusters)
     .slice(0, limit)
     .map((cluster, index) => ({
       ...cluster,
@@ -169,6 +154,7 @@ export function rankClusters(
 
 export async function selectEvents(items: NewsItem[]): Promise<EventSelectionResult> {
   const candidateItems = items.slice(0, MAX_CANDIDATES);
+  const limit = Math.min(config.miniAppTopN, candidateItems.length);
   const candidates = candidateItems.map((item, index) => ({
     index: index + 1,
     title: item.title,
@@ -191,15 +177,19 @@ export async function selectEvents(items: NewsItem[]): Promise<EventSelectionRes
           {
             role: "system",
             content:
-              "You are a precise news event-clustering editor. Return only the requested JSON partition. Never invent catalog indices.",
+              "You are a news editor selecting and ranking distinct events for a world news digest. Return only the requested JSON using indices from the catalog.",
           },
-          { role: "user", content: buildPrompt(candidateItems) },
+          { role: "user", content: buildPrompt(candidateItems, limit) },
         ],
       });
       content = result.content;
       const parsed = ClustersResponseSchema.parse(JSON.parse(content));
-      const clusters = repairClusters(parsed.clusters, candidateItems.length);
-      const events = rankClusters(clusters, candidateItems, config.miniAppTopN);
+      const rankedClusters = repairClusters(parsed.clusters, candidateItems.length).sort(compareClusters);
+      const clusters = mergeDuplicateClusters(rankedClusters, candidateItems);
+      if (clusters.length === 0) {
+        throw new Error("Clustering response contained no usable event clusters");
+      }
+      const events = rankClusters(clusters, candidateItems, limit);
 
       calls.push(
         callTelemetry("cluster", attempt, result, {

@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { config } from "./config.js";
+import { articleUrlKey } from "./eventDedup.js";
 import { chatCompletionJson, type ChatJsonResult } from "./openai.js";
 import type {
   BilingualStory,
@@ -162,9 +163,20 @@ async function requestCopies(
 
 function toStory(event: RankedEvent, copy: GeneratedCopy): BilingualStory {
   const category = CATEGORY_LABELS[event.category];
+  const additionalSources: NonNullable<BilingualStory["additionalSources"]> = [];
+  if (event.merged) {
+    const seen = new Set([articleUrlKey(event.representative.link)]);
+    for (const { source, link } of event.members) {
+      const key = articleUrlKey(link);
+      if (!key || seen.has(key)) continue;
+      seen.add(key);
+      additionalSources.push({ source, link });
+    }
+  }
   return {
     link: event.representative.link,
     source: event.representative.source,
+    ...(additionalSources.length ? { additionalSources } : {}),
     title: { ru: copy.title_ru, en: copy.title_en },
     summary: { ru: copy.summary_ru, en: copy.summary_en },
     category,
