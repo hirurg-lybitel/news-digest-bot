@@ -1,680 +1,668 @@
 {
   "model": "gpt-4o-mini",
-  "periodHours": 11.977734722222221,
-  "poolSize": 105,
-  "candidateCount": 80,
-  "maxStories": 19,
+  "periodHours": 11.9728975,
+  "poolSize": 75,
+  "candidateCount": 75,
+  "maxStories": 22,
   "telegramTopN": 10,
   "candidates": [
     {
       "index": 1,
-      "title": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum"
-    },
-    {
-      "index": 2,
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
-    },
-    {
-      "index": 3,
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 4,
-      "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
-    },
-    {
-      "index": 5,
-      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
-    },
-    {
-      "index": 6,
-      "title": "New York City chef dies after being beaten by youths in subway station",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack"
-    },
-    {
-      "index": 7,
-      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss"
-    },
-    {
-      "index": 8,
-      "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss"
-    },
-    {
-      "index": 9,
-      "title": "Fears of rural revolt as farmers paid to protect nature in England could see funding cut",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding"
-    },
-    {
-      "index": 10,
-      "title": "Latest news bulletin | December 5th, 2026 – Evening",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-evening"
-    },
-    {
-      "index": 11,
-      "title": "Trump renames California forest after film star John Wayne",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 12,
-      "title": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas"
-    },
-    {
-      "index": 13,
-      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss"
-    },
-    {
-      "index": 14,
-      "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel"
-    },
-    {
-      "index": 15,
-      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777"
-    },
-    {
-      "index": 16,
-      "title": "Ohio officials approve Democrat’s state house victory after discovery of uncounted ballots",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots"
-    },
-    {
-      "index": 17,
-      "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence"
-    },
-    {
-      "index": 18,
-      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss"
-    },
-    {
-      "index": 19,
-      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
-    },
-    {
-      "index": 20,
-      "title": "Texas Democrat elected to state house declared ineligible to serve over financial felonies",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house"
-    },
-    {
-      "index": 21,
-      "title": "ICE officers shoot and critically injure Texas man",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss"
-    },
-    {
-      "index": 22,
-      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
-    },
-    {
-      "index": 23,
-      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 24,
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss"
-    },
-    {
-      "index": 25,
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
-    },
-    {
-      "index": 26,
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss"
-    },
-    {
-      "index": 27,
-      "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss"
-    },
-    {
-      "index": 28,
-      "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
-    },
-    {
-      "index": 29,
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 30,
-      "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html"
-    },
-    {
-      "index": 31,
-      "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss"
-    },
-    {
-      "index": 32,
-      "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss"
-    },
-    {
-      "index": 33,
-      "title": "Armenia's draft equality law leaves queer citizens skeptical",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/armenia-s-draft-equality-law-leaves-queer-citizens-skeptical/a-80135231?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 34,
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss"
-    },
-    {
-      "index": 35,
-      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss"
-    },
-    {
-      "index": 36,
-      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece"
-    },
-    {
-      "index": 37,
-      "title": "Manchester United vs Coventry: Masked protest stops team bus delaying game",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss"
-    },
-    {
-      "index": 38,
-      "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html"
-    },
-    {
-      "index": 39,
-      "title": "Canadian PM to receive Charlemagne Prize for strengthening EU ties",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties"
-    },
-    {
-      "index": 40,
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
-    },
-    {
-      "index": 41,
-      "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html"
-    },
-    {
-      "index": 42,
-      "title": "'Act now' on AI weapons threat, warns UK spy chief",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/act-now-on-ai-weapons-threat-warns-uk-spy-chief/a-80149332?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 43,
-      "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss"
-    },
-    {
-      "index": 44,
-      "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html"
-    },
-    {
-      "index": 45,
-      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html"
-    },
-    {
-      "index": 46,
-      "title": "Uzbekistan’s ruling party adopts new name, leadership and programme",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/05/uzbekistans-ruling-party-adopts-new-name-leadership-and-programme"
-    },
-    {
-      "index": 47,
-      "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html"
-    },
-    {
-      "index": 48,
-      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
-    },
-    {
-      "index": 49,
-      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"
-    },
-    {
-      "index": 50,
-      "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss"
-    },
-    {
-      "index": 51,
-      "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset"
-    },
-    {
-      "index": 52,
-      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss"
-    },
-    {
-      "index": 53,
-      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/ukraine-recent-attacks-by-russia-could-amount-to-war-crimes-eu-says/live-80149246?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 54,
-      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
-    },
-    {
-      "index": 55,
-      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
-    },
-    {
-      "index": 56,
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 57,
-      "title": "Community cafe tackles food poverty and isolation",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 58,
-      "title": "AI and economic stagnation reshape employment prospects for youths",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/ai-and-economic-stagnation-reshape-employment-prospects-for-youths/a-80117686?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 59,
-      "title": "‘The public needs to know which voting records are AI’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss"
-    },
-    {
-      "index": 60,
-      "title": "Welsh TV drama keeps alive story of one of UK’s longest-running strikes",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike"
-    },
-    {
-      "index": 61,
-      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
-    },
-    {
-      "index": 62,
-      "title": "Qatar and partners are doing 'everything we can' to push peace process, as Doha Forum opens",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens"
-    },
-    {
-      "index": 63,
-      "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss"
-    },
-    {
-      "index": 64,
-      "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss"
-    },
-    {
-      "index": 65,
-      "title": "Annual Review",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/briefing/annual-review.html"
-    },
-    {
-      "index": 66,
-      "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years"
-    },
-    {
-      "index": 67,
-      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss"
-    },
-    {
-      "index": 68,
-      "title": "Wildlife charity launches winter bird appeal",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2xyek507ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 69,
-      "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss"
-    },
-    {
-      "index": 70,
-      "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss"
-    },
-    {
-      "index": 71,
-      "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says"
-    },
-    {
-      "index": 72,
-      "title": "Latest news bulletin | December 5th, 2026 – Midday",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday"
-    },
-    {
-      "index": 73,
-      "title": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html"
-    },
-    {
-      "index": 74,
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 75,
       "title": "Barrow seeking third term in Gambia's presidential election",
       "source": "Deutsche Welle",
       "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf"
     },
     {
-      "index": 76,
-      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+      "index": 2,
+      "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
     },
     {
-      "index": 77,
-      "title": "The far-right AfD has a pathway to power in Saxony-Anhalt",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf"
+      "index": 3,
+      "title": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html"
     },
     {
-      "index": 78,
-      "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss"
+      "index": 4,
+      "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html"
     },
     {
-      "index": 79,
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+      "index": 5,
+      "title": "Albanian prosecutors probe former defence minister for corruption",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss"
     },
     {
-      "index": 80,
+      "index": 6,
+      "title": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered"
+    },
+    {
+      "index": 7,
+      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss"
+    },
+    {
+      "index": 8,
       "title": "New Caps on Some Private Medicare Plans Shut Out Older Americans",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html"
+    },
+    {
+      "index": 9,
+      "title": "Tiger’s zoo escape in India prompts search using drones, commandos … and goats",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna"
+    },
+    {
+      "index": 10,
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 11,
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 12,
+      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+    },
+    {
+      "index": 13,
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+    },
+    {
+      "index": 14,
+      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
+    },
+    {
+      "index": 15,
+      "title": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast"
+    },
+    {
+      "index": 16,
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
+    },
+    {
+      "index": 17,
+      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss"
+    },
+    {
+      "index": 18,
+      "title": "Human remains found after shark attack on surfer in Australia",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 19,
+      "title": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout"
+    },
+    {
+      "index": 20,
+      "title": "France to slash Russian tourist visas by half in 2027",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
+    },
+    {
+      "index": 21,
+      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss"
+    },
+    {
+      "index": 22,
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 23,
+      "title": "Five celestial events to look out for this winter",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 24,
+      "title": "New York City activists rally against plan to raze and rebuild public housing",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally"
+    },
+    {
+      "index": 25,
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 26,
+      "title": "Cars swept away as floods devastate Portugal’s Azores",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss"
+    },
+    {
+      "index": 27,
+      "title": "People going without heating due to 'diabolical' price of oil",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 28,
+      "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
+    },
+    {
+      "index": 29,
+      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html"
+    },
+    {
+      "index": 30,
+      "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss"
+    },
+    {
+      "index": 31,
+      "title": "Bethlehem Christmas tree lights up during troubled times",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss"
+    },
+    {
+      "index": 32,
+      "title": "British businessman released after 18 years’ imprisonment in Dubai",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
+    },
+    {
+      "index": 33,
+      "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+    },
+    {
+      "index": 34,
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
+    },
+    {
+      "index": 35,
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 36,
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms"
+    },
+    {
+      "index": 37,
+      "title": "How Google Maps is failing Palestinians",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss"
+    },
+    {
+      "index": 38,
+      "title": "Meet the goats soft-launching Scottish-grown cashmere",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cr4g1gx9d477o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 39,
+      "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march"
+    },
+    {
+      "index": 40,
+      "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 41,
+      "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss"
+    },
+    {
+      "index": 42,
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+    },
+    {
+      "index": 43,
+      "title": "Two men die during Channel crossing, taking toll to three in two days",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11"
+    },
+    {
+      "index": 44,
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 45,
+      "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss"
+    },
+    {
+      "index": 46,
+      "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss"
+    },
+    {
+      "index": 47,
+      "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss"
+    },
+    {
+      "index": 48,
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+    },
+    {
+      "index": 49,
+      "title": "Albanese condemns terrorist attack after Australian hostage killed by militants in Pakistan mine",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+    },
+    {
+      "index": 50,
+      "title": "Iran’s national identity in the face of the US-Israeli War",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss"
+    },
+    {
+      "index": 51,
+      "title": "US executes Fort Hood shooter by military firing squad",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution"
+    },
+    {
+      "index": 52,
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 53,
+      "title": "Man United fans block team bus, delaying Coventry match",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss"
+    },
+    {
+      "index": 54,
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 55,
+      "title": "US military executes Fort Hood shooter Nidal Hasan by firing squad",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/05/us-military-executes-fort-hood-shooter-nidal-hasan-by-firing-squad"
+    },
+    {
+      "index": 56,
+      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
+    },
+    {
+      "index": 57,
+      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss"
+    },
+    {
+      "index": 58,
+      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss"
+    },
+    {
+      "index": 59,
+      "title": "Hezbollah supporters block roads in protest over disarmament",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss"
+    },
+    {
+      "index": 60,
+      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+    },
+    {
+      "index": 61,
+      "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
+    },
+    {
+      "index": 62,
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 63,
+      "title": "Is Iran’s influence weakening in Iraq?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss"
+    },
+    {
+      "index": 64,
+      "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 65,
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html"
+    },
+    {
+      "index": 66,
+      "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth"
+    },
+    {
+      "index": 67,
+      "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html"
+    },
+    {
+      "index": 68,
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781"
+    },
+    {
+      "index": 69,
+      "title": "US military executes Fort Hood shooter by firing squad",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/us-military-executes-fort-hood-shooter-by-firing-squad/a-80151053?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 70,
+      "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html"
+    },
+    {
+      "index": 71,
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+    },
+    {
+      "index": 72,
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 73,
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb"
+    },
+    {
+      "index": 74,
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 75,
+      "title": "Yemen: Saudi coalition launches operation against Houthis",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf"
     }
   ],
   "clusters": [
     {
-      "representativeIndex": 22,
+      "representativeIndex": 2,
       "memberIndices": [
-        22,
-        53
+        2
+      ],
+      "score": 95,
+      "category": "conflict",
+      "rationale": "Ongoing Ukraine war impacts global security and geopolitics."
+    },
+    {
+      "representativeIndex": 10,
+      "memberIndices": [
+        10,
+        49,
+        64
       ],
       "score": 90,
       "category": "conflict",
-      "rationale": "Russia's attacks on civilians in Ukraine may constitute war crimes."
+      "rationale": "Militant attack in Pakistan highlights security risks for foreign nationals."
     },
     {
-      "representativeIndex": 2,
+      "representativeIndex": 44,
       "memberIndices": [
-        2,
-        3,
-        63
+        44,
+        51,
+        57
       ],
       "score": 85,
-      "category": "conflict",
-      "rationale": "Militant attacks on foreign interests raise security concerns."
+      "category": "law",
+      "rationale": "Execution of Fort Hood shooter raises legal and ethical questions."
     },
     {
-      "representativeIndex": 66,
+      "representativeIndex": 28,
       "memberIndices": [
-        66,
-        48
-      ],
-      "score": 85,
-      "category": "disaster",
-      "rationale": "Deadly tunnel fire in China raises safety concerns."
-    },
-    {
-      "representativeIndex": 5,
-      "memberIndices": [
-        5,
-        40
+        28
       ],
       "score": 80,
-      "category": "conflict",
-      "rationale": "Global conflicts merging poses significant geopolitical risks."
-    },
-    {
-      "representativeIndex": 31,
-      "memberIndices": [
-        31,
-        74
-      ],
-      "score": 80,
-      "category": "technology",
-      "rationale": "AI regulation is critical to prevent catastrophic risks."
-    },
-    {
-      "representativeIndex": 1,
-      "memberIndices": [
-        1,
-        24,
-        26
-      ],
-      "score": 75,
       "category": "politics",
-      "rationale": "Iran's foreign policy and nuclear rights impact regional stability."
+      "rationale": "Diplomatic efforts to de-escalate tensions in the Middle East."
     },
     {
-      "representativeIndex": 13,
+      "representativeIndex": 56,
       "memberIndices": [
-        13,
-        55
+        56
       ],
       "score": 75,
-      "category": "conflict",
-      "rationale": "Renewed violence in Nigeria raises security concerns ahead of elections."
-    },
-    {
-      "representativeIndex": 78,
-      "memberIndices": [
-        78
-      ],
-      "score": 75,
-      "category": "climate",
-      "rationale": "El Niño drives severe weather extremes globally."
+      "category": "economy",
+      "rationale": "Saudi Arabia's economic struggles amid ongoing conflicts."
     },
     {
       "representativeIndex": 7,
       "memberIndices": [
         7,
-        75
+        26
       ],
       "score": 70,
-      "category": "politics",
-      "rationale": "Gambia's election reflects economic hardship and stalled reforms."
+      "category": "disaster",
+      "rationale": "Severe flooding in Portugal causes injuries and displacement."
     },
     {
       "representativeIndex": 19,
       "memberIndices": [
-        19,
-        52
-      ],
-      "score": 70,
-      "category": "health",
-      "rationale": "Iran faces health crisis amid influenza outbreak and vaccine shortages."
-    },
-    {
-      "representativeIndex": 62,
-      "memberIndices": [
-        62,
-        54
-      ],
-      "score": 70,
-      "category": "world",
-      "rationale": "Qatar's diplomatic efforts are crucial for Middle East peace."
-    },
-    {
-      "representativeIndex": 4,
-      "memberIndices": [
-        4,
-        28
+        19
       ],
       "score": 65,
       "category": "politics",
-      "rationale": "Hezbollah's political maneuvers impact Lebanon's stability."
+      "rationale": "Australian Prime Minister's commitment amid economic challenges."
     },
     {
       "representativeIndex": 12,
       "memberIndices": [
-        12,
-        21
+        12
       ],
-      "score": 65,
+      "score": 60,
       "category": "law",
-      "rationale": "ICE shooting incidents highlight ongoing immigration enforcement issues."
+      "rationale": "Controversial execution method sparks debate in the US."
+    },
+    {
+      "representativeIndex": 36,
+      "memberIndices": [
+        36
+      ],
+      "score": 55,
+      "category": "society",
+      "rationale": "Nigerian youth shift towards social media over traditional education."
+    },
+    {
+      "representativeIndex": 1,
+      "memberIndices": [
+        1
+      ],
+      "score": 50,
+      "category": "politics",
+      "rationale": "Gambia's presidential election reflects regional political dynamics."
+    },
+    {
+      "representativeIndex": 20,
+      "memberIndices": [
+        20
+      ],
+      "score": 50,
+      "category": "politics",
+      "rationale": "France's visa policy changes signal geopolitical tensions."
+    },
+    {
+      "representativeIndex": 21,
+      "memberIndices": [
+        21,
+        39
+      ],
+      "score": 50,
+      "category": "society",
+      "rationale": "Community response to violence against Asian Americans in NYC."
+    },
+    {
+      "representativeIndex": 5,
+      "memberIndices": [
+        5
+      ],
+      "score": 45,
+      "category": "law",
+      "rationale": "Corruption investigation highlights governance issues in Albania."
     },
     {
       "representativeIndex": 14,
       "memberIndices": [
-        14,
-        35
+        14
       ],
-      "score": 60,
-      "category": "disaster",
-      "rationale": "Flooding in Gaza exacerbates humanitarian crisis."
+      "score": 45,
+      "category": "conflict",
+      "rationale": "Hezbollah protests indicate rising tensions in Lebanon."
     },
     {
-      "representativeIndex": 39,
+      "representativeIndex": 8,
       "memberIndices": [
-        39,
-        46
+        8
       ],
-      "score": 60,
-      "category": "economy",
-      "rationale": "Canada's high-speed rail plan faces opposition amid economic concerns."
+      "score": 40,
+      "category": "health",
+      "rationale": "Changes in Medicare plans affect older Americans' healthcare access."
     },
     {
-      "representativeIndex": 70,
+      "representativeIndex": 4,
       "memberIndices": [
-        70
+        4
       ],
-      "score": 60,
+      "score": 35,
       "category": "society",
-      "rationale": "Food kitchens in Sudan provide vital support amid crisis."
+      "rationale": "Unique bar concept addresses loneliness among older adults."
+    },
+    {
+      "representativeIndex": 3,
+      "memberIndices": [
+        3
+      ],
+      "score": 30,
+      "category": "culture",
+      "rationale": "Cultural reflections on gun ownership in India."
+    },
+    {
+      "representativeIndex": 6,
+      "memberIndices": [
+        6
+      ],
+      "score": 30,
+      "category": "politics",
+      "rationale": "Review of Melbourne transport project raises public interest."
     },
     {
       "representativeIndex": 11,
       "memberIndices": [
         11,
-        43
-      ],
-      "score": 55,
-      "category": "culture",
-      "rationale": "Trump's pardons reflect ongoing cultural and political debates."
-    },
-    {
-      "representativeIndex": 15,
-      "memberIndices": [
         15
       ],
-      "score": 50,
+      "score": 25,
+      "category": "disaster",
+      "rationale": "Shark attack incidents raise safety concerns in Australia."
+    },
+    {
+      "representativeIndex": 33,
+      "memberIndices": [
+        33,
+        40
+      ],
+      "score": 20,
+      "category": "conflict",
+      "rationale": "Tensions in the Strait of Hormuz affect global oil trade."
+    },
+    {
+      "representativeIndex": 22,
+      "memberIndices": [
+        22
+      ],
+      "score": 15,
       "category": "economy",
-      "rationale": "Kraken's banking approval highlights crypto industry's evolution."
+      "rationale": "Financial habits reveal insights into personal finance management."
     },
     {
       "representativeIndex": 18,
       "memberIndices": [
         18
       ],
-      "score": 50,
-      "category": "culture",
-      "rationale": "Rare lion cubs attract attention at Pakistan zoo."
+      "score": 10,
+      "category": "disaster",
+      "rationale": "Search efforts for missing surfer highlight community safety."
     }
   ],
   "calls": [
@@ -684,15 +672,15 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 9113,
+      "latencyMs": 9831,
       "usage": {
-        "inputTokens": 7342,
-        "outputTokens": 758,
-        "totalTokens": 8100
+        "inputTokens": 6718,
+        "outputTokens": 726,
+        "totalTokens": 7444
       },
-      "estimatedCostUsd": 0.0015561,
+      "estimatedCostUsd": 0.0014433,
       "returnedCount": 22,
-      "acceptedCount": 19
+      "acceptedCount": 22
     },
     {
       "stage": "localize",
@@ -700,13 +688,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 13601,
+      "latencyMs": 14256,
       "usage": {
-        "inputTokens": 1190,
-        "outputTokens": 1159,
-        "totalTokens": 2349
+        "inputTokens": 1065,
+        "outputTokens": 1270,
+        "totalTokens": 2335
       },
-      "estimatedCostUsd": 0.0008738999999999999,
+      "estimatedCostUsd": 0.00092175,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -716,15 +704,31 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 13170,
+      "latencyMs": 11166,
       "usage": {
-        "inputTokens": 897,
-        "outputTokens": 1120,
-        "totalTokens": 2017
+        "inputTokens": 920,
+        "outputTokens": 1140,
+        "totalTokens": 2060
       },
-      "estimatedCostUsd": 0.00080655,
-      "returnedCount": 9,
-      "acceptedCount": 9
+      "estimatedCostUsd": 0.000822,
+      "returnedCount": 10,
+      "acceptedCount": 10
+    },
+    {
+      "stage": "localize",
+      "attempt": 3,
+      "ok": true,
+      "model": "gpt-4o-mini-2024-07-18",
+      "finishReason": "stop",
+      "latencyMs": 2569,
+      "usage": {
+        "inputTokens": 314,
+        "outputTokens": 196,
+        "totalTokens": 510
+      },
+      "estimatedCostUsd": 0.0001647,
+      "returnedCount": 2,
+      "acceptedCount": 2
     },
     {
       "stage": "longCopy",
@@ -732,126 +736,141 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 28067,
+      "latencyMs": 25677,
       "usage": {
-        "inputTokens": 1835,
-        "outputTokens": 2801,
-        "totalTokens": 4636
+        "inputTokens": 1807,
+        "outputTokens": 2615,
+        "totalTokens": 4422
       },
-      "estimatedCostUsd": 0.00195585,
+      "estimatedCostUsd": 0.00184005,
       "returnedCount": 10,
       "acceptedCount": 10
     }
   ],
-  "generatedAt": "2026-12-05T18:02:54.206Z",
+  "generatedAt": "2026-12-06T06:02:47.136Z",
   "cost": {
     "currency": "USD",
-    "estimatedTotalUsd": 0.0051924,
+    "estimatedTotalUsd": 0.0051918,
     "complete": true,
-    "inputTokens": 11264,
-    "outputTokens": 5838,
-    "totalTokens": 17102,
+    "inputTokens": 10824,
+    "outputTokens": 5947,
+    "totalTokens": 16771,
     "inputUsdPerMillion": 0.15,
     "outputUsdPerMillion": 0.6
   },
   "snapshot": {
     "miniApp": {
-      "storyCount": 19,
+      "storyCount": 22,
       "stories": [
         {
-          "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+          "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
           "source": "The Guardian",
-          "title_en": "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
+          "title_en": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "source": "New York Times",
-          "title_en": "Insurgents kill 8 hostages in attack on mining project in Pakistan"
-        },
-        {
-          "link": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-          "source": "Euronews",
-          "title_en": "China tunnel fire kills 26 in world's deadliest such blaze in years"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-          "source": "New York Times",
-          "title_en": "Global conflicts are merging, making them harder to end, U.K. spy chief says"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI"
-        },
-        {
-          "link": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
-          "source": "Euronews",
-          "title_en": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Armed men kill at least 30 in village attacks in central Nigeria"
-        },
-        {
-          "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "From floods to wildfires, how El Niño is driving severe weather around the world"
+          "title_en": "Three foreigners among eight killed in militant attack on Pakistan mine"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Polls close in The Gambia as Adama Barrow seeks third term"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-          "source": "The Guardian",
-          "title_en": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general"
-        },
-        {
-          "link": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
-          "source": "Euronews",
-          "title_en": "Qatar and partners are doing 'everything we can' to push peace process as Doha Forum opens"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Hezbollah chief vows political campaign to defend group’s ‘existence’"
-        },
-        {
-          "link": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
-          "source": "The Guardian",
-          "title_en": "Person shot by ICE officer in Texas amid scrutiny of immigration enforcement"
-        },
-        {
-          "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-          "source": "The Guardian",
-          "title_en": "Girl, 11, dies after incident on small boat trying to cross Channel"
-        },
-        {
-          "link": "https://www.euronews.com/2026/12/05/canadian-pm-to-receive-charlemagne-prize-for-strengthening-eu-ties",
-          "source": "Euronews",
-          "title_en": "Canadian PM to receive Charlemagne Prize for strengthening EU ties"
-        },
-        {
-          "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "Trump renames California forest after film star John Wayne"
+          "title_en": "US military executes Fort Hood attacker by firing squad"
         },
         {
-          "link": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
-          "source": "The Block",
-          "title_en": "Kraken parent Payward wins conditional OCC approval for national trust bank"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Rare white lion cubs delight visitors at Pakistan zoo"
+          "title_en": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+          "source": "New York Times",
+          "title_en": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Flash floods injure at least five, displace dozens in Portugal’s Azores"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+          "source": "The Guardian",
+          "title_en": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Hegseth calls Fort Hood execution by firing squad ‘justice’"
+        },
+        {
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+          "source": "NPR",
+          "title_en": "Young Nigerians going off campus and getting online as social media industry booms"
+        },
+        {
+          "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Barrow seeking third term in Gambia's presidential election"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "France to slash Russian tourist visas by half in 2027"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "New Yorkers march to honour Chinese chef killed in subway attack"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Albanian prosecutors probe former defence minister for corruption"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Grenade injures Lebanese security forces during Hezbollah protests"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/05/business/medicare-advantage-caps-enrollment.html",
+          "source": "New York Times",
+          "title_en": "New Caps on Some Private Medicare Plans Shut Out Older Americans"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+          "source": "New York Times",
+          "title_en": "This Bar Cards Those Who Look Underage. Under 55, That Is."
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+          "source": "New York Times",
+          "title_en": "My Father’s Rusting Rifle and India’s Lost Love for Guns"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+          "source": "The Guardian",
+          "title_en": "Wilson government weighs cancellation of Melbourne Suburban Rail Loop as review into project ordered"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Surfer dies in shark attack in eastern Australia"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Do you need a back-up bank account? Why millions of people already have one"
+        },
+        {
+          "link": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Human remains found after shark attack on surfer in Australia"
         }
       ]
     },
@@ -859,59 +878,59 @@
       "storyCount": 10,
       "stories": [
         {
-          "link": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+          "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief",
           "source": "The Guardian",
-          "title_en": "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
+          "title_en": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-          "source": "New York Times",
-          "title_en": "Insurgents kill 8 hostages in attack on mining project in Pakistan"
-        },
-        {
-          "link": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-          "source": "Euronews",
-          "title_en": "China tunnel fire kills 26 in world's deadliest such blaze in years"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-          "source": "New York Times",
-          "title_en": "Global conflicts are merging, making them harder to end, U.K. spy chief says"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI"
-        },
-        {
-          "link": "https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum",
-          "source": "Euronews",
-          "title_en": "War has made Iran 'stronger', foreign minister claims in defiant speech at Doha Forum"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Armed men kill at least 30 in village attacks in central Nigeria"
-        },
-        {
-          "link": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "From floods to wildfires, how El Niño is driving severe weather around the world"
+          "title_en": "Three foreigners among eight killed in militant attack on Pakistan mine"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+          "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "US military executes Fort Hood attacker by firing squad"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Polls close in The Gambia as Adama Barrow seeks third term"
+          "title_en": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy"
         },
         {
-          "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+          "source": "New York Times",
+          "title_en": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Flash floods injure at least five, displace dozens in Portugal’s Azores"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
           "source": "The Guardian",
-          "title_en": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general"
+          "title_en": "Albanese vows to contest 2028 federal election amid Labor disquiet over Victorian wipeout"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Hegseth calls Fort Hood execution by firing squad ‘justice’"
+        },
+        {
+          "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+          "source": "NPR",
+          "title_en": "Young Nigerians going off campus and getting online as social media industry booms"
+        },
+        {
+          "link": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Barrow seeking third term in Gambia's presidential election"
         }
       ],
       "contentHashes": {
-        "ru": "40c655440cbd95e0d231c233680527b9352eb8708a0bc1ae04c1b7c3e1dcf076",
-        "en": "09189962e4b9e8f23a6ff5f5f76937dbe2aadf77caf3153fa0cb3546a72e83c7"
+        "ru": "e4603a1bed3a42d086f3e83294a1db85f63f38d755a61d12d58e6d9aac8ad93d",
+        "en": "f301567a83b1539b25ef0c80f5ecf2f59fb1b97482d9bcf9ec5862767f16429d"
       }
     }
   }
