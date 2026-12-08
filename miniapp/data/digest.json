@@ -1,507 +1,251 @@
 {
-  "generatedAt": "2026-12-08T06:03:19.323Z",
+  "generatedAt": "2026-12-08T18:03:15.012Z",
   "date": "2026-12-08",
-  "slot": "morning",
-  "periodHours": 11.96218,
+  "slot": "evening",
+  "periodHours": 11.9705425,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 26 коротких новостей.",
-    "en": "The latest major world events in 26 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 10 коротких новостей.",
+    "en": "The latest major world events in 10 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
-      "source": "The Block",
-      "title": {
-        "ru": "Anthropic и OpenAI обнаружили серьезную уязвимость в криптографии на основе эллиптических кривых: NYT",
-        "en": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT"
-      },
-      "summary": {
-        "ru": "В отчете NYT говорится, что серьезность уязвимости не была определена, хотя некоторые источники утверждают, что она представляет практическую угрозу.",
-        "en": "The NYT report stated that the severity of the flaw had not been determined, while some sources claimed it posed a practical threat."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      },
-      "longBody": {
-        "ru": "В недавнем отчете New York Times сообщается о серьезной уязвимости в криптографии на основе эллиптических кривых, однако степень ее серьезности пока не была окончательно определена. Некоторые источники утверждают, что эта уязвимость может представлять собой практическую угрозу для безопасности данных.\n\nРазработчики Bitcoin уже начали обсуждение обновлений, направленных на защиту от возможных последствий этой уязвимости. В то же время, крупные компании в индустрии криптовалюты выражают поддержку усилиям по повышению безопасности.\n\nВ условиях растущих угроз кибербезопасности, такие открытия подчеркивают необходимость постоянного мониторинга и обновления технологий защиты данных.",
-        "en": "A recent report by the New York Times highlights a serious vulnerability in elliptic-curve cryptography, though the severity of this flaw has not yet been definitively determined. Some sources claim that this vulnerability could pose a practical threat to data security.\n\nBitcoin developers have already begun discussing updates aimed at protecting against potential consequences of this vulnerability. Meanwhile, major companies in the cryptocurrency industry are expressing support for security enhancement efforts.\n\nIn the face of increasing cybersecurity threats, such discoveries underscore the need for ongoing monitoring and updating of data protection technologies."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Anthropic-i-OpenAI-obnaruzhili-sereznuyu-uyazvimost-v-kriptografii-na-osnove-ehllipticheskih-krivyh-NYT-12-08",
-        "en": "https://telegra.ph/Anthropic-OpenAI-discover-serious-weakness-in-elliptic-curve-cryptography-NYT-12-08"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
       "source": "New York Times",
       "title": {
-        "ru": "Сможет ли Пакистан выполнить свои обязательства по защите важной отрасли?",
-        "en": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?"
+        "ru": "Партия правых радикалов впервые с 1945 года будет управлять частью Германии",
+        "en": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945"
       },
       "summary": {
-        "ru": "Жестокая атака на проект по добыче меди и золота Реко Дик может подорвать усилия Пакистана привлечь иностранные инвестиции из США и других стран.",
-        "en": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Жестокая атака на проект по добыче меди и золота Реко Дик в Пакистане вызывает серьезные опасения относительно способности страны привлечь иностранные инвестиции. Этот инцидент может подорвать усилия правительства, направленные на улучшение инвестиционного климата и привлечение капитала из США и других стран.\n\nАтака на проект, который считается ключевым для экономики региона, может вызвать недовольство среди иностранных инвесторов, которые ищут стабильные и безопасные условия для ведения бизнеса. В условиях растущей нестабильности Пакистану будет сложно убедить инвесторов в надежности своих проектов.\n\nПравительство страны сталкивается с вызовами, которые могут повлиять на его репутацию и экономическое развитие в будущем.",
-        "en": "A brutal attack on the Reko Diq copper and gold mining project in Pakistan raises serious concerns about the country's ability to attract foreign investments. This incident could undermine the government's efforts to improve the investment climate and draw capital from the United States and other nations.\n\nThe attack on this key project for the region's economy may lead to dissatisfaction among foreign investors who seek stable and secure business conditions. In the face of increasing instability, it will be challenging for Pakistan to convince investors of the reliability of its projects.\n\nThe government is facing challenges that could impact its reputation and economic development in the future."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Smozhet-li-Pakistan-vypolnit-svoi-obyazatelstva-po-zashchite-vazhnoj-otrasli-12-08",
-        "en": "https://telegra.ph/Can-Pakistan-Deliver-on-Its-Pledge-to-Protect-a-Crucial-Industry-12-08-2"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Более половины жителей ЕС теперь сталкиваются с ограничениями на свободу слова и протесты, сообщает отчет",
-        "en": "More than half of EU residents now face curbs on speech and protest, report finds"
-      },
-      "summary": {
-        "ru": "Франция, Италия и Германия среди стран, оцененных как 'обструктивные' после года репрессий в блоке. Основные демократические свободы подрываются по всему ЕС.",
-        "en": "France, Italy, and Germany are among countries rated ‘obstructed’ by Civicus Monitor after a year of crackdowns in the bloc. Fundamental democratic freedoms are being eroded across the EU."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      },
-      "longBody": {
-        "ru": "Согласно отчету Civicus Monitor, более половины населения Европейского Союза сейчас сталкивается с ограничениями на свободу слова и протестов. Франция, Италия и Германия были оценены как 'обструктивные' страны после года репрессий в блоке.\n\nОсновные демократические свободы, такие как право на протест и свободное выражение мнений, подрываются в ряде стран ЕС. В этом контексте Португалия и Швеция также присоединились к списку государств, где гражданские свободы находятся под угрозой.\n\nМассовые аресты демонстрантов, полицейское насилие и угрозы в адрес журналистов становятся все более распространенными, что ставит под сомнение репутацию ЕС как защитника прав человека.",
-        "en": "According to the Civicus Monitor report, more than half of the population of the European Union now faces restrictions on freedom of speech and protests. France, Italy, and Germany have been rated as 'obstructed' countries after a year of crackdowns in the bloc.\n\nFundamental democratic freedoms, such as the right to protest and free expression, are being eroded in several EU countries. In this context, Portugal and Sweden have also joined the list of states where civil liberties are under threat.\n\nMass arrests of demonstrators, police violence, and threats against journalists are becoming increasingly common, casting doubt on the EU's reputation as a defender of human rights."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Bolee-poloviny-zhitelej-ES-teper-stalkivayutsya-s-ogranicheniyami-na-svobodu-slova-i-protesty-soobshchaet-otchet-12-08",
-        "en": "https://telegra.ph/More-than-half-of-EU-residents-now-face-curbs-on-speech-and-protest-report-finds-12-08"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Условия ведения бизнеса в Австралии резко ухудшаются на фоне опасений рецессии, показывает опрос",
-        "en": "Australia’s business conditions plummet amid recession fears, survey finds"
-      },
-      "summary": {
-        "ru": "Условия являются самыми слабыми с момента глобального финансового кризиса, за исключением пандемии COVID-19, показывает опрос Национального банка Австралии.",
-        "en": "Conditions are the weakest since the global financial crisis, excluding the COVID-19 pandemic, according to the National Australia Bank survey."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      },
-      "longBody": {
-        "ru": "Согласно опросу Национального банка Австралии, бизнес-условия в стране достигли самого низкого уровня с момента глобального финансового кризиса, за исключением пандемии COVID-19. Это вызывает опасения по поводу возможной рецессии в экономике.\n\nПадение бизнес-условий может сигнализировать о снижении уверенности среди предпринимателей и инвесторов, что в свою очередь может негативно сказаться на экономическом росте. Опрос показывает, что многие компании сталкиваются с трудностями, что может привести к сокращению рабочих мест и снижению инвестиций.\n\nВ условиях неопределенности, вызванной экономическими факторами, Австралия может столкнуться с серьезными вызовами в ближайшие месяцы.",
-        "en": "According to a survey by the National Australia Bank, business conditions in the country have reached their lowest level since the global financial crisis, excluding the COVID-19 pandemic. This raises concerns about a potential recession in the economy.\n\nThe decline in business conditions may signal a decrease in confidence among entrepreneurs and investors, which could negatively impact economic growth. The survey indicates that many companies are facing difficulties, which could lead to job cuts and reduced investments.\n\nIn the face of uncertainty caused by economic factors, Australia may encounter significant challenges in the coming months."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Usloviya-vedeniya-biznesa-v-Avstralii-rezko-uhudshayutsya-na-fone-opasenij-recessii-pokazyvaet-opros-12-08",
-        "en": "https://telegra.ph/Australias-business-conditions-plummet-amid-recession-fears-survey-finds-12-08"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Немецкие партии поддерживают единого кандидата на выборах в штат, чтобы заблокировать правую партию AfD",
-        "en": "German parties back unified candidate in state vote to block far-right AfD"
-      },
-      "summary": {
-        "ru": "Основные партии Германии долгое время поддерживали политический 'барьер', чтобы не допустить правых к власти.",
-        "en": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power."
+        "ru": "Партия «Альтернатива для Германии» (AfD) выиграла голосование и официально пришла к власти в земле Саксония-Анхальт, нарушив блокаду правых радикалов с конца нацистской эпохи.",
+        "en": "The Alternative for Germany party (AfD) won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "Основные политические партии Германии продолжают поддерживать так называемый 'барьер' для предотвращения прихода правых к власти. Эта стратегия направлена на то, чтобы сохранить демократические ценности и предотвратить влияние крайне правых группировок в политике.\n\nСитуация в стране остается напряженной, и политические партии осознают необходимость объединения усилий для защиты демократии. Поддержка единого кандидата на выборах в одном из федеральных земель является частью этой стратегии.\n\nВ условиях растущего влияния правых движений, такие меры могут оказаться решающими для будущего политического ландшафта Германии.",
-        "en": "Germany's mainstream political parties continue to support a so-called 'firewall' to prevent the far right from coming to power. This strategy aims to preserve democratic values and prevent the influence of far-right groups in politics.\n\nThe situation in the country remains tense, and political parties recognize the need to unite efforts to safeguard democracy. Supporting a unified candidate in state elections is part of this strategy.\n\nIn the face of the growing influence of right-wing movements, such measures may prove crucial for the future political landscape of Germany."
+        "ru": "Партия «Альтернатива для Германии» (AfD) одержала победу на голосовании и официально пришла к власти в земле Саксония-Анхальт. Это событие знаменует собой важный поворотный момент в политической истории Германии, так как партия представляет собой праворадикальные взгляды, которые были под запретом с конца нацистской эпохи.\n\nПобеда AfD в Саксонии-Анхальт может изменить политический ландшафт страны, так как это первый случай, когда праворадикальная партия получает власть на уровне земли после Второй мировой войны. Это также вызывает опасения среди политиков и экспертов, которые предупреждают о возможных последствиях для демократии и общественной стабильности.\n\nСитуация в Германии будет внимательно отслеживаться, так как это может повлиять на выборы в других регионах и на общую политическую динамику в стране.",
+        "en": "The Alternative for Germany party (AfD) won a vote to formally take power in the state of Saxony-Anhalt. This event marks a significant turning point in Germany's political history, as the party represents far-right views that have been banned since the end of the Nazi era.\n\nAfD's victory in Saxony-Anhalt could reshape the country's political landscape, as this is the first time a far-right party has gained power at the state level since World War II. This also raises concerns among politicians and experts who warn of potential consequences for democracy and social stability.\n\nThe situation in Germany will be closely monitored, as it may influence elections in other regions and the overall political dynamics in the country."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Nemeckie-partii-podderzhivayut-edinogo-kandidata-na-vyborah-v-shtat-chtoby-zablokirovat-pravuyu-partiyu-AfD-12-08",
-        "en": "https://telegra.ph/German-parties-back-unified-candidate-in-state-vote-to-block-far-right-AfD-12-08"
+        "ru": "https://telegra.ph/Partiya-pravyh-radikalov-vpervye-s-1945-goda-budet-upravlyat-chastyu-Germanii-12-08",
+        "en": "https://telegra.ph/Far-Right-Party-to-Govern-Part-of-Germany-for-1st-Time-Since-1945-12-08"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Женщины, построившие экономику Японии, теперь борются за выживание",
-        "en": "The Women Who Built Japan’s Economy Now Struggle to Get By"
-      },
-      "summary": {
-        "ru": "Десятилетия низкой оплаты труда оставили поколение японских женщин с мизерными пенсиями. Растущие цены делают их пенсионное обеспечение еще более нестабильным.",
-        "en": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      },
-      "longBody": {
-        "ru": "Десятилетия низкой оплаты труда оставили поколение японских женщин с мизерными пенсиями, что создает серьезные финансовые трудности для них в пожилом возрасте. Растущие цены на товары и услуги усугубляют их пенсионное обеспечение, делая его еще более нестабильным.\n\nМногие женщины, которые внесли значительный вклад в экономику Японии, теперь сталкиваются с проблемами, связанными с недостатком средств на жизнь. Это подчеркивает необходимость реформ в области пенсионного обеспечения и улучшения условий труда для женщин.\n\nСитуация требует внимания со стороны правительства и общества, чтобы обеспечить достойное существование для тех, кто построил экономику страны.",
-        "en": "Decades of low pay have left a generation of Japanese women with meager pensions, creating serious financial difficulties for them in old age. Rising prices for goods and services exacerbate their retirement security, making it even more precarious.\n\nMany women who have made significant contributions to Japan's economy are now facing challenges related to insufficient living funds. This underscores the need for reforms in pension systems and improvements in working conditions for women.\n\nThe situation calls for attention from the government and society to ensure a decent living for those who built the country's economy."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/ZHenshchiny-postroivshie-ehkonomiku-YAponii-teper-boryutsya-za-vyzhivanie-12-08",
-        "en": "https://telegra.ph/The-Women-Who-Built-Japans-Economy-Now-Struggle-to-Get-By-12-08-4"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "NASA представляет потрясающие первые изображения от телескопа Романа",
-        "en": "NASA reveals breathtaking first images from Roman Space Telescope"
-      },
-      "summary": {
-        "ru": "NASA опубликовала первые изображения от своего телескопа Романа, показывающие сердце Млечного Пути и далекие галактики.",
-        "en": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies."
-      },
-      "category": {
-        "ru": "Наука",
-        "en": "Science"
-      },
-      "longBody": {
-        "ru": "NASA представило первые изображения, полученные от телескопа Романа, которые показывают сердце Млечного Пути и далекие галактики. Эти изображения открывают новые горизонты для астрономических исследований и дают возможность лучше понять структуру и эволюцию нашей галактики.\n\nТелескоп Романа, который был разработан для изучения космоса, способен захватывать изображения с высокой детализацией, что может привести к новым открытиям в области астрономии. Эти первые снимки уже вызывают большой интерес среди ученых и любителей космоса.\n\nОжидается, что дальнейшие исследования с использованием телескопа предоставят новые данные о космических объектах и их взаимодействиях.",
-        "en": "NASA has released the first images from its Roman Space Telescope, showcasing the heart of the Milky Way and distant galaxies. These images open new horizons for astronomical research and provide a better understanding of the structure and evolution of our galaxy.\n\nThe Roman Telescope, designed for space exploration, is capable of capturing high-resolution images, which may lead to new discoveries in the field of astronomy. These initial images are already generating significant interest among scientists and space enthusiasts.\n\nFurther research using the telescope is expected to provide new data on cosmic objects and their interactions."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/NASA-predstavlyaet-potryasayushchie-pervye-izobrazheniya-ot-teleskopa-Romana-12-08",
-        "en": "https://telegra.ph/NASA-reveals-breathtaking-first-images-from-Roman-Space-Telescope-12-08"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Более 100 государств обязались соблюдать правила войны на конференции в Иордании",
-        "en": "More than 100 states pledge to uphold rules of war at Jordan conference"
-      },
-      "summary": {
-        "ru": "Мьянма и Израиль не входят в число 133 подписантов декларации о соблюдении правил войны.",
-        "en": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      },
-      "longBody": {
-        "ru": "На конференции в Иордании более 100 стран подписали декларацию о соблюдении правил войны. Однако Мьянма и Израиль не входят в число 133 подписантов, что подчеркивает разногласия в международной политике.\n\nПодписание декларации отражает стремление международного сообщества укрепить гуманитарные нормы и защитить гражданских лиц в условиях конфликта. Это событие может стать важным шагом к улучшению соблюдения международного права в военных действиях.\n\nНесмотря на отсутствие некоторых стран, поддержка декларации со стороны большого числа государств свидетельствует о желании мира и безопасности в мире.",
-        "en": "At a conference in Jordan, more than 100 states signed a declaration on upholding the rules of war. However, Myanmar and Israel are not among the 133 signatories, highlighting disagreements in international politics.\n\nThe signing of the declaration reflects the international community's desire to strengthen humanitarian norms and protect civilians in conflict situations. This event could be an important step towards improving compliance with international law in military actions.\n\nDespite the absence of some countries, the support for the declaration from a large number of states indicates a desire for peace and security in the world."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Bolee-100-gosudarstv-obyazalis-soblyudat-pravila-vojny-na-konferencii-v-Iordanii-12-08",
-        "en": "https://telegra.ph/More-than-100-states-pledge-to-uphold-rules-of-war-at-Jordan-conference-12-08"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Трамп угрожает сокращением помощи Украине в случае закрытия правительства США",
-        "en": "Trump threatens Ukraine aid cuts if US government shuts down"
-      },
-      "summary": {
-        "ru": "Предупреждение президента США Дональда Трампа прозвучало на фоне продолжающихся разногласий между республиканцами и демократами по поводу плана расходов правительства.",
-        "en": "US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Президент США Дональд Трамп предупредил о возможных сокращениях помощи Украине в случае закрытия правительства. Это предупреждение прозвучало на фоне продолжающихся разногласий между республиканцами и демократами по поводу плана расходов правительства.\n\nСитуация вокруг бюджета вызывает беспокойство, так как приближается крайний срок, и обе стороны не могут прийти к соглашению. Сокращение помощи Украине может повлиять на ситуацию в стране и на международные отношения США.\n\nНеопределенность в бюджетных вопросах может иметь серьезные последствия как для внутренней, так и для внешней политики США.",
-        "en": "US President Donald Trump has warned of potential cuts to aid for Ukraine if the government shuts down. This warning comes amid ongoing disagreements between Republicans and Democrats over a government spending plan.\n\nThe budget situation is causing concern as the deadline approaches and both sides are unable to reach an agreement. Cuts to aid for Ukraine could impact the situation in the country and affect US international relations.\n\nUncertainty surrounding budget issues may have serious implications for both domestic and foreign policy in the United States."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-ugrozhaet-sokrashcheniem-pomoshchi-Ukraine-v-sluchae-zakrytiya-pravitelstva-SSHA-12-08",
-        "en": "https://telegra.ph/Trump-threatens-Ukraine-aid-cuts-if-US-government-shuts-down-12-08-2"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Сообщения о до 100 убитых на юге Сомали",
-        "en": "Reports of up to 100 killed in southern Somalia"
-      },
-      "summary": {
-        "ru": "Бои усилились на юго-западе Сомали между центральным правительством и свергнутым государственным лидером.",
-        "en": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "В южном Сомали усилились бои между центральным правительством и свергнутым государственным лидером, в результате чего, по сообщениям, погибли до 100 человек. Конфликт продолжает углубляться, вызывая опасения по поводу гуманитарной ситуации в регионе.\n\nЭскалация насилия подчеркивает нестабильность в стране и необходимость международного внимания к ситуации. Местные жители страдают от последствий боевых действий, что требует срочных мер для обеспечения безопасности и гуманитарной помощи.\n\nВ условиях растущих конфликтов международное сообщество должно обратить внимание на ситуацию в Сомали и предпринять шаги для ее разрешения.",
-        "en": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader, with reports indicating up to 100 casualties. The conflict continues to deepen, raising concerns about the humanitarian situation in the region.\n\nThe escalation of violence underscores the instability in the country and the need for international attention to the situation. Local residents are suffering from the consequences of the fighting, necessitating urgent measures to ensure safety and humanitarian assistance.\n\nIn the face of growing conflicts, the international community must pay attention to the situation in Somalia and take steps towards resolution."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Soobshcheniya-o-do-100-ubityh-na-yuge-Somali-12-08",
-        "en": "https://telegra.ph/Reports-of-up-to-100-killed-in-southern-Somalia-12-08"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Бразильские ученые открыли крупнейший тропический морской лес в мире",
-        "en": "Brazilian scientists discover world’s largest tropical marine forest"
-      },
-      "summary": {
-        "ru": "Ученые заявляют, что они составили карту крупнейшего тропического морского леса у побережья Бразилии.",
-        "en": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast."
-      },
-      "category": {
-        "ru": "Наука",
-        "en": "Science"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Великобритания введет запрет на социальные сети для лиц младше 16 лет с мая 2027 года",
-        "en": "UK to enforce under-16 social media ban from May 2027"
-      },
-      "summary": {
-        "ru": "Правительство заявляет, что платформы, не соблюдающие правила, могут столкнуться с штрафами до 10 процентов от глобальной выручки.",
-        "en": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Хуситы атакуют башню Аль-Фейсалия и электростанцию в Эр-Рияде на саудовском курортном острове",
-        "en": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island"
-      },
-      "summary": {
-        "ru": "Иранская поддерживаемая группа повстанцев утверждает, что саудовские авиаудары в Йемене убили девять человек на следующий день после атаки на знаковую башню в Эр-Рияде.",
-        "en": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Тысячи протестуют против избирательных правил, которые «выгодны правящей партии» в Мексике",
-        "en": "Thousands protest election rules that ‘favour the ruling party’ in Mexico"
-      },
-      "summary": {
-        "ru": "Тысячи вышли на улицы Мехико и других городов в рамках общенационального протеста против избирательных правил.",
-        "en": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Как ИИ трансформирует школы в Китае",
-        "en": "How A.I. Is Transforming Schools in China"
-      },
-      "summary": {
-        "ru": "Учителя в Китае используют ИИ для создания индивидуальных игр и 3D-моделей для уроков.",
-        "en": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
-      "source": "Euronews",
-      "title": {
-        "ru": "Трамп использует $300 млн отsettlement TikTok для финансирования строительства триумфальной арки в Вашингтоне",
-        "en": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington"
-      },
-      "summary": {
-        "ru": "Трамп запустил несколько проектов без получения одобрения или финансирования от Конгресса, включая предложенную триумфальную арку высотой 76 метров.",
-        "en": "Trump has launched multiple projects without seeking approval or funding from Congress, including a proposed 76-metre triumphal arch."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "США планируют исключить канадские военные из ключевых американских учений",
-        "en": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises"
-      },
-      "summary": {
-        "ru": "Внутренние сообщения показывают углубляющийся раскол между двумя армиями, которые десятилетиями работали в солидарности.",
-        "en": "Internal communications reveal a deepening rift between two militaries that have spent decades working in solidarity."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Новое израильское правительство?",
-        "en": "A New Israeli Government?"
-      },
-      "summary": {
-        "ru": "Гади Эйзенкот заявляет, что он сформировал коалицию для замены Биньямина Нетаньяху, но ультраортодоксальные и арабские партии усложняют математику.",
-        "en": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Сотрудник ICE получил удар в голову, когда их подозреваемый сбежал",
-        "en": "ICE officer kicked in head as their suspect escapes"
-      },
-      "summary": {
-        "ru": "Агент ICE был ударен в лицо прохожим, пока удерживал мужчину во время ареста в Лос-Анджелесе.",
-        "en": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Сиднейский бухгалтер, подозреваемый в шпионаже для Китая, якобы составил досье на австралийских лидеров",
-        "en": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders"
-      },
-      "summary": {
-        "ru": "Йисинь Шен, 40 лет, обвиняется в шпионаже для гражданской разведывательной службы Китая, собирая информацию о австралийских лидерах.",
-        "en": "Yixin Shen, 40, accused of spying for China’s civilian intelligence agency by compiling information on Australian leaders."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Алан Джонс представил молодого спортсмена высокопрофильным людям, включая Джона Ховарда, суд слышит",
-        "en": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears"
-      },
-      "summary": {
-        "ru": "Суд заслушал заключительные аргументы по делу бывшего ведущего 2GB, который не признает свою вину по 19 обвинениям в непристойном нападении. Прокурор утверждает, что спортсмен не давал согласия на сексуальные действия.",
-        "en": "The court heard closing arguments in the trial of former 2GB host who pleaded not guilty to 19 counts of indecent assault. The prosecutor claimed the athlete did not consent to any sexual acts."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Подростки из Нью-Йорка обвиняются в убийстве китайского иммигранта",
-        "en": "New York subway teens face murder over Chinese immigrant death"
-      },
-      "summary": {
-        "ru": "Окружной прокурор Бруклина обвиняет 17-летнего подростка в убийстве шеф-повара 'Джэки'.",
-        "en": "Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef 'Jacky'."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Вьетнам представляет планы по строительству 86-этажной Trump Tower в Ханое, которая станет самым высоким небоскребом города",
-        "en": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper"
-      },
-      "summary": {
-        "ru": "Правительство Вьетнама объявило о строительстве 86-этажной Trump Tower в Ханое стоимостью более 900 миллионов долларов. Небоскреб будет высотой около 360 метров.",
-        "en": "Vietnam's government announced plans for an 86-storey Trump Tower in Hanoi costing over $900 million. The skyscraper will stand approximately 360 metres tall."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Французский миллиардер Винсент Боллоре подвергся нападению на открытии судебного процесса по делу о коррупции",
-        "en": "French billionaire Vincent Bollore slapped at opening of graft trial"
-      },
-      "summary": {
-        "ru": "Нападавший, похоже, ссылался на старый конфликт между медиа-магнатом и бывшим премьер-министром Франции из-за железнодорожного проекта в Западной Африке.",
-        "en": "The assailant appeared to reference an old dispute between the media tycoon and a former French prime minister over a West African railway project."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Правительство не защищает дома в Англии от хронического наводнения, говорят экологи",
-        "en": "Government failing to protect homes in England from chronic flooding, green groups say"
-      },
-      "summary": {
-        "ru": "Экологи критикуют новый план по повышению устойчивости к климату, поскольку один из четырех объектов недвижимости может оказаться под угрозой наводнения к 2050 году. Более 6 миллионов объектов в Англии подвержены риску наводнения.",
-        "en": "Green groups criticized the new climate-resilience plan as one in four properties is projected to be vulnerable to flooding by 2050. Over 6 million properties in England are at risk."
-      },
-      "category": {
-        "ru": "Климат",
-        "en": "Climate"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Семь ключевых вопросов о запрете социальных сетей для лиц младше 16 лет в Великобритании",
-        "en": "Seven key questions about the UK's social media ban for under-16s"
+        "ru": "Мир на borrowed time в вопросах безопасности ИИ, предупреждает Microsoft",
+        "en": "World on borrowed time with AI safety, Microsoft warns"
       },
       "summary": {
-        "ru": "Когда вступит в силу запрет на социальные сети, что в него входит, как будут работать проверки возраста и другие вопросы.",
-        "en": "When will the social media ban come into effect, what's included, how will age checks work, and other questions answered."
+        "ru": "Президент Microsoft Брэд Смит заявил, что мир не должен ждать «чего-то действительно катастрофического», прежде чем действовать.",
+        "en": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Президент Microsoft Брэд Смит выразил обеспокоенность по поводу безопасности искусственного интеллекта, заявив, что мир не должен ждать «чего-то действительно катастрофического», прежде чем начать действовать. Он подчеркнул важность предостережений и мер предосторожности в области технологий.\n\nСмит отметил, что развитие искусственного интеллекта требует более строгого контроля и регулирования, чтобы избежать потенциальных угроз. Он призвал к международному сотрудничеству для создания стандартов и норм, которые помогут обеспечить безопасность технологий.\n\nЭти комментарии подчеркивают растущую озабоченность по поводу последствий быстрого развития ИИ и необходимость активных действий со стороны правительств и компаний.",
+        "en": "Microsoft president Brad Smith expressed concern about artificial intelligence safety, stating that the world should not wait for \"something truly catastrophic\" before taking action. He emphasized the importance of warnings and precautions in the technology sector.\n\nSmith noted that the development of artificial intelligence requires stricter oversight and regulation to avoid potential threats. He called for international cooperation to create standards and norms that will help ensure the safety of technologies.\n\nThese comments highlight the growing concern over the implications of rapid AI development and the need for proactive measures from governments and companies."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Mir-na-borrowed-time-v-voprosah-bezopasnosti-II-preduprezhdaet-Microsoft-12-08",
+        "en": "https://telegra.ph/World-on-borrowed-time-with-AI-safety-Microsoft-warns-12-08-5"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Вспышка Эболы в ДРК может ухудшиться на фоне продолжающихся столкновений, предупреждает ВОЗ",
+        "en": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns"
+      },
+      "summary": {
+        "ru": "Медицинские supplies были остановлены на несколько недель в зонах конфликта, в то время как бои усугубляют перемещение медицинских работников.",
+        "en": "Medical supplies halted for weeks in conflict zones, while fighting exacerbates displacement of healthcare workers."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Всемирная организация здравоохранения (ВОЗ) предупреждает, что вспышка лихорадки Эбола в Демократической Республике Конго может усугубиться на фоне продолжающихся конфликтов. Медицинские поставки были остановлены на несколько недель в зонах конфликта, что затрудняет доступ к необходимой помощи.\n\nБои в регионе также усугубляют перемещение медицинских работников, что создает дополнительные трудности в борьбе с эпидемией. ВОЗ призывает к немедленным мерам для обеспечения безопасности медицинских сотрудников и восстановления поставок.\n\nСитуация требует внимания международного сообщества, чтобы предотвратить дальнейшее ухудшение здоровья населения в затронутых районах.",
+        "en": "The World Health Organization (WHO) warns that the Ebola outbreak in the Democratic Republic of the Congo may worsen amid ongoing conflicts. Medical supplies have been halted for weeks in conflict zones, complicating access to necessary assistance.\n\nFighting in the region also exacerbates the displacement of healthcare workers, creating additional challenges in combating the epidemic. WHO calls for immediate measures to ensure the safety of medical personnel and restore supplies.\n\nThe situation requires the attention of the international community to prevent further deterioration of public health in the affected areas."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Vspyshka-EHboly-v-DRK-mozhet-uhudshitsya-na-fone-prodolzhayushchihsya-stolknovenij-preduprezhdaet-VOZ-12-08",
+        "en": "https://telegra.ph/Ebola-outbreak-set-to-worsen-in-DRC-amid-ongoing-clashes-WHO-warns-12-08"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Россия представляет угрозу для всей Европы, говорит польский лидер в Пекине",
+        "en": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing"
+      },
+      "summary": {
+        "ru": "Премьер-министр Польши Дональд Туск присоединился к параду европейских лидеров, встречающихся с высокопоставленными китайскими чиновниками, надеясь изменить подход Пекина к войне в Украине и торговле.",
+        "en": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade."
+      },
+      "category": {
+        "ru": "Мир",
+        "en": "World"
+      },
+      "longBody": {
+        "ru": "Премьер-министр Польши Дональд Туск присоединился к ряду европейских лидеров, которые встречаются с высокопоставленными китайскими чиновниками. Целью этих встреч является изменение подхода Пекина к войне в Украине и вопросам торговли.\n\nТуск подчеркивает, что Россия представляет собой угрозу для всей Европы, и призывает к более активным действиям со стороны Китая в этом вопросе. Он надеется, что диалог с Китаем поможет улучшить ситуацию и снизить напряженность.\n\nЭти встречи также отражают растущее стремление европейских стран к укреплению связей с Китаем в условиях глобальных вызовов.",
+        "en": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials. The aim of these meetings is to alter Beijing’s approach to the war in Ukraine and trade issues.\n\nTusk emphasizes that Russia poses a threat to all of Europe and calls for more active engagement from China on this matter. He hopes that dialogue with China will help improve the situation and reduce tensions.\n\nThese meetings also reflect the growing desire of European countries to strengthen ties with China amid global challenges."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Rossiya-predstavlyaet-ugrozu-dlya-vsej-Evropy-govorit-polskij-lider-v-Pekine-12-08",
+        "en": "https://telegra.ph/Russia-Poses-a-Threat-to-All-of-Europe-Polish-Leader-Tells-Beijing-12-08"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Макрон объявляет о значительном расширении ядерной энергетики во Франции",
+        "en": "France’s Macron announces major nuclear energy expansion"
+      },
+      "summary": {
+        "ru": "Планы по строительству до 20 новых ядерных реакторов являются «настоящей революцией» в энергетической системе Франции, сказал Макрон.",
+        "en": "The plans to build up to 20 new nuclear reactors are a \"real revolution\" in France's energy system, Macron said."
+      },
+      "category": {
+        "ru": "Экономика",
+        "en": "Economy"
+      },
+      "longBody": {
+        "ru": "Президент Франции Эммануэль Макрон объявил о планах по строительству до 20 новых ядерных реакторов, что он назвал «настоящей революцией» в энергетической системе страны. Эти меры направлены на обеспечение энергетической независимости и устойчивого развития.\n\nМакрон подчеркнул, что ядерная энергия будет играть ключевую роль в будущем энергетического сектора Франции, особенно в свете изменений климата и необходимости сокращения выбросов углерода. Он призвал к инвестициям в новые технологии и модернизацию существующих объектов.\n\nЭти планы могут значительно изменить энергетическую политику Франции и повлиять на ее роль в европейской энергетической системе.",
+        "en": "French President Emmanuel Macron announced plans to build up to 20 new nuclear reactors, which he described as a \"real revolution\" in the country's energy system. These measures aim to ensure energy independence and sustainable development.\n\nMacron emphasized that nuclear energy will play a key role in the future of France's energy sector, especially in light of climate change and the need to reduce carbon emissions. He called for investments in new technologies and the modernization of existing facilities.\n\nThese plans could significantly alter France's energy policy and impact its role in the European energy system."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Makron-obyavlyaet-o-znachitelnom-rasshirenii-yadernoj-ehnergetiki-vo-Francii-12-08",
+        "en": "https://telegra.ph/Frances-Macron-announces-major-nuclear-energy-expansion-12-08"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/aoc-announces-senate-bid-forgoing-campaign-for-president?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "AOC объявляет о намерении баллотироваться в Сенат, отказываясь от кампании на пост президента",
+        "en": "AOC announces Senate bid, forgoing campaign for president"
+      },
+      "summary": {
+        "ru": "Представительница Конгресса США и прогрессивный лидер Александра Окасио-Кортес заявила, что она будет баллотироваться в Сенат в 2028 году.",
+        "en": "US House Representative and progressive leader Alexandria Ocasio-Cortez says she’ll run for Senate in 2028."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Представительница Конгресса США и прогрессивный лидер Александра Окасио-Кортес объявила о своем намерении баллотироваться в Сенат в 2028 году. Это решение стало неожиданным, так как ранее она рассматривала возможность участия в президентских выборах.\n\nОкасио-Кортес заявила, что ее приоритетом будет работа на благо своего округа и страны в целом. Она надеется, что ее опыт и взгляды помогут ей внести значимый вклад в Сенате.\n\nЭто заявление подчеркивает растущее влияние молодых прогрессивных лидеров в американской политике и их стремление к изменениям.",
+        "en": "US House Representative and progressive leader Alexandria Ocasio-Cortez announced her intention to run for Senate in 2028. This decision comes as a surprise, as she had previously considered running for president.\n\nOcasio-Cortez stated that her priority will be to work for the benefit of her district and the country as a whole. She hopes that her experience and views will allow her to make a meaningful contribution in the Senate.\n\nThis announcement highlights the growing influence of young progressive leaders in American politics and their desire for change."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/AOC-obyavlyaet-o-namerenii-ballotirovatsya-v-Senat-otkazyvayas-ot-kampanii-na-post-prezidenta-12-08",
+        "en": "https://telegra.ph/AOC-announces-Senate-bid-forgoing-campaign-for-president-12-08"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/8/un-security-council-demands-end-to-attacks-on-hospitals-in-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Совет Безопасности ООН требует прекратить атаки на больницы в условиях войны",
+        "en": "UN Security Council demands end to attacks on hospitals in war"
+      },
+      "summary": {
+        "ru": "США и Россия воздержались, когда 13 членов совета поддержали резолюцию, осуждающую атаки на медицинских работников.",
+        "en": "The US and Russia abstain as 13 council members back a resolution condemning attacks on medical workers."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "Совет безопасности ООН призвал к прекращению атак на больницы в условиях войны. 13 членов совета поддержали резолюцию, осуждающую нападения на медицинских работников, в то время как США и Россия воздержались от голосования.\n\nЭта резолюция подчеркивает важность защиты медицинских учреждений и работников в зонах конфликта. Нападения на больницы ставят под угрозу жизнь многих людей и затрудняют доступ к необходимой медицинской помощи.\n\nСовет безопасности ООН продолжает призывать к соблюдению международного гуманитарного права и защите гражданских лиц в условиях вооруженных конфликтов.",
+        "en": "The UN Security Council called for an end to attacks on hospitals in wartime. Thirteen council members backed a resolution condemning attacks on medical workers, while the US and Russia abstained from voting.\n\nThis resolution emphasizes the importance of protecting medical facilities and personnel in conflict zones. Attacks on hospitals threaten the lives of many and hinder access to necessary medical care.\n\nThe UN Security Council continues to urge compliance with international humanitarian law and the protection of civilians in armed conflicts."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Sovet-Bezopasnosti-OON-trebuet-prekratit-ataki-na-bolnicy-v-usloviyah-vojny-12-08",
+        "en": "https://telegra.ph/UN-Security-Council-demands-end-to-attacks-on-hospitals-in-war-12-08"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Руководитель, связанный с Megaspeed, обвинен в заговоре по перенаправлению чипов Nvidia в Китай",
+        "en": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China"
+      },
+      "summary": {
+        "ru": "Megaspeed — сингапурская компания, находящаяся в центре текущего скандала вокруг Nvidia.",
+        "en": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
       },
       "category": {
         "ru": "Право",
         "en": "Law"
+      },
+      "longBody": {
+        "ru": "Сингапурская компания Megaspeed оказалась в центре скандала, связанного с Nvidia, после того как один из ее руководителей был обвинен в заговоре с целью перенаправления чипов Nvidia в Китай. Это дело привлекло внимание к вопросам безопасности технологий и контроля за экспортом.\n\nОбвинения против Megaspeed подчеркивают растущие опасения по поводу утечки технологий и их использования в других странах. Это также ставит под сомнение действия компаний, работающих в высоких технологиях, и их ответственность за соблюдение правил.\n\nСитуация продолжает развиваться, и многие наблюдатели будут следить за последствиями этого скандала для индустрии технологий и международных отношений.",
+        "en": "The Singaporean firm Megaspeed has found itself at the center of a scandal involving Nvidia after one of its executives was charged with conspiring to divert Nvidia chips to China. This case has drawn attention to issues of technology security and export control.\n\nThe allegations against Megaspeed highlight growing concerns over technology leakage and its use in other countries. This also raises questions about the actions of companies operating in high-tech sectors and their responsibility to comply with regulations.\n\nThe situation is ongoing, and many observers will be watching the implications of this scandal for the tech industry and international relations."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Rukovoditel-svyazannyj-s-Megaspeed-obvinen-v-zagovore-po-perenapravleniyu-chipov-Nvidia-v-Kitaj-12-08",
+        "en": "https://telegra.ph/Executive-linked-to-Megaspeed-charged-with-conspiring-to-divert-Nvidia-chips-to-China-12-08-3"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Атака на катарский газовоз вызывает новые тревоги по поводу рисков в Персидском заливе",
+        "en": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf"
+      },
+      "summary": {
+        "ru": "Катар осудил Иран за атаку, которая, по мнению аналитиков, может отложить недавние увеличения поставок сжиженного природного газа из Персидского залива.",
+        "en": "Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf."
+      },
+      "category": {
+        "ru": "Мир",
+        "en": "World"
+      },
+      "longBody": {
+        "ru": "Катар осудил Иран за атаку на газовоз, что, по мнению аналитиков, может отложить недавние увеличения поставок сжиженного природного газа из Персидского залива. Это событие вызывает новые опасения по поводу безопасности морских путей в регионе.\n\nАналитики предупреждают, что такие нападения могут негативно сказаться на стабильности энергетических рынков и вызвать рост цен на газ. Катар, как один из крупнейших экспортеров сжиженного природного газа, подчеркивает важность защиты своих интересов в условиях растущей напряженности.\n\nСитуация в Персидском заливе остается напряженной, и международное сообщество внимательно следит за развитием событий.",
+        "en": "Qatar condemned Iran for the attack on a gas tanker, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf. This event raises new concerns about the security of maritime routes in the region.\n\nAnalysts warn that such attacks could negatively impact the stability of energy markets and lead to rising gas prices. Qatar, as one of the largest exporters of liquefied natural gas, emphasizes the importance of protecting its interests amid growing tensions.\n\nThe situation in the Persian Gulf remains tense, and the international community is closely monitoring developments."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Ataka-na-katarskij-gazovoz-vyzyvaet-novye-trevogi-po-povodu-riskov-v-Persidskom-zalive-12-08",
+        "en": "https://telegra.ph/Attack-on-Qatari-Gas-Tanker-Raises-Fresh-Alarms-Over-Risks-in-Gulf-12-08-2"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Сколько Ливан заплатит за риск Хезболлы?",
+        "en": "How much will Lebanon pay for Hezbollah’s gamble?"
+      },
+      "summary": {
+        "ru": "Иран хочет рычаги влияния, Вашингтон хочет устранить Хезболлу, и оба могут ждать дольше, чем Ливан.",
+        "en": "Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      },
+      "longBody": {
+        "ru": "Иран стремится получить рычаги влияния в Ливане, в то время как Вашингтон настаивает на устранении Хезболлы. Оба могут позволить себе ждать дольше, чем Ливан, что создает сложную ситуацию для страны.\n\nЛиван оказывается в центре геополитической борьбы, где интересы крупных держав пересекаются. Это приводит к неопределенности и нестабильности в стране, которая уже сталкивается с экономическими и социальными проблемами.\n\nМеждународное сообщество должно обратить внимание на ситуацию в Ливане, чтобы предотвратить дальнейшее ухудшение и помочь стране найти путь к стабильности.",
+        "en": "Iran seeks to gain leverage in Lebanon, while Washington insists on removing Hezbollah. Both can afford to wait longer than Lebanon, creating a complex situation for the country.\n\nLebanon finds itself at the center of a geopolitical struggle where the interests of major powers intersect. This leads to uncertainty and instability in a country already facing economic and social challenges.\n\nThe international community must pay attention to the situation in Lebanon to prevent further deterioration and help the country find a path to stability."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Skolko-Livan-zaplatit-za-risk-Hezbolly-12-08",
+        "en": "https://telegra.ph/How-much-will-Lebanon-pay-for-Hezbollahs-gamble-12-08"
       }
     }
   ]
