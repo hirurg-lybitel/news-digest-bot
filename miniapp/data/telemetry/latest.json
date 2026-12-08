@@ -1,617 +1,657 @@
 {
   "model": "gpt-4o-mini",
-  "periodHours": 11.97803388888889,
-  "poolSize": 163,
+  "periodHours": 11.96218,
+  "poolSize": 106,
   "candidateCount": 80,
   "maxStories": 26,
   "telegramTopN": 10,
   "candidates": [
     {
       "index": 1,
-      "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
+      "title": "A New Israeli Government?",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html"
+      "link": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html"
     },
     {
       "index": 2,
-      "title": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way – live",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+      "title": "ICE officer kicked in head as their suspect escapes",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss"
     },
     {
       "index": 3,
-      "title": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss"
+      "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185"
     },
     {
       "index": 4,
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+      "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
     },
     {
       "index": 5,
-      "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – UK politics live",
+      "title": "Woolworths online shopping shut down after second cyber-attack",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+      "link": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
     },
     {
       "index": 6,
-      "title": "Supreme court hears arguments on parental rights in cases involving runaways trans youth – US politics live",
+      "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
+    },
+    {
+      "index": 7,
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html"
+    },
+    {
+      "index": 8,
+      "title": "The Far Right Could Take Power in a German State Today: What to Know",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+    },
+    {
+      "index": 9,
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen"
+    },
+    {
+      "index": 10,
+      "title": "More than half of asylum seekers in UK said to have been targeted by far right",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report"
+    },
+    {
+      "index": 11,
+      "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds"
+    },
+    {
+      "index": 12,
+      "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html"
+    },
+    {
+      "index": 13,
+      "title": "How A.I. Is Transforming Schools in China",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html"
+    },
+    {
+      "index": 14,
+      "title": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb"
+    },
+    {
+      "index": 15,
+      "title": "Trump threatens Ukraine aid cuts if US government shuts down",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 16,
+      "title": "‘Please don’t get angry’: South Korea’s banks struggle to keep up with demand for free calendars",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/08/south-korea-banks-free-calendars"
+    },
+    {
+      "index": 17,
+      "title": "India news: Bangladesh claims Indian drones violated its airspace",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 18,
+      "title": "Australian Arrested on Suspicion of Collecting Information for China",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
+    },
+    {
+      "index": 19,
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss"
+    },
+    {
+      "index": 20,
+      "title": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington"
+    },
+    {
+      "index": 21,
+      "title": "CFMEU ‘made a sport of’ disruptions at Victorian worksites, Big Build inquiry hears",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/big-build-royal-commission-cfmeu-victoria-worksite-disruptions-ntwnfb"
+    },
+    {
+      "index": 22,
+      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss"
+    },
+    {
+      "index": 23,
+      "title": "New York subway teens face murder over Chinese immigrant death",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss"
+    },
+    {
+      "index": 24,
+      "title": "Brazilian scientists discover world’s largest tropical marine forest",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
+    },
+    {
+      "index": 25,
+      "title": "RBA interest rates: pre-Christmas relief for mortgage holders as Reserve Bank leaves cash rate on hold",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026"
+    },
+    {
+      "index": 26,
+      "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/world/europe/uk-drone-manufacturers-defense-weapons.html"
+    },
+    {
+      "index": 27,
+      "title": "We are experiencing issues with the DW app",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/we-are-experiencing-issues-with-the-dw-app/a-80163820?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 28,
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+    },
+    {
+      "index": 29,
+      "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
     },
     {
-      "index": 7,
-      "title": "White House uses $300m in settlement funds for Trump's DC projects, reports say",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 8,
-      "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+      "index": 30,
+      "title": "Texas district attorney to launch separate investigation into ICE agent’s shooting of man",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/separate-investigation-texas-ice-shooting"
     },
     {
-      "index": 9,
-      "title": "Snow blankets Greece and Türkiye as cold snap grips the Balkans",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans"
+      "index": 31,
+      "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
     },
     {
-      "index": 10,
-      "title": "China condemns killing of immigrant chef Liang Jie Cai in New York",
+      "index": 32,
+      "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html"
+    },
+    {
+      "index": 33,
+      "title": "India’s Modi mocked over staged ‘act of devotion’",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss"
+    },
+    {
+      "index": 34,
+      "title": "French billionaire Vincent Bollore slapped at opening of graft trial",
       "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf"
+      "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf"
     },
     {
-      "index": 11,
+      "index": 35,
+      "title": "Australian police arrest citizen accused of spying for China",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
+    },
+    {
+      "index": 36,
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss"
+    },
+    {
+      "index": 37,
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 38,
+      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
+    },
+    {
+      "index": 39,
+      "title": "The Nigerian girls filming their way back to school",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss"
+    },
+    {
+      "index": 40,
+      "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+    },
+    {
+      "index": 41,
+      "title": "German parties back unified candidate in state vote to block far-right AfD",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
+    },
+    {
+      "index": 42,
+      "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper"
+    },
+    {
+      "index": 43,
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 44,
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html"
+    },
+    {
+      "index": 45,
+      "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html"
+    },
+    {
+      "index": 46,
+      "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
+    },
+    {
+      "index": 47,
+      "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
+    },
+    {
+      "index": 48,
+      "title": "Here’s the latest.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/heres-the-latest"
+    },
+    {
+      "index": 49,
+      "title": "Manchester prison stuck in vicious cycle of violence, watchdog warns",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/society/2026/dec/08/manchester-prison-violence-watchdog-intervention"
+    },
+    {
+      "index": 50,
+      "title": "Government failing to protect homes in England from chronic flooding, green groups say",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups"
+    },
+    {
+      "index": 51,
+      "title": "Burnham’s first-time buyers scheme ‘will mostly benefit those already able to get on ladder’",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/money/2026/dec/08/andy-burnham-first-time-buyers-scheme-your-first-home-resolution-foundation"
+    },
+    {
+      "index": 52,
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 53,
+      "title": "Iran war live: Trump says US ‘doesn’t need to deal with’ Tehran anymore",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
+    },
+    {
+      "index": 54,
+      "title": "Watch a Chinese Spacecraft Scoop Up Bits of an Asteroid",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/science/china-asteroid-sample-tianwen.html"
+    },
+    {
+      "index": 55,
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities"
+    },
+    {
+      "index": 56,
+      "title": "UK under-16s social media ban could apply to 150 online services",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+    },
+    {
+      "index": 57,
       "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
     },
     {
-      "index": 12,
-      "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida"
-    },
-    {
-      "index": 13,
-      "title": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies",
+      "index": 58,
+      "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html"
+      "link": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html"
     },
     {
-      "index": 14,
-      "title": "Former South African football star found murdered in Johannesburg",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 15,
-      "title": "Belgian murderer swaps clothes with daughter to escape prison",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 16,
-      "title": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/romania-rejects-russias-demands-on-natos-eastern-flank-posture?traffic_source=rss"
-    },
-    {
-      "index": 17,
-      "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss"
-    },
-    {
-      "index": 18,
-      "title": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+      "index": 59,
+      "title": "How a CEO and General Counsel Work Together",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html"
+      "link": "https://www.nytimes.com/live/2026/12/07/technology/nvidia-teter-jensen-huang/what-to-know-about-a-ceo-and-their-general-counsel"
     },
     {
-      "index": 19,
-      "title": "Latest news bulletin | December 7th, 2026 – Evening",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening"
-    },
-    {
-      "index": 20,
-      "title": "BBC holds urgent talks after public backlash over licence fee plans",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix"
-    },
-    {
-      "index": 21,
-      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118"
-    },
-    {
-      "index": 22,
-      "title": "Pochettino blames Premier League over Yoro injury",
+      "index": 60,
+      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss"
+      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss"
     },
     {
-      "index": 23,
-      "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html"
-    },
-    {
-      "index": 24,
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 25,
-      "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
+      "index": 61,
+      "title": "New bill requires US military and civilian aircraft to be equipped with traffic detection technology",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+      "link": "https://www.theguardian.com/us-news/2026/dec/07/military-civilian-aircraft-traffic-detention-bill"
     },
     {
-      "index": 26,
-      "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115"
-    },
-    {
-      "index": 27,
-      "title": "Hochul proposes raising taxes on New York’s wealthy and businesses to fund universal childcare",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/07/hochul-new-york-taxes-wealthy-childcare"
-    },
-    {
-      "index": 28,
-      "title": "UN increases its warnings over AI, including biological warfare threat",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat"
-    },
-    {
-      "index": 29,
-      "title": "Government declares Nigeria Ebola-free after 42 days without infection",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss"
-    },
-    {
-      "index": 30,
-      "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html"
-    },
-    {
-      "index": 31,
-      "title": "Qatari political analyst hits back at Doha Forum critics",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatari-political-analyst-hits-back-at-doha-forum-critics?traffic_source=rss"
-    },
-    {
-      "index": 32,
-      "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113"
-    },
-    {
-      "index": 33,
-      "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel"
-    },
-    {
-      "index": 34,
-      "title": "Jerusalem Daily: Eisenkot forms government threatening Netanyahu’s power",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss"
-    },
-    {
-      "index": 35,
-      "title": "A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html"
-    },
-    {
-      "index": 36,
-      "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
-    },
-    {
-      "index": 37,
-      "title": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘‘No ICE, no genocide’",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/artanddesign/2026/dec/07/palantir-pioneer-works-artists-boycott-brooklyn"
-    },
-    {
-      "index": 38,
-      "title": "Why are data centres such a big deal in Scotland?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 39,
-      "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
-    },
-    {
-      "index": 40,
-      "title": "Will Balochistan militancy harm Pakistan's foreign investment push?",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/will-balochistan-militancy-harm-pakistan-s-foreign-investment-push/a-80161468?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 41,
-      "title": "Roya Karimi: From child bride to top bodybuilder",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/roya-karimi-from-child-bride-to-top-bodybuilder/a-80159770?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 42,
-      "title": "Why music is good for the brain",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/why-music-is-good-for-the-brain/a-80156185?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 43,
-      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html"
-    },
-    {
-      "index": 44,
-      "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105"
-    },
-    {
-      "index": 45,
-      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
-    },
-    {
-      "index": 46,
-      "title": "Report calls for government spending transparency",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 47,
-      "title": "England chosen to host UEFA Nations League finals",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss"
-    },
-    {
-      "index": 48,
-      "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
+      "index": 62,
+      "title": "Two teens charged with murder over killing of chef in New York subway",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas"
     },
     {
-      "index": 49,
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 50,
-      "title": "English football regulator opens suitability probe into Man City officials",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss"
-    },
-    {
-      "index": 51,
-      "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html"
-    },
-    {
-      "index": 52,
-      "title": "Full verdict on Man City financial rule breaches: All you need to know",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss"
-    },
-    {
-      "index": 53,
-      "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html"
-    },
-    {
-      "index": 54,
-      "title": "‘The Odyssey’ Leads Golden Globe Nominations",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html"
-    },
-    {
-      "index": 55,
-      "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss"
-    },
-    {
-      "index": 56,
-      "title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html"
-    },
-    {
-      "index": 57,
-      "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics"
-    },
-    {
-      "index": 58,
-      "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927"
-    },
-    {
-      "index": 59,
-      "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss"
-    },
-    {
-      "index": 60,
-      "title": "Israelis react as Eisenkot forms new government to replace Netanyahu",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/07/israelis-react-as-eisenkot-forms-new-government-to-replace-netanyahu"
-    },
-    {
-      "index": 61,
-      "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html"
-    },
-    {
-      "index": 62,
-      "title": "I save £10k a year in childcare by crossing the border",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "index": 63,
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 64,
-      "title": "Israel extends detention of Palestinian Hebrew University student",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/07/israel-extends-detention-of-palestinian-hebrew-university-student"
-    },
-    {
-      "index": 65,
-      "title": "French billionaire Bollore slapped as he arrives at court for trial",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss"
-    },
-    {
-      "index": 66,
-      "title": "Barcelona vs Man City: Champions League – Preview, team news, predictions",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions?traffic_source=rss"
-    },
-    {
-      "index": 67,
-      "title": "The Hottest Destination Wedding of 2027: Stonehenge",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html"
-    },
-    {
-      "index": 68,
-      "title": "England goalkeeper Jordan Pickford fined £87,000 for careless driving",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/07/england-goalkeeper-jordan-pickford-fined-for-careless-driving"
-    },
-    {
-      "index": 69,
-      "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition"
-    },
-    {
-      "index": 70,
-      "title": "New York Times Co. to Buy Letterboxd for $330 Million",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html"
-    },
-    {
-      "index": 71,
-      "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss"
-    },
-    {
-      "index": 72,
-      "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss"
-    },
-    {
-      "index": 73,
-      "title": "Qatar Red Crescent: ‘Time is not in our favour’ getting aid to Sudan",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss"
-    },
-    {
-      "index": 74,
-      "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss"
-    },
-    {
-      "index": 75,
-      "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss"
-    },
-    {
-      "index": 76,
-      "title": "Why has Israel’s Eisenkot not named members of his government?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss"
-    },
-    {
-      "index": 77,
-      "title": "What does Bezos investment mean for Liverpool?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 78,
-      "title": "Family of Hong Kong murdered model welcomes guilty verdict",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/family-of-hong-kong-murdered-model-welcomes-guilty-verdict?traffic_source=rss"
-    },
-    {
-      "index": 79,
       "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html"
     },
     {
+      "index": 64,
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 65,
+      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
+    },
+    {
+      "index": 66,
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 67,
+      "title": "Belgian murderer escapes prison by swapping clothes with teen daughter",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/belgian-murderer-escapes-prison-by-swapping-clothes-with-teen-daughter/a-80163475?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 68,
+      "title": "Euphoria and Trauma: Another Busy Night at the Psychedelics Hotline",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/science/psychedelic-drugs-hotline-fireside.html"
+    },
+    {
+      "index": 69,
+      "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss"
+    },
+    {
+      "index": 70,
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 71,
+      "title": "Social media to be banned for under-16s from May",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 72,
+      "title": "Vatican lights up Christmas tree and unveils Nativity scene in St Peter's Square",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/07/vatican-lights-up-christmas-tree-and-unveils-nativity-scene-in-st-peters-square"
+    },
+    {
+      "index": 73,
+      "title": "Lebanese army fires tear gas at Hezbollah supporters",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss"
+    },
+    {
+      "index": 74,
+      "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
+    },
+    {
+      "index": 75,
+      "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss"
+    },
+    {
+      "index": 76,
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 77,
+      "title": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html"
+    },
+    {
+      "index": 78,
+      "title": "How One Man Uses Claude as His Secret Dating Coach",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/video/technology/100000011330032/how-one-man-uses-claude-as-his-secret-dating-coach.html"
+    },
+    {
+      "index": 79,
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "index": 80,
-      "title": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment"
+      "title": "Like Humans, These Wasps Can Recognize Faces",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html"
     }
   ],
   "clusters": [
     {
-      "representativeIndex": 5,
+      "representativeIndex": 3,
       "memberIndices": [
-        5,
-        55
-      ],
-      "score": 90,
-      "category": "conflict",
-      "rationale": "Ukraine's defense against Russia impacts global security and economy."
-    },
-    {
-      "representativeIndex": 29,
-      "memberIndices": [
-        29
+        3,
+        4,
+        5
       ],
       "score": 85,
-      "category": "health",
-      "rationale": "Nigeria's Ebola-free status is significant for public health."
-    },
-    {
-      "representativeIndex": 36,
-      "memberIndices": [
-        36,
-        34,
-        23
-      ],
-      "score": 80,
-      "category": "politics",
-      "rationale": "Israel's government change could reshape Middle Eastern politics."
-    },
-    {
-      "representativeIndex": 28,
-      "memberIndices": [
-        28
-      ],
-      "score": 75,
       "category": "technology",
-      "rationale": "UN's AI warnings address global security and ethical concerns."
-    },
-    {
-      "representativeIndex": 10,
-      "memberIndices": [
-        10,
-        24,
-        48
-      ],
-      "score": 70,
-      "category": "society",
-      "rationale": "Rising violence against immigrants raises urgent societal issues."
-    },
-    {
-      "representativeIndex": 25,
-      "memberIndices": [
-        25,
-        45
-      ],
-      "score": 70,
-      "category": "politics",
-      "rationale": "Far-right AfD's rise in Germany poses challenges to democracy."
-    },
-    {
-      "representativeIndex": 4,
-      "memberIndices": [
-        4,
-        17,
-        39
-      ],
-      "score": 65,
-      "category": "economy",
-      "rationale": "Nvidia's financial issues reflect broader tech industry challenges."
-    },
-    {
-      "representativeIndex": 11,
-      "memberIndices": [
-        11
-      ],
-      "score": 60,
-      "category": "economy",
-      "rationale": "Failed Tesla-SpaceX merger impacts investor confidence in tech."
-    },
-    {
-      "representativeIndex": 19,
-      "memberIndices": [
-        19
-      ],
-      "score": 60,
-      "category": "world",
-      "rationale": "Global news highlights significant events from around the world."
-    },
-    {
-      "representativeIndex": 20,
-      "memberIndices": [
-        20
-      ],
-      "score": 55,
-      "category": "society",
-      "rationale": "BBC's funding model controversy reflects broader media challenges."
-    },
-    {
-      "representativeIndex": 9,
-      "memberIndices": [
-        9
-      ],
-      "score": 50,
-      "category": "climate",
-      "rationale": "Cold snap in Europe raises concerns about climate impacts."
-    },
-    {
-      "representativeIndex": 12,
-      "memberIndices": [
-        12
-      ],
-      "score": 50,
-      "category": "disaster",
-      "rationale": "Pilot's disappearance after crash raises safety concerns."
+      "rationale": "Major cryptography flaw poses risk to digital security."
     },
     {
       "representativeIndex": 7,
       "memberIndices": [
-        7
+        7,
+        19
+      ],
+      "score": 80,
+      "category": "conflict",
+      "rationale": "Attack on mining project threatens foreign investment in Pakistan."
+    },
+    {
+      "representativeIndex": 11,
+      "memberIndices": [
+        11,
+        10
+      ],
+      "score": 75,
+      "category": "society",
+      "rationale": "Erosion of democratic freedoms affects millions in the EU."
+    },
+    {
+      "representativeIndex": 22,
+      "memberIndices": [
+        22,
+        25
+      ],
+      "score": 70,
+      "category": "economy",
+      "rationale": "Economic conditions in Australia worsen amid recession fears."
+    },
+    {
+      "representativeIndex": 41,
+      "memberIndices": [
+        41,
+        8
+      ],
+      "score": 70,
+      "category": "politics",
+      "rationale": "Far-right party could gain power in German state elections."
+    },
+    {
+      "representativeIndex": 12,
+      "memberIndices": [
+        12,
+        18
+      ],
+      "score": 65,
+      "category": "society",
+      "rationale": "Japanese women's economic struggles highlight gender inequality."
+    },
+    {
+      "representativeIndex": 47,
+      "memberIndices": [
+        47,
+        76
+      ],
+      "score": 65,
+      "category": "science",
+      "rationale": "NASA's new telescope reveals stunning images of the universe."
+    },
+    {
+      "representativeIndex": 60,
+      "memberIndices": [
+        60
+      ],
+      "score": 60,
+      "category": "law",
+      "rationale": "International commitment to uphold rules of war is crucial."
+    },
+    {
+      "representativeIndex": 15,
+      "memberIndices": [
+        15,
+        65
+      ],
+      "score": 55,
+      "category": "politics",
+      "rationale": "Trump's threats over Ukraine aid highlight US political tensions."
+    },
+    {
+      "representativeIndex": 36,
+      "memberIndices": [
+        36
+      ],
+      "score": 55,
+      "category": "conflict",
+      "rationale": "Intensified fighting in Somalia raises humanitarian concerns."
+    },
+    {
+      "representativeIndex": 24,
+      "memberIndices": [
+        24,
+        54
+      ],
+      "score": 50,
+      "category": "science",
+      "rationale": "Discovery of largest marine forest underscores biodiversity importance."
+    },
+    {
+      "representativeIndex": 28,
+      "memberIndices": [
+        28,
+        71
+      ],
+      "score": 50,
+      "category": "law",
+      "rationale": "UK's social media ban for under-16s raises significant concerns."
+    },
+    {
+      "representativeIndex": 31,
+      "memberIndices": [
+        31
+      ],
+      "score": 50,
+      "category": "conflict",
+      "rationale": "Houthi attacks escalate tensions in Saudi Arabia."
+    },
+    {
+      "representativeIndex": 75,
+      "memberIndices": [
+        75
+      ],
+      "score": 50,
+      "category": "politics",
+      "rationale": "Protests in Mexico against electoral rules threaten stability."
+    },
+    {
+      "representativeIndex": 13,
+      "memberIndices": [
+        13
       ],
       "score": 45,
-      "category": "law",
-      "rationale": "Controversial funding strategy raises legal and ethical questions."
+      "category": "technology",
+      "rationale": "AI's role in education raises questions about effectiveness."
+    },
+    {
+      "representativeIndex": 20,
+      "memberIndices": [
+        20,
+        38
+      ],
+      "score": 45,
+      "category": "politics",
+      "rationale": "Trump's projects raise ethical concerns over funding sources."
+    },
+    {
+      "representativeIndex": 32,
+      "memberIndices": [
+        32
+      ],
+      "score": 45,
+      "category": "politics",
+      "rationale": "US-Canada military relations face significant challenges."
     },
     {
       "representativeIndex": 1,
@@ -619,116 +659,84 @@
         1
       ],
       "score": 40,
-      "category": "society",
-      "rationale": "Study on migrant abuse highlights human rights issues."
-    },
-    {
-      "representativeIndex": 3,
-      "memberIndices": [
-        3
-      ],
-      "score": 40,
       "category": "politics",
-      "rationale": "Rwanda's foreign minister's comments reflect geopolitical tensions."
-    },
-    {
-      "representativeIndex": 6,
-      "memberIndices": [
-        6
-      ],
-      "score": 35,
-      "category": "law",
-      "rationale": "Supreme Court case on parental rights impacts trans youth."
-    },
-    {
-      "representativeIndex": 8,
-      "memberIndices": [
-        8
-      ],
-      "score": 30,
-      "category": "culture",
-      "rationale": "Controversial art at Notre Dame sparks cultural debate."
-    },
-    {
-      "representativeIndex": 14,
-      "memberIndices": [
-        14
-      ],
-      "score": 30,
-      "category": "society",
-      "rationale": "Murder of football star raises safety concerns in South Africa."
-    },
-    {
-      "representativeIndex": 18,
-      "memberIndices": [
-        18
-      ],
-      "score": 25,
-      "category": "economy",
-      "rationale": "China's access to Nvidia chips raises economic security issues."
-    },
-    {
-      "representativeIndex": 38,
-      "memberIndices": [
-        38
-      ],
-      "score": 25,
-      "category": "technology",
-      "rationale": "Data centers in Scotland raise environmental concerns."
+      "rationale": "Potential new Israeli government could reshape regional dynamics."
     },
     {
       "representativeIndex": 2,
       "memberIndices": [
-        2
-      ],
-      "score": 20,
-      "category": "politics",
-      "rationale": "Israel's coalition politics influence regional stability."
-    },
-    {
-      "representativeIndex": 13,
-      "memberIndices": [
-        13
-      ],
-      "score": 15,
-      "category": "culture",
-      "rationale": "Death of iconic photographer reflects cultural legacy."
-    },
-    {
-      "representativeIndex": 22,
-      "memberIndices": [
-        22
-      ],
-      "score": 15,
-      "category": "sport",
-      "rationale": "Injury in football highlights safety issues in sports."
-    },
-    {
-      "representativeIndex": 26,
-      "memberIndices": [
-        26
-      ],
-      "score": 10,
-      "category": "economy",
-      "rationale": "Bitcoin holdings reflect growing interest in cryptocurrency."
-    },
-    {
-      "representativeIndex": 30,
-      "memberIndices": [
+        2,
         30
       ],
-      "score": 10,
-      "category": "politics",
-      "rationale": "Warren's return signals renewed focus on corporate regulation."
+      "score": 40,
+      "category": "law",
+      "rationale": "ICE agent's shooting raises questions about law enforcement practices."
     },
     {
-      "representativeIndex": 80,
+      "representativeIndex": 6,
       "memberIndices": [
-        80
+        6,
+        35
       ],
-      "score": 10,
+      "score": 40,
+      "category": "conflict",
+      "rationale": "Allegations of espionage reflect rising tensions with China."
+    },
+    {
+      "representativeIndex": 14,
+      "memberIndices": [
+        14,
+        62
+      ],
+      "score": 40,
+      "category": "society",
+      "rationale": "High-profile trial highlights issues of sexual assault in media."
+    },
+    {
+      "representativeIndex": 23,
+      "memberIndices": [
+        23
+      ],
+      "score": 40,
+      "category": "society",
+      "rationale": "Murder charges in NYC subway highlight anti-Asian violence.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 42,
+      "memberIndices": [
+        42
+      ],
+      "score": 40,
+      "category": "economy",
+      "rationale": "Vietnam's Trump Tower project signals economic ambitions."
+    },
+    {
+      "representativeIndex": 34,
+      "memberIndices": [
+        34
+      ],
+      "score": 35,
+      "category": "law",
+      "rationale": "Graft trial of billionaire raises questions about corruption."
+    },
+    {
+      "representativeIndex": 50,
+      "memberIndices": [
+        50
+      ],
+      "score": 35,
       "category": "climate",
-      "rationale": "Gas development decision tests environmental protections."
+      "rationale": "Government's failure to address flooding risks raises alarm."
+    },
+    {
+      "representativeIndex": 70,
+      "memberIndices": [
+        70
+      ],
+      "score": 30,
+      "category": "law",
+      "rationale": "UK's social media restrictions could set global precedent."
     }
   ],
   "calls": [
@@ -738,14 +746,14 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 15089,
+      "latencyMs": 12426,
       "usage": {
-        "inputTokens": 7364,
-        "outputTokens": 852,
-        "totalTokens": 8216
+        "inputTokens": 7513,
+        "outputTokens": 954,
+        "totalTokens": 8467
       },
-      "estimatedCostUsd": 0.0016158,
-      "returnedCount": 26,
+      "estimatedCostUsd": 0.0016993499999999999,
+      "returnedCount": 28,
       "acceptedCount": 26
     },
     {
@@ -754,13 +762,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 16541,
+      "latencyMs": 15190,
       "usage": {
-        "inputTokens": 1190,
-        "outputTokens": 1118,
-        "totalTokens": 2308
+        "inputTokens": 1002,
+        "outputTokens": 1135,
+        "totalTokens": 2137
       },
-      "estimatedCostUsd": 0.0008493,
+      "estimatedCostUsd": 0.0008313,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -770,13 +778,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 17034,
+      "latencyMs": 15273,
       "usage": {
-        "inputTokens": 1058,
-        "outputTokens": 1247,
-        "totalTokens": 2305
+        "inputTokens": 1062,
+        "outputTokens": 1109,
+        "totalTokens": 2171
       },
-      "estimatedCostUsd": 0.0009068999999999999,
+      "estimatedCostUsd": 0.0008246999999999999,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -786,13 +794,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 11200,
+      "latencyMs": 10724,
       "usage": {
-        "inputTokens": 751,
-        "outputTokens": 827,
-        "totalTokens": 1578
+        "inputTokens": 864,
+        "outputTokens": 805,
+        "totalTokens": 1669
       },
-      "estimatedCostUsd": 0.00060885,
+      "estimatedCostUsd": 0.0006126,
       "returnedCount": 6,
       "acceptedCount": 6
     },
@@ -802,25 +810,25 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 46220,
+      "latencyMs": 31730,
       "usage": {
-        "inputTokens": 1836,
-        "outputTokens": 3463,
-        "totalTokens": 5299
+        "inputTokens": 1679,
+        "outputTokens": 2781,
+        "totalTokens": 4460
       },
-      "estimatedCostUsd": 0.0023531999999999997,
+      "estimatedCostUsd": 0.0019204499999999998,
       "returnedCount": 10,
       "acceptedCount": 10
     }
   ],
-  "generatedAt": "2026-12-07T18:03:41.522Z",
+  "generatedAt": "2026-12-08T06:03:19.323Z",
   "cost": {
     "currency": "USD",
-    "estimatedTotalUsd": 0.00633405,
+    "estimatedTotalUsd": 0.005888399999999999,
     "complete": true,
-    "inputTokens": 12199,
-    "outputTokens": 7507,
-    "totalTokens": 19706,
+    "inputTokens": 12120,
+    "outputTokens": 6784,
+    "totalTokens": 18904,
     "inputUsdPerMillion": 0.15,
     "outputUsdPerMillion": 0.6
   },
@@ -829,134 +837,134 @@
       "storyCount": 26,
       "stories": [
         {
-          "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-          "source": "The Guardian",
-          "title_en": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Government declares Nigeria Ebola-free after 42 days without infection"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-          "source": "New York Times",
-          "title_en": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu"
-        },
-        {
-          "link": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
-          "source": "Euronews",
-          "title_en": "UN increases its warnings over AI, including biological warfare threat"
-        },
-        {
-          "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "China condemns killing of immigrant chef Liang Jie Cai in New York"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
-          "source": "The Guardian",
-          "title_en": "Far-right AfD on verge of governing first German state as vote for premier looms"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Nvidia shares fall further as Huang's affair delays financial filing"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-          "source": "New York Times",
-          "title_en": "Tesla and SpaceX End Merger Talks as Companies Disagree on Valuation"
-        },
-        {
-          "link": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening",
-          "source": "Euronews",
-          "title_en": "Latest news bulletin | December 7th, 2026 – Evening"
-        },
-        {
-          "link": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix",
-          "source": "The Guardian",
-          "title_en": "BBC holds urgent talks after public backlash over licence fee plans"
-        },
-        {
-          "link": "https://www.euronews.com/video/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans",
-          "source": "Euronews",
-          "title_en": "Snow blankets Greece and Türkiye as cold snap grips the Balkans"
-        },
-        {
-          "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-          "source": "The Guardian",
-          "title_en": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "White House uses $300m in settlement funds for Trump's DC projects, reports say"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
-          "source": "New York Times",
-          "title_en": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC"
-        },
-        {
-          "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-          "source": "The Guardian",
-          "title_en": "Supreme court hears arguments on parental rights in cases involving runaways trans youth – US politics live"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
-          "source": "The Guardian",
-          "title_en": "Notre Dame in Paris unveils controversial new stained-glass windows"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Former South African football star found murdered in Johannesburg"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
-          "source": "New York Times",
-          "title_en": "How China Exploited a Loophole to Access Nvidia Chips and American Money"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Why are data centres such a big deal in Scotland?"
-        },
-        {
-          "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-          "source": "The Guardian",
-          "title_en": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html",
-          "source": "New York Times",
-          "title_en": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies"
-        },
-        {
-          "link": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Pochettino blames Premier League over Yoro injury"
-        },
-        {
-          "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+          "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
           "source": "The Block",
-          "title_en": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder"
+          "title_en": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
+          "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
           "source": "New York Times",
-          "title_en": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America"
+          "title_en": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?"
         },
         {
-          "link": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
+          "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
           "source": "The Guardian",
-          "title_en": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say"
+          "title_en": "More than half of EU residents now face curbs on speech and protest, report finds"
+        },
+        {
+          "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Australia’s business conditions plummet amid recession fears, survey finds"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "German parties back unified candidate in state vote to block far-right AfD"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+          "source": "New York Times",
+          "title_en": "The Women Who Built Japan’s Economy Now Struggle to Get By"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "NASA reveals breathtaking first images from Roman Space Telescope"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "More than 100 states pledge to uphold rules of war at Jordan conference"
+        },
+        {
+          "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Trump threatens Ukraine aid cuts if US government shuts down"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Reports of up to 100 killed in southern Somalia"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Brazilian scientists discover world’s largest tropical marine forest"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "UK to enforce under-16 social media ban from May 2027"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+          "source": "The Guardian",
+          "title_en": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Thousands protest election rules that ‘favour the ruling party’ in Mexico"
+        },
+        {
+          "link": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+          "source": "New York Times",
+          "title_en": "How A.I. Is Transforming Schools in China"
+        },
+        {
+          "link": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
+          "source": "Euronews",
+          "title_en": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+          "source": "New York Times",
+          "title_en": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+          "source": "New York Times",
+          "title_en": "A New Israeli Government?"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "ICE officer kicked in head as their suspect escapes"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+          "source": "The Guardian",
+          "title_en": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
+          "source": "The Guardian",
+          "title_en": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "New York subway teens face murder over Chinese immigrant death"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+          "source": "The Guardian",
+          "title_en": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper"
+        },
+        {
+          "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "French billionaire Vincent Bollore slapped at opening of graft trial"
+        },
+        {
+          "link": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
+          "source": "The Guardian",
+          "title_en": "Government failing to protect homes in England from chronic flooding, green groups say"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Seven key questions about the UK's social media ban for under-16s"
         }
       ]
     },
@@ -964,59 +972,59 @@
       "storyCount": 10,
       "stories": [
         {
-          "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-          "source": "The Guardian",
-          "title_en": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales"
+          "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+          "source": "The Block",
+          "title_en": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
+          "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+          "source": "New York Times",
+          "title_en": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+          "source": "The Guardian",
+          "title_en": "More than half of EU residents now face curbs on speech and protest, report finds"
+        },
+        {
+          "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Government declares Nigeria Ebola-free after 42 days without infection"
+          "title_en": "Australia’s business conditions plummet amid recession fears, survey finds"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+          "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "German parties back unified candidate in state vote to block far-right AfD"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
           "source": "New York Times",
-          "title_en": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu"
+          "title_en": "The Women Who Built Japan’s Economy Now Struggle to Get By"
         },
         {
-          "link": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
-          "source": "Euronews",
-          "title_en": "UN increases its warnings over AI, including biological warfare threat"
+          "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "NASA reveals breathtaking first images from Roman Space Telescope"
         },
         {
-          "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
+          "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "More than 100 states pledge to uphold rules of war at Jordan conference"
+        },
+        {
+          "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
-          "title_en": "China condemns killing of immigrant chef Liang Jie Cai in New York"
+          "title_en": "Trump threatens Ukraine aid cuts if US government shuts down"
         },
         {
-          "link": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
-          "source": "The Guardian",
-          "title_en": "Far-right AfD on verge of governing first German state as vote for premier looms"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Nvidia shares fall further as Huang's affair delays financial filing"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-          "source": "New York Times",
-          "title_en": "Tesla and SpaceX End Merger Talks as Companies Disagree on Valuation"
-        },
-        {
-          "link": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening",
-          "source": "Euronews",
-          "title_en": "Latest news bulletin | December 7th, 2026 – Evening"
-        },
-        {
-          "link": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix",
-          "source": "The Guardian",
-          "title_en": "BBC holds urgent talks after public backlash over licence fee plans"
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Reports of up to 100 killed in southern Somalia"
         }
       ],
       "contentHashes": {
-        "ru": "dfd0a10f744ac10dae3413622d9f37f363b2b5ee7395444a7f794472b3ea713d",
-        "en": "677bd7da05fa33e9dc2010e05fad3916d6eef3eb30ce7a90c679e14e06131856"
+        "ru": "7c62caefd254919bcd035cf5696958c30f621abcdc11945f3f0c5fd795fd3901",
+        "en": "92ce8351f465946529dbb530faa24dfc6d9af2b29fc3e6fd22f15e7f00f3f71b"
       }
     }
   }

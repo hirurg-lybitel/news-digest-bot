@@ -1,343 +1,279 @@
 {
-  "generatedAt": "2026-12-07T18:03:41.522Z",
-  "date": "2026-12-07",
-  "slot": "evening",
-  "periodHours": 11.97803388888889,
+  "generatedAt": "2026-12-08T06:03:19.323Z",
+  "date": "2026-12-08",
+  "slot": "morning",
+  "periodHours": 11.96218,
   "intro": {
     "ru": "Главные мировые события за последние несколько часов — 26 коротких новостей.",
     "en": "The latest major world events in 26 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
-      "source": "The Guardian",
+      "link": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+      "source": "The Block",
       "title": {
-        "ru": "Великобритания предоставит Украине дополнительные ракеты Storm Shadow, Зелёнский встречается с Бернхэмом и принцем Уэльским",
-        "en": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales"
+        "ru": "Anthropic и OpenAI обнаружили серьезную уязвимость в криптографии на основе эллиптических кривых: NYT",
+        "en": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT"
       },
       "summary": {
-        "ru": "Президент Украины предупредил, что Россия хочет «уничтожить» финансовые рынки Великобритании. Он отметил, что Украина не утратила моральные стандарты в борьбе с Россией.",
-        "en": "Ukrainian president warned that Russia wants to ‘destroy’ Britain’s financial markets. He stated that Ukraine has not let its moral standards slip in the fight against Russia."
+        "ru": "В отчете NYT говорится, что серьезность уязвимости не была определена, хотя некоторые источники утверждают, что она представляет практическую угрозу.",
+        "en": "The NYT report stated that the severity of the flaw had not been determined, while some sources claimed it posed a practical threat."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "В недавнем отчете New York Times сообщается о серьезной уязвимости в криптографии на основе эллиптических кривых, однако степень ее серьезности пока не была окончательно определена. Некоторые источники утверждают, что эта уязвимость может представлять собой практическую угрозу для безопасности данных.\n\nРазработчики Bitcoin уже начали обсуждение обновлений, направленных на защиту от возможных последствий этой уязвимости. В то же время, крупные компании в индустрии криптовалюты выражают поддержку усилиям по повышению безопасности.\n\nВ условиях растущих угроз кибербезопасности, такие открытия подчеркивают необходимость постоянного мониторинга и обновления технологий защиты данных.",
+        "en": "A recent report by the New York Times highlights a serious vulnerability in elliptic-curve cryptography, though the severity of this flaw has not yet been definitively determined. Some sources claim that this vulnerability could pose a practical threat to data security.\n\nBitcoin developers have already begun discussing updates aimed at protecting against potential consequences of this vulnerability. Meanwhile, major companies in the cryptocurrency industry are expressing support for security enhancement efforts.\n\nIn the face of increasing cybersecurity threats, such discoveries underscore the need for ongoing monitoring and updating of data protection technologies."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Anthropic-i-OpenAI-obnaruzhili-sereznuyu-uyazvimost-v-kriptografii-na-osnove-ehllipticheskih-krivyh-NYT-12-08",
+        "en": "https://telegra.ph/Anthropic-OpenAI-discover-serious-weakness-in-elliptic-curve-cryptography-NYT-12-08"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Сможет ли Пакистан выполнить свои обязательства по защите важной отрасли?",
+        "en": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?"
+      },
+      "summary": {
+        "ru": "Жестокая атака на проект по добыче меди и золота Реко Дик может подорвать усилия Пакистана привлечь иностранные инвестиции из США и других стран.",
+        "en": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Президент Украины Владимир Зеленский предупредил, что Россия стремится «уничтожить» финансовые рынки Великобритании. Он подчеркнул, что Украина не утратила своих моральных стандартов в борьбе с агрессией России. Зеленский отметил, что, несмотря на сложные обстоятельства, Украина продолжает придерживаться принципов гуманности и защиты гражданских жизней.\n\nВ ходе встречи с премьер-министром Великобритании и принцем Уэльским, Зеленский обсудил важность поддержки Украины в её противостоянии российской агрессии. Он также отметил, что использование замороженных активов России для помощи Украине в её обороне является важным шагом. Президент подчеркнул, что Украина стоит на защите не только своих интересов, но и интересов всего свободного мира.\n\nЗеленский призвал международное сообщество помнить о том, что именно Украина противостоит тем, кто не заботится о жизни людей и разрушает финансовые системы. Он выразил надежду на дальнейшую поддержку со стороны Великобритании и других стран в борьбе с российской агрессией.",
-        "en": "Ukrainian President Volodymyr Zelenskyy warned that Russia aims to ‘destroy’ Britain’s financial markets. He emphasized that Ukraine has not let its moral standards slip in its fight against Russian aggression. Zelenskyy pointed out that despite the challenging circumstances, Ukraine continues to uphold principles of humanity and the protection of civilian lives.\n\nDuring his meeting with the UK Prime Minister and the Prince of Wales, Zelenskyy discussed the importance of supporting Ukraine in its stand against Russian aggression. He also highlighted that utilizing frozen Russian assets to assist Ukraine in its defense is a crucial step. The President stressed that Ukraine stands as a defender not only of its own interests but also of the interests of the free world.\n\nZelenskyy urged the international community to remember that it is Ukraine that stands against those who disregard human life and destroy financial systems. He expressed hope for continued support from the UK and other nations in the fight against Russian aggression."
+        "ru": "Жестокая атака на проект по добыче меди и золота Реко Дик в Пакистане вызывает серьезные опасения относительно способности страны привлечь иностранные инвестиции. Этот инцидент может подорвать усилия правительства, направленные на улучшение инвестиционного климата и привлечение капитала из США и других стран.\n\nАтака на проект, который считается ключевым для экономики региона, может вызвать недовольство среди иностранных инвесторов, которые ищут стабильные и безопасные условия для ведения бизнеса. В условиях растущей нестабильности Пакистану будет сложно убедить инвесторов в надежности своих проектов.\n\nПравительство страны сталкивается с вызовами, которые могут повлиять на его репутацию и экономическое развитие в будущем.",
+        "en": "A brutal attack on the Reko Diq copper and gold mining project in Pakistan raises serious concerns about the country's ability to attract foreign investments. This incident could undermine the government's efforts to improve the investment climate and draw capital from the United States and other nations.\n\nThe attack on this key project for the region's economy may lead to dissatisfaction among foreign investors who seek stable and secure business conditions. In the face of increasing instability, it will be challenging for Pakistan to convince investors of the reliability of its projects.\n\nThe government is facing challenges that could impact its reputation and economic development in the future."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Velikobritaniya-predostavit-Ukraine-dopolnitelnye-rakety-Storm-Shadow-Zelyonskij-vstrechaetsya-s-Bernhehmom-i-princem-Uehlskim-12-07",
-        "en": "https://telegra.ph/UK-to-provide-more-Storm-Shadow-missiles-to-Ukraine-as-Zelenskyy-meets-with-Burnham-and-Prince-of-Wales-12-07"
+        "ru": "https://telegra.ph/Smozhet-li-Pakistan-vypolnit-svoi-obyazatelstva-po-zashchite-vazhnoj-otrasli-12-08",
+        "en": "https://telegra.ph/Can-Pakistan-Deliver-on-Its-Pledge-to-Protect-a-Crucial-Industry-12-08-2"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/7/government-declares-nigeria-ebola-free-after-42-days-without-infection?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds",
+      "source": "The Guardian",
       "title": {
-        "ru": "Правительство объявило Нигерию свободной от Эболы после 42 дней без инфекций",
-        "en": "Government declares Nigeria Ebola-free after 42 days without infection"
+        "ru": "Более половины жителей ЕС теперь сталкиваются с ограничениями на свободу слова и протесты, сообщает отчет",
+        "en": "More than half of EU residents now face curbs on speech and protest, report finds"
       },
       "summary": {
-        "ru": "Нигерия зарегистрировала единственный случай вируса в октябре, в то время как он продолжает бушевать в ДР Конго.",
-        "en": "Nigeria recorded its only case of the virus in October, while it continues to rage in DR Congo."
+        "ru": "Франция, Италия и Германия среди стран, оцененных как 'обструктивные' после года репрессий в блоке. Основные демократические свободы подрываются по всему ЕС.",
+        "en": "France, Italy, and Germany are among countries rated ‘obstructed’ by Civicus Monitor after a year of crackdowns in the bloc. Fundamental democratic freedoms are being eroded across the EU."
       },
       "category": {
-        "ru": "Здоровье",
-        "en": "Health"
+        "ru": "Общество",
+        "en": "Society"
       },
       "longBody": {
-        "ru": "Нигерия объявила о том, что страна свободна от вируса Эбола после 42 дней без новых случаев заражения. Единственный случай был зарегистрирован в октябре, и с тех пор не было никаких новых инфекций. Это событие знаменует собой важный шаг в борьбе с вирусом в стране.\n\nНесмотря на успехи в Нигерии, вирус Эбола продолжает бушевать в Демократической Республике Конго, где случаи заболевания по-прежнему фиксируются. Нигерийские власти остаются настороже и продолжают следить за ситуацией, чтобы предотвратить возможные вспышки в будущем.\n\nОбъявление о свободе от вируса Эбола стало результатом совместных усилий здравоохранительных учреждений и правительственных организаций, которые работали над контролем и предотвращением распространения инфекции в стране.",
-        "en": "Nigeria has declared itself Ebola-free after 42 days without new infections. The only case was recorded in October, and since then, there have been no new infections. This marks an important step in the country's fight against the virus.\n\nDespite the successes in Nigeria, the Ebola virus continues to rage in the Democratic Republic of Congo, where cases are still being reported. Nigerian authorities remain vigilant and continue to monitor the situation to prevent any potential outbreaks in the future.\n\nThe announcement of being Ebola-free is the result of collaborative efforts from health institutions and governmental organizations that have been working to control and prevent the spread of the infection in the country."
+        "ru": "Согласно отчету Civicus Monitor, более половины населения Европейского Союза сейчас сталкивается с ограничениями на свободу слова и протестов. Франция, Италия и Германия были оценены как 'обструктивные' страны после года репрессий в блоке.\n\nОсновные демократические свободы, такие как право на протест и свободное выражение мнений, подрываются в ряде стран ЕС. В этом контексте Португалия и Швеция также присоединились к списку государств, где гражданские свободы находятся под угрозой.\n\nМассовые аресты демонстрантов, полицейское насилие и угрозы в адрес журналистов становятся все более распространенными, что ставит под сомнение репутацию ЕС как защитника прав человека.",
+        "en": "According to the Civicus Monitor report, more than half of the population of the European Union now faces restrictions on freedom of speech and protests. France, Italy, and Germany have been rated as 'obstructed' countries after a year of crackdowns in the bloc.\n\nFundamental democratic freedoms, such as the right to protest and free expression, are being eroded in several EU countries. In this context, Portugal and Sweden have also joined the list of states where civil liberties are under threat.\n\nMass arrests of demonstrators, police violence, and threats against journalists are becoming increasingly common, casting doubt on the EU's reputation as a defender of human rights."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Pravitelstvo-obyavilo-Nigeriyu-svobodnoj-ot-EHboly-posle-42-dnej-bez-infekcij-12-07",
-        "en": "https://telegra.ph/Government-declares-Nigeria-Ebola-free-after-42-days-without-infection-12-07"
+        "ru": "https://telegra.ph/Bolee-poloviny-zhitelej-ES-teper-stalkivayutsya-s-ogranicheniyami-na-svobodu-slova-i-protesty-soobshchaet-otchet-12-08",
+        "en": "https://telegra.ph/More-than-half-of-EU-residents-now-face-curbs-on-speech-and-protest-report-finds-12-08"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-      "source": "New York Times",
+      "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Эйзенкот сталкивается с борьбой за голосование по свержению Нетаньяху",
-        "en": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu"
+        "ru": "Условия ведения бизнеса в Австралии резко ухудшаются на фоне опасений рецессии, показывает опрос",
+        "en": "Australia’s business conditions plummet amid recession fears, survey finds"
       },
       "summary": {
-        "ru": "Новое правительство Гади Эйзенкота должно пережить критическое голосование в парламенте на следующей неделе, сталкиваясь с потенциальными беспорядками внутри своей коалиции.",
-        "en": "Gadi Eisenkot’s new government must survive a critical vote in Parliament next week while facing potential unrest from within his own coalition."
+        "ru": "Условия являются самыми слабыми с момента глобального финансового кризиса, за исключением пандемии COVID-19, показывает опрос Национального банка Австралии.",
+        "en": "Conditions are the weakest since the global financial crisis, excluding the COVID-19 pandemic, according to the National Australia Bank survey."
+      },
+      "category": {
+        "ru": "Экономика",
+        "en": "Economy"
+      },
+      "longBody": {
+        "ru": "Согласно опросу Национального банка Австралии, бизнес-условия в стране достигли самого низкого уровня с момента глобального финансового кризиса, за исключением пандемии COVID-19. Это вызывает опасения по поводу возможной рецессии в экономике.\n\nПадение бизнес-условий может сигнализировать о снижении уверенности среди предпринимателей и инвесторов, что в свою очередь может негативно сказаться на экономическом росте. Опрос показывает, что многие компании сталкиваются с трудностями, что может привести к сокращению рабочих мест и снижению инвестиций.\n\nВ условиях неопределенности, вызванной экономическими факторами, Австралия может столкнуться с серьезными вызовами в ближайшие месяцы.",
+        "en": "According to a survey by the National Australia Bank, business conditions in the country have reached their lowest level since the global financial crisis, excluding the COVID-19 pandemic. This raises concerns about a potential recession in the economy.\n\nThe decline in business conditions may signal a decrease in confidence among entrepreneurs and investors, which could negatively impact economic growth. The survey indicates that many companies are facing difficulties, which could lead to job cuts and reduced investments.\n\nIn the face of uncertainty caused by economic factors, Australia may encounter significant challenges in the coming months."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Usloviya-vedeniya-biznesa-v-Avstralii-rezko-uhudshayutsya-na-fone-opasenij-recessii-pokazyvaet-opros-12-08",
+        "en": "https://telegra.ph/Australias-business-conditions-plummet-amid-recession-fears-survey-finds-12-08"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Немецкие партии поддерживают единого кандидата на выборах в штат, чтобы заблокировать правую партию AfD",
+        "en": "German parties back unified candidate in state vote to block far-right AfD"
+      },
+      "summary": {
+        "ru": "Основные партии Германии долгое время поддерживали политический 'барьер', чтобы не допустить правых к власти.",
+        "en": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "Новое правительство Гади Эйзенкота сталкивается с критическим голосованием в парламенте на следующей неделе. Эйзенкот, который только что сформировал коалицию, уже сталкивается с потенциальными беспорядками внутри своей группы. Это голосование станет важным тестом для его правительства и его способности удержать коалицию вместе.\n\nСитуация в парламенте остается напряженной, и многие наблюдатели ожидают, что голосование может привести к дальнейшим политическим потрясениям. Эйзенкоту необходимо заручиться поддержкой своих союзников, чтобы избежать возможных последствий, которые могут возникнуть в случае его неудачи.\n\nВнутренние разногласия в коалиции могут стать серьезным препятствием для нового правительства, и Эйзенкоту предстоит продемонстрировать свои лидерские качества в условиях растущего давления.",
-        "en": "Gadi Eisenkot’s new government faces a critical vote in Parliament next week. Eisenkot, who has just formed a coalition, is already encountering potential unrest within his group. This vote will serve as an important test for his government and its ability to keep the coalition intact.\n\nThe situation in Parliament remains tense, and many observers expect the vote could lead to further political upheaval. Eisenkot needs to secure the support of his allies to avoid potential repercussions that could arise from a failure.\n\nInternal disagreements within the coalition could pose a serious obstacle for the new government, and Eisenkot will need to demonstrate his leadership qualities under increasing pressure."
+        "ru": "Основные политические партии Германии продолжают поддерживать так называемый 'барьер' для предотвращения прихода правых к власти. Эта стратегия направлена на то, чтобы сохранить демократические ценности и предотвратить влияние крайне правых группировок в политике.\n\nСитуация в стране остается напряженной, и политические партии осознают необходимость объединения усилий для защиты демократии. Поддержка единого кандидата на выборах в одном из федеральных земель является частью этой стратегии.\n\nВ условиях растущего влияния правых движений, такие меры могут оказаться решающими для будущего политического ландшафта Германии.",
+        "en": "Germany's mainstream political parties continue to support a so-called 'firewall' to prevent the far right from coming to power. This strategy aims to preserve democratic values and prevent the influence of far-right groups in politics.\n\nThe situation in the country remains tense, and political parties recognize the need to unite efforts to safeguard democracy. Supporting a unified candidate in state elections is part of this strategy.\n\nIn the face of the growing influence of right-wing movements, such measures may prove crucial for the future political landscape of Germany."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/EHjzenkot-stalkivaetsya-s-borboj-za-golosovanie-po-sverzheniyu-Netanyahu-12-07",
-        "en": "https://telegra.ph/Israels-Eisenkot-Faces-Battle-in-Vote-to-Unseat-Netanyahu-12-07"
+        "ru": "https://telegra.ph/Nemeckie-partii-podderzhivayut-edinogo-kandidata-na-vyborah-v-shtat-chtoby-zablokirovat-pravuyu-partiyu-AfD-12-08",
+        "en": "https://telegra.ph/German-parties-back-unified-candidate-in-state-vote-to-block-far-right-AfD-12-08"
       }
     },
     {
-      "link": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat",
-      "source": "Euronews",
+      "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
+      "source": "New York Times",
       "title": {
-        "ru": "ООН усиливает предупреждения о ИИ, включая угрозу биологической войны",
-        "en": "UN increases its warnings over AI, including biological warfare threat"
+        "ru": "Женщины, построившие экономику Японии, теперь борются за выживание",
+        "en": "The Women Who Built Japan’s Economy Now Struggle to Get By"
       },
       "summary": {
-        "ru": "Ожидается, что новый генеральный секретарь ООН обратит внимание на глобальные опасения по поводу неконтролируемой эволюции ИИ.",
-        "en": "The next UN secretary-general is expected to address global concerns over uncontrolled AI evolution."
+        "ru": "Десятилетия низкой оплаты труда оставили поколение японских женщин с мизерными пенсиями. Растущие цены делают их пенсионное обеспечение еще более нестабильным.",
+        "en": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious."
       },
       "category": {
-        "ru": "Технологии",
-        "en": "Technology"
+        "ru": "Общество",
+        "en": "Society"
       },
       "longBody": {
-        "ru": "Ожидается, что новый генеральный секретарь ООН обратит внимание на глобальные опасения по поводу неконтролируемой эволюции искусственного интеллекта. В свете растущих угроз, связанных с ИИ, включая потенциальные риски биологической войны, международное сообщество призывает к созданию глобальной конвенции по обеспечению безопасности ИИ.\n\nВопросы, касающиеся этики и контроля за развитием ИИ, становятся все более актуальными, и многие страны выражают обеспокоенность по поводу возможных последствий неконтролируемого использования технологий. Генеральный секретарь ООН будет играть ключевую роль в инициировании диалога между государствами для разработки эффективных мер по регулированию ИИ.\n\nСуществуют призывы к созданию международных стандартов и норм, которые помогут предотвратить злоупотребления и гарантировать, что технологии будут использоваться в интересах человечества.",
-        "en": "The next UN secretary-general is expected to address global concerns over uncontrolled AI evolution. In light of the growing threats associated with AI, including potential risks of biological warfare, the international community is calling for the establishment of a global convention on AI safeguards.\n\nIssues surrounding the ethics and control of AI development are becoming increasingly relevant, with many countries expressing concern over the possible consequences of uncontrolled technology use. The UN secretary-general will play a key role in initiating dialogue among nations to develop effective regulatory measures for AI.\n\nThere are calls for the creation of international standards and norms that will help prevent abuses and ensure that technologies are used in the interest of humanity."
+        "ru": "Десятилетия низкой оплаты труда оставили поколение японских женщин с мизерными пенсиями, что создает серьезные финансовые трудности для них в пожилом возрасте. Растущие цены на товары и услуги усугубляют их пенсионное обеспечение, делая его еще более нестабильным.\n\nМногие женщины, которые внесли значительный вклад в экономику Японии, теперь сталкиваются с проблемами, связанными с недостатком средств на жизнь. Это подчеркивает необходимость реформ в области пенсионного обеспечения и улучшения условий труда для женщин.\n\nСитуация требует внимания со стороны правительства и общества, чтобы обеспечить достойное существование для тех, кто построил экономику страны.",
+        "en": "Decades of low pay have left a generation of Japanese women with meager pensions, creating serious financial difficulties for them in old age. Rising prices for goods and services exacerbate their retirement security, making it even more precarious.\n\nMany women who have made significant contributions to Japan's economy are now facing challenges related to insufficient living funds. This underscores the need for reforms in pension systems and improvements in working conditions for women.\n\nThe situation calls for attention from the government and society to ensure a decent living for those who built the country's economy."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/OON-usilivaet-preduprezhdeniya-o-II-vklyuchaya-ugrozu-biologicheskoj-vojny-12-07",
-        "en": "https://telegra.ph/UN-increases-its-warnings-over-AI-including-biological-warfare-threat-12-07"
+        "ru": "https://telegra.ph/ZHenshchiny-postroivshie-ehkonomiku-YAponii-teper-boryutsya-za-vyzhivanie-12-08",
+        "en": "https://telegra.ph/The-Women-Who-Built-Japans-Economy-Now-Struggle-to-Get-By-12-08-4"
       }
     },
     {
-      "link": "https://www.dw.com/en/china-condemns-killing-of-immigrant-chef-liang-jie-cai-in-new-york/a-80161349?maca=en-rss-en-all-1573-rdf",
+      "link": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "NASA представляет потрясающие первые изображения от телескопа Романа",
+        "en": "NASA reveals breathtaking first images from Roman Space Telescope"
+      },
+      "summary": {
+        "ru": "NASA опубликовала первые изображения от своего телескопа Романа, показывающие сердце Млечного Пути и далекие галактики.",
+        "en": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies."
+      },
+      "category": {
+        "ru": "Наука",
+        "en": "Science"
+      },
+      "longBody": {
+        "ru": "NASA представило первые изображения, полученные от телескопа Романа, которые показывают сердце Млечного Пути и далекие галактики. Эти изображения открывают новые горизонты для астрономических исследований и дают возможность лучше понять структуру и эволюцию нашей галактики.\n\nТелескоп Романа, который был разработан для изучения космоса, способен захватывать изображения с высокой детализацией, что может привести к новым открытиям в области астрономии. Эти первые снимки уже вызывают большой интерес среди ученых и любителей космоса.\n\nОжидается, что дальнейшие исследования с использованием телескопа предоставят новые данные о космических объектах и их взаимодействиях.",
+        "en": "NASA has released the first images from its Roman Space Telescope, showcasing the heart of the Milky Way and distant galaxies. These images open new horizons for astronomical research and provide a better understanding of the structure and evolution of our galaxy.\n\nThe Roman Telescope, designed for space exploration, is capable of capturing high-resolution images, which may lead to new discoveries in the field of astronomy. These initial images are already generating significant interest among scientists and space enthusiasts.\n\nFurther research using the telescope is expected to provide new data on cosmic objects and their interactions."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/NASA-predstavlyaet-potryasayushchie-pervye-izobrazheniya-ot-teleskopa-Romana-12-08",
+        "en": "https://telegra.ph/NASA-reveals-breathtaking-first-images-from-Roman-Space-Telescope-12-08"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Более 100 государств обязались соблюдать правила войны на конференции в Иордании",
+        "en": "More than 100 states pledge to uphold rules of war at Jordan conference"
+      },
+      "summary": {
+        "ru": "Мьянма и Израиль не входят в число 133 подписантов декларации о соблюдении правил войны.",
+        "en": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      },
+      "longBody": {
+        "ru": "На конференции в Иордании более 100 стран подписали декларацию о соблюдении правил войны. Однако Мьянма и Израиль не входят в число 133 подписантов, что подчеркивает разногласия в международной политике.\n\nПодписание декларации отражает стремление международного сообщества укрепить гуманитарные нормы и защитить гражданских лиц в условиях конфликта. Это событие может стать важным шагом к улучшению соблюдения международного права в военных действиях.\n\nНесмотря на отсутствие некоторых стран, поддержка декларации со стороны большого числа государств свидетельствует о желании мира и безопасности в мире.",
+        "en": "At a conference in Jordan, more than 100 states signed a declaration on upholding the rules of war. However, Myanmar and Israel are not among the 133 signatories, highlighting disagreements in international politics.\n\nThe signing of the declaration reflects the international community's desire to strengthen humanitarian norms and protect civilians in conflict situations. This event could be an important step towards improving compliance with international law in military actions.\n\nDespite the absence of some countries, the support for the declaration from a large number of states indicates a desire for peace and security in the world."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Bolee-100-gosudarstv-obyazalis-soblyudat-pravila-vojny-na-konferencii-v-Iordanii-12-08",
+        "en": "https://telegra.ph/More-than-100-states-pledge-to-uphold-rules-of-war-at-Jordan-conference-12-08"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/trump-threatens-ukraine-aid-cuts-if-us-government-shuts-down/a-80163841?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "title": {
-        "ru": "Китай осуждает убийство иммигранта-повара Лян Цзе Цая в Нью-Йорке",
-        "en": "China condemns killing of immigrant chef Liang Jie Cai in New York"
+        "ru": "Трамп угрожает сокращением помощи Украине в случае закрытия правительства США",
+        "en": "Trump threatens Ukraine aid cuts if US government shuts down"
       },
       "summary": {
-        "ru": "Лян, также известный как Джаки, был атакован молодежью в метро Нью-Йорка. Пекин призвал к справедливости для 42-летнего китайского гражданина.",
-        "en": "Liang, also known as Jacky, was attacked by youths in New York's subway. Beijing has called for justice for the 42-year-old Chinese citizen."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      },
-      "longBody": {
-        "ru": "Китай осудил убийство иммигранта-повара Ляна Цзе Цая в Нью-Йорке. Лян, также известный как Джаки, был атакован молодежью в метро города, когда возвращался домой после смены в ресторане. Пекин призвал к справедливости для 42-летнего китайского гражданина, чья смерть вызвала широкий резонанс.\n\nУбийство Ляна стало предметом обсуждения как в Китае, так и в США, где общественность выражает возмущение по поводу насилия в отношении иммигрантов. Китайские власти требуют, чтобы виновные были привлечены к ответственности, и подчеркивают необходимость защиты прав граждан за границей.\n\nЭто трагическое событие поднимает вопросы о безопасности иммигрантов и насилии в общественных местах, что требует внимания со стороны властей обеих стран.",
-        "en": "China condemned the killing of immigrant chef Liang Jie Cai in New York. Liang, also known as Jacky, was attacked by youths in the subway while returning home from a restaurant shift. Beijing has called for justice for the 42-year-old Chinese citizen, whose death has sparked widespread outrage.\n\nLiang's murder has become a topic of discussion both in China and the United States, where the public expresses outrage over violence against immigrants. Chinese authorities demand that those responsible be held accountable and emphasize the need to protect the rights of citizens abroad.\n\nThis tragic event raises questions about the safety of immigrants and violence in public spaces, which requires attention from the authorities of both countries."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Kitaj-osuzhdaet-ubijstvo-immigranta-povara-Lyan-Cze-Caya-v-Nyu-Jorke-12-07",
-        "en": "https://telegra.ph/China-condemns-killing-of-immigrant-chef-Liang-Jie-Cai-in-New-York-12-07"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Праворадикальная AfD на грани управления первым немецким штатом перед голосованием за премьер-министра",
-        "en": "Far-right AfD on verge of governing first German state as vote for premier looms"
-      },
-      "summary": {
-        "ru": "Основные партии спешат найти кандидата, чтобы остановить Ульриха Зигмунда от победы на выборах в Саксонии-Анхальт.",
-        "en": "Mainstream parties are scrambling to find a candidate to stop Ulrich Siegmund from winning the Saxony-Anhalt ballot."
+        "ru": "Предупреждение президента США Дональда Трампа прозвучало на фоне продолжающихся разногласий между республиканцами и демократами по поводу плана расходов правительства.",
+        "en": "US President Donald Trump's warning comes as Republicans and Democrats continue to be at odds over a government spending plan."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "Партия «Альтернатива для Германии» (AfD) находится на грани получения власти в первом немецком штате, поскольку основные партии спешат найти кандидата, чтобы остановить Ульриха Зигмунда от победы на выборах в Саксонии-Анхальт. После победы на парламентских выборах в сентябре, AfD намерена добиться избрания своего кандидата на пост государственного лидера на тайном голосовании.\n\nОсновные партии испытывают давление, чтобы найти подходящего кандидата, который сможет привлечь достаточно поддержки и помешать AfD взять власть. Ситуация в Саксонии-Анхальт становится все более напряженной, и многие опасаются, что успех AfD может привести к дальнейшему укреплению правых сил в Германии.\n\nПредстоящие выборы станут важным тестом для политической сцены страны и могут оказать значительное влияние на будущее Германии в контексте растущего влияния популистских и правых партий.",
-        "en": "The far-right Alternative für Deutschland (AfD) is on the verge of taking power in a German state for the first time, as mainstream parties scramble to find a candidate to stop Ulrich Siegmund from winning the Saxony-Anhalt ballot. Following its victory in the parliamentary elections in September, the AfD is determined to get its candidate elected as state leader in a secret ballot.\n\nMainstream parties are under pressure to find a suitable candidate who can attract enough support to prevent the AfD from taking power. The situation in Saxony-Anhalt is becoming increasingly tense, and many fear that the success of the AfD could lead to further strengthening of right-wing forces in Germany.\n\nThe upcoming elections will serve as an important test for the country's political landscape and could significantly impact Germany's future in the context of the rising influence of populist and right-wing parties."
+        "ru": "Президент США Дональд Трамп предупредил о возможных сокращениях помощи Украине в случае закрытия правительства. Это предупреждение прозвучало на фоне продолжающихся разногласий между республиканцами и демократами по поводу плана расходов правительства.\n\nСитуация вокруг бюджета вызывает беспокойство, так как приближается крайний срок, и обе стороны не могут прийти к соглашению. Сокращение помощи Украине может повлиять на ситуацию в стране и на международные отношения США.\n\nНеопределенность в бюджетных вопросах может иметь серьезные последствия как для внутренней, так и для внешней политики США.",
+        "en": "US President Donald Trump has warned of potential cuts to aid for Ukraine if the government shuts down. This warning comes amid ongoing disagreements between Republicans and Democrats over a government spending plan.\n\nThe budget situation is causing concern as the deadline approaches and both sides are unable to reach an agreement. Cuts to aid for Ukraine could impact the situation in the country and affect US international relations.\n\nUncertainty surrounding budget issues may have serious implications for both domestic and foreign policy in the United States."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Pravoradikalnaya-AfD-na-grani-upravleniya-pervym-nemeckim-shtatom-pered-golosovaniem-za-premer-ministra-12-07",
-        "en": "https://telegra.ph/Far-right-AfD-on-verge-of-governing-first-German-state-as-vote-for-premier-looms-12-07"
+        "ru": "https://telegra.ph/Tramp-ugrozhaet-sokrashcheniem-pomoshchi-Ukraine-v-sluchae-zakrytiya-pravitelstva-SSHA-12-08",
+        "en": "https://telegra.ph/Trump-threatens-Ukraine-aid-cuts-if-US-government-shuts-down-12-08-2"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Акции Nvidia продолжают падать после задержки финансовой отчетности из-за дела Хуана",
-        "en": "Nvidia shares fall further as Huang's affair delays financial filing"
-      },
-      "summary": {
-        "ru": "Чипмейкер сообщил, что эти недостатки связаны с делом Хуана и другими нарушениями политики.",
-        "en": "The chipmaker stated that those weaknesses related to Huang's affair and other policy violations."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      },
-      "longBody": {
-        "ru": "Акции компании Nvidia продолжают падать после того, как проблемы, связанные с делом Хуана, задержали финансовую отчетность. Чипмейкер сообщил, что выявленные недостатки связаны с делом Хуана и другими нарушениями внутренней политики. Это привело к негативной реакции инвесторов и дальнейшему снижению акций компании.\n\nСитуация с акциями Nvidia подчеркивает важность соблюдения корпоративных стандартов и прозрачности в отчетности. Инвесторы выражают обеспокоенность по поводу управления компанией и ее будущих перспектив. Ожидается, что Nvidia предпримет шаги для исправления ситуации и восстановления доверия со стороны инвесторов.\n\nПадение акций также может оказать влияние на общий рынок технологий, поскольку Nvidia является одним из ключевых игроков в этой области.",
-        "en": "Nvidia shares continue to fall as issues related to Huang's affair have delayed financial filings. The chipmaker stated that the weaknesses identified are related to Huang's affair and other policy violations. This has led to negative investor reactions and further declines in the company's stock.\n\nThe situation with Nvidia's shares highlights the importance of adhering to corporate standards and transparency in reporting. Investors are expressing concerns about the company's management and its future prospects. Nvidia is expected to take steps to rectify the situation and restore investor confidence.\n\nThe drop in shares may also impact the broader technology market, as Nvidia is one of the key players in this sector."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Akcii-Nvidia-prodolzhayut-padat-posle-zaderzhki-finansovoj-otchetnosti-iz-za-dela-Huana-12-07",
-        "en": "https://telegra.ph/Nvidia-shares-fall-further-as-Huangs-affair-delays-financial-filing-12-07-3"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Tesla и SpaceX прекращают переговоры о слиянии из-за разногласий по оценке",
-        "en": "Tesla and SpaceX End Merger Talks as Companies Disagree on Valuation"
-      },
-      "summary": {
-        "ru": "Сделка должна была объединить бизнес-империю Илона Маска, но компании не смогли согласовать условия.",
-        "en": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      },
-      "longBody": {
-        "ru": "Tesla и SpaceX прекратили переговоры о слиянии, так как компании не смогли согласовать условия сделки. Сделка должна была объединить бизнес-империю Илона Маска, однако разногласия по поводу оценки стоимости стали непреодолимым препятствием. Это решение стало неожиданным для многих наблюдателей, которые ожидали, что слияние укрепит позиции обеих компаний на рынке.\n\nРазрыв переговоров поднимает вопросы о будущем стратегического сотрудничества между Tesla и SpaceX. Оба бизнеса имеют свои уникальные направления, и их объединение могло бы привести к синергии, однако теперь компании будут продолжать действовать независимо.\n\nИнвесторы и аналитики будут внимательно следить за развитием событий, поскольку это решение может повлиять на рыночные позиции обеих компаний и их будущие стратегии.",
-        "en": "Tesla and SpaceX have ended merger talks as the companies could not agree on the terms of the deal. The merger was intended to consolidate Elon Musk’s business empire, but disagreements over valuation became an insurmountable obstacle. This decision has come as a surprise to many observers who expected that the merger would strengthen both companies' positions in the market.\n\nThe breakdown of negotiations raises questions about the future of strategic cooperation between Tesla and SpaceX. Both businesses have their unique directions, and their merger could have led to synergies, but now the companies will continue to operate independently.\n\nInvestors and analysts will closely monitor developments, as this decision may impact the market positions of both companies and their future strategies."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Tesla-i-SpaceX-prekrashchayut-peregovory-o-sliyanii-iz-za-raznoglasij-po-ocenke-12-07",
-        "en": "https://telegra.ph/Tesla-and-SpaceX-End-Merger-Talks-as-Companies-Disagree-on-Valuation-12-07"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/video/2026/12/07/latest-news-bulletin-december-7th-2026-evening",
-      "source": "Euronews",
-      "title": {
-        "ru": "Последние новости | 7 декабря 2026 года – вечер",
-        "en": "Latest news bulletin | December 7th, 2026 – Evening"
-      },
-      "summary": {
-        "ru": "Узнайте о самых важных событиях из Европы и за ее пределами 7 декабря 2026 года.",
-        "en": "Catch up with the most important stories from around Europe and beyond this December 7th, 2026."
-      },
-      "category": {
-        "ru": "Мир",
-        "en": "World"
-      },
-      "longBody": {
-        "ru": "7 декабря 2026 года важные события из Европы и других регионов собраны в одном информационном бюллетене. В этот день освещаются ключевые новости, касающиеся политики, экономики, культуры и других сфер жизни. Общество продолжает следить за событиями, которые могут оказать влияние на будущее континента и за его пределами.\n\nВ бюллетене представлены как местные, так и международные события, которые имеют значение для граждан. Это важный ресурс для тех, кто хочет быть в курсе последних новостей и тенденций, формирующих современный мир.\n\nОбновления и анализ событий помогут читателям лучше понять контекст и последствия происходящего, что особенно важно в быстро меняющемся информационном пространстве.",
-        "en": "On December 7, 2026, important events from Europe and beyond are compiled in a news bulletin. This day highlights key news related to politics, economics, culture, and other areas of life. Society continues to monitor events that may influence the future of the continent and beyond.\n\nThe bulletin features both local and international events that are significant to citizens. It serves as an important resource for those who want to stay informed about the latest news and trends shaping the modern world.\n\nUpdates and analysis of events will help readers better understand the context and implications of what is happening, which is especially important in the rapidly changing information landscape."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Poslednie-novosti--7-dekabrya-2026-goda--vecher-12-07",
-        "en": "https://telegra.ph/Latest-news-bulletin--December-7th-2026--Evening-12-07"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/media/2026/dec/07/bbc-urgent-talks-public-backlash-plans-licence-fee-streaming-netflix",
-      "source": "The Guardian",
-      "title": {
-        "ru": "BBC проводит срочные переговоры после общественного недовольства по поводу планов по лицензированию",
-        "en": "BBC holds urgent talks after public backlash over licence fee plans"
-      },
-      "summary": {
-        "ru": "Некоторые инсайдеры считают, что идея расширения лицензии на Netflix и другие стриминговые сервисы может обернуться против BBC.",
-        "en": "Some insiders believe the idea of extending the fee to Netflix and other streaming services is in danger of backfiring."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      },
-      "longBody": {
-        "ru": "Совет BBC провел срочные переговоры в ответ на растущее общественное недовольство по поводу планов по лицензированию. Внутренние источники сообщают, что идея расширения лицензии на Netflix и другие стриминговые сервисы может обернуться против BBC. Обсуждения касаются возможных последствий и реакций общественности на эти предложения.\n\nСитуация вокруг лицензирования вызывает серьезные вопросы о будущем финансирования BBC и ее роли в медиапейзаже Великобритании. Обсуждения продолжаются, и министры готовятся объявить свои предпочтения относительно модели финансирования корпорации.\n\nОбщественное мнение становится все более критическим, и BBC необходимо учитывать мнения граждан, чтобы сохранить доверие и поддержку со стороны аудитории.",
-        "en": "The BBC's board has held urgent talks in response to growing public backlash over licensing plans. Insiders report that the idea of extending the fee to Netflix and other streaming services may backfire against the BBC. Discussions are focusing on the potential consequences and public reactions to these proposals.\n\nThe situation surrounding licensing raises serious questions about the future funding of the BBC and its role in the UK's media landscape. Talks are ongoing, and ministers are preparing to announce their preferred funding model for the corporation.\n\nPublic opinion is becoming increasingly critical, and the BBC needs to consider the views of citizens to maintain trust and support from its audience."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/BBC-provodit-srochnye-peregovory-posle-obshchestvennogo-nedovolstva-po-povodu-planov-po-licenzirovaniyu-12-07",
-        "en": "https://telegra.ph/BBC-holds-urgent-talks-after-public-backlash-over-licence-fee-plans-12-07"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/video/2026/12/07/snow-blankets-greece-and-turkiye-as-cold-snap-grips-the-balkans",
-      "source": "Euronews",
-      "title": {
-        "ru": "Снег накрыл Грецию и Турцию на фоне холодного фронта на Балканах",
-        "en": "Snow blankets Greece and Türkiye as cold snap grips the Balkans"
-      },
-      "summary": {
-        "ru": "Холодный фронт накрыл части Греции и Турции 7 декабря 2026 года, изменив пейзажи вокруг Афин и Стамбула. Заморозки привели к закрытию школ и нарушению дорожного движения.",
-        "en": "A cold snap blanketed parts of Greece and Türkiye on December 7, 2026, transforming landscapes around Athens and Istanbul. Freezing temperatures prompted school closures and disrupted road travel."
-      },
-      "category": {
-        "ru": "Климат",
-        "en": "Climate"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Пилот, сбросивший листовки над Кубой, пропал после крушения в Флориде",
-        "en": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida"
-      },
-      "summary": {
-        "ru": "Канадский пилот Стивен Милире, 37 лет, пропал после крушения в Эверглейдс, несмотря на активность в социальных сетях после инцидента. Он сбросил листовки над столицей Кубы во время полета на малом самолете.",
-        "en": "Canadian pilot Steven Mylrea, 37, is reported missing after a crash in the Florida Everglades, despite appearing active on social media after the incident. He had recently dropped leaflets over Cuba’s capital while flying a small plane."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Белый дом использует 300 миллионов долларов из средств урегулирования для проектов Трампа в Вашингтоне",
-        "en": "White House uses $300m in settlement funds for Trump's DC projects, reports say"
-      },
-      "summary": {
-        "ru": "Белый дом заявил, что стратегия финансирования была 'тщательно проверена' министерством юстиции, но некоторые эксперты ставят это под сомнение.",
-        "en": "The White House stated that the funding strategy was 'thoroughly vetted' by the justice department, but some experts are questioning it."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Мигранты, депортированные в третьи страны, сообщают о насилии и травмах, показывает исследование",
-        "en": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds"
-      },
-      "summary": {
-        "ru": "Исследование, основанное на оценках, поддерживающих судебные разбирательства против политики, впервые систематически изучает физические и психические последствия для мигрантов, депортированных из США.",
-        "en": "The study, based on evaluations commissioned to support litigation against the policy, is the first systematic look at the physical and mental toll on migrants deported from the United States."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/rwandas-foreign-minister-tells-al-jazeera-that-the-us-sided-with-the-drc?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Министр иностранных дел Руанды заявил Al Jazeera, что США поддерживают ДРК",
-        "en": "Rwanda’s foreign minister tells Al Jazeera that the US sided with the DRC"
+        "ru": "Сообщения о до 100 убитых на юге Сомали",
+        "en": "Reports of up to 100 killed in southern Somalia"
       },
       "summary": {
-        "ru": "В эксклюзивном интервью Al Jazeera министр иностранных дел Руанды заявил, что США поддерживают Демократическую Республику Конго.",
-        "en": "In an exclusive interview with Al Jazeera, Rwanda’s foreign minister stated that the US has sided with the DRC."
+        "ru": "Бои усилились на юго-западе Сомали между центральным правительством и свергнутым государственным лидером.",
+        "en": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader."
       },
       "category": {
-        "ru": "Политика",
-        "en": "Politics"
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "В южном Сомали усилились бои между центральным правительством и свергнутым государственным лидером, в результате чего, по сообщениям, погибли до 100 человек. Конфликт продолжает углубляться, вызывая опасения по поводу гуманитарной ситуации в регионе.\n\nЭскалация насилия подчеркивает нестабильность в стране и необходимость международного внимания к ситуации. Местные жители страдают от последствий боевых действий, что требует срочных мер для обеспечения безопасности и гуманитарной помощи.\n\nВ условиях растущих конфликтов международное сообщество должно обратить внимание на ситуацию в Сомали и предпринять шаги для ее разрешения.",
+        "en": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader, with reports indicating up to 100 casualties. The conflict continues to deepen, raising concerns about the humanitarian situation in the region.\n\nThe escalation of violence underscores the instability in the country and the need for international attention to the situation. Local residents are suffering from the consequences of the fighting, necessitating urgent measures to ensure safety and humanitarian assistance.\n\nIn the face of growing conflicts, the international community must pay attention to the situation in Somalia and take steps towards resolution."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Soobshcheniya-o-do-100-ubityh-na-yuge-Somali-12-08",
+        "en": "https://telegra.ph/Reports-of-up-to-100-killed-in-southern-Somalia-12-08"
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Верховный суд рассматривает аргументы по правам родителей в делах с беглыми трансгендерными подростками",
-        "en": "Supreme court hears arguments on parental rights in cases involving runaways trans youth – US politics live"
+        "ru": "Бразильские ученые открыли крупнейший тропический морской лес в мире",
+        "en": "Brazilian scientists discover world’s largest tropical marine forest"
       },
       "summary": {
-        "ru": "Судьи рассматривают дело о том, могут ли родители подать в суд на штат, когда трансгендерные подростки бегут из дома и получают лечение в государственных приютах.",
-        "en": "Justices are hearing a case on whether parents can sue a state when trans youth run away from home, enter state-run shelters, and seek gender-affirming care."
+        "ru": "Ученые заявляют, что они составили карту крупнейшего тропического морского леса у побережья Бразилии.",
+        "en": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast."
+      },
+      "category": {
+        "ru": "Наука",
+        "en": "Science"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Великобритания введет запрет на социальные сети для лиц младше 16 лет с мая 2027 года",
+        "en": "UK to enforce under-16 social media ban from May 2027"
+      },
+      "summary": {
+        "ru": "Правительство заявляет, что платформы, не соблюдающие правила, могут столкнуться с штрафами до 10 процентов от глобальной выручки.",
+        "en": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue."
       },
       "category": {
         "ru": "Право",
@@ -345,63 +281,47 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows",
+      "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
       "source": "The Guardian",
       "title": {
-        "ru": "Собор Нотр-Дам в Париже представил спорные новые витражи",
-        "en": "Notre Dame in Paris unveils controversial new stained-glass windows"
+        "ru": "Хуситы атакуют башню Аль-Фейсалия и электростанцию в Эр-Рияде на саудовском курортном острове",
+        "en": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island"
       },
       "summary": {
-        "ru": "Новые витражи, разработанные современным художником Клэр Табурет, вызвали недовольство среди консерваторов и групп по охране наследия.",
-        "en": "New stained-glass windows designed by contemporary painter Claire Tabouret have upset some conservatives and heritage groups."
+        "ru": "Иранская поддерживаемая группа повстанцев утверждает, что саудовские авиаудары в Йемене убили девять человек на следующий день после атаки на знаковую башню в Эр-Рияде.",
+        "en": "Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper."
       },
       "category": {
-        "ru": "Культура",
-        "en": "Culture"
+        "ru": "Конфликт",
+        "en": "Conflict"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Бывшая звезда южноафриканского футбола найдена мертвой в Йоханнесбурге",
-        "en": "Former South African football star found murdered in Johannesburg"
+        "ru": "Тысячи протестуют против избирательных правил, которые «выгодны правящей партии» в Мексике",
+        "en": "Thousands protest election rules that ‘favour the ruling party’ in Mexico"
       },
       "summary": {
-        "ru": "Жена Мнгомени забила тревогу о его исчезновении, когда не смогла с ним связаться.",
-        "en": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him."
+        "ru": "Тысячи вышли на улицы Мехико и других городов в рамках общенационального протеста против избирательных правил.",
+        "en": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules."
       },
       "category": {
-        "ru": "Общество",
-        "en": "Society"
+        "ru": "Политика",
+        "en": "Politics"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "link": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
       "source": "New York Times",
       "title": {
-        "ru": "Как Китай использовал лазейку для доступа к чипам Nvidia и американским деньгам",
-        "en": "How China Exploited a Loophole to Access Nvidia Chips and American Money"
+        "ru": "Как ИИ трансформирует школы в Китае",
+        "en": "How A.I. Is Transforming Schools in China"
       },
       "summary": {
-        "ru": "Анализ Times показал, что десятки проектов центров обработки данных в Юго-Восточной Азии имеют глубокие связи с Китаем, включая многие, поддерживаемые миллиардами американских инвестиций.",
-        "en": "A Times analysis found that dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/c6qxv55882z1o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Почему центры обработки данных так важны в Шотландии?",
-        "en": "Why are data centres such a big deal in Scotland?"
-      },
-      "summary": {
-        "ru": "В Шотландии планируется как минимум 23 крупных центра обработки данных, что вызывает значительные опасения у активистов.",
-        "en": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners."
+        "ru": "Учителя в Китае используют ИИ для создания индивидуальных игр и 3D-моделей для уроков.",
+        "en": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class."
       },
       "category": {
         "ru": "Технологии",
@@ -409,15 +329,15 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates",
-      "source": "The Guardian",
+      "link": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington",
+      "source": "Euronews",
       "title": {
-        "ru": "Семидневный отсчет до голосования парламента Израиля по правительству Эйзенкота официально начался",
-        "en": "Seven-day countdown for Israel’s parliament to vote on Eisenkot government officially under way"
+        "ru": "Трамп использует $300 млн отsettlement TikTok для финансирования строительства триумфальной арки в Вашингтоне",
+        "en": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington"
       },
       "summary": {
-        "ru": "Спикер Матан Кахана официально уведомил Кнессет о готовности Гади Эйзенкота сформировать правительство. В Тегеране министр иностранных дел Ирана прокомментировал внутренние споры Израиля.",
-        "en": "Speaker Matan Kahana formally notified Knesset that Gadi Eisenkot was ready to form a government. In Tehran, Iran’s foreign minister commented on Israel’s internal disputes."
+        "ru": "Трамп запустил несколько проектов без получения одобрения или финансирования от Конгресса, включая предложенную триумфальную арку высотой 76 метров.",
+        "en": "Trump has launched multiple projects without seeking approval or funding from Congress, including a proposed 76-metre triumphal arch."
       },
       "category": {
         "ru": "Политика",
@@ -425,47 +345,111 @@
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html",
+      "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
       "source": "New York Times",
       "title": {
-        "ru": "Чарльз О’Рир, чей зеленый пейзаж стал фоном для Windows XP, скончался",
-        "en": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies"
+        "ru": "США планируют исключить канадские военные из ключевых американских учений",
+        "en": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises"
       },
       "summary": {
-        "ru": "Его фотография яркого зеленого холма в Северной Калифорнии стала повсеместной в 2000-х как обои для операционной системы Microsoft. Ему было 84 года.",
-        "en": "His photograph of a bright green hillside in Northern California became ubiquitous as the desktop wallpaper for Microsoft in the 2000s. He was 84."
+        "ru": "Внутренние сообщения показывают углубляющийся раскол между двумя армиями, которые десятилетиями работали в солидарности.",
+        "en": "Internal communications reveal a deepening rift between two militaries that have spent decades working in solidarity."
       },
       "category": {
-        "ru": "Культура",
-        "en": "Culture"
+        "ru": "Политика",
+        "en": "Politics"
       }
     },
     {
-      "link": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss",
+      "link": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Новое израильское правительство?",
+        "en": "A New Israeli Government?"
+      },
+      "summary": {
+        "ru": "Гади Эйзенкот заявляет, что он сформировал коалицию для замены Биньямина Нетаньяху, но ультраортодоксальные и арабские партии усложняют математику.",
+        "en": "Gadi Eisenkot says he has formed a coalition to replace Benjamin Netanyahu, but ultra-Orthodox and Arab parties make the math tricky."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/ice-officer-kicked-in-head-as-their-suspect-escapes?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Почеттино винит Премьер-лигу в травме Йоро",
-        "en": "Pochettino blames Premier League over Yoro injury"
+        "ru": "Сотрудник ICE получил удар в голову, когда их подозреваемый сбежал",
+        "en": "ICE officer kicked in head as their suspect escapes"
       },
       "summary": {
-        "ru": "Французский защитник получил травму после сокращенной разминки перед игрой Манчестер Юнайтед против Ковентри из-за протестов фанатов.",
-        "en": "French defender Yoro was injured after a shortened warm-up before the Manchester United game against Coventry caused by fan protests."
+        "ru": "Агент ICE был ударен в лицо прохожим, пока удерживал мужчину во время ареста в Лос-Анджелесе.",
+        "en": "An ICE agent was kicked in the face by a bystander while pinning a man down during an arrest in Los Angeles."
       },
       "category": {
-        "ru": "Спорт",
-        "en": "Sport"
+        "ru": "Право",
+        "en": "Law"
       }
     },
     {
-      "link": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
-      "source": "The Block",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+      "source": "The Guardian",
       "title": {
-        "ru": "Strive приобрела еще 758 BTC за 35 миллионов долларов, стала крупнейшей публичной компанией-владельцем биткойнов",
-        "en": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder"
+        "ru": "Сиднейский бухгалтер, подозреваемый в шпионаже для Китая, якобы составил досье на австралийских лидеров",
+        "en": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders"
       },
       "summary": {
-        "ru": "Strive добавила 758 BTC на прошлой неделе, увеличив свои общие запасы биткойнов до 44,210 BTC после завершения покупки.",
-        "en": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles."
+        "ru": "Йисинь Шен, 40 лет, обвиняется в шпионаже для гражданской разведывательной службы Китая, собирая информацию о австралийских лидерах.",
+        "en": "Yixin Shen, 40, accused of spying for China’s civilian intelligence agency by compiling information on Australian leaders."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/australia-news/2026/dec/08/alan-jones-introduced-young-athlete-he-allegedly-assaulted-to-high-profile-people-such-as-john-howard-court-hears-ntwnfb",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Алан Джонс представил молодого спортсмена высокопрофильным людям, включая Джона Ховарда, суд слышит",
+        "en": "Alan Jones introduced young athlete he allegedly assaulted to high-profile people including John Howard, court hears"
+      },
+      "summary": {
+        "ru": "Суд заслушал заключительные аргументы по делу бывшего ведущего 2GB, который не признает свою вину по 19 обвинениям в непристойном нападении. Прокурор утверждает, что спортсмен не давал согласия на сексуальные действия.",
+        "en": "The court heard closing arguments in the trial of former 2GB host who pleaded not guilty to 19 counts of indecent assault. The prosecutor claimed the athlete did not consent to any sexual acts."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Подростки из Нью-Йорка обвиняются в убийстве китайского иммигранта",
+        "en": "New York subway teens face murder over Chinese immigrant death"
+      },
+      "summary": {
+        "ru": "Окружной прокурор Бруклина обвиняет 17-летнего подростка в убийстве шеф-повара 'Джэки'.",
+        "en": "Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef 'Jacky'."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Вьетнам представляет планы по строительству 86-этажной Trump Tower в Ханое, которая станет самым высоким небоскребом города",
+        "en": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper"
+      },
+      "summary": {
+        "ru": "Правительство Вьетнама объявило о строительстве 86-этажной Trump Tower в Ханое стоимостью более 900 миллионов долларов. Небоскреб будет высотой около 360 метров.",
+        "en": "Vietnam's government announced plans for an 86-storey Trump Tower in Hanoi costing over $900 million. The skyscraper will stand approximately 360 metres tall."
       },
       "category": {
         "ru": "Экономика",
@@ -473,35 +457,51 @@
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-      "source": "New York Times",
+      "link": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
       "title": {
-        "ru": "Элизабет Уоррен вернулась и готова противостоять Трампу и корпоративной Америке",
-        "en": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America"
+        "ru": "Французский миллиардер Винсент Боллоре подвергся нападению на открытии судебного процесса по делу о коррупции",
+        "en": "French billionaire Vincent Bollore slapped at opening of graft trial"
       },
       "summary": {
-        "ru": "Демократ из Массачусетса готова возглавить мощный Сенатский банковский комитет и изучить риски ИИ и отмену регуляций администрацией Трампа.",
-        "en": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and investigate the risks of A.I. and the Trump administration’s rollback of regulations."
+        "ru": "Нападавший, похоже, ссылался на старый конфликт между медиа-магнатом и бывшим премьер-министром Франции из-за железнодорожного проекта в Западной Африке.",
+        "en": "The assailant appeared to reference an old dispute between the media tycoon and a former French prime minister over a West African railway project."
       },
       "category": {
-        "ru": "Политика",
-        "en": "Politics"
+        "ru": "Право",
+        "en": "Law"
       }
     },
     {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/08/scott-reef-gas-decision-albanese-gov-woodside-browse-kimberley-wa-environment",
+      "link": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
       "source": "The Guardian",
       "title": {
-        "ru": "Предложение по газу Scott Reef — это «лакмусовая бумажка» для экологической защиты правительства Албана, говорят депутаты Лейбористской партии",
-        "en": "Scott Reef gas proposal a ‘litmus test’ for Albanese government’s environmental protections, Labor MPs say"
+        "ru": "Правительство не защищает дома в Англии от хронического наводнения, говорят экологи",
+        "en": "Government failing to protect homes in England from chronic flooding, green groups say"
       },
       "summary": {
-        "ru": "Мюррей Уотт ожидает принять решение по газовому проекту Woodside у побережья Западной Австралии в следующем году. Депутаты Лейбористской партии предупреждают, что это будет «лакмусовая бумажка» для защиты природы.",
-        "en": "Murray Watt is expected to decide on Woodside’s gas development off WA’s coast next year. Labor MPs warn it will be a “litmus test” for environmental protections."
+        "ru": "Экологи критикуют новый план по повышению устойчивости к климату, поскольку один из четырех объектов недвижимости может оказаться под угрозой наводнения к 2050 году. Более 6 миллионов объектов в Англии подвержены риску наводнения.",
+        "en": "Green groups criticized the new climate-resilience plan as one in four properties is projected to be vulnerable to flooding by 2050. Over 6 million properties in England are at risk."
       },
       "category": {
         "ru": "Климат",
         "en": "Climate"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Семь ключевых вопросов о запрете социальных сетей для лиц младше 16 лет в Великобритании",
+        "en": "Seven key questions about the UK's social media ban for under-16s"
+      },
+      "summary": {
+        "ru": "Когда вступит в силу запрет на социальные сети, что в него входит, как будут работать проверки возраста и другие вопросы.",
+        "en": "When will the social media ban come into effect, what's included, how will age checks work, and other questions answered."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
       }
     }
   ]
