@@ -1,639 +1,690 @@
 {
   "model": "gpt-4o-mini",
-  "periodHours": 11.971896666666666,
-  "poolSize": 125,
+  "periodHours": 11.97046,
+  "poolSize": 162,
   "candidateCount": 80,
-  "maxStories": 15,
+  "maxStories": 20,
   "telegramTopN": 10,
   "candidates": [
     {
       "index": 1,
-      "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+      "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html"
     },
     {
       "index": 2,
-      "title": "The Year’s Best Performances",
+      "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html"
+      "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html"
     },
     {
       "index": 3,
-      "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained"
+      "title": "India’s Prime Minister to Visit Canada and the U.S.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
     },
     {
       "index": 4,
-      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762"
     },
     {
       "index": 5,
-      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
-      "source": "The Block",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665"
+      "title": "Putin appears to forget Russian national anthem on live television",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss"
     },
     {
       "index": 6,
-      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "title": "Senate races to pass funding bill ahead of government shutdown deadline; farm bill passes House – US politics live",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
+    },
+    {
+      "index": 7,
+      "title": "Pope Leo meets stars ahead of Vatican Christmas concert",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/pope-leo-meets-stars-ahead-of-vatican-christmas-concert?traffic_source=rss"
+    },
+    {
+      "index": 8,
+      "title": "US Senate advances short-term funding bill to avert government shutdown",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances"
+    },
+    {
+      "index": 9,
+      "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products"
+    },
+    {
+      "index": 10,
+      "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack"
+    },
+    {
+      "index": 11,
+      "title": "Elon Musk building 64ft wall around data center campus after noise complaints – reports",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints"
+    },
+    {
+      "index": 12,
+      "title": "Oil Prices Drop to Lowest Level in Months",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html"
+    },
+    {
+      "index": 13,
+      "title": "A-level and GCSE exams could feature more multiple-choice questions",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions"
+    },
+    {
+      "index": 14,
+      "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss"
+    },
+    {
+      "index": 15,
+      "title": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
+    },
+    {
+      "index": 16,
+      "title": "UK watchdog opens probe into BDO audits of Manchester City",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/11/uk-watchdog-opens-probe-into-bdo-audits-of-manchester-city?traffic_source=rss"
+    },
+    {
+      "index": 17,
+      "title": "Chelsea’s Alonso speaks to Palmer, Rogers over reported hotel incident",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/11/chelseas-alonso-speaks-to-palmer-rogers-over-reported-hotel-incident?traffic_source=rss"
+    },
+    {
+      "index": 18,
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
+    },
+    {
+      "index": 19,
+      "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss"
+    },
+    {
+      "index": 20,
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
     },
     {
-      "index": 7,
-      "title": "India news: Modi in Canada as New Delhi, Ottawa seek closer ties",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/india-news-modi-in-canada-as-new-delhi-ottawa-seek-closer-ties/live-80196014?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 8,
-      "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss"
-    },
-    {
-      "index": 9,
-      "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss"
-    },
-    {
-      "index": 10,
-      "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss"
-    },
-    {
-      "index": 11,
-      "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss"
-    },
-    {
-      "index": 12,
-      "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss"
-    },
-    {
-      "index": 13,
-      "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society"
-    },
-    {
-      "index": 14,
-      "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
-    },
-    {
-      "index": 15,
-      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html"
-    },
-    {
-      "index": 16,
-      "title": "‘Extraordinary’ manuscript find suggests Shakespeare was being quoted even in his day",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/culture/2026/dec/11/extraordinary-manuscript-find-suggests-shakespeare-was-being-quoted-even-in-his-day"
-    },
-    {
-      "index": 17,
-      "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities"
-    },
-    {
-      "index": 18,
-      "title": "Burnham expected to be drawn into battle over new UN secretary general",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae"
-    },
-    {
-      "index": 19,
-      "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss"
-    },
-    {
-      "index": 20,
-      "title": "Africa's $10bn startup boom in question as firms close shop",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "index": 21,
-      "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas"
+      "title": "UK: Rare rhino calf steals the show at Chester Zoo but still needs a name",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/11/uk-rare-rhino-calf-steals-the-show-at-chester-zoo-but-still-needs-a-name"
     },
     {
       "index": 22,
-      "title": "Who is Time Person of The Year Dario Amodei?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+      "title": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss"
     },
     {
       "index": 23,
-      "title": "US lawmakers blast Nvidia as it outlines new chip controls",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf"
+      "title": "US military kills two in Pacific strike on suspected drug boat",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/11/us-military-kills-two-in-pacific-strike-on-suspected-drug-boat"
     },
     {
       "index": 24,
-      "title": "Will the US government shut down? Here’s what to know",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
+      "title": "Burnham faces growing calls within Labour to delay BBC funding announcement",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table"
     },
     {
       "index": 25,
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "title": "Will there be clear skies for the peak of the Geminid meteor shower?",
       "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 26,
-      "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss"
-    },
-    {
-      "index": 27,
       "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
     },
     {
+      "index": 27,
+      "title": "States brace to pay bigger share of food aid as millions kicked off Snap program",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2026/dec/11/states-lose-snap-food-stamp-assistance"
+    },
+    {
       "index": 28,
-      "title": "US House votes again to end war on Iran, with support of four Republicans",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss"
+      "title": "Latest news bulletin | December 11th, 2026 – Evening",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/11/latest-news-bulletin-december-11th-2026-evening"
     },
     {
       "index": 29,
-      "title": "Ursula von der Leyen rules out third term as EU chief",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf"
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
     },
     {
       "index": 30,
-      "title": "Myefo was never going to break Australia’s cost-of-living crisis – but does that mean Jim Chalmers has failed?",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia"
+      "title": "Russia’s Lavrov: West has been ‘absolutely hypocritical’ on Ukraine",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss"
     },
     {
       "index": 31,
-      "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+      "title": "Walking a fine line: Hezbollah and government positions harden in Lebanon",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/11/hezbollah-government-lebanon-positions-harden?traffic_source=rss"
     },
     {
       "index": 32,
-      "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss"
+      "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
     },
     {
       "index": 33,
-      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+      "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 34,
-      "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+      "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss"
     },
     {
       "index": 35,
-      "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668"
+      "title": "What to know about the new US ban on popular hemp products",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 36,
-      "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – as it happened",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
+      "title": "French PM survives no-confidence votes to pass 2027 budget by decree",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 37,
-      "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+      "title": "William the Conqueror’s thigh bone to be unearthed for his 1,000th birthday",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday"
     },
     {
       "index": 38,
-      "title": "Netanyahu is out. So what’s next for Palestinians?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss"
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 39,
-      "title": "NBA star Dwyane Wade’s eldest son charged with attempted murder and animal cruelty",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge"
+      "title": "Germany: Vice Chancellor Klingbeil to step down as SPD chief",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/germany-vice-chancellor-klingbeil-to-step-down-as-spd-chief/a-80204626?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 40,
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
     },
     {
       "index": 41,
-      "title": "World leaders welcome Eisenkot’s election – as it happened",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+      "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html"
     },
     {
       "index": 42,
-      "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss"
+      "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html"
     },
     {
       "index": 43,
-      "title": "CFMEU witness denies feeling intimidated by Mick Gatto’s presence at Big Build inquiry",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/11/cfmeu-witness-denies-feeling-intimidated-mick-gatto-big-build-royal-commission-ntwnfb"
+      "title": "Jerusalem Daily: Eisenkot Takes Power in Israel",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_yt-dnrbltn-261211-takieddiner-jerusalem_daily-111226?traffic_source=rss"
     },
     {
       "index": 44,
-      "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss"
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 45,
-      "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence"
+      "title": "UK plays down Chinese claim of closer military ties",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/11/china-says-it-has-agreed-to-expand-military-ties-with-uk"
     },
     {
       "index": 46,
-      "title": "US lawmakers blast Nvidia CEO after classified hearing",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss"
+      "title": "Eisenkot pledges a ‘new chapter for Israel’ as world leaders welcome his rise to power",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/11/eisenkot-pledges-a-new-chapter-for-israel-as-world-leaders-welcome-his-rise-to-power"
     },
     {
       "index": 47,
-      "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss"
-    },
-    {
-      "index": 48,
-      "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss"
-    },
-    {
-      "index": 49,
-      "title": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division"
-    },
-    {
-      "index": 50,
-      "title": "Nvidia Cuts Jensen Huang’s Salary to $1 and Flags New Risks in Filings",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
-    },
-    {
-      "index": 51,
-      "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html"
-    },
-    {
-      "index": 52,
-      "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss"
-    },
-    {
-      "index": 53,
-      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 54,
-      "title": "'American Pie' singer-songwriter Don McLean dies at 81",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 55,
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 56,
-      "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution"
-    },
-    {
-      "index": 57,
-      "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel?traffic_source=rss"
-    },
-    {
-      "index": 58,
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 59,
-      "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html"
-    },
-    {
-      "index": 60,
-      "title": "Kenya’s femicide crisis: When home is no longer safe",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss"
-    },
-    {
-      "index": 61,
-      "title": "Why packaging is becoming collectable",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 62,
-      "title": "Cost of Palantir’s NHS data contract triples to £570m",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office"
-    },
-    {
-      "index": 63,
-      "title": "Should you always go to work socials?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 64,
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 65,
-      "title": "Iran war live: Tehran closes some schools to save energy as shortages hit",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss"
-    },
-    {
-      "index": 66,
       "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
     },
     {
-      "index": 67,
-      "title": "Raging floods deluge parts of northeast Afghanistan",
+      "index": 48,
+      "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html"
+    },
+    {
+      "index": 49,
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 50,
+      "title": "Bird that has fathered up to 70 chicks becomes oldest tit on record in UK",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2026/dec/11/marsh-tit-bird-becomes-oldest-tit-on-record-uk"
+    },
+    {
+      "index": 51,
+      "title": "N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Minority’",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html"
+    },
+    {
+      "index": 52,
+      "title": "New AfD state premier shakes Berlin's political establishment",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 53,
+      "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html"
+    },
+    {
+      "index": 54,
+      "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html"
+    },
+    {
+      "index": 55,
+      "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html"
+    },
+    {
+      "index": 56,
+      "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+    },
+    {
+      "index": 57,
+      "title": "What to Know About the U.S. Blockade of Cuba",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
+    },
+    {
+      "index": 58,
+      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733"
+    },
+    {
+      "index": 59,
+      "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss"
+      "link": "https://www.aljazeera.com/news/2026/12/11/indonesia-picks-agriculture-minister-amran-sulaiman-as-new-vice-president?traffic_source=rss"
+    },
+    {
+      "index": 60,
+      "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html"
+    },
+    {
+      "index": 61,
+      "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
+    },
+    {
+      "index": 62,
+      "title": "Price of supermarket Christmas dinner slashed to £1 as chains accused of ‘race to bottom’",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/11/uk-supermarket-christmas-dinner-price-cost-turkey-aldi"
+    },
+    {
+      "index": 63,
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 64,
+      "title": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html"
+    },
+    {
+      "index": 65,
+      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/al-jazeera-reports-from-scene-of-suspected-kyiv-car-bomb?traffic_source=rss"
+    },
+    {
+      "index": 66,
+      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss"
+    },
+    {
+      "index": 67,
+      "title": "‘The era of colonial domination is over’ says Ghana’s president",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss"
     },
     {
       "index": 68,
-      "title": "US House passes fourth war powers resolution in effort to end Iran war",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution"
+      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 69,
-      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss"
+      "title": "Sindarov wins World Chess Championship",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 70,
-      "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
+      "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html"
+      "link": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html"
     },
     {
       "index": 71,
-      "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html"
+      "title": "Muslim student referred to counter-terrorism unit after Palestine protests",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/muslim-student-referred-to-counter-terrorism-unit-after-palestine-protests?traffic_source=rss"
     },
     {
       "index": 72,
-      "title": "Trump awarded honorary FBI agent title despite felony convictions",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss"
+      "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html"
     },
     {
       "index": 73,
-      "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+      "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html"
+      "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html"
     },
     {
       "index": 74,
-      "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html"
+      "title": "Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss"
     },
     {
       "index": 75,
-      "title": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf"
+      "title": "The Year’s Best Performances",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html"
     },
     {
       "index": 76,
-      "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year"
+      "title": "How Indian migration patterns are shaped by gender",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/how-indian-migration-patterns-are-shaped-by-gender/a-80202034?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 77,
-      "title": "Can Brazil’s ‘panda bonds’ in China undercut the US dollar?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss"
+      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 78,
-      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html"
+      "title": "Nazis in video games: What they can teach us about history",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/nazis-in-video-games-what-they-can-teach-us-about-history/a-80132979?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 79,
-      "title": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers"
+      "title": "Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss"
     },
     {
       "index": 80,
-      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+      "title": "Why is Canada launching its first foreign spy agency?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss"
     }
   ],
   "clusters": [
     {
-      "representativeIndex": 80,
+      "representativeIndex": 56,
       "memberIndices": [
-        80,
-        75,
-        74,
-        57,
-        38
+        56,
+        38,
+        19
       ],
       "score": 95,
-      "category": "politics",
-      "rationale": "Eisenkot's leadership marks a significant shift in Israeli politics."
+      "category": "conflict",
+      "rationale": "Major escalation in Ukraine conflict with significant casualties.",
+      "repaired": true
     },
     {
-      "representativeIndex": 28,
+      "representativeIndex": 3,
       "memberIndices": [
-        28,
-        68,
-        36
+        3,
+        46,
+        47
       ],
       "score": 90,
-      "category": "conflict",
-      "rationale": "US Congress takes steps to end involvement in Iran war."
-    },
-    {
-      "representativeIndex": 4,
-      "memberIndices": [
-        4,
-        31,
-        33
-      ],
-      "score": 85,
-      "category": "technology",
-      "rationale": "Australia faces unprecedented cyber-attacks amid AI concerns."
-    },
-    {
-      "representativeIndex": 20,
-      "memberIndices": [
-        20,
-        62
-      ],
-      "score": 80,
-      "category": "economy",
-      "rationale": "Africa's startup boom faces challenges as major firms shut down."
-    },
-    {
-      "representativeIndex": 7,
-      "memberIndices": [
-        7,
-        8
-      ],
-      "score": 75,
       "category": "politics",
-      "rationale": "Modi's visit to Canada signals a thaw in relations."
+      "rationale": "India's PM seeks to improve relations with key allies."
     },
     {
       "representativeIndex": 12,
       "memberIndices": [
         12,
-        67
+        54
+      ],
+      "score": 85,
+      "category": "economy",
+      "rationale": "Significant drop in oil prices impacts global markets."
+    },
+    {
+      "representativeIndex": 26,
+      "memberIndices": [
+        26,
+        66
+      ],
+      "score": 80,
+      "category": "disaster",
+      "rationale": "Cyclone causes national disaster in Maldives, affecting many."
+    },
+    {
+      "representativeIndex": 10,
+      "memberIndices": [
+        10,
+        4
+      ],
+      "score": 75,
+      "category": "technology",
+      "rationale": "Cyber-attack on major retailers highlights vulnerabilities."
+    },
+    {
+      "representativeIndex": 14,
+      "memberIndices": [
+        14,
+        6
       ],
       "score": 70,
-      "category": "disaster",
-      "rationale": "Floods in Afghanistan highlight ongoing humanitarian crises."
+      "category": "law",
+      "rationale": "Court ruling reinforces free speech protections in military."
+    },
+    {
+      "representativeIndex": 32,
+      "memberIndices": [
+        32,
+        34
+      ],
+      "score": 70,
+      "category": "politics",
+      "rationale": "New Israeli government promises policy changes amid tensions."
+    },
+    {
+      "representativeIndex": 18,
+      "memberIndices": [
+        18,
+        20
+      ],
+      "score": 65,
+      "category": "society",
+      "rationale": "High-profile passport breach raises security concerns."
     },
     {
       "representativeIndex": 22,
       "memberIndices": [
         22,
-        26
-      ],
-      "score": 65,
-      "category": "science",
-      "rationale": "AI risks escalate as industry leaders issue warnings."
-    },
-    {
-      "representativeIndex": 10,
-      "memberIndices": [
-        10
+        48
       ],
       "score": 60,
-      "category": "conflict",
-      "rationale": "Yemen's government seeks to challenge Houthi control."
+      "category": "politics",
+      "rationale": "Progressives seek new leadership after Ocasio-Cortez's decision."
+    },
+    {
+      "representativeIndex": 24,
+      "memberIndices": [
+        24,
+        62
+      ],
+      "score": 60,
+      "category": "economy",
+      "rationale": "Food aid program changes impact millions in the US."
     },
     {
       "representativeIndex": 1,
       "memberIndices": [
-        1
-      ],
-      "score": 55,
-      "category": "law",
-      "rationale": "Coinbase's legal victory impacts cryptocurrency regulations."
-    },
-    {
-      "representativeIndex": 60,
-      "memberIndices": [
-        60
-      ],
-      "score": 50,
-      "category": "society",
-      "rationale": "Kenya's femicide crisis raises urgent calls for reform."
-    },
-    {
-      "representativeIndex": 29,
-      "memberIndices": [
+        1,
         29
       ],
-      "score": 45,
-      "category": "politics",
-      "rationale": "EU chief von der Leyen rules out third term, impacting future."
+      "score": 55,
+      "category": "technology",
+      "rationale": "Nvidia's security measures may affect its customer base."
     },
     {
-      "representativeIndex": 19,
+      "representativeIndex": 2,
       "memberIndices": [
-        19
+        2
+      ],
+      "score": 50,
+      "category": "culture",
+      "rationale": "Netflix secures major sports broadcasting rights."
+    },
+    {
+      "representativeIndex": 8,
+      "memberIndices": [
+        8
+      ],
+      "score": 50,
+      "category": "politics",
+      "rationale": "US Senate advances funding bill to avoid government shutdown."
+    },
+    {
+      "representativeIndex": 35,
+      "memberIndices": [
+        35
+      ],
+      "score": 50,
+      "category": "law",
+      "rationale": "Federal ban on hemp products disrupts growing industry.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 36,
+      "memberIndices": [
+        36,
+        39
       ],
       "score": 40,
-      "category": "world",
-      "rationale": "Eisenkot's leadership could reshape US-Israel relations."
+      "category": "politics",
+      "rationale": "French PM survives no-confidence votes amid budget challenges."
     },
     {
-      "representativeIndex": 9,
+      "representativeIndex": 5,
       "memberIndices": [
-        9
+        5
       ],
       "score": 35,
-      "category": "conflict",
-      "rationale": "Protests in Lebanon reflect ongoing political tensions."
+      "category": "society",
+      "rationale": "Putin's public gaffe raises questions about leadership."
     },
     {
-      "representativeIndex": 14,
+      "representativeIndex": 11,
       "memberIndices": [
-        14
+        11,
+        64
+      ],
+      "score": 30,
+      "category": "technology",
+      "rationale": "Musk's wall construction highlights local community tensions."
+    },
+    {
+      "representativeIndex": 77,
+      "memberIndices": [
+        77
       ],
       "score": 25,
-      "category": "politics",
-      "rationale": "Eisenkot's coalition faces pressure to change policies."
+      "category": "conflict",
+      "rationale": "Car bomb attack in Kyiv highlights ongoing violence."
     },
     {
-      "representativeIndex": 18,
+      "representativeIndex": 41,
       "memberIndices": [
-        18
+        41,
+        73
       ],
       "score": 20,
-      "category": "politics",
-      "rationale": "UN secretary general race heats up at G20 summit."
+      "category": "technology",
+      "rationale": "Concerns over Google's influence in education technology."
+    },
+    {
+      "representativeIndex": 70,
+      "memberIndices": [
+        70
+      ],
+      "score": 15,
+      "category": "society",
+      "rationale": "Retirement of utility executive linked to environmental issues."
     }
   ],
   "calls": [
@@ -643,15 +694,15 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 8007,
+      "latencyMs": 14191,
       "usage": {
-        "inputTokens": 7345,
-        "outputTokens": 554,
-        "totalTokens": 7899
+        "inputTokens": 7200,
+        "outputTokens": 753,
+        "totalTokens": 7953
       },
-      "estimatedCostUsd": 0.0014341500000000001,
-      "returnedCount": 16,
-      "acceptedCount": 15
+      "estimatedCostUsd": 0.0015318,
+      "returnedCount": 22,
+      "acceptedCount": 20
     },
     {
       "stage": "localize",
@@ -659,13 +710,13 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 14507,
+      "latencyMs": 15933,
       "usage": {
-        "inputTokens": 1129,
-        "outputTokens": 1168,
-        "totalTokens": 2297
+        "inputTokens": 1211,
+        "outputTokens": 1156,
+        "totalTokens": 2367
       },
-      "estimatedCostUsd": 0.00087015,
+      "estimatedCostUsd": 0.00087525,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -675,15 +726,15 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 7456,
+      "latencyMs": 16158,
       "usage": {
-        "inputTokens": 584,
-        "outputTokens": 591,
-        "totalTokens": 1175
+        "inputTokens": 1049,
+        "outputTokens": 1236,
+        "totalTokens": 2285
       },
-      "estimatedCostUsd": 0.0004421999999999999,
-      "returnedCount": 5,
-      "acceptedCount": 5
+      "estimatedCostUsd": 0.00089895,
+      "returnedCount": 10,
+      "acceptedCount": 10
     },
     {
       "stage": "longCopy",
@@ -691,106 +742,131 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 49153,
+      "latencyMs": 50889,
       "usage": {
-        "inputTokens": 1762,
-        "outputTokens": 3780,
-        "totalTokens": 5542
+        "inputTokens": 1890,
+        "outputTokens": 2781,
+        "totalTokens": 4671
       },
-      "estimatedCostUsd": 0.0025323000000000003,
+      "estimatedCostUsd": 0.0019521,
       "returnedCount": 10,
       "acceptedCount": 10
     }
   ],
-  "generatedAt": "2026-12-11T06:03:10.138Z",
+  "generatedAt": "2026-12-11T18:03:27.658Z",
   "cost": {
     "currency": "USD",
-    "estimatedTotalUsd": 0.0052788,
+    "estimatedTotalUsd": 0.0052581,
     "complete": true,
-    "inputTokens": 10820,
-    "outputTokens": 6093,
-    "totalTokens": 16913,
+    "inputTokens": 11350,
+    "outputTokens": 5926,
+    "totalTokens": 17276,
     "inputUsdPerMillion": 0.15,
     "outputUsdPerMillion": 0.6
   },
   "snapshot": {
     "miniApp": {
-      "storyCount": 15,
+      "storyCount": 20,
       "stories": [
         {
-          "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
           "source": "The Guardian",
-          "title_en": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu"
+          "title_en": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "US House votes again to end war on Iran, with support of four Republicans"
-        },
-        {
-          "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-          "source": "The Guardian",
-          "title_en": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Africa's $10bn startup boom in question as firms close shop"
-        },
-        {
-          "link": "https://www.dw.com/en/india-news-modi-in-canada-as-new-delhi-ottawa-seek-closer-ties/live-80196014?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "India news: Modi in Canada as New Delhi, Ottawa seek closer ties"
-        },
-        {
-          "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Sudanese find refuge in Chad again as war upturns West Darfur"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Who is Time Person of The Year Dario Amodei?"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Can a government-backed telecoms company weaken Yemen’s Houthis?"
-        },
-        {
-          "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-          "source": "The Block",
-          "title_en": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Kenya’s femicide crisis: When home is no longer safe"
-        },
-        {
-          "link": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "Ursula von der Leyen rules out third term as EU chief"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Can Eisenkot match Netanyahu’s closeness to Trump?"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+          "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
           "source": "New York Times",
-          "title_en": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast."
+          "title_en": "India’s Prime Minister to Visit Canada and the U.S."
         },
         {
-          "link": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+          "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+          "source": "New York Times",
+          "title_en": "Oil Prices Drop to Lowest Level in Months"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+        },
+        {
+          "link": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
           "source": "The Guardian",
-          "title_en": "Burnham expected to be drawn into battle over new UN secretary general"
+          "title_en": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+          "source": "New York Times",
+          "title_en": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+          "source": "New York Times",
+          "title_en": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "After Ocasio-Cortez passes on White House, what do US progressives do now?"
+        },
+        {
+          "link": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+          "source": "The Guardian",
+          "title_en": "Burnham faces growing calls within Labour to delay BBC funding announcement"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+          "source": "New York Times",
+          "title_en": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+          "source": "New York Times",
+          "title_en": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights"
+        },
+        {
+          "link": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+          "source": "The Guardian",
+          "title_en": "US Senate advances short-term funding bill to avert government shutdown"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "What to know about the new US ban on popular hemp products"
+        },
+        {
+          "link": "https://www.dw.com/en/french-pm-survives-no-confidence-votes-to-pass-2027-budget-by-decree/a-80200259?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "French PM survives no-confidence votes to pass 2027 budget by decree"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Putin appears to forget Russian national anthem on live television"
+        },
+        {
+          "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints",
+          "source": "The Guardian",
+          "title_en": "Elon Musk building 64ft wall around data center campus after noise complaints – reports"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+          "source": "New York Times",
+          "title_en": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
+          "source": "New York Times",
+          "title_en": "Top Executive of Utility Linked to the Eaton Fire Will Retire"
         }
       ]
     },
@@ -798,59 +874,59 @@
       "storyCount": 10,
       "stories": [
         {
-          "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
           "source": "The Guardian",
-          "title_en": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu"
+          "title_en": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "US House votes again to end war on Iran, with support of four Republicans"
+          "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+          "source": "New York Times",
+          "title_en": "India’s Prime Minister to Visit Canada and the U.S."
         },
         {
-          "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+          "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+          "source": "New York Times",
+          "title_en": "Oil Prices Drop to Lowest Level in Months"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+        },
+        {
+          "link": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
           "source": "The Guardian",
-          "title_en": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’"
+          "title_en": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack"
         },
         {
-          "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Africa's $10bn startup boom in question as firms close shop"
-        },
-        {
-          "link": "https://www.dw.com/en/india-news-modi-in-canada-as-new-delhi-ottawa-seek-closer-ties/live-80196014?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "India news: Modi in Canada as New Delhi, Ottawa seek closer ties"
-        },
-        {
-          "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Sudanese find refuge in Chad again as war upturns West Darfur"
+          "title_en": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly"
         },
         {
-          "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Who is Time Person of The Year Dario Amodei?"
+          "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+          "source": "New York Times",
+          "title_en": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+          "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+          "source": "New York Times",
+          "title_en": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Can a government-backed telecoms company weaken Yemen’s Houthis?"
+          "title_en": "After Ocasio-Cortez passes on White House, what do US progressives do now?"
         },
         {
-          "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-          "source": "The Block",
-          "title_en": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Kenya’s femicide crisis: When home is no longer safe"
+          "link": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+          "source": "The Guardian",
+          "title_en": "Burnham faces growing calls within Labour to delay BBC funding announcement"
         }
       ],
       "contentHashes": {
-        "ru": "0d49895e264eaa2422d0074bde4e39ca00e3beff6678d4da2e83088442f17b25",
-        "en": "7dd23eb7cc552dd3a2a2de1c9b11f643babf2cb4ea07c9b532b8b6e8552046f3"
+        "ru": "7f3a5e2a6837cd180b855f7b52070cbcb7426f7350f20004df2bd6f308614e9f",
+        "en": "31612e8d7e6e70146710bc75ef7d4365693dbcb22802272d9a8249fe83efe07c"
       }
     }
   }
