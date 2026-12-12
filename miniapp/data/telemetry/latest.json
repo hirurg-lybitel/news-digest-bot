@@ -1,662 +1,604 @@
 {
   "model": "gpt-4o-mini",
-  "periodHours": 11.963805833333334,
-  "poolSize": 93,
+  "periodHours": 11.97583611111111,
+  "poolSize": 107,
   "candidateCount": 80,
-  "maxStories": 16,
+  "maxStories": 10,
   "telegramTopN": 10,
   "candidates": [
     {
       "index": 1,
+      "title": "Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion"
+    },
+    {
+      "index": 2,
+      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+    },
+    {
+      "index": 3,
+      "title": "Eleven dead and 1,770 injured after huge blasts at Serbian explosives factory – live",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+    },
+    {
+      "index": 4,
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 5,
+      "title": "Here’s the latest.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest"
+    },
+    {
+      "index": 6,
+      "title": "Court denies request of Boston Marathon bomber to retroactively remove two jurors from case",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/boston-marathon-bomber-jurors"
+    },
+    {
+      "index": 7,
+      "title": "Belgian government resigns after failure to agree cost-cutting budget",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+    },
+    {
+      "index": 8,
+      "title": "Serbia’s arms industry for years sold to Ukraine’s military, an audit shows.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/serbias-arms-industry-for-years-sold-to-ukraines-military-an-audit-shows"
+    },
+    {
+      "index": 9,
+      "title": "Iran shuts down schools, offices as energy shortage bites",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss"
+    },
+    {
+      "index": 10,
+      "title": "Par for the course: Burnham swings into Miami to discuss priorities at G20",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/politics/2026/dec/12/andy-burnham-g20-donald-trump-ai"
+    },
+    {
+      "index": 11,
+      "title": "UK seeks Trump backing for major debt deal for poorer countries",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries"
+    },
+    {
+      "index": 12,
+      "title": "Latest news bulletin | December 12th, 2026 – Evening",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening"
+    },
+    {
+      "index": 13,
+      "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss"
+    },
+    {
+      "index": 14,
+      "title": "Myanmar nationals returned from Malaysia despite risks of persecution",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss"
+    },
+    {
+      "index": 15,
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 16,
+      "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 17,
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+    },
+    {
+      "index": 18,
+      "title": "Why Indian men and women migrate to different places",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/why-indian-men-and-women-migrate-to-different-places/a-80202034?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 19,
+      "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach"
+    },
+    {
+      "index": 20,
+      "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss"
+    },
+    {
+      "index": 21,
+      "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss"
+    },
+    {
+      "index": 22,
+      "title": "Residents described scenes ‘straight out of an American movie.’",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie"
+    },
+    {
+      "index": 23,
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+    },
+    {
+      "index": 24,
+      "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss"
+    },
+    {
+      "index": 25,
+      "title": "Serbia factory blast: What we know about the disaster and its implications",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss"
+    },
+    {
+      "index": 26,
+      "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right"
+    },
+    {
+      "index": 27,
+      "title": "US lawmakers give Trump greater control over copyright office",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/us-lawmakers-give-trump-greater-control-over-copyright-office?traffic_source=rss"
+    },
+    {
+      "index": 28,
+      "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
+    },
+    {
+      "index": 29,
+      "title": "Japan: Fans of Punch gather at zoo to mourn his death",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/japan-fans-of-punch-gather-at-zoo-to-mourn-his-death/a-80208832?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 30,
       "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
     },
     {
-      "index": 2,
-      "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies across the weekend",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt"
-    },
-    {
-      "index": 3,
-      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-      "source": "The Block",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
-    },
-    {
-      "index": 4,
-      "title": "El Niño has hit hard from California to the Amazon — and it's not over",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/el-niño-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 5,
-      "title": "India news: Modi's Toronto rally draws thousands, also protesters",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 6,
-      "title": "Muslim leaders respond to Milwaukee shooting",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss"
-    },
-    {
-      "index": 7,
-      "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html"
-    },
-    {
-      "index": 8,
-      "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html"
-    },
-    {
-      "index": 9,
-      "title": "Who is David Lisnard, the hardline libertarian emerging as a challenger to Marine Le Pen?",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen"
-    },
-    {
-      "index": 10,
-      "title": "Why Israel’s closure of UNRWA schools continues despite UN demands",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/12/why-israels-closure-of-unrwa-schools-continues-despite-un-demands?traffic_source=rss"
-    },
-    {
-      "index": 11,
-      "title": "US agents search Shen Yun headquarters in New York",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss"
-    },
-    {
-      "index": 12,
-      "title": "Russia, Ukraine agree to Trump-mediated holiday ceasefires",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
-    },
-    {
-      "index": 13,
-      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html"
-    },
-    {
-      "index": 14,
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 15,
-      "title": "Ryanair data breach exposes personal details of 500,000 passengers",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 16,
-      "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
-    },
-    {
-      "index": 17,
-      "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss"
-    },
-    {
-      "index": 18,
-      "title": "Man held over suspected Cologne Christmas market attack plot",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 19,
-      "title": "Maryland declares State of Emergency over cyberattacks",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss"
-    },
-    {
-      "index": 20,
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
-    },
-    {
-      "index": 21,
-      "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates"
-    },
-    {
-      "index": 22,
-      "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center"
-    },
-    {
-      "index": 23,
-      "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html"
-    },
-    {
-      "index": 24,
-      "title": "N.I.H. Slowed Grant Funding While Hunting for Words Like ‘Gender’",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/science/nih-funding-grants-delays.html"
-    },
-    {
-      "index": 25,
-      "title": "Ryanair confirms data breach affecting 500,000 customers",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
-    },
-    {
-      "index": 26,
-      "title": "US Senate passes short-term measure to avoid government shutdown",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
-    },
-    {
-      "index": 27,
-      "title": "Robert Singleton, civil rights activist and Freedom Rider, dies aged 90",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/11/robert-singleton-dies"
-    },
-    {
-      "index": 28,
-      "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html"
-    },
-    {
-      "index": 29,
-      "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure?traffic_source=rss"
-    },
-    {
-      "index": 30,
-      "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss"
-    },
-    {
       "index": 31,
+      "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html"
+    },
+    {
+      "index": 32,
+      "title": "Germany’s far-right says Tesla looking to invest in Saxony-Anhalt",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/germanys-far-right-says-tesla-looking-to-invest-in-saxony-anhalt?traffic_source=rss"
+    },
+    {
+      "index": 33,
+      "title": "What LGBTQ+, migrant and disability communities fear under AfD",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 34,
+      "title": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting"
+    },
+    {
+      "index": 35,
+      "title": "Helene Hahn Loyd, a Hollywood Force With a Cinderella Story, Has Died",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/movies/helene-hahn-loyd-dead.html"
+    },
+    {
+      "index": 36,
+      "title": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss"
+    },
+    {
+      "index": 37,
+      "title": "Investigation after hundreds of fish found dead",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqzjrlpzm9lro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 38,
+      "title": "Death Valley gleams as an ancient lake reappears after record rainfall",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2026/dec/12/death-valley-lake-manly"
+    },
+    {
+      "index": 39,
+      "title": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss"
+    },
+    {
+      "index": 40,
+      "title": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament"
+    },
+    {
+      "index": 41,
+      "title": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss"
+    },
+    {
+      "index": 42,
+      "title": "Homeless EU citizens in Germany face deportation push",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/homeless-eu-citizens-in-germany-face-deportation-push/a-80204424?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 43,
+      "title": "Catalan separatist leader returns to Spain after nine years in exile",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+    },
+    {
+      "index": 44,
+      "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss"
+    },
+    {
+      "index": 45,
+      "title": "Incoming Los Angeles mayor appoints all-women leadership team",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team"
+    },
+    {
+      "index": 46,
+      "title": "BBC funding row: Can traditional TV survive the streaming era?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/bbc-funding-row-can-traditional-tv-survive-the-streaming-era?traffic_source=rss"
+    },
+    {
+      "index": 47,
+      "title": "Macron's farewell tour and Mélenchon's campaign trail collide in Martinique",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/12/macrons-farewell-tour-and-melenchons-campaign-trail-collide-in-martinique"
+    },
+    {
+      "index": 48,
       "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "source": "BBC",
       "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
     },
     {
-      "index": 32,
-      "title": "Tech Now",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 33,
-      "title": "Japan: Cosplayers bring iconic characters to life at Tokyo Comic Con",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/12/japan-cosplayers-bring-iconic-characters-to-life-at-tokyo-comic-con"
-    },
-    {
-      "index": 34,
-      "title": "Ryanair reports data breach, affecting half a million passengers",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 35,
-      "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 36,
-      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
-    },
-    {
-      "index": 37,
-      "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials"
-    },
-    {
-      "index": 38,
-      "title": "Somali military helicopter crash kills 13",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss"
-    },
-    {
-      "index": 39,
-      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss"
-    },
-    {
-      "index": 40,
-      "title": "Anthony Joshua defeats Tyson Fury: WBA Heavyweight boxing fight – updates",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss"
-    },
-    {
-      "index": 41,
-      "title": "Here’s How the United States Is Ruling Venezuela",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html"
-    },
-    {
-      "index": 42,
-      "title": "Why some Sikhs say Modi isn’t welcome in Canada",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss"
-    },
-    {
-      "index": 43,
-      "title": "Scene inside mosque moments after Milwaukee shooter stopped",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss"
-    },
-    {
-      "index": 44,
-      "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show"
-    },
-    {
-      "index": 45,
-      "title": "At least one killed in shooting at Milwaukee Islamic centre",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
-    },
-    {
-      "index": 46,
-      "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html"
-    },
-    {
-      "index": 47,
-      "title": "Rare bats get £260k home renovation to protect species",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 48,
-      "title": "Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html"
-    },
-    {
       "index": 49,
-      "title": "Inside the Tumult at New York Public Radio",
+      "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html"
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html"
     },
     {
       "index": 50,
-      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+      "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
     },
     {
       "index": 51,
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+      "title": "Manchester City vs Chelsea LIVE: Premier League",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/12/manchester-city-vs-chelsea-live-premier-league?traffic_source=rss"
     },
     {
       "index": 52,
-      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027"
+      "title": "Palestinian triathlete chases Olympic dream in brother’s memory",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss"
     },
     {
       "index": 53,
-      "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html"
+      "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 54,
-      "title": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html"
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
     },
     {
       "index": 55,
-      "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html"
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 56,
-      "title": "A-level and GCSE exams could feature more multiple choice questions",
+      "title": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
       "source": "The Guardian",
-      "link": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions"
+      "link": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london"
     },
     {
       "index": 57,
-      "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
+      "title": "UK downplays China’s suggestions of new military ties: What that means",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss"
+      "link": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss"
     },
     {
       "index": 58,
-      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+      "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss"
     },
     {
       "index": 59,
+      "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html"
+    },
+    {
+      "index": 60,
+      "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments"
+    },
+    {
+      "index": 61,
+      "title": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss"
+    },
+    {
+      "index": 62,
+      "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss"
+    },
+    {
+      "index": 63,
+      "title": "Is This Woman UK TikTok’s New Queen of Food?",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html"
+    },
+    {
+      "index": 64,
+      "title": "Tunisians rally in four regions for jobs, freedom and dialogue",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue?traffic_source=rss"
+    },
+    {
+      "index": 65,
+      "title": "US psychiatric group makes radical change to how personality disorders are diagnosed",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/12/american-psychiatric-association-dsm-5-personality-disorder"
+    },
+    {
+      "index": 66,
+      "title": "‘Windmills of shame’: what does far-right win mean for green agenda in Germany and beyond?",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
+    },
+    {
+      "index": 67,
+      "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html"
+    },
+    {
+      "index": 68,
+      "title": "Belgian government collapses as king accepts prime minister’s resignation",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss"
+    },
+    {
+      "index": 69,
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 70,
+      "title": "Blast at Serbian explosives factory kills 11, injures 1,600",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 71,
+      "title": "Will the UN enter the new year without a secretary-general?",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general"
+    },
+    {
+      "index": 72,
+      "title": "Germany news: Anti-AfD protests expected nationwide",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 73,
+      "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
+    },
+    {
+      "index": 74,
+      "title": "The daily struggle of Sudanese families to access safe drinking water",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss"
+    },
+    {
+      "index": 75,
+      "title": "Exiled Catalan separatist leader returns to Spain",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/exiled-catalan-separatist-leader-returns-to-spain?traffic_source=rss"
+    },
+    {
+      "index": 76,
       "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
     },
     {
-      "index": 60,
-      "title": "What to Know About the U.S. Blockade of Cuba",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
-    },
-    {
-      "index": 61,
-      "title": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html"
-    },
-    {
-      "index": 62,
-      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
-    },
-    {
-      "index": 63,
-      "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 64,
-      "title": "Oil Prices Drop to Lowest Level in Months",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html"
-    },
-    {
-      "index": 65,
-      "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
-    },
-    {
-      "index": 66,
-      "title": "Police swarm scene of Milwaukee mosque shooting",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss"
-    },
-    {
-      "index": 67,
-      "title": "Macron embarks on farewell tour as Mélenchon and Le Pen vie for overseas votes",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/11/macron-embarks-on-farewell-tour-as-melenchon-and-le-pen-vie-for-overseas-votes"
-    },
-    {
-      "index": 68,
-      "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss"
-    },
-    {
-      "index": 69,
-      "title": "US winter traditions are on thin ice",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/us-winter-traditions-are-on-thin-ice/a-80181495?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 70,
-      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
-    },
-    {
-      "index": 71,
-      "title": "Why India’s Modi visit to Canada is dividing the diaspora",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss"
-    },
-    {
-      "index": 72,
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 73,
-      "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates"
-    },
-    {
-      "index": 74,
-      "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
-    },
-    {
-      "index": 75,
-      "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"
-    },
-    {
-      "index": 76,
-      "title": "Two dead, including suspected gunman, in Milwaukee mosque shooting",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting"
-    },
-    {
       "index": 77,
-      "title": "One killed in shooting at Milwaukee Islamic centre in US; suspect shot dead",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
+      "title": "Ethel Caterham, world's oldest person, dies at 117",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 78,
-      "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 79,
-      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916"
+      "title": "Party Favor",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html"
     },
     {
       "index": 80,
-      "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack"
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "clusters": [
     {
-      "representativeIndex": 12,
+      "representativeIndex": 1,
       "memberIndices": [
-        12,
-        51,
+        1,
+        3,
+        15,
+        25,
         70
       ],
       "score": 95,
-      "category": "conflict",
-      "rationale": "Major ceasefire agreement in ongoing Ukraine conflict."
+      "category": "disaster",
+      "rationale": "Major explosion in Serbia with significant casualties.",
+      "repaired": true
     },
     {
       "representativeIndex": 4,
       "memberIndices": [
         4,
-        2,
-        69
+        7,
+        16,
+        68
       ],
-      "score": 90,
-      "category": "climate",
-      "rationale": "El Niño effects causing severe weather across multiple regions."
+      "score": 85,
+      "category": "politics",
+      "rationale": "Belgium faces political crisis after government collapse.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 39,
+      "memberIndices": [
+        39,
+        69,
+        76
+      ],
+      "score": 80,
+      "category": "conflict",
+      "rationale": "Israeli airstrikes in Gaza result in multiple fatalities.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 9,
+      "memberIndices": [
+        9,
+        62
+      ],
+      "score": 75,
+      "category": "society",
+      "rationale": "Iran's energy crisis leads to school and office closures.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 53,
+      "memberIndices": [
+        58,
+        53
+      ],
+      "score": 70,
+      "category": "politics",
+      "rationale": "India and Canada work to mend diplomatic relations."
+    },
+    {
+      "representativeIndex": 72,
+      "memberIndices": [
+        72,
+        36
+      ],
+      "score": 65,
+      "category": "society",
+      "rationale": "Protests in Europe against far-right political movements.",
+      "repaired": true
+    },
+    {
+      "representativeIndex": 28,
+      "memberIndices": [
+        28
+      ],
+      "score": 60,
+      "category": "conflict",
+      "rationale": "Yemen's ongoing conflict sees deadly drone attacks.",
+      "repaired": true
     },
     {
       "representativeIndex": 19,
       "memberIndices": [
         19,
-        20,
-        54
-      ],
-      "score": 85,
-      "category": "disaster",
-      "rationale": "Cyberattacks causing widespread disruption in government services."
-    },
-    {
-      "representativeIndex": 5,
-      "memberIndices": [
-        5,
-        23,
-        71
-      ],
-      "score": 80,
-      "category": "politics",
-      "rationale": "Modi's visit to Canada sparks significant political reactions."
-    },
-    {
-      "representativeIndex": 17,
-      "memberIndices": [
-        17,
-        40,
-        65
-      ],
-      "score": 75,
-      "category": "sport",
-      "rationale": "Joshua's victory in heavyweight boxing draws global attention."
-    },
-    {
-      "representativeIndex": 15,
-      "memberIndices": [
-        15,
-        25,
-        34
-      ],
-      "score": 70,
-      "category": "technology",
-      "rationale": "Ryanair data breach highlights cybersecurity vulnerabilities."
-    },
-    {
-      "representativeIndex": 6,
-      "memberIndices": [
-        6,
-        22,
-        36
-      ],
-      "score": 65,
-      "category": "society",
-      "rationale": "Milwaukee mosque shooting raises concerns about community safety."
-    },
-    {
-      "representativeIndex": 50,
-      "memberIndices": [
-        50,
-        59
-      ],
-      "score": 60,
-      "category": "conflict",
-      "rationale": "Escalating violence in Ukraine with significant casualties."
-    },
-    {
-      "representativeIndex": 1,
-      "memberIndices": [
-        1,
-        68
+        80
       ],
       "score": 55,
-      "category": "politics",
-      "rationale": "Netanyahu's political future uncertain after government changes."
-    },
-    {
-      "representativeIndex": 14,
-      "memberIndices": [
-        14,
-        21,
-        26
-      ],
-      "score": 50,
-      "category": "politics",
-      "rationale": "US government narrowly avoids shutdown with funding bill."
-    },
-    {
-      "representativeIndex": 38,
-      "memberIndices": [
-        38,
-        39
-      ],
-      "score": 45,
-      "category": "disaster",
-      "rationale": "Helicopter crash in Somalia highlights ongoing conflict."
+      "category": "technology",
+      "rationale": "Cybersecurity breach at UK nuclear agency raises concerns."
     },
     {
       "representativeIndex": 11,
       "memberIndices": [
-        11
+        11,
+        27
       ],
-      "score": 40,
-      "category": "law",
-      "rationale": "Federal investigation into Shen Yun raises legal questions."
-    },
-    {
-      "representativeIndex": 42,
-      "memberIndices": [
-        42,
-        57
-      ],
-      "score": 35,
-      "category": "society",
-      "rationale": "Protests against Modi's visit reflect diaspora tensions."
-    },
-    {
-      "representativeIndex": 3,
-      "memberIndices": [
-        3,
-        79,
-        80
-      ],
-      "score": 30,
-      "category": "technology",
-      "rationale": "Ongoing discussions about trust in decentralized finance."
-    },
-    {
-      "representativeIndex": 13,
-      "memberIndices": [
-        13,
-        41,
-        60
-      ],
-      "score": 25,
+      "score": 50,
       "category": "economy",
-      "rationale": "US influence over Venezuelan oil raises economic concerns."
+      "rationale": "UK seeks debt deal for poorer countries at G20."
     },
     {
-      "representativeIndex": 28,
+      "representativeIndex": 54,
       "memberIndices": [
-        28,
-        48,
-        75
+        54,
+        43
       ],
-      "score": 20,
-      "category": "economy",
-      "rationale": "Netflix's World Cup deal marks a shift in sports broadcasting."
+      "score": 45,
+      "category": "politics",
+      "rationale": "Catalan leader returns from exile, reigniting independence debate.",
+      "repaired": true
     }
   ],
   "calls": [
@@ -666,15 +608,15 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 8034,
+      "latencyMs": 6014,
       "usage": {
-        "inputTokens": 7039,
-        "outputTokens": 575,
-        "totalTokens": 7614
+        "inputTokens": 7343,
+        "outputTokens": 358,
+        "totalTokens": 7701
       },
-      "estimatedCostUsd": 0.00140085,
-      "returnedCount": 16,
-      "acceptedCount": 16
+      "estimatedCostUsd": 0.00131625,
+      "returnedCount": 10,
+      "acceptedCount": 10
     },
     {
       "stage": "localize",
@@ -682,31 +624,15 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 14968,
+      "latencyMs": 14186,
       "usage": {
-        "inputTokens": 1047,
-        "outputTokens": 1190,
-        "totalTokens": 2237
+        "inputTokens": 1208,
+        "outputTokens": 1003,
+        "totalTokens": 2211
       },
-      "estimatedCostUsd": 0.00087105,
+      "estimatedCostUsd": 0.000783,
       "returnedCount": 10,
       "acceptedCount": 10
-    },
-    {
-      "stage": "localize",
-      "attempt": 2,
-      "ok": true,
-      "model": "gpt-4o-mini-2024-07-18",
-      "finishReason": "stop",
-      "latencyMs": 8432,
-      "usage": {
-        "inputTokens": 682,
-        "outputTokens": 722,
-        "totalTokens": 1404
-      },
-      "estimatedCostUsd": 0.0005355,
-      "returnedCount": 6,
-      "acceptedCount": 6
     },
     {
       "stage": "longCopy",
@@ -714,111 +640,81 @@
       "ok": true,
       "model": "gpt-4o-mini-2024-07-18",
       "finishReason": "stop",
-      "latencyMs": 29648,
+      "latencyMs": 30536,
       "usage": {
-        "inputTokens": 1785,
-        "outputTokens": 2524,
-        "totalTokens": 4309
+        "inputTokens": 1758,
+        "outputTokens": 2534,
+        "totalTokens": 4292
       },
-      "estimatedCostUsd": 0.00178215,
+      "estimatedCostUsd": 0.0017840999999999998,
       "returnedCount": 10,
       "acceptedCount": 10
     }
   ],
-  "generatedAt": "2026-12-12T06:02:47.051Z",
+  "generatedAt": "2026-12-12T18:02:38.382Z",
   "cost": {
     "currency": "USD",
-    "estimatedTotalUsd": 0.0045895499999999995,
+    "estimatedTotalUsd": 0.00388335,
     "complete": true,
-    "inputTokens": 10553,
-    "outputTokens": 5011,
-    "totalTokens": 15564,
+    "inputTokens": 10309,
+    "outputTokens": 3895,
+    "totalTokens": 14204,
     "inputUsdPerMillion": 0.15,
     "outputUsdPerMillion": 0.6
   },
   "snapshot": {
     "miniApp": {
-      "storyCount": 16,
+      "storyCount": 10,
       "stories": [
         {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Russia, Ukraine agree to Trump-mediated holiday ceasefires"
+          "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
+          "source": "New York Times",
+          "title_en": "Explosions at Serbian Plant Kill 11"
         },
         {
-          "link": "https://www.dw.com/en/el-niño-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "El Niño has hit hard from California to the Amazon — and it's not over"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Maryland declares State of Emergency over cyberattacks"
-        },
-        {
-          "link": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "India news: Modi's Toronto rally draws thousands, also protesters"
-        },
-        {
-          "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight"
-        },
-        {
-          "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "Ryanair data breach exposes personal details of 500,000 passengers"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Muslim leaders respond to Milwaukee shooting"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine"
+          "title_en": "Belgium's Prime Minister Resigns After Budget Talks Fail"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-          "source": "New York Times",
-          "title_en": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand."
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Senate passes funding bill to avert US government shutdown"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Somali military helicopter crash kills 13"
+          "title_en": "Gaza Doctors Deliver Baby After Israeli Strike Kills Pregnant Mother"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "US agents search Shen Yun headquarters in New York"
+          "title_en": "Iran Shuts Down Schools and Offices Due to Energy Shortage"
         },
         {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Why some Sikhs say Modi isn’t welcome in Canada"
+          "link": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "India, Canada Seek to Rebuild Ties After 2023 Killing"
         },
         {
-          "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-          "source": "The Block",
-          "title_en": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more"
+          "link": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Anti-AfD Protests Expected Nationwide in Germany"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+          "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
           "source": "New York Times",
-          "title_en": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward."
+          "title_en": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
-          "source": "New York Times",
-          "title_en": "New Permitting Law Will Lead to More Power Lines and Pipelines"
+          "link": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+          "source": "The Guardian",
+          "title_en": "UK’s Nuclear Agency Suspends Operations After Cybersecurity Breach"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
+          "source": "The Guardian",
+          "title_en": "UK Seeks Trump Backing for Major Debt Deal for Poorer Countries"
+        },
+        {
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "source": "NPR",
+          "title_en": "Catalan Separatist Puigdemont Returns to Spain After 9 Years in Exile"
         }
       ]
     },
@@ -826,59 +722,59 @@
       "storyCount": 10,
       "stories": [
         {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Russia, Ukraine agree to Trump-mediated holiday ceasefires"
-        },
-        {
-          "link": "https://www.dw.com/en/el-niño-has-hit-hard-from-california-to-the-amazon-and-it-s-not-over/a-80191976?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "El Niño has hit hard from California to the Amazon — and it's not over"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Maryland declares State of Emergency over cyberattacks"
-        },
-        {
-          "link": "https://www.dw.com/en/india-news-modi-s-toronto-rally-draws-thousands-also-protesters/live-80206533?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "India news: Modi's Toronto rally draws thousands, also protesters"
-        },
-        {
-          "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight"
-        },
-        {
-          "link": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "Ryanair data breach exposes personal details of 500,000 passengers"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Muslim leaders respond to Milwaukee shooting"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+          "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
           "source": "New York Times",
-          "title_en": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand."
+          "title_en": "Explosions at Serbian Plant Kill 11"
         },
         {
-          "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "Senate passes funding bill to avert US government shutdown"
+          "title_en": "Belgium's Prime Minister Resigns After Budget Talks Fail"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Gaza Doctors Deliver Baby After Israeli Strike Kills Pregnant Mother"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Iran Shuts Down Schools and Offices Due to Energy Shortage"
+        },
+        {
+          "link": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "India, Canada Seek to Rebuild Ties After 2023 Killing"
+        },
+        {
+          "link": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Anti-AfD Protests Expected Nationwide in Germany"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+          "source": "New York Times",
+          "title_en": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says"
+        },
+        {
+          "link": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+          "source": "The Guardian",
+          "title_en": "UK’s Nuclear Agency Suspends Operations After Cybersecurity Breach"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
+          "source": "The Guardian",
+          "title_en": "UK Seeks Trump Backing for Major Debt Deal for Poorer Countries"
+        },
+        {
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "source": "NPR",
+          "title_en": "Catalan Separatist Puigdemont Returns to Spain After 9 Years in Exile"
         }
       ],
       "contentHashes": {
-        "ru": "28d47bcfda26ae30b5797df70d85b9d3a140fe6f8d52cbb6326e07188443ae33",
-        "en": "3b715ff5f176810f74cb0ff40ad97bc5602cf90cf040cd8b7759eec51c83bcda"
+        "ru": "a5ff664aadce5d960635947074c4379780c629953561ef5b2200d53a1e53dc28",
+        "en": "d6ac4c62086900610e4177ecdba0059fd60d35539ab258d137c4209effb33aaa"
       }
     }
   }
