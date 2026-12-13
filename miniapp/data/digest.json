@@ -1,251 +1,299 @@
 {
-  "generatedAt": "2026-12-12T18:02:38.382Z",
-  "date": "2026-12-12",
-  "slot": "evening",
-  "periodHours": 11.97583611111111,
+  "generatedAt": "2026-12-13T06:02:54.175Z",
+  "date": "2026-12-13",
+  "slot": "morning",
+  "periodHours": 11.980201666666666,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 10 коротких новостей.",
-    "en": "The latest major world events in 10 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 13 коротких новостей.",
+    "en": "The latest major world events in 13 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
-      "source": "New York Times",
+      "link": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Взрывы на заводе в Сербии унесли жизни 11 человек",
-        "en": "Explosions at Serbian Plant Kill 11"
+        "ru": "Гаити эвакуирует тысячи из города рядом с столицей в борьбе с бандами",
+        "en": "Haiti evacuates thousands from city near capital as forces battle gangs"
       },
       "summary": {
-        "ru": "В результате серии взрывов на заводе под Белградом более 100 человек были госпитализированы.",
-        "en": "A series of blasts at a plant outside Belgrade has left at least 11 dead and over 100 hospitalized."
+        "ru": "Массовая эвакуация началась через несколько дней после того, как войска из Сальвадора высадились в Карфуре, чтобы изгнать банды, контролирующие город.",
+        "en": "The mass exodus began days after troops from El Salvador landed in Carrefour to oust gangs controlling the city."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "В Гаити началась массовая эвакуация жителей из города Карфур, расположенного недалеко от столицы, в связи с нарастающим насилием со стороны банд. Эвакуация произошла всего через несколько дней после того, как войска из Сальвадора прибыли в регион с целью изгнания банд, контролирующих город.\n\nМестные власти призывают жителей покинуть опасные районы, так как бандитские группировки продолжают угрожать безопасности граждан. Эвакуация затрагивает тысячи людей, которые стремятся найти более безопасные места для жизни.\n\nСитуация в Гаити остается напряженной, и международные силы пытаются стабилизировать обстановку, однако насилие продолжает оставаться серьезной проблемой для местного населения.",
+        "en": "In Haiti, a mass evacuation of residents from the city of Carrefour, located near the capital, has begun due to escalating gang violence. The evacuation comes just days after troops from El Salvador arrived in the region to oust the gangs controlling the city.\n\nLocal authorities are urging residents to leave dangerous areas as gang groups continue to threaten the safety of citizens. The evacuation affects thousands of people who are seeking safer places to live.\n\nThe situation in Haiti remains tense, and international forces are attempting to stabilize the environment; however, violence continues to pose a significant problem for the local population."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Gaiti-ehvakuiruet-tysyachi-iz-goroda-ryadom-s-stolicej-v-borbe-s-bandami-12-13",
+        "en": "https://telegra.ph/Haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs-12-13"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Взрыв на заводе по производству взрывчатых веществ в Сербии убивает 11 человек и ранит более 1,700",
+        "en": "Blast at Serbia explosives factory kills 11 and injures more than 1,700"
+      },
+      "summary": {
+        "ru": "Сейсмологическая служба страны зафиксировала более 10 взрывов в течение 15 минут в этом районе.",
+        "en": "The country's Seismological Survey recorded more than 10 detonations within a 15-minute time span in the area."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "В результате серии взрывов на заводе под Белградом погибли по меньшей мере 11 человек, а более 100 были госпитализированы. Взрывы произошли на заводе, который занимается производством взрывчатых веществ, и вызвали значительные разрушения на территории предприятия.\n\nМестные власти и службы экстренной помощи работают на месте происшествия, оказывая помощь пострадавшим и проводя спасательные операции. Ситуация остается напряженной, и ожидается, что число жертв может увеличиться.\n\nСледственные органы начали расследование причин взрывов, чтобы выяснить, что именно привело к этой трагедии.",
-        "en": "A series of blasts at a plant outside Belgrade has left at least 11 dead and over 100 hospitalized. The explosions occurred at a facility that produces explosives, causing significant damage to the site.\n\nLocal authorities and emergency services are on the scene, assisting the injured and conducting rescue operations. The situation remains tense, and the number of casualties may rise.\n\nInvestigative authorities have launched an inquiry into the causes of the explosions to determine what led to this tragedy."
+        "ru": "На заводе по производству взрывчатых веществ в Сербии произошел мощный взрыв, в результате которого погибли 11 человек и более 1700 получили ранения. Сейсмологическая служба страны зафиксировала более 10 взрывов в течение 15 минут в этом районе, что указывает на серьезность инцидента.\n\nМестные власти начали расследование, чтобы выяснить причины взрывов и оценить ущерб. Сообщается, что многие пострадавшие находятся в критическом состоянии, и медицинские службы работают на пределе своих возможностей.\n\nЭтот инцидент подчеркивает необходимость усиления мер безопасности на подобных производствах, чтобы предотвратить подобные трагедии в будущем.",
+        "en": "A powerful explosion at an explosives factory in Serbia has resulted in the deaths of 11 people and injuries to over 1,700. The country's Seismological Survey recorded more than 10 detonations within a 15-minute time span in the area, indicating the severity of the incident.\n\nLocal authorities have launched an investigation to determine the causes of the explosions and assess the damage. Many of the injured are reported to be in critical condition, and medical services are operating at full capacity.\n\nThis incident highlights the need for enhanced safety measures at such facilities to prevent similar tragedies in the future."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Vzryvy-na-zavode-v-Serbii-unesli-zhizni-11-chelovek-12-12",
-        "en": "https://telegra.ph/Explosions-at-Serbian-Plant-Kill-11-12-12"
+        "ru": "https://telegra.ph/Vzryv-na-zavode-po-proizvodstvu-vzryvchatyh-veshchestv-v-Serbii-ubivaet-11-chelovek-i-ranit-bolee-1700-12-13",
+        "en": "https://telegra.ph/Blast-at-Serbia-explosives-factory-kills-11-and-injures-more-than-1700-12-13-2"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Премьер-министр Бельгии подал в отставку после неудачных бюджетных переговоров",
-        "en": "Belgium's Prime Minister Resigns After Budget Talks Fail"
-      },
-      "summary": {
-        "ru": "Барт Де Вевер ушел в отставку после месяцев неудачных переговоров по бюджету страны.",
-        "en": "Bart De Wever has resigned after months of failed negotiations over Belgium's budget."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Премьер-министр Барт Де Вевер подал в отставку после месяцев неудачных переговоров по бюджету Бельгии. Его уход стал результатом неспособности достичь соглашения о сокращении расходов, что привело к политическому кризису в стране.\n\nОтставка Де Вевера вызывает обеспокоенность среди граждан, так как правительство сталкивается с серьезными экономическими вызовами. Политические партии теперь должны будут найти способ сформировать новое правительство или продолжить переговоры.\n\nКороль Бельгии принял отставку премьер-министра, что ставит страну в сложное положение в условиях растущих экономических трудностей.",
-        "en": "Prime Minister Bart De Wever has resigned after months of failed negotiations over Belgium's budget. His departure comes as a result of the inability to reach an agreement on cost-cutting measures, leading to a political crisis in the country.\n\nDe Wever's resignation raises concerns among citizens as the government faces significant economic challenges. Political parties will now need to find a way to form a new government or continue negotiations.\n\nThe King of Belgium has accepted the prime minister's resignation, placing the country in a difficult position amid growing economic difficulties."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Premer-ministr-Belgii-podal-v-otstavku-posle-neudachnyh-byudzhetnyh-peregovorov-12-12",
-        "en": "https://telegra.ph/Belgiums-Prime-Minister-Resigns-After-Budget-Talks-Fail-12-12"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Врачи Газы спасли новорожденного после удара Израиля, убившего беременную мать",
-        "en": "Gaza Doctors Deliver Baby After Israeli Strike Kills Pregnant Mother"
-      },
-      "summary": {
-        "ru": "Новорожденный был доставлен с помощью экстренного кесарева сечения после того, как его мать и отец были убиты.",
-        "en": "A Palestinian baby was delivered via emergency caesarean section after his pregnant mother and father were killed."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "В Газе врачи провели экстренное кесарево сечение, чтобы спасти новорожденного, чья мать была убита в результате израильского удара. Этот трагический инцидент подчеркивает гуманитарные последствия конфликта в регионе.\n\nСемья новорожденного пережила ужасную утрату, и врачи делают все возможное, чтобы обеспечить уход за ребенком. Этот случай стал символом страданий, которые испытывают многие семьи в Газе в условиях продолжающегося насилия.\n\nМеждународное сообщество продолжает призывать к прекращению огня и мирным переговорам, чтобы предотвратить дальнейшие трагедии.",
-        "en": "In Gaza, doctors performed an emergency caesarean section to save a newborn whose mother was killed in an Israeli strike. This tragic incident highlights the humanitarian consequences of the ongoing conflict in the region.\n\nThe newborn's family has suffered a horrific loss, and doctors are doing everything possible to provide care for the child. This case has become a symbol of the suffering experienced by many families in Gaza amid the ongoing violence.\n\nThe international community continues to call for a ceasefire and peaceful negotiations to prevent further tragedies."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Vrachi-Gazy-spasli-novorozhdennogo-posle-udara-Izrailya-ubivshego-beremennuyu-mat-12-12",
-        "en": "https://telegra.ph/Gaza-Doctors-Deliver-Baby-After-Israeli-Strike-Kills-Pregnant-Mother-12-12"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Иран закрывает школы и офисы из-за нехватки энергии",
-        "en": "Iran Shuts Down Schools and Offices Due to Energy Shortage"
-      },
-      "summary": {
-        "ru": "В Иране закрыли школы и государственные учреждения во второй раз за неделю.",
-        "en": "Authorities in Iran have closed schools and government offices for the second time in a week due to energy shortages."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      },
-      "longBody": {
-        "ru": "В Иране власти закрыли школы и государственные учреждения во второй раз за неделю из-за нехватки энергии. Эти меры были приняты в ответ на продолжающиеся проблемы с электроснабжением, которые затрагивают различные регионы страны.\n\nЗакрытие учреждений создает дополнительные трудности для граждан, которые уже сталкиваются с экономическими проблемами. Власти призывают население к экономии электроэнергии и предупреждают о возможных дальнейших отключениях.\n\nСитуация с энергоснабжением в Иране остается критической, и власти ищут пути решения проблемы.",
-        "en": "In Iran, authorities have closed schools and government offices for the second time in a week due to energy shortages. These measures have been taken in response to ongoing power supply issues affecting various regions of the country.\n\nThe closure of institutions adds to the difficulties faced by citizens who are already dealing with economic challenges. Authorities are urging the public to conserve electricity and warning of potential further outages.\n\nThe energy supply situation in Iran remains critical, and authorities are seeking solutions to the problem."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Iran-zakryvaet-shkoly-i-ofisy-iz-za-nehvatki-ehnergii-12-12",
-        "en": "https://telegra.ph/Iran-Shuts-Down-Schools-and-Offices-Due-to-Energy-Shortage-12-12"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Индия и Канада стремятся восстановить отношения после убийства в 2023 году",
-        "en": "India, Canada Seek to Rebuild Ties After 2023 Killing"
-      },
-      "summary": {
-        "ru": "Визит премьер-министра Индии Нарендры Моди в Канаду сигнализирует о попытке восстановить отношения между двумя правительствами.",
-        "en": "Indian Prime Minister Narendra Modi's visit to Canada indicates an effort to reset ties after the 2023 killing of a Sikh separatist."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Визит премьер-министра Индии Нарендры Моди в Канаду сигнализирует о попытке восстановить отношения между двумя правительствами после убийства сикхского сепаратиста в 2023 году. Этот инцидент вызвал напряженность и обеспокоенность в Канаде по поводу безопасности.\n\nМоди и канадские чиновники обсуждают пути улучшения двусторонних отношений, несмотря на существующие разногласия. Ожидается, что переговоры помогут снизить напряженность и восстановить доверие между странами.\n\nТем не менее, некоторые группы в Канаде выражают недовольство и опасения по поводу попыток сближения с Индией.",
-        "en": "Indian Prime Minister Narendra Modi's visit to Canada indicates an effort to reset ties between the two governments after the 2023 killing of a Sikh separatist. This incident raised tensions and security concerns in Canada.\n\nModi and Canadian officials are discussing ways to improve bilateral relations despite existing disagreements. The negotiations are expected to help ease tensions and rebuild trust between the countries.\n\nHowever, some groups in Canada express dissatisfaction and concerns regarding the attempts to reconcile with India."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Indiya-i-Kanada-stremyatsya-vosstanovit-otnosheniya-posle-ubijstva-v-2023-godu-12-12",
-        "en": "https://telegra.ph/India-Canada-Seek-to-Rebuild-Ties-After-2023-Killing-12-12"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/germany-news-anti-afd-protests-expected-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "В Германии ожидаются анти-АФД протесты по всей стране",
-        "en": "Anti-AfD Protests Expected Nationwide in Germany"
-      },
-      "summary": {
-        "ru": "Массовые протесты ожидаются после выборов правого премьера в восточной земле Саксония-Анхальт.",
-        "en": "Mass protests are anticipated nationwide after a far-right premier was elected in Saxony-Anhalt."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      },
-      "longBody": {
-        "ru": "В Германии ожидаются массовые протесты после выборов правого премьера в восточной земле Саксония-Анхальт. Эти выборы вызвали общественное беспокойство и протесты против правых политических сил.\n\nПротестующие выражают недовольство по поводу политики нового премьера и опасаются, что это может привести к росту экстремизма. Ожидается, что акции протеста пройдут в различных городах страны.\n\nПравоохранительные органы готовятся к возможным столкновениям и обеспечению безопасности во время протестов.",
-        "en": "Mass protests are anticipated nationwide after a far-right premier was elected in Saxony-Anhalt. These elections have raised public concern and protests against right-wing political forces.\n\nProtesters are expressing dissatisfaction with the new premier's policies and fear that this could lead to a rise in extremism. Protests are expected to take place in various cities across the country.\n\nLaw enforcement agencies are preparing for potential clashes and ensuring safety during the protests."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/V-Germanii-ozhidayutsya-anti-AFD-protesty-po-vsej-strane-12-12",
-        "en": "https://telegra.ph/Anti-AfD-Protests-Expected-Nationwide-in-Germany-12-12"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
       "source": "New York Times",
       "title": {
-        "ru": "Удар по тюрьме в Йемене убил более 50 человек, сообщает министерство здравоохранения Хуситов",
-        "en": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says"
+        "ru": "Тысячи откликнулись на призыв Нетаньяху протестовать против нового правительства Израиля",
+        "en": "Thousands heed Netanyahu’s call to protest Israel’s new government"
       },
       "summary": {
-        "ru": "Хуситы обвинили Саудовскую Аравию в смертельной атаке, произошедшей через несколько дней после удара по небоскребу в Эр-Рияде.",
-        "en": "The Houthis blamed Saudi Arabia for a deadly strike on a prison that killed more than 50."
+        "ru": "Сторонники бывшего премьер-министра Биньямина Нетаньяху столкнулись с полицией в Тель-Авиве и скандировали антиарабские лозунги.",
+        "en": "Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans."
       },
       "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
+        "ru": "Политика",
+        "en": "Politics"
       },
       "longBody": {
-        "ru": "Хуситы обвинили Саудовскую Аравию в смертельной атаке на тюрьму, в результате которой погибли более 50 человек. Эта атака произошла всего через несколько дней после того, как хуситы нанесли удар по небоскребу в Эр-Рияде.\n\nСитуация в Йемене продолжает оставаться напряженной, и обе стороны конфликта обвиняют друг друга в эскалации насилия. Международное сообщество выражает обеспокоенность по поводу гуманитарной ситуации в стране.\n\nОжидается, что инциденты приведут к дальнейшему ухудшению отношений между сторонами конфликта и усложнят усилия по мирному разрешению ситуации.",
-        "en": "The Houthis blamed Saudi Arabia for a deadly strike on a prison that killed more than 50. This attack occurred just days after the Houthis struck a skyscraper in Riyadh.\n\nThe situation in Yemen remains tense, with both sides of the conflict accusing each other of escalating violence. The international community expresses concern over the humanitarian situation in the country.\n\nThese incidents are expected to further deteriorate relations between the conflicting parties and complicate efforts for a peaceful resolution."
+        "ru": "Тысячи сторонников бывшего премьер-министра Израиля Биньямина Нетаньяху вышли на улицы Тель-Авива, протестуя против нового правительства. Протестующие столкнулись с полицией и скандировали антиарабские лозунги, что привлекло внимание к растущему политическому напряжению в стране.\n\nСитуация в Израиле остается напряженной, так как протесты становятся все более частыми. Сторонники Нетаньяху выражают недовольство действиями нового правительства и требуют изменений.\n\nЭти события подчеркивают глубокие расколы в израильском обществе и необходимость диалога между различными политическими группами.",
+        "en": "Thousands of supporters of former Israeli Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv to protest against the new government. Protesters clashed with police and shouted anti-Arab slogans, drawing attention to the growing political tension in the country.\n\nThe situation in Israel remains tense as protests become increasingly frequent. Netanyahu's supporters express dissatisfaction with the actions of the new government and demand change.\n\nThese events highlight the deep divisions within Israeli society and the need for dialogue among various political groups."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Udar-po-tyurme-v-Jemene-ubil-bolee-50-chelovek-soobshchaet-ministerstvo-zdravoohraneniya-Husitov-12-12",
-        "en": "https://telegra.ph/Strike-on-Yemen-Prison-Kills-More-Than-50-Houthi-Health-Ministry-Says-12-12"
+        "ru": "https://telegra.ph/Tysyachi-otkliknulis-na-prizyv-Netanyahu-protestovat-protiv-novogo-pravitelstva-Izrailya-12-13",
+        "en": "https://telegra.ph/Thousands-heed-Netanyahus-call-to-protest-Israels-new-government-12-13-2"
       }
     },
     {
-      "link": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
-      "source": "The Guardian",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "title": {
-        "ru": "Ядерное агентство Великобритании приостановило операции после кибератаки",
-        "en": "UK’s Nuclear Agency Suspends Operations After Cybersecurity Breach"
+        "ru": "Семья убитого шеф-повара Лян Цзе Цая призывает к единству на митингах в его честь по всей США",
+        "en": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US"
       },
       "summary": {
-        "ru": "Агентство ядерной энергии Великобритании подтвердило инцидент, который вынудил его приостановить ряд операций.",
-        "en": "The UK Atomic Energy Authority confirmed a cybersecurity breach, forcing it to suspend various operations."
+        "ru": "В субботу прошло более 100 митингов как минимум в 84 городах, где протестующие требовали ответственности за убийство \"Джеки\" и улучшения общественной безопасности.",
+        "en": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety."
       },
       "category": {
-        "ru": "Технологии",
-        "en": "Technology"
+        "ru": "Общество",
+        "en": "Society"
       },
       "longBody": {
-        "ru": "Агентство ядерной энергии Великобритании подтвердило инцидент с кибербезопасностью, который вынудил его приостановить ряд операций. Это событие стало частью более широкого спектра кибератак на государственные и частные структуры в стране.\n\nАгентство закрыло некоторые свои услуги Microsoft в качестве меры предосторожности и проводит расследование инцидента. Подробности о причине и возможных злоумышленниках пока не раскрыты.\n\nДанный инцидент подчеркивает важность кибербезопасности в современных условиях и необходимость защиты критически важных инфраструктур.",
-        "en": "The UK Atomic Energy Authority confirmed a cybersecurity breach that forced it to suspend various operations. This incident is part of a broader wave of cyber-attacks on government and private entities in the country.\n\nThe authority has closed some of its Microsoft services as a precautionary measure and is investigating the incident. Details regarding the cause and potential perpetrators have not yet been disclosed.\n\nThis incident highlights the importance of cybersecurity in modern times and the need to protect critical infrastructure."
+        "ru": "В США прошли более 100 митингов в честь убитого шеф-повара Лянь Цзэ Цая, известного как \"Джеки\". Протестующие в как минимум 84 городах требовали ответственности за его убийство и улучшения общественной безопасности.\n\nСемья Лянь призывает к единству и справедливости, подчеркивая важность общественной безопасности для всех. Митинги стали выражением горя и гнева по поводу насилия, с которым сталкиваются иммигранты.\n\nЭти события подчеркивают необходимость более широких мер по обеспечению безопасности и справедливости для всех граждан, независимо от их происхождения.",
+        "en": "In the United States, more than 100 rallies were held in honor of slain chef Liang Jie Cai, known as \"Jacky.\" Protesters in at least 84 cities demanded accountability for his killing and better public safety.\n\nLiang's family is calling for unity and justice, emphasizing the importance of public safety for all. The rallies have become an expression of grief and anger over the violence faced by immigrants.\n\nThese events highlight the need for broader measures to ensure safety and justice for all citizens, regardless of their background."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/YAdernoe-agentstvo-Velikobritanii-priostanovilo-operacii-posle-kiberataki-12-12",
-        "en": "https://telegra.ph/UKs-Nuclear-Agency-Suspends-Operations-After-Cybersecurity-Breach-12-12"
+        "ru": "https://telegra.ph/Semya-ubitogo-shef-povara-Lyan-Cze-Caya-prizyvaet-k-edinstvu-na-mitingah-v-ego-chest-po-vsej-SSHA-12-13",
+        "en": "https://telegra.ph/Family-of-slain-chef-Liang-Jie-Cai-calls-for-unity-as-rallies-honour-him-across-US-12-13-3"
       }
     },
     {
-      "link": "https://www.theguardian.com/world/2026/dec/12/uk-seeks-trump-backing-for-major-debt-deal-for-poorer-countries",
-      "source": "The Guardian",
+      "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "source": "New York Times",
       "title": {
-        "ru": "Великобритания ищет поддержку Трампа для крупной сделки по долгам для бедных стран",
-        "en": "UK Seeks Trump Backing for Major Debt Deal for Poorer Countries"
+        "ru": "Канада и Индия достигли обширного торгового соглашения",
+        "en": "Canada and India reach sweeping trade deal"
       },
       "summary": {
-        "ru": "Старшие чиновники казначейства посетили Вашингтон, чтобы обсудить предложения по сделке для бедных стран.",
-        "en": "Senior Treasury officials traveled to Washington to discuss a major debt deal for poorer countries."
+        "ru": "Премьер-министр Канады Марк Карни заявил, что это \"историческое\" соглашение снизит или отменит тарифы на 95 процентов взаимной торговли.",
+        "en": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade."
       },
       "category": {
         "ru": "Экономика",
         "en": "Economy"
       },
       "longBody": {
-        "ru": "Старшие чиновники казначейства Великобритании посетили Вашингтон для обсуждения предложений по крупной сделке по долговым обязательствам для бедных стран. Эта инициатива разрабатывается при участии бывшего премьер-министра Гордона Брауна в рамках его роли специального посланника.\n\nЦелью поездки является привлечение поддержки администрации Трампа для реализации данной сделки. Ожидается, что она поможет облегчить долговое бремя для наименее обеспеченных стран.\n\nДанная инициатива подчеркивает важность международного сотрудничества в решении глобальных экономических проблем.",
-        "en": "Senior Treasury officials traveled to Washington to discuss proposals for a major debt deal for poorer countries. This initiative is being developed with the involvement of former Prime Minister Gordon Brown in his role as special envoy.\n\nThe purpose of the trip is to garner support from the Trump administration for the implementation of this deal. It is expected to help alleviate the debt burden for the least developed countries.\n\nThis initiative underscores the importance of international cooperation in addressing global economic challenges."
+        "ru": "Канада и Индия достигли исторического торгового соглашения, которое, по словам премьер-министра Канады Марка Карни, снизит или отменит тарифы на 95 процентов взаимной торговли. Это соглашение открывает новые возможности для бизнеса и укрепляет экономические связи между двумя странами.\n\nОжидается, что соглашение окажет положительное влияние на экономику обеих стран, способствуя увеличению объемов торговли и инвестиций. Премьер-министр отметил важность этого шага для будущего экономического сотрудничества.\n\nСоглашение также подчеркивает растущее значение Индии как торгового партнера для Канады в условиях глобальных экономических изменений.",
+        "en": "Canada and India have reached a historic trade agreement that, according to Canadian Prime Minister Mark Carney, will decrease or remove tariffs on 95 percent of mutual trade. This agreement opens new opportunities for business and strengthens economic ties between the two countries.\n\nThe agreement is expected to have a positive impact on the economies of both nations, facilitating increased trade and investment. The Prime Minister highlighted the importance of this step for the future of economic cooperation.\n\nThe agreement also underscores India's growing significance as a trading partner for Canada amid global economic changes."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Velikobritaniya-ishchet-podderzhku-Trampa-dlya-krupnoj-sdelki-po-dolgam-dlya-bednyh-stran-12-12",
-        "en": "https://telegra.ph/UK-Seeks-Trump-Backing-for-Major-Debt-Deal-for-Poorer-Countries-12-12"
+        "ru": "https://telegra.ph/Kanada-i-Indiya-dostigli-obshirnogo-torgovogo-soglasheniya-12-13",
+        "en": "https://telegra.ph/Canada-and-India-reach-sweeping-trade-deal-12-13-2"
       }
     },
     {
-      "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-      "source": "NPR",
+      "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "source": "The Guardian",
       "title": {
-        "ru": "Каталонский сепаратист Пучдемон вернулся в Испанию после 9 лет в самовольной ссылке",
-        "en": "Catalan Separatist Puigdemont Returns to Spain After 9 Years in Exile"
+        "ru": "Энтони Альбанезе говорит бизнесменам в области ИИ, что они должны быть решением кибератак, а не \"ускорителем\"",
+        "en": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’"
       },
       "summary": {
-        "ru": "Пучдемон, 63 года, был беглецом от испанского правосудия до недавнего времени.",
-        "en": "Puigdemont, 63, had been a fugitive from Spanish justice until recently."
+        "ru": "Премьер-министр прибыл в Майами на саммит G20, который проводит президент США Дональд Трамп, и скажет, что их компании должны \"быть решением, а не ускорителем\" для глобальной волны кибератак.",
+        "en": "Prime Minister lands in Miami for the G20 hosted by US president Donald Trump and will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Премьер-министр Австралии Энтони Албанезе прибыл в Майами на саммит G20, где он призовет бизнесменов в области ИТ быть \"решением, а не ускорителем\" для глобальной волны кибератак. Он подчеркнет важность ответственности компаний в свете растущих угроз кибербезопасности.\n\nНа саммите будут обсуждаться ключевые вопросы, касающиеся мировой экономики и безопасности, и Албанезе ожидает, что лидеры стран G20 найдут совместные решения для борьбы с киберугрозами.\n\nЭти обсуждения подчеркивают необходимость международного сотрудничества в области кибербезопасности и защиты данных.",
+        "en": "Australian Prime Minister Anthony Albanese has arrived in Miami for the G20 summit, where he will urge tech business leaders to be “a solution, not an accelerant” to the global wave of cyber-attacks. He will emphasize the importance of corporate responsibility in light of growing cybersecurity threats.\n\nKey issues concerning the global economy and security will be discussed at the summit, and Albanese expects G20 leaders to find collaborative solutions to combat cyber threats.\n\nThese discussions highlight the need for international cooperation in cybersecurity and data protection."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/EHntoni-Albaneze-govorit-biznesmenam-v-oblasti-II-chto-oni-dolzhny-byt-resheniem-kiberatak-a-ne-uskoritelem-12-13",
+        "en": "https://telegra.ph/Anthony-Albanese-tells-AI-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant-12-13"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Саммит G20: США снижают ожидания от ужина Трампа и Си",
+        "en": "G20 summit: US downplays expectations for Trump-Xi dinner"
+      },
+      "summary": {
+        "ru": "Дональд Трамп и Си Цзиньпин встретятся в четвертый раз в этом году во вторник после саммита G20 в Майами.",
+        "en": "Donald Trump and Xi Jinping are set to meet for the fourth time this year on Tuesday after the G20 summit in Miami."
+      },
+      "category": {
+        "ru": "Мир",
+        "en": "World"
+      },
+      "longBody": {
+        "ru": "После саммита G20 в Майами Дональд Трамп и Си Цзиньпин встретятся в четвертый раз в этом году. Ожидается, что встреча пройдет во вторник и станет важным событием в контексте международных отношений между США и Китаем.\n\nСитуация вокруг встречи остается неопределенной, и эксперты подчеркивают, что она может повлиять на будущие переговоры по различным вопросам, включая торговлю и безопасность. Кроме того, Владимир Путин, президент России, ожидается, что присоединится к обсуждениям G20 в виртуальном формате.\n\nЭта встреча подчеркивает важность диалога между мировыми державами в условиях глобальных вызовов.",
+        "en": "After the G20 summit in Miami, Donald Trump and Xi Jinping are set to meet for the fourth time this year. The meeting is expected to take place on Tuesday and will be a significant event in the context of international relations between the US and China.\n\nThe situation surrounding the meeting remains uncertain, and experts emphasize that it could impact future negotiations on various issues, including trade and security. Additionally, Russian President Vladimir Putin is expected to join the G20 discussions virtually.\n\nThis meeting underscores the importance of dialogue among world powers in the face of global challenges."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Sammit-G20-SSHA-snizhayut-ozhidaniya-ot-uzhina-Trampa-i-Si-12-13",
+        "en": "https://telegra.ph/G20-summit-US-downplays-expectations-for-Trump-Xi-dinner-12-13-2"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Австралия: Два человека погибли, трое в критическом состоянии после музыкального фестиваля в Сиднее",
+        "en": "Australia: Two dead, three critical after Sydney music festival"
+      },
+      "summary": {
+        "ru": "Все пятеро посетили музыкальный фестиваль Epik в Сиднее, где полиция изъяла МДМА, кокаин и другие наркотики вне площадки.",
+        "en": "All five had attended the Epik music festival in Sydney, where police seized MDMA, cocaine and other illicit drugs outside the venue."
+      },
+      "category": {
+        "ru": "Здоровье",
+        "en": "Health"
+      },
+      "longBody": {
+        "ru": "На музыкальном фестивале Epik в Сиднее произошла трагедия, в результате которой два человека погибли, а трое находятся в критическом состоянии. Все пятеро пострадавших посетили фестиваль, где полиция изъяла МДМА, кокаин и другие наркотики вне площадки.\n\nИнцидент вызывает серьезные вопросы о безопасности на массовых мероприятиях и о том, как можно предотвратить подобные трагедии в будущем. Местные власти начали расследование, чтобы выяснить обстоятельства произошедшего.\n\nФестиваль привлек большое количество людей, и трагедия стала шоком для сообщества, подчеркивая необходимость более строгих мер безопасности на подобных мероприятиях.",
+        "en": "A tragedy occurred at the Epik music festival in Sydney, resulting in two deaths and three individuals in critical condition. All five affected had attended the festival, where police seized MDMA, cocaine, and other illicit drugs outside the venue.\n\nThe incident raises serious questions about safety at large events and how to prevent similar tragedies in the future. Local authorities have launched an investigation to determine the circumstances surrounding the incident.\n\nThe festival attracted a large crowd, and the tragedy has shocked the community, highlighting the need for stricter safety measures at such events."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Avstraliya-Dva-cheloveka-pogibli-troe-v-kriticheskom-sostoyanii-posle-muzykalnogo-festivalya-v-Sidnee-12-13",
+        "en": "https://telegra.ph/Australia-Two-dead-three-critical-after-Sydney-music-festival-12-13"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Мэр правой партии Франции проведет первый крупный предвыборный митинг",
+        "en": "French right-wing mayor to hold first major presidential campaign rally"
+      },
+      "summary": {
+        "ru": "Мэр Канн Дэвид Лиснар позиционирует себя как альтернативу крайне правой Ле Пен и радикально левой Меленшону.",
+        "en": "Cannes Mayor David Lisnard positions himself as an alternative to the far-right Le Pen and the hard-left Melenchon."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "Карлес Пучдемон, 63 года, вернулся в Испанию после девяти лет в изгнании. Он был беглецом от испанского правосудия с 2017 года, когда покинул страну после референдума о независимости Каталонии, который был признан неконституционным.\n\nВозвращение Пучдемона может повлиять на политическую ситуацию в Испании, так как он продолжает оставаться ключевой фигурой в движении за независимость Каталонии. Его действия и возможные последствия будут внимательно отслеживаться как местными, так и международными наблюдателями.\n\nПолитические партии в Испании уже начали обсуждение возможных шагов в ответ на его возвращение.",
-        "en": "Carles Puigdemont, 63, has returned to Spain after nine years in exile. He had been a fugitive from Spanish justice since 2017 when he fled the country following the independence referendum in Catalonia, which was declared unconstitutional.\n\nPuigdemont's return could impact the political situation in Spain, as he remains a key figure in the Catalan independence movement. His actions and the potential consequences will be closely monitored by both local and international observers.\n\nPolitical parties in Spain have already begun discussing possible steps in response to his return."
+        "ru": "Мэр Канн Дэвид Лиснар готовится провести свой первый крупный предвыборный митинг в рамках президентской кампании. Он позиционирует себя как альтернативу крайне правой Марин Ле Пен и радикально левой Жан-Люку Меленшону, стремясь привлечь избирателей, недовольных существующими политическими партиями.\n\nЛиснар намерен представить свои идеи и видение будущего страны, акцентируя внимание на необходимости объединения и поиска компромиссов в политике. Его кампания может стать важным моментом в предстоящих выборах, учитывая растущие настроения среди избирателей.\n\nЭти события подчеркивают динамичную политическую обстановку во Франции и важность новых голосов в политическом процессе.",
+        "en": "Cannes Mayor David Lisnard is preparing to hold his first major presidential campaign rally. He positions himself as an alternative to the far-right Marine Le Pen and the hard-left Jean-Luc Mélenchon, aiming to attract voters dissatisfied with existing political parties.\n\nLisnard intends to present his ideas and vision for the country's future, emphasizing the need for unity and compromise in politics. His campaign could become a significant moment in the upcoming elections, given the rising sentiments among voters.\n\nThese events highlight the dynamic political landscape in France and the importance of new voices in the political process."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Katalonskij-separatist-Puchdemon-vernulsya-v-Ispaniyu-posle-9-let-v-samovolnoj-ssylke-12-12",
-        "en": "https://telegra.ph/Catalan-Separatist-Puigdemont-Returns-to-Spain-After-9-Years-in-Exile-12-12"
+        "ru": "https://telegra.ph/Mehr-pravoj-partii-Francii-provedet-pervyj-krupnyj-predvybornyj-miting-12-13",
+        "en": "https://telegra.ph/French-right-wing-mayor-to-hold-first-major-presidential-campaign-rally-12-13"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Трамп называет стрельбу в мечети в Милуоки «ужасной вещью»",
+        "en": "Trump says Milwaukee mosque shooting ‘terrible thing’"
+      },
+      "summary": {
+        "ru": "Столкновение произошло у Исламского центра Дауа, когда правый влиятель проехал мимо протестующих, осуждающих смертельную атаку.",
+        "en": "Clash occurs outside Islamic Dawah Center when far-right influencer drives past protesters who denounce fatal attack."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      },
+      "longBody": {
+        "ru": "Дональд Трамп прокомментировал стрельбу в мечети в Милуоки, назвав это \"ужасным событием\". Инцидент произошел у Исламского центра Дауа, когда правый влиятель проехал мимо протестующих, осуждающих атаку.\n\nСтолкновение между протестующими и сторонниками правых взглядов привлекло внимание к растущему насилию и напряженности в обществе. Трамп осудил насилие и призвал к единству в ответ на такие трагедии.\n\nЭтот инцидент подчеркивает необходимость борьбы с ненавистью и насилием в обществе, а также важность диалога между различными группами.",
+        "en": "Donald Trump commented on the shooting at a mosque in Milwaukee, calling it a \"terrible thing.\" The incident occurred outside the Islamic Dawah Center when a far-right influencer drove past protesters denouncing the attack.\n\nThe clash between protesters and right-wing supporters drew attention to the rising violence and tension in society. Trump condemned the violence and called for unity in response to such tragedies.\n\nThis incident underscores the need to combat hatred and violence in society, as well as the importance of dialogue among different groups."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Tramp-nazyvaet-strelbu-v-mecheti-v-Miluoki-uzhasnoj-veshchyu-12-13",
+        "en": "https://telegra.ph/Trump-says-Milwaukee-mosque-shooting-terrible-thing-12-13"
+      }
+    },
+    {
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+      "source": "NPR",
+      "title": {
+        "ru": "Россия заявляет, что дипломаты остаются на своем риске в условиях нарастающих атак на Киев",
+        "en": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril"
+      },
+      "summary": {
+        "ru": "Эскалация ракетных и дроновых атак России на Киев сделала жизнь в украинской столице опасной для жителей и дипломатов. Посольства также пострадали от атак.",
+        "en": "Russia's escalating missile and drone strikes on Kyiv have made life dangerous for residents and diplomats, with embassies damaged by attacks."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Серия тепловых волн по всей Австралии вызывает предупреждения о «опасных и угрожающих жизни» условиях",
+        "en": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions"
+      },
+      "summary": {
+        "ru": "Серьезные предупреждения о жаре действуют во всех штатах и территориях материковой Австралии. Температуры ожидаются на 6-15°C выше среднего.",
+        "en": "Severe heat warnings are in place across all mainland states and territories in Australia, with temperatures expected to be 6-15°C above average."
+      },
+      "category": {
+        "ru": "Климат",
+        "en": "Climate"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/environment/2026/dec/13/emu-dad-and-dozens-of-chicks-cross-the-road-remote-western-australia-town",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Почему папа-эму и десятки птенцов пересекли дорогу в этом удаленном австралийском городке?",
+        "en": "Why did the emu dad and dozens of chicks cross the road in this remote Australian town?"
+      },
+      "summary": {
+        "ru": "Жители Денхэма в Западной Австралии привыкли видеть этих птиц, но обязанности этого отца-эму выходят за рамки обычного. Она насчитала около 37 птенцов, выходящих из кустов.",
+        "en": "Denham residents in Western Australia are used to seeing emus, but this father's responsibilities go beyond the norm, with around 37 chicks spotted emerging from the bush."
+      },
+      "category": {
+        "ru": "Культура",
+        "en": "Culture"
       }
     }
   ]
