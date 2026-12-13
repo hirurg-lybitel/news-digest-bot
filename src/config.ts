@@ -2,6 +2,8 @@ import "dotenv/config";
 import { LOCALES, type Locale } from "./locale.js";
 import type { ChannelTarget } from "./types.js";
 
+export const LUNA_MODEL = "gpt-6-luna";
+
 function required(name: string): string {
   const value = process.env[name]?.trim();
   if (!value) {
@@ -41,10 +43,10 @@ export const config = {
 
     return targets;
   },
-  openaiModel: process.env.OPENAI_MODEL?.trim() || "gpt-4o-mini",
+  openaiModel: optional("OPENAI_MODEL") ?? LUNA_MODEL,
   /** Used only to estimate cost in telemetry; override when model pricing changes. */
-  openaiInputUsdPerMillion: Number(process.env.OPENAI_INPUT_USD_PER_MILLION || 0.15),
-  openaiOutputUsdPerMillion: Number(process.env.OPENAI_OUTPUT_USD_PER_MILLION || 0.6),
+  openaiInputUsdPerMillion: Number(process.env.OPENAI_INPUT_USD_PER_MILLION || 0.10),
+  openaiOutputUsdPerMillion: Number(process.env.OPENAI_OUTPUT_USD_PER_MILLION || 0.50),
   /** Stories in Telegram channel posts */
   topN: Number(process.env.DIGEST_TOP_N || 10),
   /** Stories selected by AI and exported to the Mini App */

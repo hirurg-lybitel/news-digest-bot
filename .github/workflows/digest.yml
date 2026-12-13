@@ -44,9 +44,9 @@ jobs:
           TELEGRAM_BOT_USERNAME: ${{ vars.TELEGRAM_BOT_USERNAME }}
           MINI_APP_SHORT_NAME: ${{ vars.MINI_APP_SHORT_NAME }}
           TELEGRAPH_ACCESS_TOKEN: ${{ secrets.TELEGRAPH_ACCESS_TOKEN }}
-          OPENAI_MODEL: gpt-4o-mini
-          OPENAI_INPUT_USD_PER_MILLION: "0.15"
-          OPENAI_OUTPUT_USD_PER_MILLION: "0.60"
+          OPENAI_MODEL: gpt-6-luna
+          OPENAI_INPUT_USD_PER_MILLION: "0.10"
+          OPENAI_OUTPUT_USD_PER_MILLION: "0.50"
           DIGEST_TOP_N: "10"
           MINI_APP_TOP_N: "30"
           DEFAULT_LOOKBACK_HOURS: "12"

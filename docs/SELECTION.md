@@ -78,7 +78,7 @@
 - `snapshot.miniApp` — финальный список Mini App;
 - `snapshot.telegram` — первые 10 историй и SHA-256 хэши RU/EN-постов (без дублирования полного текста).
 
-Стоимость рассчитывается из фактического `usage` ответа OpenAI и ставок `OPENAI_INPUT_USD_PER_MILLION` / `OPENAI_OUTPUT_USD_PER_MILLION`. Это оценка: при изменении тарифа ставки нужно обновить.
+Стоимость рассчитывается из фактического `usage` ответа OpenAI и ставок `OPENAI_INPUT_USD_PER_MILLION` / `OPENAI_OUTPUT_USD_PER_MILLION`. Для GPT-6 Luna бот учитывает чтение из кэша (0,1× входной ставки) и запись в кэш (1,25×), если API передал эти данные. При изменении тарифа ставки нужно обновить.
 
 Коммитится вместе с `miniapp/data/` в том же job.
 
@@ -110,5 +110,5 @@
 | `MINI_APP_TOP_N` | верхняя граница числа новостей в Mini App |
 | `DEFAULT_LOOKBACK_HOURS` | окно при первом запуске |
 | `MAX_LOOKBACK_HOURS` | потолок при пропуске cron |
-| `OPENAI_MODEL` | качество отбора и формулировок |
+| `OPENAI_MODEL` | модель для отбора, кратких текстов и расширенных обзоров. По умолчанию используется `gpt-6-luna` с `reasoning_effort`, равным `none` |
 Критерии отбора задаются в `src/eventSelection.ts`; формат текстов — в `src/storyGeneration.ts`.

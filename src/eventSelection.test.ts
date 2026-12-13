@@ -288,20 +288,20 @@ test("AI cost includes responses later rejected by validation", () => {
       stage: "cluster",
       attempt: 1,
       ok: false,
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       latencyMs: 100,
       usage: { inputTokens: 1_000, outputTokens: 500, totalTokens: 1_500 },
-      estimatedCostUsd: 0.00045,
+      estimatedCostUsd: 0.00035,
       error: "Invalid schema",
     },
     {
       stage: "localize",
       attempt: 1,
       ok: true,
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       latencyMs: 100,
       usage: { inputTokens: 500, outputTokens: 500, totalTokens: 1_000 },
-      estimatedCostUsd: 0.000375,
+      estimatedCostUsd: 0.0003,
     },
   ];
 
@@ -309,5 +309,5 @@ test("AI cost includes responses later rejected by validation", () => {
   assert.equal(cost.complete, true);
   assert.equal(cost.inputTokens, 1_500);
   assert.equal(cost.outputTokens, 1_000);
-  assert.equal(cost.estimatedTotalUsd, 0.000825);
+  assert.equal(cost.estimatedTotalUsd, 0.00065);
 });

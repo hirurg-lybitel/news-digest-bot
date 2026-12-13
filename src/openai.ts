@@ -1,6 +1,7 @@
 import OpenAI from "openai";
 import type { ChatCompletionCreateParamsNonStreaming } from "openai/resources/chat/completions.js";
-import { config } from "./config.js";
+import type { CompletionUsage } from "openai/resources/completions.js";
+import { config, LUNA_MODEL } from "./config.js";
 
 const DEFAULT_PROXY_URL = "https://chatgpt-proxy.gdmn.app/openai";
 
@@ -10,16 +11,14 @@ type ProxyChatResponse = {
     finish_reason?: string | null;
     message?: { content?: string | null };
   }>;
-  usage?: {
-    prompt_tokens?: number;
-    completion_tokens?: number;
-    total_tokens?: number;
-  };
+  usage?: Partial<CompletionUsage>;
   error?: { message?: string };
 };
 
 export type AiUsage = {
   inputTokens: number;
+  cachedInputTokens?: number;
+  cacheWriteTokens?: number;
   outputTokens: number;
   totalTokens: number;
 };
@@ -33,30 +32,30 @@ export type ChatJsonResult = {
   estimatedCostUsd: number | null;
 };
 
-function normalizeUsage(
-  usage:
-    | {
-        prompt_tokens?: number;
-        completion_tokens?: number;
-        total_tokens?: number;
-      }
-    | null
-    | undefined,
-): AiUsage | null {
+function normalizeUsage(usage: ProxyChatResponse["usage"] | null): AiUsage | null {
   if (!usage) return null;
   const inputTokens = usage.prompt_tokens ?? 0;
   const outputTokens = usage.completion_tokens ?? 0;
   return {
     inputTokens,
+    cachedInputTokens: usage.prompt_tokens_details?.cached_tokens,
+    cacheWriteTokens: usage.prompt_tokens_details?.cache_write_tokens,
     outputTokens,
     totalTokens: usage.total_tokens ?? inputTokens + outputTokens,
   };
 }
 
-function estimatedCostUsd(usage: AiUsage | null): number | null {
+function estimatedCostUsd(usage: AiUsage | null, model: string): number | null {
   if (!usage) return null;
+  let weightedInput = usage.inputTokens;
+  if (model === LUNA_MODEL) {
+    // Chat Completions includes both cache reads and writes in prompt_tokens.
+    const { cachedInputTokens = 0, cacheWriteTokens = 0 } = usage;
+    const uncached = usage.inputTokens - cachedInputTokens - cacheWriteTokens;
+    weightedInput = uncached + cachedInputTokens * 0.1 + cacheWriteTokens * 1.25;
+  }
   return (
-    (usage.inputTokens * config.openaiInputUsdPerMillion +
+    (weightedInput * config.openaiInputUsdPerMillion +
       usage.outputTokens * config.openaiOutputUsdPerMillion) /
     1_000_000
   );
@@ -101,7 +100,7 @@ async function chatViaProxy(
     finishReason: body.choices?.[0]?.finish_reason ?? null,
     usage,
     latencyMs: Date.now() - startedAt,
-    estimatedCostUsd: estimatedCostUsd(usage),
+    estimatedCostUsd: estimatedCostUsd(usage, params.model),
   };
 }
 
@@ -122,13 +121,17 @@ async function chatDirect(
     finishReason: completion.choices[0]?.finish_reason ?? null,
     usage,
     latencyMs: Date.now() - startedAt,
-    estimatedCostUsd: estimatedCostUsd(usage),
+    estimatedCostUsd: estimatedCostUsd(usage, params.model),
   };
 }
 
 export async function chatCompletionJson(
   params: ChatCompletionCreateParamsNonStreaming,
 ): Promise<ChatJsonResult> {
+  if (params.model === LUNA_MODEL) {
+    // Luna defaults to medium reasoning, which is incompatible with temperature.
+    params = { ...params, reasoning_effort: "none" };
+  }
   if (config.useOpenAiProxy()) {
     return chatViaProxy(params);
   }

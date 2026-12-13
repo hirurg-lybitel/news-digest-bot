@@ -80,9 +80,11 @@ Requests go through [chatgpt-proxy.gdmn.app](https://chatgpt-proxy.gdmn.app/open
 | `MINI_APP_TOP_N` | `30` | Max Mini App stories (publish fewer if the model/pool yields less) |
 | `DEFAULT_LOOKBACK_HOURS` | `12` | Window on first run (no state file) |
 | `MAX_LOOKBACK_HOURS` | `24` | Cap if a scheduled run was missed |
-| `OPENAI_MODEL` | `gpt-4o-mini` | Model for selection and copy |
-| `OPENAI_INPUT_USD_PER_MILLION` | `0.15` | Input-token rate used for telemetry estimates |
-| `OPENAI_OUTPUT_USD_PER_MILLION` | `0.60` | Output-token rate used for telemetry estimates |
+| `OPENAI_MODEL` | `gpt-6-luna` | Model for event selection, bilingual summaries and longer briefings |
+| `OPENAI_INPUT_USD_PER_MILLION` | `0.10` | Input-token rate used for telemetry estimates |
+| `OPENAI_OUTPUT_USD_PER_MILLION` | `0.50` | Output-token rate used for telemetry estimates |
+
+The bot sets `reasoning_effort` to `none` for [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna) so each stage can keep its own temperature. When the API reports cache usage, the estimate applies Luna's input rate multipliers of 0.1× for reads and 1.25× for writes. If you override the model, update the token rates too.
 
 ## Project layout
 
