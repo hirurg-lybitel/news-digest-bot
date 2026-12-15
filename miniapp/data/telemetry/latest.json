@@ -1,777 +1,775 @@
 {
   "model": "gpt-6-luna",
-  "periodHours": 11.980609722222223,
-  "poolSize": 159,
+  "periodHours": 11.974359722222221,
+  "poolSize": 106,
   "candidateCount": 80,
   "maxStories": 30,
   "telegramTopN": 10,
   "candidates": [
     {
       "index": 1,
-      "title": "Man Who Saved a Bird From Extinction Has Died",
+      "title": "Egypt’s Journalists on Trial",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/science/david-wingate-dead.html"
+      "link": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html"
     },
     {
       "index": 2,
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss"
+      "title": "Divisions Over War in Ukraine Show as Putin Addresses G20 Summit",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit"
     },
     {
       "index": 3,
-      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss"
+      "title": "Graphic texts from Alan Jones were banter between friends, broadcaster’s defence tells court",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/alan-jones-trial-court-text-messages-banter-ntwnfb"
     },
     {
       "index": 4,
-      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
-    },
-    {
-      "index": 5,
-      "title": "Ohio announces state’s first measles death since 1982 amid US outbreak",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak"
-    },
-    {
-      "index": 6,
-      "title": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html"
-    },
-    {
-      "index": 7,
-      "title": "G20 live updates: Putin denies Ukraine invasion in remote remarks as Trump hosts world leaders in Florida",
+      "title": "G20 live updates: world leaders gather at Trump’s Mar-a-lago resort after Ukraine war tensions dominate summit’s opening",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
     },
     {
+      "index": 5,
+      "title": "Colombia plans to extradite four suspects to US over plot against president",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss"
+    },
+    {
+      "index": 6,
+      "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+      "source": "The Block",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359"
+    },
+    {
+      "index": 7,
+      "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss"
+    },
+    {
       "index": 8,
-      "title": "Badenoch claims Burnham not being transparent about dealings with Man City – as it happened",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates"
+      "title": "People displaced by earthquake in northwestern China face freezing temperatures as relief efforts continue",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
     },
     {
       "index": 9,
-      "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324"
+      "title": "Equality watchdog to take no action against Greens over ‘Zionism is racism’ motion",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/politics/2026/dec/15/equality-watchdog-ehrc-to-take-no-action-against-greens-over-zionism-is-racism-policy"
     },
     {
       "index": 10,
-      "title": "UK’s Metropolitan Police arrest senior officers amid corruption probe",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss"
+      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report"
     },
     {
       "index": 11,
-      "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – live",
+      "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html"
+    },
+    {
+      "index": 12,
+      "title": "India and US sign $500bn trade deal",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+    },
+    {
+      "index": 13,
+      "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss"
+    },
+    {
+      "index": 14,
+      "title": "Morocco appoints Zineb Bentahila as first ever ambassador to Israel years after Abraham Accords",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac"
+    },
+    {
+      "index": 15,
+      "title": "91-year-old Greek woman evicted from Athens home by Israeli owner",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss"
+    },
+    {
+      "index": 16,
+      "title": "Venezuela grants amnesty to more than 1,000 detainees",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 17,
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 18,
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 19,
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 20,
+      "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss"
+    },
+    {
+      "index": 21,
+      "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport"
+    },
+    {
+      "index": 22,
+      "title": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft?traffic_source=rss"
+    },
+    {
+      "index": 23,
+      "title": "Entire police department resigns after 70-year-old woman is tasered",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss"
+    },
+    {
+      "index": 24,
+      "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html"
+    },
+    {
+      "index": 25,
+      "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html"
+    },
+    {
+      "index": 26,
+      "title": "The secrets of the ICE spies disguised as activists - podcast",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/news/audio/2026/dec/15/the-secrets-of-the-ice-spies-disguised-as-activists-podcast"
+    },
+    {
+      "index": 27,
+      "title": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants"
+    },
+    {
+      "index": 28,
+      "title": "OpenAI launches AI tool allowing users to control their computer by voice",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
+    },
+    {
+      "index": 29,
+      "title": "Trump Administration Halts Disaster Aid to Minnesota",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html"
+    },
+    {
+      "index": 30,
+      "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss"
+    },
+    {
+      "index": 31,
+      "title": "New Species of Shrew Discovered in Colorado",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/science/colorado-shrew-discovery.html"
+    },
+    {
+      "index": 32,
+      "title": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered"
+    },
+    {
+      "index": 33,
+      "title": "States Sue Federal Regulator Over New Prediction Market Rule",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html"
+    },
+    {
+      "index": 34,
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html"
+    },
+    {
+      "index": 35,
+      "title": "Going days without food: Inside South Sudan’s hunger crisis",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss"
+    },
+    {
+      "index": 36,
+      "title": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html"
+    },
+    {
+      "index": 37,
+      "title": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb"
+    },
+    {
+      "index": 38,
+      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss"
+    },
+    {
+      "index": 39,
+      "title": "First major redesign of euro banknotes revealed",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 40,
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 41,
+      "title": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb"
+    },
+    {
+      "index": 42,
+      "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss"
+    },
+    {
+      "index": 43,
+      "title": "Mexican influencer shot dead during livestream",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss"
+    },
+    {
+      "index": 44,
+      "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss"
+    },
+    {
+      "index": 45,
+      "title": "The Universities Coming Out Ahead Under Trump",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html"
+    },
+    {
+      "index": 46,
+      "title": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 47,
+      "title": "Is US political rhetoric fuelling anti-Muslim violence?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/is-us-political-rhetoric-fuelling-anti-muslim-violence?traffic_source=rss"
+    },
+    {
+      "index": 48,
+      "title": "Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"
+    },
+    {
+      "index": 49,
+      "title": "‘We are devastated’: Texas plaintiffs in Ten Commandments in schools case condemn US supreme court decision – as it happened",
       "source": "The Guardian",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/14/house-farm-bill-vote-nvidia-g20-politics-blog-latest-updates"
     },
     {
-      "index": 12,
-      "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html"
+      "index": 50,
+      "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
     },
     {
-      "index": 13,
+      "index": 51,
+      "title": "Houthis claim dozens killed in Saudi-led strike on prison",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss"
+    },
+    {
+      "index": 52,
+      "title": "How India became the world's 'protest capital'",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 53,
+      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
+    },
+    {
+      "index": 54,
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 55,
+      "title": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss"
+    },
+    {
+      "index": 56,
+      "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371"
+    },
+    {
+      "index": 57,
+      "title": "The Internet Is Losing Its Mind Over This Bucket",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html"
+    },
+    {
+      "index": 58,
+      "title": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss"
+    },
+    {
+      "index": 59,
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 60,
+      "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+    },
+    {
+      "index": 61,
+      "title": "A schoolboy killed a girl, then was declared insane. Her mum is suing for answers",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 62,
+      "title": "Cyprus operation breaks up 48-million-euro crypto scam with 2,600 victims",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss"
+    },
+    {
+      "index": 63,
+      "title": "Caesareans under general anaesthetic 60% more likely in deprived areas",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/society/2026/dec/14/caesareans-under-general-anaesthetic-60-more-likely-in-deprived-areas"
+    },
+    {
+      "index": 64,
+      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
+    },
+    {
+      "index": 65,
+      "title": "Morocco appoints first ambassador to Israel to deepen ties",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador"
+    },
+    {
+      "index": 66,
+      "title": "US Supreme Court declines to hear challenge to displaying Ten Commandments",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss"
+    },
+    {
+      "index": 67,
+      "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html"
+    },
+    {
+      "index": 68,
+      "title": "Qatar’s PM says country is committed to being an investor and mediator",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss"
+    },
+    {
+      "index": 69,
       "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html"
     },
     {
-      "index": 14,
-      "title": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 15,
-      "title": "Can trust between nations be rebuilt? Leaders seek answers in Doha",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/14/can-trust-between-nations-be-rebuilt-leaders-seek-answers-in-doha"
-    },
-    {
-      "index": 16,
-      "title": "Serbian residents return to devastated homes after deadly factory blasts",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return"
-    },
-    {
-      "index": 17,
-      "title": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing"
-    },
-    {
-      "index": 18,
-      "title": "Rescuers race to reach more than 50 workers feared trapped after India mine blast",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast"
-    },
-    {
-      "index": 19,
-      "title": "Japanese choose 'storm' as nation's word of the year",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 20,
-      "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss"
-    },
-    {
-      "index": 21,
-      "title": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety"
-    },
-    {
-      "index": 22,
-      "title": "Fed’s Kashkari says crypto has ‘no actual use case’ while touting AI",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/regulation/2026-12-14-minneapolis-fed-neel-kashkari-no-use-case-crypto-ai-bubble-455323"
-    },
-    {
-      "index": 23,
-      "title": "Latest news bulletin | December 14th, 2026 – Evening",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/14/latest-news-bulletin-december-14th-2026-evening"
-    },
-    {
-      "index": 24,
-      "title": "UK: IKEA's Croydon store hosts an unusual indoor marathon for charity",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/14/uk-ikeas-croydon-store-hosts-an-unusual-indoor-marathon-for-charity"
-    },
-    {
-      "index": 25,
-      "title": "Trump opens G20 summit, urges peace deals in Iran, Ukraine",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/trump-opens-g20-summit-urges-peace-deals-in-iran-ukraine/live-80214236?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 26,
-      "title": "India says sailors missing after attack on UAE boat near Oman",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss"
-    },
-    {
-      "index": 27,
-      "title": "EU sanctions bar Russia's flag and anthem at sports events",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 28,
-      "title": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 29,
-      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 30,
-      "title": "Abuse of children by grooming gangs ‘still happening’, says inquiry chair",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/14/abuse-children-grooming-gangs-still-happening-says-inquiry-chair-anne-longfield-england-wales"
-    },
-    {
-      "index": 31,
-      "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre"
-    },
-    {
-      "index": 32,
-      "title": "Tether froze more than 3,800 wallets in 2026, bringing its total to $7.2 billion in USDT",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309"
-    },
-    {
-      "index": 33,
-      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html"
-    },
-    {
-      "index": 34,
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 35,
-      "title": "Israel’s new prime minister announces October 7 investigation",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss"
-    },
-    {
-      "index": 36,
-      "title": "At least 13 killed in armed attack in Colombia, president says",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 37,
-      "title": "Japan’s Leader Seeks to Talk Defense With Trump",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html"
-    },
-    {
-      "index": 38,
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 39,
-      "title": "Marks & Spencer Executive Kathryn Turner Is Britain’s New TikTok Queen of Food",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html"
-    },
-    {
-      "index": 40,
-      "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html"
-    },
-    {
-      "index": 41,
-      "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html"
-    },
-    {
-      "index": 42,
-      "title": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html"
-    },
-    {
-      "index": 43,
-      "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds"
-    },
-    {
-      "index": 44,
-      "title": "Trade wars, real wars and the economics of the G20",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 45,
-      "title": "Several killed as five-storey building collapses in DR Congo",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/several-killed-as-five-storey-building-collapses-in-dr-congo?traffic_source=rss"
-    },
-    {
-      "index": 46,
-      "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer"
-    },
-    {
-      "index": 47,
-      "title": "EU split over Russian tourism ban – as it happened",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
-    },
-    {
-      "index": 48,
-      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
-    },
-    {
-      "index": 49,
-      "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
-    },
-    {
-      "index": 50,
-      "title": "Trezor shipping partner leak widens to include 114,000 customers",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-14-trezor-shipping-partner-leak-widens-include-114000-customers-455151"
-    },
-    {
-      "index": 51,
-      "title": "Lupin actor Omar Sy fined over dog muzzle row with French rail worker",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/14/lupin-actor-omar-sy-fined-dog-muzzle-row-french-rail-worker"
-    },
-    {
-      "index": 52,
-      "title": "Galliani elected president of crisis-hit Italian Football Federation",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/14/galliani-elected-president-of-crisis-hit-italian-football-federation?traffic_source=rss"
-    },
-    {
-      "index": 53,
-      "title": "Crypto exchange Kraken launches onchain USDC loans backed by bitcoin",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241"
-    },
-    {
-      "index": 54,
-      "title": "School meals in Sudan become scarce, sparking fears about children’s health",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/14/school-meals-in-sudan-become-scarce-sparking-fears-about-childrens-health?traffic_source=rss"
-    },
-    {
-      "index": 55,
-      "title": "When dialogue takes courage: DW in Tanzania",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 56,
-      "title": "Families of Detained Scholars in China Look to Trump",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
-    },
-    {
-      "index": 57,
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 58,
-      "title": "Experts warn against pausing weight-loss jabs over Christmas",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/science/2026/dec/14/experts-warn-against-pausing-weight-loss-jabs-over-christmas"
-    },
-    {
-      "index": 59,
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 60,
-      "title": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss"
-    },
-    {
-      "index": 61,
-      "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142"
-    },
-    {
-      "index": 62,
-      "title": "What's happening with BP's sell-off in the North Sea?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 63,
-      "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla"
-    },
-    {
-      "index": 64,
-      "title": "India's young traders are betting on quick money, big risks",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 65,
-      "title": "EU targets Iranian unit over French supermarket hacks",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 66,
-      "title": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss"
-    },
-    {
-      "index": 67,
-      "title": "The rise of the far right in Germany – Kate Connolly and Philip Oltermann answer your questions",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/community/live/2026/dec/14/the-rise-of-the-far-right-in-germany-kate-connolly-and-philip-oltermann-answer-your-questions"
-    },
-    {
-      "index": 68,
-      "title": "Serbia blast is latest at a European arms factory: What’s going on?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss"
-    },
-    {
-      "index": 69,
-      "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite"
-    },
-    {
       "index": 70,
-      "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss"
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 71,
-      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
+      "title": "US lawmakers, advocates push for reforms to prevent military suicides",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss"
     },
     {
       "index": 72,
-      "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+      "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 73,
-      "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
+      "title": "What are the powers of Israel’s new October 7 commission?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss"
     },
     {
       "index": 74,
-      "title": "Drone attack on Sudan’s capital Khartoum kills one",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss"
+      "title": "What to Know About the U.S. Blockade of Cuba",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
     },
     {
       "index": 75,
-      "title": "Russian crypto operators fight extradition from Australia over alleged North Korean sponsored cybercrime",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime"
+      "title": "TIAA Added Random People to a Woman’s Retirement Account. Why?",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/12/business/tiaa-trusted-contacts.html"
     },
     {
       "index": 76,
-      "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island"
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 77,
-      "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds"
+      "title": "Brazil declares three days of national mourning for Amazon activist chief Raoni",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/14/brazil-declares-three-days-of-national-mourning-for-amazon-activist-chief-raoni"
     },
     {
       "index": 78,
-      "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general"
+      "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf"
     },
     {
       "index": 79,
-      "title": "India’s latest coal tragedy: Why do its miners keep getting trapped?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss"
+      "title": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html"
     },
     {
       "index": 80,
-      "title": "Hezbollah supporters block access to Lebanon’s central bank",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/hezbollah-supporters-block-access-to-lebanons-central-bank?traffic_source=rss"
+      "title": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf"
     }
   ],
   "clusters": [
     {
-      "representativeIndex": 57,
+      "representativeIndex": 55,
       "memberIndices": [
-        57
+        55
+      ],
+      "score": 90,
+      "category": "conflict",
+      "rationale": "Iran’s threats and reported Strait of Hormuz mine incidents raise escalation risks."
+    },
+    {
+      "representativeIndex": 4,
+      "memberIndices": [
+        2,
+        4,
+        17,
+        76,
+        80
       ],
       "score": 88,
-      "category": "disaster",
-      "rationale": "Deadly earthquake leaves dozens trapped as rescuers search in freezing conditions."
+      "category": "politics",
+      "rationale": "G20 tensions over Ukraine and Trump’s diplomacy shape major-power relations."
     },
     {
-      "representativeIndex": 7,
+      "representativeIndex": 12,
       "memberIndices": [
-        7,
-        20,
-        25,
+        12,
+        19
+      ],
+      "score": 85,
+      "category": "economy",
+      "rationale": "A reported $500 billion US-India trade pact could reshape bilateral commerce."
+    },
+    {
+      "representativeIndex": 44,
+      "memberIndices": [
         44
       ],
-      "score": 86,
-      "category": "politics",
-      "rationale": "G20 leaders confront major conflicts and geopolitical tensions amid US-hosted summit."
-    },
-    {
-      "representativeIndex": 18,
-      "memberIndices": [
-        18,
-        79
-      ],
-      "score": 84,
-      "category": "disaster",
-      "rationale": "Mine blast in India leaves dozens feared trapped, with rescue efforts underway."
-    },
-    {
-      "representativeIndex": 72,
-      "memberIndices": [
-        4,
-        34,
-        35,
-        70,
-        72
-      ],
       "score": 82,
-      "category": "politics",
-      "rationale": "Israel approves long-sought inquiry into failures surrounding the October 7 attacks."
-    },
-    {
-      "representativeIndex": 63,
-      "memberIndices": [
-        36,
-        63
-      ],
-      "score": 78,
       "category": "conflict",
-      "rationale": "Deadly attack underscores escalating violence and insecurity in Colombia."
-    },
-    {
-      "representativeIndex": 16,
-      "memberIndices": [
-        16,
-        68
-      ],
-      "score": 76,
-      "category": "disaster",
-      "rationale": "Factory explosions kill at least 14 and injure more than 1,700 in Serbia."
-    },
-    {
-      "representativeIndex": 28,
-      "memberIndices": [
-        28,
-        29,
-        48
-      ],
-      "score": 74,
-      "category": "conflict",
-      "rationale": "Russia announces holiday ceasefires as war continues and peace efforts remain stalled."
-    },
-    {
-      "representativeIndex": 5,
-      "memberIndices": [
-        5
-      ],
-      "score": 72,
-      "category": "health",
-      "rationale": "Measles outbreak claims an Ohio teenager, highlighting risks of low vaccination."
-    },
-    {
-      "representativeIndex": 2,
-      "memberIndices": [
-        2
-      ],
-      "score": 70,
-      "category": "politics",
-      "rationale": "Arrests and church tensions raise concerns about Zambia's democratic direction."
-    },
-    {
-      "representativeIndex": 77,
-      "memberIndices": [
-        77
-      ],
-      "score": 68,
-      "category": "climate",
-      "rationale": "Report documents worsening heat, rising seas, and shifting climate patterns in Australia."
-    },
-    {
-      "representativeIndex": 40,
-      "memberIndices": [
-        40
-      ],
-      "score": 67,
-      "category": "economy",
-      "rationale": "Vietnam seeks trade protections as US tariff threats imperil manufacturing competitiveness."
-    },
-    {
-      "representativeIndex": 49,
-      "memberIndices": [
-        49
-      ],
-      "score": 66,
-      "category": "economy",
-      "rationale": "Rare-earth supply disruptions threaten advanced-chip production and intensify US-China trade stakes."
-    },
-    {
-      "representativeIndex": 21,
-      "memberIndices": [
-        21
-      ],
-      "score": 65,
-      "category": "technology",
-      "rationale": "UK pushes global AI safety standards, seeking agreement from the US and China."
+      "rationale": "North Korea’s declared nuclear expansion defies denuclearization efforts."
     },
     {
       "representativeIndex": 10,
       "memberIndices": [
         10
       ],
-      "score": 63,
-      "category": "law",
-      "rationale": "Senior UK police officers arrested in a corruption investigation."
+      "score": 78,
+      "category": "health",
+      "rationale": "Reported mass sexual violence and attacks on clinics expose a severe humanitarian crisis."
     },
     {
-      "representativeIndex": 30,
+      "representativeIndex": 38,
       "memberIndices": [
-        30
+        38
       ],
-      "score": 62,
-      "category": "society",
-      "rationale": "Inquiry chair warns child grooming-gang abuse remains widespread despite years of reviews."
+      "score": 78,
+      "category": "conflict",
+      "rationale": "Israeli strikes in Lebanon risk widening regional hostilities."
     },
     {
-      "representativeIndex": 73,
+      "representativeIndex": 35,
       "memberIndices": [
-        62,
-        73
+        35
       ],
-      "score": 60,
+      "score": 76,
+      "category": "world",
+      "rationale": "Conflict and drought are driving acute hunger across South Sudan."
+    },
+    {
+      "representativeIndex": 53,
+      "memberIndices": [
+        53
+      ],
+      "score": 75,
       "category": "economy",
-      "rationale": "BP's $3.6 billion North Sea exit marks a major shift in UK energy."
+      "rationale": "Chinese competition is intensifying pressure on European industries and policymakers."
     },
     {
-      "representativeIndex": 78,
+      "representativeIndex": 8,
       "memberIndices": [
-        78
+        8
       ],
-      "score": 58,
+      "score": 72,
+      "category": "disaster",
+      "rationale": "Earthquake survivors face freezing conditions as relief efforts continue."
+    },
+    {
+      "representativeIndex": 16,
+      "memberIndices": [
+        16,
+        48
+      ],
+      "score": 72,
       "category": "politics",
-      "rationale": "UK opposition to UAE-backed UN chief candidate complicates leadership negotiations."
+      "rationale": "Venezuela’s mass pardon could release over 1,000 people prosecuted amid political unrest."
     },
     {
-      "representativeIndex": 65,
+      "representativeIndex": 66,
       "memberIndices": [
-        65
+        66,
+        49
       ],
-      "score": 57,
+      "score": 72,
+      "category": "law",
+      "rationale": "The Supreme Court’s refusal leaves state-mandated Ten Commandments displays in schools unchallenged."
+    },
+    {
+      "representativeIndex": 58,
+      "memberIndices": [
+        58
+      ],
+      "score": 70,
+      "category": "law",
+      "rationale": "A judge dismissed Trump’s classified-leak case against former FBI director James Comey."
+    },
+    {
+      "representativeIndex": 64,
+      "memberIndices": [
+        64
+      ],
+      "score": 70,
       "category": "technology",
-      "rationale": "EU sanctions Iranian officials over cyberattacks disrupting French supermarket refrigeration."
+      "rationale": "UK seeks international agreement on AI safeguards amid US-China divisions."
     },
     {
-      "representativeIndex": 74,
+      "representativeIndex": 27,
       "memberIndices": [
-        74
+        27
       ],
-      "score": 56,
-      "category": "conflict",
-      "rationale": "Drone strike in Khartoum adds to Sudan's escalating conflict and regional tensions."
+      "score": 68,
+      "category": "law",
+      "rationale": "Testimony alleges immigration arrests proceeded without warrants or formal approval."
     },
     {
-      "representativeIndex": 71,
+      "representativeIndex": 29,
       "memberIndices": [
-        71
+        29
       ],
-      "score": 55,
-      "category": "conflict",
-      "rationale": "Report ranks Nigeria among the world's deadliest conflict zones ahead of elections."
-    },
-    {
-      "representativeIndex": 12,
-      "memberIndices": [
-        12,
-        17
-      ],
-      "score": 54,
+      "score": 68,
       "category": "politics",
-      "rationale": "White House scrutiny of Fed governor intensifies Trump’s effort to remove her."
-    },
-    {
-      "representativeIndex": 26,
-      "memberIndices": [
-        26
-      ],
-      "score": 53,
-      "category": "conflict",
-      "rationale": "Attack near Oman leaves sailors missing and raises maritime security concerns."
+      "rationale": "Halting federal disaster aid raises concerns about political use of emergency funding."
     },
     {
       "representativeIndex": 42,
       "memberIndices": [
         42
       ],
-      "score": 52,
-      "category": "technology",
-      "rationale": "US automakers race to reduce battery costs while remaining reliant on Chinese suppliers."
-    },
-    {
-      "representativeIndex": 43,
-      "memberIndices": [
-        43
-      ],
-      "score": 50,
-      "category": "climate",
-      "rationale": "Potential sale of protected Texas park to SpaceX raises wildlife concerns."
-    },
-    {
-      "representativeIndex": 3,
-      "memberIndices": [
-        3
-      ],
-      "score": 48,
-      "category": "technology",
-      "rationale": "Suspected cyberattack at investment firm may expose customer information."
-    },
-    {
-      "representativeIndex": 69,
-      "memberIndices": [
-        69
-      ],
-      "score": 47,
+      "score": 67,
       "category": "economy",
-      "rationale": "Cyberattack disruptions at Australia's largest grocer ripple through food supply chains."
-    },
-    {
-      "representativeIndex": 76,
-      "memberIndices": [
-        76
-      ],
-      "score": 45,
-      "category": "science",
-      "rationale": "Trial tests bird-flu vaccine in endangered Australian sea lions."
+      "rationale": "Senegal bypassed parliament to enact a budget tied to a major IMF loan."
     },
     {
       "representativeIndex": 13,
       "memberIndices": [
         13
       ],
-      "score": 43,
-      "category": "technology",
-      "rationale": "Trump Media shareholders approve merger with nuclear-fusion company amid financial strain."
-    },
-    {
-      "representativeIndex": 75,
-      "memberIndices": [
-        75
-      ],
-      "score": 42,
-      "category": "law",
-      "rationale": "Two Russians fight extradition over alleged North Korean-linked cryptocurrency theft."
-    },
-    {
-      "representativeIndex": 27,
-      "memberIndices": [
-        27,
-        47
-      ],
-      "score": 40,
+      "score": 65,
       "category": "politics",
-      "rationale": "EU sanctions restrict Russian national symbols at sports events, amid debate over participation."
+      "rationale": "Colombia’s expulsion of Cuban and Nicaraguan diplomats marks a sharp diplomatic rupture."
+    },
+    {
+      "representativeIndex": 1,
+      "memberIndices": [
+        1
+      ],
+      "score": 64,
+      "category": "society",
+      "rationale": "Press restrictions and terrorism charges threaten Egypt’s remaining independent newsrooms."
+    },
+    {
+      "representativeIndex": 5,
+      "memberIndices": [
+        5
+      ],
+      "score": 64,
+      "category": "politics",
+      "rationale": "Colombia plans extraditions to the US over an alleged plot against its president."
+    },
+    {
+      "representativeIndex": 14,
+      "memberIndices": [
+        14,
+        65,
+        72
+      ],
+      "score": 62,
+      "category": "politics",
+      "rationale": "Morocco’s first ambassador to Israel signals a step toward closer bilateral ties."
+    },
+    {
+      "representativeIndex": 20,
+      "memberIndices": [
+        20
+      ],
+      "score": 62,
+      "category": "society",
+      "rationale": "Israeli forces arrested an Al Jazeera correspondent in the occupied West Bank."
+    },
+    {
+      "representativeIndex": 18,
+      "memberIndices": [
+        18,
+        60,
+        77,
+        78
+      ],
+      "score": 60,
+      "category": "society",
+      "rationale": "Raoni Metuktire’s death marks the loss of a prominent Indigenous and Amazon advocate."
+    },
+    {
+      "representativeIndex": 69,
+      "memberIndices": [
+        69
+      ],
+      "score": 60,
+      "category": "technology",
+      "rationale": "Trump Media shareholders approved a merger with a nuclear-fusion company."
+    },
+    {
+      "representativeIndex": 28,
+      "memberIndices": [
+        28
+      ],
+      "score": 58,
+      "category": "technology",
+      "rationale": "OpenAI introduced a voice-controlled computer-use tool, expanding consumer AI capabilities."
+    },
+    {
+      "representativeIndex": 33,
+      "memberIndices": [
+        33
+      ],
+      "score": 58,
+      "category": "law",
+      "rationale": "Two dozen states are challenging federal authority over prediction-market sports betting."
+    },
+    {
+      "representativeIndex": 62,
+      "memberIndices": [
+        62
+      ],
+      "score": 56,
+      "category": "law",
+      "rationale": "Authorities uncovered a €48 million crypto scam affecting thousands of European victims."
+    },
+    {
+      "representativeIndex": 36,
+      "memberIndices": [
+        36
+      ],
+      "score": 55,
+      "category": "economy",
+      "rationale": "Weak consumer spending highlights persistent challenges in China’s domestic economy."
+    },
+    {
+      "representativeIndex": 51,
+      "memberIndices": [
+        51
+      ],
+      "score": 55,
+      "category": "conflict",
+      "rationale": "Houthis allege a Saudi-led strike killed dozens at a Yemeni prison."
+    },
+    {
+      "representativeIndex": 7,
+      "memberIndices": [
+        7
+      ],
+      "score": 48,
+      "category": "society",
+      "rationale": "A protest settlement in Pakistani Kashmir may leave underlying grievances unresolved."
+    },
+    {
+      "representativeIndex": 39,
+      "memberIndices": [
+        39,
+        79
+      ],
+      "score": 48,
+      "category": "economy",
+      "rationale": "The euro’s first major redesign will introduce nature-themed banknotes in the 2030s."
     }
   ],
   "calls": [
@@ -781,15 +779,15 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 12602,
+      "latencyMs": 8998,
       "usage": {
-        "inputTokens": 7771,
+        "inputTokens": 7254,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 7768,
-        "outputTokens": 1116,
-        "totalTokens": 8887
+        "cacheWriteTokens": 7251,
+        "outputTokens": 1124,
+        "totalTokens": 8378
       },
-      "estimatedCostUsd": 0.0015293000000000001,
+      "estimatedCostUsd": 0.0014686750000000002,
       "returnedCount": 30,
       "acceptedCount": 30
     },
@@ -799,15 +797,15 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 10665,
+      "latencyMs": 8070,
       "usage": {
-        "inputTokens": 1437,
+        "inputTokens": 1052,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 1434,
-        "outputTokens": 1392,
-        "totalTokens": 2829
+        "cacheWriteTokens": 1049,
+        "outputTokens": 1162,
+        "totalTokens": 2214
       },
-      "estimatedCostUsd": 0.00087555,
+      "estimatedCostUsd": 0.0007124249999999999,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -817,15 +815,15 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 10237,
+      "latencyMs": 8631,
       "usage": {
-        "inputTokens": 1028,
+        "inputTokens": 1036,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 1025,
-        "outputTokens": 1296,
-        "totalTokens": 2324
+        "cacheWriteTokens": 1033,
+        "outputTokens": 1306,
+        "totalTokens": 2342
       },
-      "estimatedCostUsd": 0.000776425,
+      "estimatedCostUsd": 0.000782425,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -835,15 +833,15 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 11016,
+      "latencyMs": 7418,
       "usage": {
-        "inputTokens": 1201,
+        "inputTokens": 812,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 1198,
-        "outputTokens": 1384,
-        "totalTokens": 2585
+        "cacheWriteTokens": 0,
+        "outputTokens": 1067,
+        "totalTokens": 1879
       },
-      "estimatedCostUsd": 0.00084205,
+      "estimatedCostUsd": 0.0006147,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -853,27 +851,27 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 14676,
+      "latencyMs": 14762,
       "usage": {
-        "inputTokens": 2370,
+        "inputTokens": 1767,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 2367,
-        "outputTokens": 2246,
-        "totalTokens": 4616
+        "cacheWriteTokens": 1764,
+        "outputTokens": 2356,
+        "totalTokens": 4123
       },
-      "estimatedCostUsd": 0.001419175,
+      "estimatedCostUsd": 0.0013988,
       "returnedCount": 10,
       "acceptedCount": 10
     }
   ],
-  "generatedAt": "2026-12-14T18:02:53.381Z",
+  "generatedAt": "2026-12-15T06:02:35.144Z",
   "cost": {
     "currency": "USD",
-    "estimatedTotalUsd": 0.005442499999999999,
+    "estimatedTotalUsd": 0.0049770249999999995,
     "complete": true,
-    "inputTokens": 13807,
-    "outputTokens": 7434,
-    "totalTokens": 21241,
+    "inputTokens": 11921,
+    "outputTokens": 7015,
+    "totalTokens": 18936,
     "inputUsdPerMillion": 0.1,
     "outputUsdPerMillion": 0.5
   },
@@ -882,154 +880,154 @@
       "storyCount": 30,
       "stories": [
         {
-          "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "China earthquake kills 61"
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Iran threatens to strike any location used for US attacks"
         },
         {
           "link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
           "source": "The Guardian",
-          "title_en": "Putin denies invading Ukraine in remarks to G20"
+          "title_en": "Ukraine war tensions dominate G20 summit as leaders meet at Trump resort"
         },
         {
-          "link": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "India and US sign $500 billion trade deal"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "North Korea sets goals for its nuclear programme"
+        },
+        {
+          "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+          "source": "The Guardian",
+          "title_en": "Sexual violence surges in DR Congo, doctors report"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Israel strikes Lebanon in first attack under new Eisenkot government"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Conflict and drought deepen hunger crisis in South Sudan"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+          "source": "New York Times",
+          "title_en": "Europe alarmed by a second wave of Chinese competition"
+        },
+        {
+          "link": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
           "source": "Euronews",
-          "title_en": "Rescuers race to reach more than 50 workers after India mine blast"
+          "title_en": "Earthquake-displaced people in northwest China face freezing conditions"
         },
         {
-          "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-          "source": "The Guardian",
-          "title_en": "Israel’s new government approves inquiry into October 7, 2023 attacks"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-          "source": "The Guardian",
-          "title_en": "Gunmen kill at least 13 in Colombia"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
-          "source": "The Guardian",
-          "title_en": "Serbian residents return to devastated homes after factory blasts"
-        },
-        {
-          "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+          "link": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
-          "title_en": "Russia confirms three Christmas and New Year ceasefires in Ukraine"
+          "title_en": "Venezuela grants amnesty to more than 1,000 detainees"
         },
         {
-          "link": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak",
-          "source": "The Guardian",
-          "title_en": "Ohio reports first measles death since 1982"
+          "link": "https://www.aljazeera.com/news/2026/12/14/us-supreme-court-declines-to-hear-challenge-to-displaying-ten-commandments?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "US Supreme Court declines to hear challenge to Ten Commandments displays"
         },
         {
-          "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Has Zambia’s president gone from democratic darling to ‘ruthless autocrat’?"
-        },
-        {
-          "link": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-          "source": "The Guardian",
-          "title_en": "Australian temperature records fall as extreme heat becomes common"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
-          "source": "New York Times",
-          "title_en": "Vietnam’s leader seeks a deal with Trump to avert steep tariffs"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-          "source": "New York Times",
-          "title_en": "Rare-earth shortages raise the stakes ahead of Trump’s meeting with Xi"
+          "link": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Judge dismisses Trump’s classified-leak case against former FBI chief James Comey"
         },
         {
           "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
           "source": "The Guardian",
-          "title_en": "Burnham pushes for global AI safety deal at G20 summit"
+          "title_en": "Burnham seeks G20 AI deal, but says bringing US and China on board will be a challenge"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "London police arrest senior officers in corruption probe"
-        },
-        {
-          "link": "https://www.theguardian.com/uk-news/2026/dec/14/abuse-children-grooming-gangs-still-happening-says-inquiry-chair-anne-longfield-england-wales",
+          "link": "https://www.theguardian.com/us-news/2026/dec/14/ice-bay-area-arrests-heart-emoji-warrants",
           "source": "The Guardian",
-          "title_en": "Grooming gangs are still abusing children, inquiry chair says"
+          "title_en": "ICE officers say Bay Area arrests were approved with heart emojis, not warrants"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+          "link": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html",
           "source": "New York Times",
-          "title_en": "BP to sell its last North Sea business for $3.6 billion"
+          "title_en": "Trump administration halts disaster aid to Minnesota"
         },
         {
-          "link": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
-          "source": "The Guardian",
-          "title_en": "UK to oppose Lana Nusseibeh’s bid to become UN secretary-general"
-        },
-        {
-          "link": "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "EU sanctions Iranian unit over cyberattacks on French supermarkets"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Drone attack on Khartoum kills one"
+          "title_en": "Faye bypasses parliament to enact Senegal’s 2027 budget for IMF loan"
         },
         {
-          "link": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+          "link": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Colombia cuts ties with Cuba and Nicaragua and orders diplomats to leave"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+          "source": "New York Times",
+          "title_en": "Egypt’s journalists on trial"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Colombia plans to extradite four suspects to US over plot against president"
+        },
+        {
+          "link": "https://www.euronews.com/2026/12/15/morocco-appoints-zineb-bentahila-as-first-ever-ambassador-to-israel-years-after-abraham-ac",
+          "source": "Euronews",
+          "title_en": "Morocco appoints Zineb Bentahila as its first ambassador to Israel after the Abraham Accords"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
           "source": "BBC",
-          "title_en": "Report ranks Nigeria as world’s second-deadliest conflict nation after Ukraine"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-          "source": "New York Times",
-          "title_en": "Lisa Cook Faces Fresh Scrutiny in Closed-Door Hearing"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "India Reports Missing Sailors After Attack on UAE Vessel Near Oman"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
-          "source": "New York Times",
-          "title_en": "GM and Ford Race to Catch Up With China on Batteries"
-        },
-        {
-          "link": "https://www.theguardian.com/us-news/2026/dec/14/spacex-texas-state-park-hearing-birds",
-          "source": "The Guardian",
-          "title_en": "SpaceX Plan to Buy Texas State Park Faces Key Hearing Amid Wildlife Concerns"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Investment Firm AJ Bell Latest to Be Hit by Suspected Cyberattack"
-        },
-        {
-          "link": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
-          "source": "The Guardian",
-          "title_en": "Australians Turn to Independent Grocers as Woolworths Cyberattack Disrupts Supply"
-        },
-        {
-          "link": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
-          "source": "The Guardian",
-          "title_en": "Fifteen Australian Sea Lions to Receive H5 Bird Flu Vaccine in Trial"
+          "title_en": "Amazon defender Chief Raoni Metuktire dies aged 94"
         },
         {
           "link": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
           "source": "New York Times",
-          "title_en": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company"
+          "title_en": "Trump Media shareholders approve merger with nuclear fusion company"
         },
         {
-          "link": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
-          "source": "The Guardian",
-          "title_en": "Russian Crypto Operators Fight Extradition From Australia Over Alleged Cybercrime"
+          "link": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "OpenAI launches AI tool for controlling computers by voice"
         },
         {
-          "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "EU Sanctions Bar Russia’s Flag and Anthem at Sports Events"
+          "link": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+          "source": "New York Times",
+          "title_en": "States sue federal regulator over new prediction market rule"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Cyprus operation uncovers €48 million crypto scam with 2,600 victims"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
+          "source": "New York Times",
+          "title_en": "China seeks to boost spending, but consumers hold back"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Houthis claim dozens killed in Saudi-led strike on prison"
+        },
+        {
+          "link": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Protest in Pakistani Kashmir ends, but tensions linger beneath apparent calm"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "First major redesign of euro banknotes revealed"
         }
       ]
     },
@@ -1037,59 +1035,59 @@
       "storyCount": 10,
       "stories": [
         {
-          "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "China earthquake kills 61"
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Iran threatens to strike any location used for US attacks"
         },
         {
           "link": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates",
           "source": "The Guardian",
-          "title_en": "Putin denies invading Ukraine in remarks to G20"
+          "title_en": "Ukraine war tensions dominate G20 summit as leaders meet at Trump resort"
         },
         {
-          "link": "https://www.euronews.com/2026/12/14/rescuers-race-to-reach-more-than-50-workers-feared-trapped-after-india-mine-blast",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "India and US sign $500 billion trade deal"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "North Korea sets goals for its nuclear programme"
+        },
+        {
+          "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+          "source": "The Guardian",
+          "title_en": "Sexual violence surges in DR Congo, doctors report"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Israel strikes Lebanon in first attack under new Eisenkot government"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Conflict and drought deepen hunger crisis in South Sudan"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+          "source": "New York Times",
+          "title_en": "Europe alarmed by a second wave of Chinese competition"
+        },
+        {
+          "link": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
           "source": "Euronews",
-          "title_en": "Rescuers race to reach more than 50 workers after India mine blast"
+          "title_en": "Earthquake-displaced people in northwest China face freezing conditions"
         },
         {
-          "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
-          "source": "The Guardian",
-          "title_en": "Israel’s new government approves inquiry into October 7, 2023 attacks"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-          "source": "The Guardian",
-          "title_en": "Gunmen kill at least 13 in Colombia"
-        },
-        {
-          "link": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
-          "source": "The Guardian",
-          "title_en": "Serbian residents return to devastated homes after factory blasts"
-        },
-        {
-          "link": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+          "link": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
-          "title_en": "Russia confirms three Christmas and New Year ceasefires in Ukraine"
-        },
-        {
-          "link": "https://www.theguardian.com/us-news/2026/dec/14/ohio-announces-first-measles-death-since-1982-outbreak",
-          "source": "The Guardian",
-          "title_en": "Ohio reports first measles death since 1982"
-        },
-        {
-          "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC",
-          "title_en": "Has Zambia’s president gone from democratic darling to ‘ruthless autocrat’?"
-        },
-        {
-          "link": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
-          "source": "The Guardian",
-          "title_en": "Australian temperature records fall as extreme heat becomes common"
+          "title_en": "Venezuela grants amnesty to more than 1,000 detainees"
         }
       ],
       "contentHashes": {
-        "ru": "2ffcc54ff80098063a3301c424138f8cfc55d7ff8bb4b6a528cbfe4446e8882e",
-        "en": "024e82977a4a47e631cec53169ea442ac94e28e9d16dc066aec3668c9cd04039"
+        "ru": "dffeddb839bfc1d1a3948fcaca3c641cdadf75c40b0bcaae624e834c0894c7e0",
+        "en": "35d8644e8a01c6b4f425b498d7e496f77454518d540dfaa0f776ae0a43afe0ef"
       }
     }
   }
