@@ -1,295 +1,343 @@
 {
-  "generatedAt": "2026-12-15T18:02:46.394Z",
-  "date": "2026-12-15",
-  "slot": "evening",
-  "periodHours": 11.98205861111111,
+  "generatedAt": "2026-12-16T06:02:32.695Z",
+  "date": "2026-12-16",
+  "slot": "morning",
+  "periodHours": 11.976400277777778,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 24 коротких новостей.",
-    "en": "The latest major world events in 24 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 30 коротких новостей.",
+    "en": "The latest major world events in 30 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Трамп заявил лидерам G20, что США выступают против чрезмерного регулирования ИИ",
-        "en": "Trump tells G20 leaders the US opposes over-regulation of AI"
-      },
-      "summary": {
-        "ru": "На второй день саммита G20 во Флориде обсуждают энергетику и искусственный интеллект. Накануне Трамп заявил, что для завершения войны России против Украины нужны обе стороны.",
-        "en": "Energy and artificial intelligence are on the agenda on the second day of the G20 summit in Florida. The previous night, Trump said both sides are needed to end Russia’s war against Ukraine."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Во второй день саммита G20 во Флориде в центре обсуждений — энергетика и искусственный интеллект. Встреча проходит после напряжённого первого дня, когда европейские лидеры критиковали Владимира Путина из-за войны в Украине.\n\nНакануне Дональд Трамп заявил, что для прекращения войны необходимы обе стороны. Отвечая на слова британского премьера Энди Бёрнхэма о том, что завершить войну может только Путин, Трамп сказал, что к этому процессу должен быть привлечён и Владимир Зеленский.\n\nНа саммите также обсуждается регулирование искусственного интеллекта. Трамп дал понять лидерам G20, что США выступают против чрезмерного регулирования этой сферы.",
-        "en": "Energy and artificial intelligence are at the center of discussions on the second day of the G20 summit in Florida. The meeting follows a tense first day, when European leaders criticized Vladimir Putin over the war in Ukraine.\n\nThe previous night, Donald Trump said both sides were needed to end the war. Responding to British Prime Minister Andy Burnham’s claim that only Putin could bring it to a close, Trump said Volodymyr Zelenskyy also had to be involved.\n\nThe summit is also addressing the regulation of artificial intelligence. Trump made clear to G20 leaders that the United States opposes excessive regulation of the sector."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-zayavil-lideram-G20-chto-SSHA-vystupayut-protiv-chrezmernogo-regulirovaniya-II-12-15",
-        "en": "https://telegra.ph/Trump-tells-G20-leaders-the-US-opposes-over-regulation-of-AI-12-15"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Россия и Украина начали крупнейший обмен пленными за время войны",
-        "en": "Russia and Ukraine begin largest prisoner exchange of the war"
-      },
-      "summary": {
-        "ru": "Первая часть обмена прошла во вторник в Беларуси. Обмен согласовали на переговорах в Абу-Даби в прошлом месяце.",
-        "en": "The first part of the exchange took place in Belarus on Tuesday. The swap was agreed during talks in Abu Dhabi last month."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Россия и Украина начали крупнейший обмен пленными с начала войны. Первая часть обмена состоялась во вторник в Беларуси.\n\nДоговорённость об обмене была достигнута на переговорах в Абу-Даби в прошлом месяце. Подробности о числе участников и дальнейших этапах в предоставленной информации не приводятся.",
-        "en": "Russia and Ukraine have begun the largest prisoner exchange since the start of the war. The first part of the swap took place in Belarus on Tuesday.\n\nThe exchange was agreed during talks in Abu Dhabi last month. The available information does not specify the number of people involved or details of further stages."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Rossiya-i-Ukraina-nachali-krupnejshij-obmen-plennymi-za-vremya-vojny-12-15",
-        "en": "https://telegra.ph/Russia-and-Ukraine-begin-largest-prisoner-exchange-of-the-war-12-15-3"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "ООН осудила рейды на Гаити, в ходе которых погибли почти 300 человек",
-        "en": "UN condemns Haiti raids that killed nearly 300 people"
-      },
-      "summary": {
-        "ru": "Верховный комиссар ООН по правам человека осудил могущественные банды страны, но призвал расследовать методы борьбы с ними.",
-        "en": "The UN human rights chief condemned the country’s powerful gangs but called for an investigation into the tactics used to combat them."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Верховный комиссар ООН по правам человека осудил могущественные банды Гаити на фоне рейдов против них, в ходе которых погибли почти 300 человек.\n\nОдновременно он призвал расследовать методы, применявшиеся в борьбе с бандами. Таким образом, ООН выразила обеспокоенность как действиями вооружённых группировок, так и тактикой сил, проводивших операции.",
-        "en": "The UN human rights chief condemned Haiti’s powerful gangs amid raids against them that left nearly 300 people dead.\n\nAt the same time, he called for an investigation into the tactics used to combat the gangs. The UN’s response therefore raised concerns about both the armed groups and the methods used in operations against them."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/OON-osudila-rejdy-na-Gaiti-v-hode-kotoryh-pogibli-pochti-300-chelovek-12-15",
-        "en": "https://telegra.ph/UN-condemns-Haiti-raids-that-killed-nearly-300-people-12-15"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Первый ультраправый глава региона в Германии пообещал создать ведомство для массовой депортации",
-        "en": "Germany’s first far-right state leader vows office to oversee mass deportations"
-      },
-      "summary": {
-        "ru": "Премьер-министр Саксонии-Анхальт Ульрих Зигмунд заявил, что его администрация создаст ведомство для депортации мигрантов без разрешения на пребывание. В инаугурационной речи он также пообещал обязать просителей убежища работать.",
-        "en": "Saxony-Anhalt premier Ulrich Siegmund said his administration would establish an office to deport migrants without authorization to stay. In his inaugural address, he also pledged to require asylum seekers to work."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Ульрих Зигмунд, премьер-министр Саксонии-Анхальт от партии «Альтернатива для Германии», заявил, что его администрация немедленно создаст ведомство для организации массовой депортации мигрантов, не имеющих разрешения на пребывание.\n\nВ инаугурационной речи перед парламентом земли в Магдебурге Зигмунд также пообещал ввести обязательную работу для просителей убежища. Он представил эти меры как часть программы нового правительства.\n\nЗигмунд стал первым после Второй мировой войны главой немецкой земли от крайне правой партии. Его победа на выборах в сентябре была небольшой.",
-        "en": "Ulrich Siegmund, the Alternative for Germany premier of Saxony-Anhalt, said his administration would immediately establish an office to organize the mass deportation of migrants without authorization to stay.\n\nIn his inaugural address to the state parliament in Magdeburg, Siegmund also pledged to make work compulsory for asylum seekers. He presented the measures as part of the new government’s program.\n\nSiegmund is Germany’s first far-right state leader since the Second World War. His victory in September’s election was narrow."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Pervyj-ultrapravyj-glava-regiona-v-Germanii-poobeshchal-sozdat-vedomstvo-dlya-massovoj-deportacii-12-15",
-        "en": "https://telegra.ph/Germanys-first-far-right-state-leader-vows-office-to-oversee-mass-deportations-12-15"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "FDA одобрило анализ крови для выявления разных видов рака",
-        "en": "FDA approves blood test to detect a range of cancers"
-      },
-      "summary": {
-        "ru": "Одобренный тест Galleri уже продаётся в США. Решение может расширить его применение и открыть путь к страховому покрытию.",
-        "en": "The approved Galleri test is already sold in the United States. The decision could broaden its use and open the door to insurance coverage."
-      },
-      "category": {
-        "ru": "Здоровье",
-        "en": "Health"
-      },
-      "longBody": {
-        "ru": "Управление по санитарному надзору за качеством пищевых продуктов и медикаментов США одобрило анализ крови Galleri, предназначенный для выявления различных видов рака.\n\nТест уже продаётся в США. Одобрение может расширить его применение и открыть путь к покрытию расходов страховщиками.\n\nВ предоставленной информации не уточняются виды рака, которые выявляет тест, или условия его использования после решения регулятора.",
-        "en": "The US Food and Drug Administration has approved the Galleri blood test, which is designed to detect a range of cancers.\n\nThe test is already sold in the United States. The approval could broaden its use and open the way for insurance coverage.\n\nThe available information does not specify which cancers the test detects or the conditions for its use following the regulatory decision."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/FDA-odobrilo-analiz-krovi-dlya-vyyavleniya-raznyh-vidov-raka-12-15",
-        "en": "https://telegra.ph/FDA-approves-blood-test-to-detect-a-range-of-cancers-12-15"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Токсичный газ мешает спасать 50 шахтёров в Индии",
-        "en": "Toxic gas hampers rescue of 50 miners in India"
+        "ru": "Российские авиаудары по Киеву унесли жизни людей на фоне обмена пленными",
+        "en": "Deadly Russian air strikes hit Kyiv amid prisoner exchange"
       },
       "summary": {
-        "ru": "Спасатели пытаются добраться как минимум до 50 шахтёров, оказавшихся под землёй на востоке Индии.",
-        "en": "Rescuers are struggling to reach at least 50 miners trapped underground in eastern India."
+        "ru": "В результате российских ударов по Киеву погибли не менее 12 человек. Среди девяти тяжелораненых — трое детей.",
+        "en": "Russian strikes on Kyiv killed at least 12 people. Three children were among the nine people seriously injured."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Российские авиаудары по Киеву привели к гибели не менее 12 человек. Удары произошли на фоне обмена пленными между Россией и Украиной.\n\nЕще девять человек получили тяжелые ранения. Среди них — трое детей.\n\nСообщений о других последствиях ударов в предоставленных данных нет.",
+        "en": "Russian air strikes on Kyiv killed at least 12 people. The attacks came amid a prisoner exchange between Russia and Ukraine.\n\nNine more people were seriously injured, including three children.\n\nNo further details about the consequences of the strikes were provided."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Rossijskie-aviaudary-po-Kievu-unesli-zhizni-lyudej-na-fone-obmena-plennymi-12-16",
+        "en": "https://telegra.ph/Deadly-Russian-air-strikes-hit-Kyiv-amid-prisoner-exchange-12-16"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Трамп завершил саммит G20, заявив, что Путин хочет сделки, а Зеленский — нет",
+        "en": "Trump ends G20 summit, saying Putin wants a deal but Zelensky does not"
+      },
+      "summary": {
+        "ru": "Двухдневный саммит на гольф-курорте Трампа в Майами завершился на фоне доминировавших в обсуждениях войны в Украине. Существенного прогресса по регулированию ИИ достигнуто не было.",
+        "en": "The two-day summit at Trump's golf resort in Miami ended with the war in Ukraine dominating discussions. It made little progress on AI regulation."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Двухдневный саммит G20, проходивший на гольф-курорте Дональда Трампа в Майами, завершился после обсуждений, в которых центральное место занимала война в Украине.\n\nТрамп заявил, что, по его мнению, Владимир Путин хочет заключить соглашение, а Владимир Зеленский — нет. Саммит завершился критикой Зеленского со стороны Трампа.\n\nУчастники добились небольшого прогресса в вопросе регулирования искусственного интеллекта. Обсуждения также выявили разногласия между Трампом и союзниками по поводу России.",
+        "en": "The two-day G20 summit at Donald Trump’s golf resort in Miami ended after discussions dominated by the war in Ukraine.\n\nTrump said he believed Vladimir Putin wanted a deal, while Volodymyr Zelensky did not. Trump also ended the summit with criticism of Zelensky.\n\nThe gathering made little progress on AI regulation. Discussions also exposed divisions between Trump and allies over Russia."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Tramp-zavershil-sammit-G20-zayaviv-chto-Putin-hochet-sdelki-a-Zelenskij--net-12-16",
+        "en": "https://telegra.ph/Trump-ends-G20-summit-saying-Putin-wants-a-deal-but-Zelensky-does-not-12-16"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Число погибших при взрыве на угольной шахте в Индии достигло 18; многие остаются под завалами",
+        "en": "Death toll in Indian coal mine blast reaches 18, with many still trapped"
+      },
+      "summary": {
+        "ru": "В шахте в штате Западная Бенгалия обнаружили останки десяти горняков. Ранее утром извлекли семь тел в состоянии сильного разложения.",
+        "en": "The remains of 10 miners were located inside the blast-struck mine in West Bengal. Seven severely decomposed bodies had been recovered earlier in the morning."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "В восточной Индии спасатели пытаются добраться как минимум до 50 шахтёров, оказавшихся под землёй. Работы осложняет токсичный газ.\n\nСогласно связанному сообщению, шахта пострадала от взрыва. Подробности о состоянии шахтёров и ходе спасательной операции пока не приводятся.",
-        "en": "In eastern India, rescuers are trying to reach at least 50 miners trapped underground. Toxic gas is hampering the operation.\n\nA related report says the mine was hit by an explosion. No further details are available about the miners’ condition or the progress of the rescue effort."
+        "ru": "Взрыв в угольной шахте в индийском штате Западная Бенгалия привел к гибели горняков; многие люди, как сообщается, все еще остаются под землей.\n\nВнутри шахты обнаружили останки десяти шахтеров. Ранее утром спасатели извлекли семь тел, находившихся в состоянии сильного разложения.\n\nДанные о дальнейших поисковых работах и окончательном числе погибших не приводятся.",
+        "en": "A blast at a coal mine in India’s West Bengal state has killed miners, while many people are still reported to be trapped underground.\n\nThe remains of 10 miners were located inside the mine. Earlier in the morning, seven severely decomposed bodies had been recovered.\n\nNo further details on the search or the final death toll were provided."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Toksichnyj-gaz-meshaet-spasat-50-shahtyorov-v-Indii-12-15",
-        "en": "https://telegra.ph/Toxic-gas-hampers-rescue-of-50-miners-in-India-12-15"
+        "ru": "https://telegra.ph/CHislo-pogibshih-pri-vzryve-na-ugolnoj-shahte-v-Indii-dostiglo-18-mnogie-ostayutsya-pod-zavalami-12-16",
+        "en": "https://telegra.ph/Death-toll-in-Indian-coal-mine-blast-reaches-18-with-many-still-trapped-12-16"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/15/more-than-50-injured-in-explosion-at-concert-in-colombia?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
       "title": {
-        "ru": "В результате взрыва на концерте в Колумбии пострадали более 50 человек",
-        "en": "More than 50 injured in explosion at concert in Colombia"
+        "ru": "Агента ICE обвинили в убийстве Алекса Претти",
+        "en": "ICE agent charged with murder of Alex Pretti"
       },
       "summary": {
-        "ru": "Взрыв произошёл на фоне усиления боёв между вооружёнными группировками и новым правым правительством Колумбии.",
-        "en": "The explosion comes amid intensifying fighting between armed groups and Colombia’s new right-wing government."
+        "ru": "Убийство Претти вызвало общенациональное возмущение. Он был одним из нескольких граждан США, убитых пограничниками в ходе операции Трампа «Метро-рывок».",
+        "en": "Pretti's killing prompted a nationwide outcry. He was one of several US citizens killed by border patrol agents during Trump's Operation Metro Surge."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      },
+      "longBody": {
+        "ru": "Сотруднику пограничной службы США предъявлено обвинение в убийстве Алекса Претти. Его гибель вызвала общенациональное возмущение.\n\nПретти был одним из нескольких граждан США, убитых сотрудниками пограничной службы во время операции администрации Трампа «Метро-рывок».\n\nПредоставленные сведения не содержат подробностей обвинения или дальнейшего хода дела.",
+        "en": "A US border patrol agent has been charged with the murder of Alex Pretti. His killing prompted a nationwide outcry.\n\nPretti was one of several US citizens killed by border patrol agents during the Trump administration’s Operation Metro Surge.\n\nThe information provided does not give details of the charge or the next steps in the case."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Agenta-ICE-obvinili-v-ubijstve-Aleksa-Pretti-12-16",
+        "en": "https://telegra.ph/ICE-agent-charged-with-murder-of-Alex-Pretti-12-16"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Россия и Украина обменялись рекордным числом военнопленных",
+        "en": "Russia and Ukraine swap record number of prisoners of war"
+      },
+      "summary": {
+        "ru": "Ожидается, что в рамках обмена домой вернутся более 3 000 пленных. Посредником выступили США.",
+        "en": "The exchange is expected to see more than 3,000 prisoners return home. It was brokered by the United States."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Взрыв на концерте в Колумбии привёл к ранениям более 50 человек. Связанное сообщение уточняет, что происшествие случилось во время деревенского фестиваля.\n\nВзрыв произошёл на фоне усиления боёв между вооружёнными группировками и новым правым правительством страны. Подробности о причинах взрыва и ответственности за него не сообщаются.",
-        "en": "An explosion at a concert in Colombia injured more than 50 people. A related report says it occurred during a village festival.\n\nThe blast came amid intensifying fighting between armed groups and the country’s new right-wing government. No details have been provided about the cause of the explosion or who was responsible."
+        "ru": "Россия и Украина проводят обмен пленными, который, как ожидается, позволит вернуть домой более 3 000 человек. Он назван рекордным по числу участников.\n\nПосредником в организации обмена выступили Соединенные Штаты.\n\nДругие подробности о сроках и порядке возвращения пленных не приводятся.",
+        "en": "Russia and Ukraine are carrying out a prisoner exchange expected to bring home more than 3,000 people. The exchange has been described as a record in scale.\n\nThe United States brokered the arrangement.\n\nNo further details about the timing or process of the prisoners’ return were provided."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/V-rezultate-vzryva-na-koncerte-v-Kolumbii-postradali-bolee-50-chelovek-12-15",
-        "en": "https://telegra.ph/More-than-50-injured-in-explosion-at-concert-in-Colombia-12-15"
+        "ru": "https://telegra.ph/Rossiya-i-Ukraina-obmenyalis-rekordnym-chislom-voennoplennyh-12-16",
+        "en": "https://telegra.ph/Russia-and-Ukraine-swap-record-number-of-prisoners-of-war-12-16"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default",
+      "source": "Euronews",
       "title": {
-        "ru": "Франция предлагает запретить соцсети для детей",
-        "en": "France proposes social media ban for children"
+        "ru": "США подтвердили продление валютной линии на 20 млрд долларов для Аргентины на фоне опасений дефолта",
+        "en": "US confirms renewal of $20 billion currency swap for Argentina amid default fears"
       },
       "summary": {
-        "ru": "Макрон приветствовал решение Еврокомиссии, позволяющее Парижу продвигать ограничения для детей младше 15 лет.",
-        "en": "Macron welcomed a European Commission decision allowing Paris to move ahead with restrictions for children under 15."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Франция предложила запретить детям пользоваться социальными сетями. Эммануэль Макрон приветствовал решение Еврокомиссии, которое позволяет Парижу продвигать ограничения для детей младше 15 лет.\n\nПредложение касается доступа несовершеннолетних к социальным платформам. Подробности о сроках и механизме возможных ограничений в предоставленной информации не указаны.",
-        "en": "France has proposed banning children from using social media. Emmanuel Macron welcomed a European Commission decision that allows Paris to pursue restrictions for children under 15.\n\nThe proposal concerns minors’ access to social platforms. The available information does not specify a timeline or how any restrictions would be implemented."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Franciya-predlagaet-zapretit-socseti-dlya-detej-12-15",
-        "en": "https://telegra.ph/France-proposes-social-media-ban-for-children-12-15"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Венесуэла помиловала более тысячи человек, включая политзаключённых",
-        "en": "Venezuela pardons more than 1,000 people, including political prisoners"
-      },
-      "summary": {
-        "ru": "Указ правительства освободил сотни задержанных перед Рождеством. Правозащитники предупреждают, что репрессивная система государства остаётся нетронутой.",
-        "en": "A government decree freed hundreds of detainees ahead of Christmas. Rights advocates warn that the state’s repressive system remains intact."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Правительство Венесуэлы помиловало более 1 000 человек, включая политических заключённых. Указ позволил освободить сотни задержанных перед Рождеством.\n\nПравозащитники предупреждают, что освобождение людей не затрагивает репрессивную систему государства. Подробности о том, кто именно получил помилование и на каких условиях, не приводятся.",
-        "en": "Venezuela’s government has pardoned more than 1,000 people, including political prisoners. A decree freed hundreds of detainees ahead of Christmas.\n\nRights advocates warn that the releases leave the state’s repressive system intact. No further details are provided about who received pardons or the terms of their release."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Venesuehla-pomilovala-bolee-tysyachi-chelovek-vklyuchaya-politzaklyuchyonnyh-12-15",
-        "en": "https://telegra.ph/Venezuela-pardons-more-than-1000-people-including-political-prisoners-12-15"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Канада и Бразилия начали переговоры о двустороннем соглашении о свободной торговле",
-        "en": "Canada and Brazil launch talks on bilateral free trade deal"
-      },
-      "summary": {
-        "ru": "Канада, Мексика и Бразилия также запустили новую рамочную программу сотрудничества. Региональные державы стремятся диверсифицировать связи, снизив зависимость от США.",
-        "en": "Canada, Mexico and Brazil also launched a new cooperation framework. The regional powers are seeking to diversify their ties away from the US."
+        "ru": "Главная оппозиционная сила Аргентины обвинила президента США Дональда Трампа в попытке повлиять на выборы в пользу его союзника Хавьера Милея. Демократы в Конгрессе заявили, что власти рискуют деньгами американских налогоплательщиков, поддерживая дружественное правительство.",
+        "en": "Argentina's main opposition accused US President Donald Trump of trying to sway the election in favor of his ally Javier Milei. Democratic lawmakers said the federal government was risking US taxpayer money to support a friendly government."
       },
       "category": {
         "ru": "Экономика",
         "en": "Economy"
       },
       "longBody": {
-        "ru": "Канада и Бразилия начали переговоры о двустороннем соглашении о свободной торговле. Одновременно Канада, Мексика и Бразилия запустили новую рамочную программу сотрудничества.\n\nРегиональные державы стремятся диверсифицировать международные связи и снизить зависимость от США. Подробности переговоров о торговом соглашении и новой программы не сообщаются.",
-        "en": "Canada and Brazil have launched talks on a bilateral free trade agreement. At the same time, Canada, Mexico and Brazil have established a new framework for cooperation.\n\nThe regional powers are seeking to diversify their international ties and reduce their dependence on the United States. No further details have been provided about the trade talks or the new framework."
+        "ru": "США подтвердили продление валютного свопа с Аргентиной на 20 миллиардов долларов на фоне опасений дефолта.\n\nГлавная оппозиционная сила Аргентины обвинила президента США Дональда Трампа в попытке повлиять на выборы в пользу его союзника, президента Хавьера Милея.\n\nДемократы в Конгрессе заявили, что федеральные власти рискуют средствами американских налогоплательщиков, поддерживая дружественное правительство.",
+        "en": "The United States confirmed the renewal of a $20 billion currency swap with Argentina amid fears of a default.\n\nArgentina’s main opposition force accused US President Donald Trump of trying to influence the election in favor of his ally, President Javier Milei.\n\nDemocratic lawmakers in Congress said the federal government was putting US taxpayer money at risk by supporting a friendly government."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Kanada-i-Braziliya-nachali-peregovory-o-dvustoronnem-soglashenii-o-svobodnoj-torgovle-12-15",
-        "en": "https://telegra.ph/Canada-and-Brazil-launch-talks-on-bilateral-free-trade-deal-12-15"
+        "ru": "https://telegra.ph/SSHA-podtverdili-prodlenie-valyutnoj-linii-na-20-mlrd-dollarov-dlya-Argentiny-na-fone-opasenij-defolta-12-16",
+        "en": "https://telegra.ph/US-confirms-renewal-of-20-billion-currency-swap-for-Argentina-amid-default-fears-12-16"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-      "source": "New York Times",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Сельское хозяйство Кубы рухнуло под давлением санкций США",
-        "en": "Cuba’s agriculture collapses under US sanctions"
+        "ru": "Моди в Брюсселе: что обсудят ЕС и Индия перед подписанием торгового соглашения?",
+        "en": "Modi in Brussels: What is on the agenda as the EU and India prepare to sign a trade deal?"
       },
       "summary": {
-        "ru": "Более полувека централизованного планирования сделало сельское хозяйство Кубы уязвимым. Санкции США и нынешняя нефтяная блокада обрушили производство продовольствия до уровня военного времени.",
-        "en": "More than half a century of central planning left Cuba’s agriculture sector fragile. US sanctions and the current oil blockade have driven food production down to wartime levels."
+        "ru": "Переговоры о соглашении начались в 2007 году. Разногласия привели к их приостановке и задержке.",
+        "en": "Talks on the agreement began in 2007. Several disagreements led to their suspension and delay."
       },
       "category": {
         "ru": "Экономика",
         "en": "Economy"
+      },
+      "longBody": {
+        "ru": "Премьер-министр Индии Нарендра Моди находится в Брюсселе на фоне подготовки Евросоюза и Индии к подписанию торгового соглашения.\n\nПереговоры по этому соглашению начались в 2007 году, но разногласия привели к их приостановке и задержке.\n\nПредоставленные сведения не уточняют, какие именно вопросы остаются нерешенными или когда соглашение может быть подписано.",
+        "en": "Indian Prime Minister Narendra Modi is in Brussels as the European Union and India prepare to sign a trade agreement.\n\nTalks on the deal began in 2007, but disagreements led to their suspension and delay.\n\nThe information provided does not specify which issues remain unresolved or when the agreement may be signed."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Modi-v-Bryussele-chto-obsudyat-ES-i-Indiya-pered-podpisaniem-torgovogo-soglasheniya-12-16",
+        "en": "https://telegra.ph/Modi-in-Brussels-What-is-on-the-agenda-as-the-EU-and-India-prepare-to-sign-a-trade-deal-12-16"
       }
     },
     {
-      "link": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Новый глава МИД Израиля осудил насилие поселенцев на Западном берегу",
-        "en": "Israel’s new foreign minister condemns settler violence in West Bank"
+        "ru": "ЕС предлагает запретить использование ИИ для наказания и увольнения работников",
+        "en": "EU seeks to ban AI use to discipline or fire employees"
       },
       "summary": {
-        "ru": "Яир Лапид заявил, что насилие израильских поселенцев приносит стране позор, и пообещал пресекать действия экстремистов. Он также намерен восстановить отношения с ЕС, но не выступил против поддерживаемых государством поселений, которые продолжают расширяться на оккупированной палестинской территории.",
-        "en": "Yair Lapid said Israeli settler violence brings shame on the country and pledged to crack down on extremists. He also aims to rebuild ties with the EU but did not oppose state-backed settlements that continue to expand in occupied Palestinian territory."
+        "ru": "Евросоюз также предлагает закрепить за работниками право отключаться от работы.",
+        "en": "The bloc is also proposing a right for workers across the EU to disconnect from work."
       },
       "category": {
-        "ru": "Политика",
-        "en": "Politics"
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Евросоюз предлагает запретить использование искусственного интеллекта для дисциплинарных мер в отношении работников или их увольнения.\n\nВ рамках инициативы также предлагается закрепить за работниками по всему ЕС право отключаться от работы.\n\nПредоставленные сведения не содержат подробностей о процедуре принятия этих предложений или сроках их возможного вступления в силу.",
+        "en": "The European Union is proposing to ban the use of artificial intelligence to discipline or fire employees.\n\nThe initiative would also establish a right for workers across the bloc to disconnect from work.\n\nThe information provided does not detail the process for adopting the proposals or when they might take effect."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/ES-predlagaet-zapretit-ispolzovanie-II-dlya-nakazaniya-i-uvolneniya-rabotnikov-12-16",
+        "en": "https://telegra.ph/EU-seeks-to-ban-AI-use-to-discipline-or-fire-employees-12-16"
       }
     },
     {
-      "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-      "source": "The Guardian",
+      "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+      "source": "New York Times",
       "title": {
-        "ru": "Эскимосский кроншнеп стал первой за век птицей Канады, признанной вымершей",
-        "en": "Eskimo curlew becomes Canada’s first bird declared extinct in a century"
+        "ru": "FDA одобрило анализ крови для выявления нескольких видов рака",
+        "en": "FDA approves blood test to detect multiple cancers"
       },
       "summary": {
-        "ru": "Власти Канады объявили эскимосского кроншнепа глобально вымершим — это первое такое подтверждение для канадской птицы более чем за столетие. Когда-то вид насчитывал сотни тысяч особей и обитал на западе Канады и Аляске; последнюю достоверно наблюдали в 1963 году на Барбадосе.",
-        "en": "Canadian authorities have declared the Eskimo curlew globally extinct, the first such confirmation for a Canadian bird in more than a century. Once numbering in the hundreds of thousands across western Canada and Alaska, the species was last reliably seen in Barbados in 1963."
+        "ru": "Тест Galleri уже продается в США, но одобрение может открыть путь к более широкому применению. Многие онкологи считают, что его польза для пациентов не доказана.",
+        "en": "The Galleri test is already sold in the United States, but approval could pave the way for wider use. Many cancer specialists say it has not been proven to benefit patients."
+      },
+      "category": {
+        "ru": "Здоровье",
+        "en": "Health"
+      },
+      "longBody": {
+        "ru": "Управление по контролю за продуктами и лекарствами США одобрило анализ крови Galleri, предназначенный для выявления нескольких видов рака.\n\nТест уже продается в США, а одобрение может открыть путь к его более широкому применению.\n\nМногие онкологи отмечают, что пока не доказано, что тест приносит пользу пациентам.",
+        "en": "The US Food and Drug Administration has approved the Galleri blood test, which is designed to detect multiple cancers.\n\nThe test is already sold in the United States, and the approval could pave the way for wider use.\n\nMany cancer specialists say it has not been proven to benefit patients."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/FDA-odobrilo-analiz-krovi-dlya-vyyavleniya-neskolkih-vidov-raka-12-16",
+        "en": "https://telegra.ph/FDA-approves-blood-test-to-detect-multiple-cancers-12-16"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Жителям Новой Зеландии советуют запастись необходимым на фоне волны кибератак",
+        "en": "New Zealanders urged to stockpile essentials amid wave of cyberattacks"
+      },
+      "summary": {
+        "ru": "Власти впервые рекомендовали жителям запастись едой, туалетной бумагой и наличными на три дня на случай серьезной кибератаки. Центральный банк также призвал открыть второй счет в другом банке на случай перебоев в работе финансовых учреждений.",
+        "en": "In its first advisory of this kind, the government urged people to keep three days' worth of food, toilet paper and cash in case of a major cyberattack. The central bank also advised opening a second account at another bank in case an attack disrupts financial institutions."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Власти Новой Зеландии впервые выпустили рекомендацию подготовиться к серьезной кибератаке. Жителям советуют иметь запас еды, туалетной бумаги и наличных на три дня.\n\nПредупреждение последовало за ростом числа кибератак на компании и службы в Новой Зеландии и других странах.\n\nЦентральный банк также призвал открыть второй счет в другом банке на случай, если атака нарушит работу финансовых учреждений.",
+        "en": "New Zealand authorities have issued their first advisory urging people to prepare for a major cyberattack. Residents are advised to keep three days’ worth of food, toilet paper and cash.\n\nThe warning follows a rise in cyberattacks targeting businesses and services in New Zealand and around the world.\n\nThe central bank has also urged people to open a second account with another bank in case an attack disrupts financial institutions."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/ZHitelyam-Novoj-Zelandii-sovetuyut-zapastis-neobhodimym-na-fone-volny-kiberatak-12-16",
+        "en": "https://telegra.ph/New-Zealanders-urged-to-stockpile-essentials-amid-wave-of-cyberattacks-12-16"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "На Гаити погибли трое сальвадорских военных во время операции против банд",
+        "en": "Three Salvadoran Soldiers Killed in Haiti Anti-Gang Offensive"
+      },
+      "summary": {
+        "ru": "Во время продолжающейся операции в Карфуре, к западу от Порт-о-Пренса, погибли трое сальвадорских военных. ООН выразила обеспокоенность большим числом жертв.",
+        "en": "Three Salvadoran soldiers were killed in an ongoing offensive in Carrefour, west of Port-au-Prince. The UN has expressed concern over the high death toll."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Сепаратисты напали на шоссе в пакистанской провинции Белуджистан: погибли 10 мирных жителей",
+        "en": "Separatists Attack Highway in Pakistan’s Balochistan, Killing 10 Civilians"
+      },
+      "summary": {
+        "ru": "В результате стрельбы на шоссе в Белуджистане погибли 10 мирных жителей. Нападение произошло менее чем через две недели после атаки сепаратистов на крупный горнодобывающий проект в богатой полезными ископаемыми провинции.",
+        "en": "Ten civilians were killed in a shooting on a highway in Balochistan. The attack came less than two weeks after separatists targeted a major mining project in the mineral-rich province."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Иран пытается прорвать морскую блокаду США",
+        "en": "Iran Moves to Break US Naval Blockade"
+      },
+      "summary": {
+        "ru": "Глава службы безопасности Ирана заявил, что страна предпринимает шаги для прорыва морской блокады США и одновременно пытается нейтрализовать её.",
+        "en": "Iran’s security chief said the country is taking steps to break the US naval blockade while also working to neutralize it."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Бывший министр внутренних дел Испании приговорён к 12 годам по делу о коррупции",
+        "en": "Former Spanish Interior Minister Sentenced to 12 Years in Corruption Case"
+      },
+      "summary": {
+        "ru": "Хорхе Фернандес Диас и его заместитель признаны виновными в разглашении секретов, сокрытии правонарушений и хищении государственных средств.",
+        "en": "Jorge Fernandez Diaz and his deputy were convicted of revealing secrets, covering up wrongdoing and embezzling public funds."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Спустя 16 лет предъявлены обвинения по делу о гибели шахтёров в Новой Зеландии",
+        "en": "Manslaughter Charges Filed 16 Years After New Zealand Coal Mine Disaster"
+      },
+      "summary": {
+        "ru": "Человека, задержанного за границей, ожидает экстрадиция для предъявления обвинений в связи с гибелью 29 шахтёров. Это одна из крупнейших катастроф в истории страны.",
+        "en": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners. The disaster was one of the worst in the country’s history."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Охраняемые природные территории Европы всё чаще страдают от лесных пожаров",
+        "en": "Europe’s Protected Areas Face Growing Wildfire Risk"
+      },
+      "summary": {
+        "ru": "Анализ данных о пожарах показал, что охраняемые природные территории Европы сейчас более чем вдвое чаще горят, чем два десятилетия назад. Почти треть площади, выгоревшей в 2020–2025 годах, пришлась на природоохранные зоны; особенно страдают богатые природой экосистемы.",
+        "en": "An analysis of wildfire data found that Europe’s protected areas are now more than twice as likely to burn as they were two decades ago. Nearly a third of the area burned from 2020 to 2025 was in conservation areas, with nature-rich ecosystems especially affected."
       },
       "category": {
         "ru": "Климат",
@@ -297,31 +345,127 @@
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "source": "The Guardian",
       "title": {
-        "ru": "Миллионам водителей могут задержать выплаты после отмены компенсационной программы",
-        "en": "Millions of drivers may face payment delays after compensation scheme is scrapped"
+        "ru": "Власти Нового Южного Уэльса отклонили проект серебряного рудника из-за рисков для здоровья",
+        "en": "New South Wales Rejects Silver Mine Project Over Health Risks"
       },
       "summary": {
-        "ru": "Отмена программы затрагивает около 19 миллионов жалоб на неправильно проданные автокредиты. Средняя ожидаемая выплата водителям составляла около 829 фунтов стерлингов за каждый такой договор.",
-        "en": "Scrapping the scheme affects an estimated 19 million complaints over mis-sold car finance. The average expected payout was about £829 per agreement."
+        "ru": "Независимая комиссия по планированию отклонила проект открытого рудника Bowdens по добыче серебра, свинца и цинка возле Маджи из-за неприемлемых рисков для здоровья. Жители Лью, выступавшие против проекта, приветствовали решение.",
+        "en": "The Independent Planning Commission rejected the proposed open-cut Bowdens silver, lead and zinc mine near Mudgee over unacceptable risks to human health. Residents of Lue, who had opposed the project, welcomed the decision."
       },
       "category": {
-        "ru": "Экономика",
-        "en": "Economy"
+        "ru": "Климат",
+        "en": "Climate"
       }
     },
     {
-      "link": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-      "source": "The Guardian",
+      "link": "https://www.dw.com/en/cuba-to-grant-presidential-pardon-to-more-than-700-prisoners/a-80235558?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
       "title": {
-        "ru": "Хакеры получили доступ к персональным данным клиентов Sainsbury’s",
-        "en": "Hackers access Sainsbury’s customers’ personal data"
+        "ru": "Куба помилует более 700 заключённых",
+        "en": "Cuba to Pardon More Than 700 Prisoners"
       },
       "summary": {
-        "ru": "В результате кибератаки были раскрыты имена и адреса тысяч клиентов британской сети супермаркетов. Взлом связан с сайтом предварительных заказов рождественских продуктов.",
-        "en": "A cyberattack exposed the names and addresses of thousands of customers of the UK supermarket chain. The breach was linked to its Christmas food pre-ordering website."
+        "ru": "Правительство Кубы объявило о помиловании более 700 заключённых, но не уточнило, будут ли среди них политические заключённые.",
+        "en": "Cuba’s government announced a pardon for more than 700 prisoners but did not say whether political prisoners would be included."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Японский суд распорядился зарегистрировать брак двух женщин, заключённый во Франции",
+        "en": "Japanese Court Orders City to Register Same-Sex Marriage Celebrated in France"
+      },
+      "summary": {
+        "ru": "Суд в Японии, где однополые браки не разрешены, обязал город зарегистрировать брак двух женщин, заключённый во Франции. Дело стало частью более широкой дискуссии о равенстве браков.",
+        "en": "A court in Japan, where same-sex marriage is not legal, ordered a city to register a marriage between two women celebrated in France. The case is part of a wider debate over marriage equality."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Палата представителей США не смогла принять оборонный бюджет на 1,14 трлн долларов",
+        "en": "US House Fails to Advance $1.14 Trillion Defense Bill"
+      },
+      "summary": {
+        "ru": "Голосование по процедурному правилу провалилось после того, как группа консервативных республиканцев присоединилась к демократам в оппозиции. Это поставило под угрозу принятие обязательного оборонного законопроекта — впервые за 65 лет.",
+        "en": "A procedural vote failed after a group of conservative Republicans joined Democrats in opposition. The setback jeopardizes passage of the must-pass defense bill, potentially for the first time in 65 years."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Самолёт ICE с депортируемыми иранцами направляется в Оман",
+        "en": "ICE Deportation Flight Carrying Iranians Heads to Oman"
+      },
+      "summary": {
+        "ru": "Предыдущая попытка депортировать некоторых из этих людей через Пакистан провалилась в прошлом месяце. По словам правозащитных групп, это первая известная попытка использовать Оман как транзитный пункт для депортации в Иран.",
+        "en": "A previous attempt to deport some of the same people via Pakistan failed last month. Rights groups say this is the first known attempt to use Oman as a transit point for deportation to Iran."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Палестинский активист Мохсен Махдави вновь предстал перед судом США",
+        "en": "Palestinian Activist Mohsen Mahdawi Returns to US Court"
+      },
+      "summary": {
+        "ru": "Студент Колумбийского университета Махдави предстал перед Апелляционным судом второго округа США, оспаривая депортацию при администрации Трампа.",
+        "en": "Columbia University student Mahdawi appeared before the US Court of Appeals for the Second Circuit as he fights deportation under Trump."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701",
+      "source": "The Block",
+      "title": {
+        "ru": "Минюст США предъявил обвинения предполагаемому организатору криптомошеннического центра в Мьянме",
+        "en": "DOJ Charges Alleged Facilitator of Crypto Scam Center in Myanmar"
+      },
+      "summary": {
+        "ru": "Минюст США предъявил обвинения предполагаемому организатору криптомошеннического центра на миллионы долларов в Мьянме. США также ввели санкции против Laos Mobile, предположительно предоставлявшей интернет-услуги таким центрам.",
+        "en": "The DOJ charged an alleged facilitator of a multimillion-dollar crypto scam center in Myanmar. The US also sanctioned Laos Mobile for allegedly providing internet services to such centers."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Технологические компании заявили, что пресекли вербовку иностранцев для войны России в Украине",
+        "en": "Tech Firms Say They Disrupted Recruitment Campaign for Russia’s War in Ukraine"
+      },
+      "summary": {
+        "ru": "Anthropic, OpenAI и Meta заявили, что сеть использовала их сервисы для вербовки иностранцев в российскую армию.",
+        "en": "Anthropic, OpenAI and Meta said the network used their services to recruit foreign nationals for Russia’s army."
       },
       "category": {
         "ru": "Технологии",
@@ -329,127 +473,47 @@
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Европа проголосовала за разработку собственной программы пилотируемых полётов",
-        "en": "Europe votes to develop its own astronaut programme"
-      },
-      "summary": {
-        "ru": "Европейские министры проголосовали за разработку региональной космической программы без помощи NASA и SpaceX.",
-        "en": "European ministers voted to develop a regional space programme without help from NASA or SpaceX."
-      },
-      "category": {
-        "ru": "Наука",
-        "en": "Science"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2026/dec/15/new-york-surveillance-pricing-ban",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Нью-Йорк стал вторым городом США, запретившим слежку для установления цен",
-        "en": "New York becomes second US city to ban surveillance pricing"
-      },
-      "summary": {
-        "ru": "Новый закон Нью-Йорка запрещает компаниям устанавливать разные цены для покупателей на основе их персональных данных. Аналогичный запрет ранее ввёл Сиэтл.",
-        "en": "A new New York law bars companies from setting different prices for shoppers based on personal information. Seattle previously adopted a similar ban."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/15/time-to-act-is-now-icc-urges-eu-to-take-action-to-protect-it-against-us-sanctions",
-      "source": "Euronews",
-      "title": {
-        "ru": "МУС призвал ЕС защитить суд от санкций США",
-        "en": "ICC urges EU to protect it from US sanctions"
-      },
-      "summary": {
-        "ru": "МУС призвал ЕС принять меры для защиты суда от санкций США. Европарламент присудил суду премию имени Сахарова за свободу мысли 2026 года, назвав его важным участником глобальной борьбы с безнаказанностью.",
-        "en": "The ICC urged the EU to act to protect the court from US sanctions. The European Parliament awarded it the 2026 Sakharov Prize for Freedom of Thought, calling it a crucial actor in the global fight against impunity."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2026/dec/15/state-department-joe-rittenhouse-charges-stealing",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Чиновника администрации Трампа обвинили в краже данных паспортной базы",
-        "en": "Trump administration official charged with stealing passport database data"
-      },
-      "summary": {
-        "ru": "Джо Риттенхаус, бывший старший советник бюро консульских дел Госдепартамента США, обвинён в краже сведений из федеральной паспортной базы. Ему предъявлено обвинение в мелком хищении государственной собственности.",
-        "en": "Joe Rittenhouse, a former senior adviser at the US State Department’s Bureau of Consular Affairs, has been charged with stealing records from a federal passport database. He faces a misdemeanor charge of theft of government property."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Бельгия подтвердила обыски в домах, связанных с президентом ДР Конго",
-        "en": "Belgium confirms raids on homes linked to DR Congo president"
-      },
-      "summary": {
-        "ru": "Бельгийские власти подтвердили обыски в домах, связанных с президентом ДР Конго Феликсом Чисекеди. Девять его родственников обвиняют в отмывании денег; их адвокаты ранее отрицали обвинения.",
-        "en": "Belgian authorities confirmed raids on homes linked to DR Congo President Félix Tshisekedi. Nine of his relatives have been accused of money laundering, which their lawyers previously denied."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/uk-news/2026/dec/15/grooming-gang-inquiry-england-and-wales-victim-blaming-adultification",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Обвинение пострадавших в причастности к бандам привело к эпидемии насилия, заявили на слушаниях",
-        "en": "Blaming grooming gang victims helped fuel abuse epidemic, inquiry hears"
-      },
-      "summary": {
-        "ru": "Юристы заявили, что отношение к уязвимым детям из системы опеки в Англии и Уэльсе как к сообщникам банд, а не жертвам, способствовало продолжению эксплуатации. По их словам, уроки из пережитого их клиентами не были усвоены.",
-        "en": "Lawyers said treating vulnerable children in care in England and Wales as grooming gang accomplices rather than victims contributed to continued exploitation. They said lessons from their clients’ experiences had not been learned."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
       "source": "New York Times",
       "title": {
-        "ru": "Христианину, бежавшему от преследований в США, грозит возвращение в Эритрею",
-        "en": "Christian who fled persecution to the U.S. faces return to Eritrea"
+        "ru": "Иран, богатый газом, но испытывающий нехватку электроэнергии, ждёт тяжёлая зима",
+        "en": "Gas-Rich but Power-Starved Iran Faces a Winter Crisis"
       },
       "summary": {
-        "ru": "26-летний плотник-пятидесятник стал примером того, как депортированные администрацией Трампа в третьи страны люди сталкиваются с принудительным возвращением, несмотря на решения судов США.",
-        "en": "A 26-year-old Pentecostal carpenter illustrates how people deported by the Trump administration to third countries face forced returns despite U.S. court orders."
+        "ru": "Страну, крупного производителя газа, охватила острая нехватка энергии. Война усугубляет последствия десятилетий ошибочной политики и недостаточных инвестиций.",
+        "en": "Severe energy shortages are hitting Iran, a major gas producer. War is compounding decades of policy missteps and underinvestment."
       },
       "category": {
-        "ru": "Общество",
-        "en": "Society"
+        "ru": "Экономика",
+        "en": "Economy"
       }
     },
     {
-      "link": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
-      "source": "Euronews",
+      "link": "https://www.aljazeera.com/news/2026/12/16/us-soldier-charged-over-polymarket-bets-on-maduro-raid-denies-wrongdoing?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "При столкновении двух самолётов в аэропорту имени Кеннеди пострадали три человека",
-        "en": "Three injured after two planes collide at JFK airport"
+        "ru": "Американский военный, обвинённый в ставках на Polymarket о рейде против Мадуро, отрицает вину",
+        "en": "US Soldier Charged Over Polymarket Bets on Maduro Raid Denies Wrongdoing"
       },
       "summary": {
-        "ru": "В аэропорту имени Кеннеди сообщили, что он работает в обычном режиме после ночного инцидента: на перроне у терминала соприкоснулись хвостовые части двух самолётов.",
-        "en": "JFK said the airport was operating normally after an overnight incident in which the tails of two aircraft touched on the ramp outside a terminal."
+        "ru": "Подозреваемого, причастного к похищению венесуэльского лидера, обвиняют в использовании инсайдерской информации для выигрыша в 400 тысяч долларов.",
+        "en": "The suspect, involved in the abduction of Venezuela’s leader, is accused of using insider knowledge to win $400,000."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/laguardia-airport-controllers-fired-leaving-work-early-deadly-air-canada-crash",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Двух диспетчеров аэропорта Ла-Гуардия уволили за ранний уход в ночь смертельного столкновения",
+        "en": "Two LaGuardia Controllers Fired for Leaving Early on Night of Deadly Crash"
+      },
+      "summary": {
+        "ru": "Два диспетчера ушли с работы на час раньше в ночь, когда самолёт Air Canada столкнулся на взлётной полосе с пожарной машиной; оба пилота погибли. По данным служебной записки генерального инспектора Минтранса США, диспетчеров не было на месте во время аварии 22 марта.",
+        "en": "Two controllers left work an hour early on the night an Air Canada jet collided with a fire truck on the runway, killing both pilots. A memo from the US Transportation Department’s inspector general said they were absent during the March 22 accident."
       },
       "category": {
         "ru": "Катастрофа",
@@ -457,19 +521,51 @@
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Трамп согласился дать показания под присягой по иску BBC о клевете",
-        "en": "Trump agrees to give sworn testimony in BBC defamation lawsuit"
+        "ru": "Выселение жильцов из берлинского дома привело к столкновениям",
+        "en": "Apartment Evictions Spark Clashes in Berlin"
       },
       "summary": {
-        "ru": "Ожидается, что президент США даст показания 19 января после того, как во вторник юристы достигли соглашения.",
-        "en": "The U.S. president is expected to give his deposition on January 19 after lawyers reached an agreement on Tuesday."
+        "ru": "После выселения по решению суда полиция Берлина столкнулась с сотнями протестующих.",
+        "en": "Police in Berlin clashed with hundreds of protesters after a court-ordered eviction."
       },
       "category": {
-        "ru": "Право",
-        "en": "Law"
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Маккензи Скотт пожертвовала рекордный миллиард долларов организации Feeding America",
+        "en": "MacKenzie Scott Gives Record $1 Billion to Feeding America"
+      },
+      "summary": {
+        "ru": "Это крупнейшее пожертвование, когда-либо полученное организацией по борьбе с голодом и спасению продуктов. При этом спрос на продовольственную помощь растёт.",
+        "en": "The philanthropist’s gift is the largest ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "ВМС Колумбии обнаружили 3,4 тонны кокаина в полуподводном судне",
+        "en": "Colombian Navy Finds 3.4 Tonnes of Cocaine Hidden in Semi-Submarine"
+      },
+      "summary": {
+        "ru": "ВМС Колумбии при поддержке американских сил изъяли 3,4 тонны кокаина, спрятанного в полуподводном судне в Тихом океане.",
+        "en": "Colombia’s navy, backed by US forces, seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean."
+      },
+      "category": {
+        "ru": "Мир",
+        "en": "World"
       }
     }
   ]
