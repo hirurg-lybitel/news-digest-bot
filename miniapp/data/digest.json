@@ -1,519 +1,279 @@
 {
-  "generatedAt": "2026-12-18T18:02:45.468Z",
-  "date": "2026-12-18",
-  "slot": "evening",
-  "periodHours": 11.975989444444444,
+  "generatedAt": "2026-12-19T06:02:33.843Z",
+  "date": "2026-12-19",
+  "slot": "morning",
+  "periodHours": 11.977173888888888,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 30 коротких новостей.",
-    "en": "The latest major world events in 30 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 25 коротких новостей.",
+    "en": "The latest major world events in 25 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-      "source": "Euronews",
+      "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "The Guardian",
       "title": {
-        "ru": "У берегов северной Японии произошло землетрясение магнитудой 7,2",
-        "en": "Magnitude 7.2 earthquake strikes off northern Japan"
+        "ru": "Трамп пригрозил вывести войска США из Южной Кореи из-за торгового дефицита",
+        "en": "Trump threatens to withdraw US troops from South Korea over trade deficit"
       },
       "summary": {
-        "ru": "Премьер-министр Японии призвал людей, ощутивших сильные толчки, сохранять бдительность: возможны новые землетрясения такой же силы.",
-        "en": "Japan’s prime minister urged people who felt strong shaking to remain vigilant, warning that further earthquakes of similar magnitude may occur."
+        "ru": "На встрече с президентом Южной Кореи Ли Чжэ Мёном Трамп заявил, что США могут вывести войска, если Сеул не сократит торговый дефицит и не возьмёт на себя большую часть расходов. Он также сказал, что планирует встретиться с Ким Чен Ыном в следующем году.",
+        "en": "At a meeting with South Korean President Lee Jae Myung, Trump said the US could withdraw its troops unless Seoul reduces the trade deficit and takes on more of the costs. He also said he plans to meet Kim Jong-un next year."
       },
       "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
+        "ru": "Политика",
+        "en": "Politics"
       },
       "longBody": {
-        "ru": "У побережья северной Японии произошло землетрясение магнитудой 7,2. После сильных толчков премьер-министр страны призвал жителей сохранять бдительность.\n\nОн предупредил, что возможны новые землетрясения сопоставимой силы. В сообщении не приводятся дополнительные сведения о последствиях или ущербе.\n\nВласти призывают людей, почувствовавших сильную тряску, учитывать возможность повторных толчков.",
-        "en": "A magnitude 7.2 earthquake struck off the coast of northern Japan. After the strong shaking, the country’s prime minister urged people to remain vigilant.\n\nHe warned that further earthquakes of similar magnitude may occur. No further details about damage or other consequences were provided.\n\nAuthorities are urging those who felt the shaking to be prepared for possible additional tremors."
+        "ru": "На встрече в Мар-а-Лаго с президентом Южной Кореи Ли Чжэ Мёном Дональд Трамп пригрозил вывести американские войска из страны. Он связал это с требованием сократить торговый дефицит США и увеличить долю Сеула в расходах на содержание военного контингента.\n\nТрамп повторил угрозу, которую высказывал и во время первого президентского срока, но на этот раз изложил её публично и прямо. Встреча также затронула отношения с Северной Кореей.\n\nТрамп заявил, что рассчитывает встретиться с лидером КНДР Ким Чен Ыном «когда-нибудь в следующем году».",
+        "en": "At a meeting with South Korean President Lee Jae Myung at Mar-a-Lago, Donald Trump threatened to withdraw US troops from South Korea. He tied the warning to demands that Seoul reduce the US trade deficit and take on a larger share of the costs of hosting the forces.\n\nTrump repeated a threat he had made during his first term, but this time stated it publicly and explicitly. The meeting also touched on relations with North Korea.\n\nTrump said he hoped to meet North Korean leader Kim Jong-un “sometime next year.”"
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/U-beregov-severnoj-YAponii-proizoshlo-zemletryasenie-magnitudoj-72-12-18",
-        "en": "https://telegra.ph/Magnitude-72-earthquake-strikes-off-northern-Japan-12-18"
+        "ru": "https://telegra.ph/Tramp-prigrozil-vyvesti-vojska-SSHA-iz-YUzhnoj-Korei-iz-za-torgovogo-deficita-12-19",
+        "en": "https://telegra.ph/Trump-threatens-to-withdraw-US-troops-from-South-Korea-over-trade-deficit-12-19"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Оползень в перуанских Андах унес жизни как минимум 21 человека",
-        "en": "At least 21 killed by mudslide in Peruvian Andes"
+        "ru": "Япония одобрила значительное увеличение расходов на оборону",
+        "en": "Japan approves major increase in defence spending"
       },
       "summary": {
-        "ru": "Сильные дожди, усугублённые Эль-Ниньо, вызвали оползень, который погреб дома под потоком грязи и камней высотой с трёхэтажное здание.",
-        "en": "Heavy rain, exacerbated by El Niño, triggered a landslide that buried houses in a torrent of mud and rocks three storeys high."
+        "ru": "Япония одобрила крупное увеличение расходов на оборону, сославшись на «сильное чувство кризиса». В плане Китай назван «главным стратегическим вызовом» страны; Пекин обвинил Токио в угрозе региональному миру.",
+        "en": "Japan approved a major increase in defence spending, citing a “strong sense of crisis.” The plan calls China the country’s “greatest strategic challenge”; Beijing accused Tokyo of threatening regional peace."
       },
       "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
+        "ru": "Политика",
+        "en": "Politics"
       },
       "longBody": {
-        "ru": "В Перуанских Андах оползень унёс жизни как минимум 21 человека. Его вызвали сильные дожди, усугублённые явлением Эль-Ниньо.\n\nПоток грязи и камней обрушился на дома и погреб их. По описанию, высота потока достигала примерно трёхэтажного здания.\n\nОползень произошёл на фоне чрезмерных осадков, которые усилили опасность для населённых пунктов в этом районе.",
-        "en": "A mudslide in the Peruvian Andes killed at least 21 people. It was triggered by heavy rain, intensified by the El Niño phenomenon.\n\nA torrent of mud and rocks swept over and buried houses. The flow was described as reaching the height of a three-storey building.\n\nThe landslide followed excessive rainfall, which increased the danger to communities in the area."
+        "ru": "Япония одобрила значительное увеличение расходов на оборону, объяснив решение «сильным чувством кризиса». В плане Китай назван «главным стратегическим вызовом» для страны.\n\nТакая формулировка вызвала резкую реакцию Пекина. Китай обвинил Токио в том, что его политика угрожает региональному миру.",
+        "en": "Japan approved a substantial increase in defence spending, citing a “strong sense of crisis.” The plan describes China as the country’s “greatest strategic challenge.”\n\nThe wording prompted a sharp response from Beijing, which accused Tokyo of threatening regional peace."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Opolzen-v-peruanskih-Andah-unes-zhizni-kak-minimum-21-cheloveka-12-18",
-        "en": "https://telegra.ph/At-least-21-killed-by-mudslide-in-Peruvian-Andes-12-18"
+        "ru": "https://telegra.ph/YAponiya-odobrila-znachitelnoe-uvelichenie-rashodov-na-oboronu-12-19",
+        "en": "https://telegra.ph/Japan-approves-major-increase-in-defence-spending-12-19"
       }
     },
     {
-      "link": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-      "source": "Euronews",
+      "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "source": "The Guardian",
       "title": {
-        "ru": "Число погибших при взрыве на угольной шахте в Индии выросло до 42",
-        "en": "Death toll in Indian coal mine blast rises to 42"
+        "ru": "Оползень в Перу унёс жизни 21 человека на фоне Эль-Ниньо",
+        "en": "Landslide kills 21 in Peru amid El Niño disruption"
       },
       "summary": {
-        "ru": "К утру пятницы спасатели продвинулись примерно на 2,9 километра вглубь шахты, после чего работы временно приостановили из-за повреждения вентиляционной системы, сообщила компания.",
-        "en": "By early Friday, rescuers had advanced about 2.9 kilometres into the mine before operations were temporarily suspended because of a damaged ventilation system, the company said."
+        "ru": "Оползень в Перу унёс жизни 21 человека. Наводнения в Эквадоре убили 11 человек, а в Парагвае вынудили покинуть дома более 30 тысяч семей.",
+        "en": "A landslide in Peru killed 21 people. Flooding in Ecuador killed 11, while floods in Paraguay displaced more than 30,000 households."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "Число погибших при взрыве на угольной шахте в Индии выросло до 42. Спасатели продолжали поисковые работы внутри шахты.\n\nК раннему утру пятницы они продвинулись примерно на 2,9 километра вглубь. Затем работы временно приостановили из-за повреждения вентиляционной системы.\n\nО приостановке сообщила компания. Других подробностей о ходе спасательной операции в предоставленной информации нет.",
-        "en": "The death toll from an explosion at an Indian coal mine has risen to 42. Rescue teams had been searching inside the mine.\n\nBy early Friday, they had advanced about 2.9 kilometres underground. Operations were then temporarily suspended because the ventilation system had been damaged.\n\nThe company reported the suspension. No further details about the rescue operation were provided."
+        "ru": "Оползень в Перу унёс жизни 21 человека. Катастрофа произошла на фоне масштабных погодных потрясений, связанных с усилением Эль-Ниньо в странах Латинской Америки.\n\nВ Эквадоре наводнения привели к гибели 11 человек. В Парагвае из-за паводков более 30 тысяч домохозяйств были вынуждены покинуть свои дома.\n\nЭль-Ниньо — природное явление, при котором периодически нагревается восточная часть Тихого океана. В этом году оно стало одним из самых сильных за десятилетия, а возможно, и столетия; в разных регионах оно сопровождается наводнениями, засухой, рекордной жарой и лесными пожарами.",
+        "en": "A landslide in Peru killed 21 people. The disaster came amid severe weather disruptions across Latin America as El Niño intensified.\n\nFlooding in Ecuador killed 11 people. In Paraguay, floods forced more than 30,000 households to leave their homes.\n\nEl Niño is a natural phenomenon in which the eastern Pacific warms periodically. This year it has been among the strongest in decades, and possibly centuries, bringing floods in some areas and drought, record heat and wildfires in others."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/CHislo-pogibshih-pri-vzryve-na-ugolnoj-shahte-v-Indii-vyroslo-do-42-12-18",
-        "en": "https://telegra.ph/Death-toll-in-Indian-coal-mine-blast-rises-to-42-12-18"
+        "ru": "https://telegra.ph/Opolzen-v-Peru-unyos-zhizni-21-cheloveka-na-fone-EHl-Nino-12-19",
+        "en": "https://telegra.ph/Landslide-kills-21-in-Peru-amid-El-Niño-disruption-12-19"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Как минимум 15 мигрантов погибли после столкновения лодки со скалами у итальянского острова",
-        "en": "At least 15 migrants dead after dinghy hits rocks off Italian island"
-      },
-      "summary": {
-        "ru": "Среди погибших — восемь женщин и семеро детей. Ещё 32 человека спасены, несколько человек числятся пропавшими без вести.",
-        "en": "The dead included eight women and seven children. Another 32 people were rescued, while several remain missing."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "Как минимум 15 мигрантов погибли после того, как надувная лодка ударилась о скалы у итальянского острова. Среди погибших — восемь женщин и семеро детей.\n\nЕщё 32 человека удалось спасти. Несколько человек по-прежнему числятся пропавшими без вести.\n\nПредоставленная информация не уточняет обстоятельства происшествия или дальнейший ход поисков.",
-        "en": "At least 15 migrants died after an inflatable boat struck rocks off an Italian island. The dead included eight women and seven children.\n\nAnother 32 people were rescued. Several others remain missing.\n\nThe information provided does not specify the circumstances of the incident or how the search is proceeding."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Kak-minimum-15-migrantov-pogibli-posle-stolknoveniya-lodki-so-skalami-u-italyanskogo-ostrova-12-18",
-        "en": "https://telegra.ph/At-least-15-migrants-dead-after-dinghy-hits-rocks-off-Italian-island-12-18"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Глава ВОЗ призвал прекратить конфликт, мешающий борьбе с Эболой в Конго",
-        "en": "WHO chief urges end to conflict hindering Congo’s fight against Ebola"
+        "ru": "ООН одобрила вывод миротворцев UNIFIL из Ливана",
+        "en": "UN approves withdrawal of UNIFIL peacekeepers from Lebanon"
       },
       "summary": {
-        "ru": "Нападения на медицинские центры и перемещение населения мешают сдерживать вспышку, унесшую более 6 600 жизней.",
-        "en": "Attacks on health centres and displacement are hindering efforts to contain an outbreak that has killed more than 6,600 people."
+        "ru": "Совет Безопасности ООН одобрил резолюцию, предусматривающую вывод миротворцев UNIFIL из Ливана после почти 50 лет миссии.",
+        "en": "The UN Security Council approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon after nearly 50 years."
       },
       "category": {
-        "ru": "Здоровье",
-        "en": "Health"
+        "ru": "Мир",
+        "en": "World"
       },
       "longBody": {
-        "ru": "Глава Всемирной организации здравоохранения призвал прекратить конфликт, который мешает борьбе со вспышкой Эболы в Конго. По его словам, нападения на медицинские центры и перемещение населения затрудняют сдерживание заболевания.\n\nВспышка унесла более 6 600 жизней. Насилие и вынужденное перемещение людей осложняют работу по контролю за распространением инфекции.\n\nПризыв главы ВОЗ сосредоточен на прекращении конфликта, чтобы не препятствовать усилиям по борьбе с Эболой.",
-        "en": "The head of the World Health Organization called for an end to the conflict hindering the fight against an Ebola outbreak in Congo. Attacks on health centres and population displacement are making containment more difficult.\n\nThe outbreak has killed more than 6,600 people. Violence and the movement of people are obstructing efforts to control the spread of the disease.\n\nThe WHO chief’s appeal focused on ending the conflict so that it no longer impedes the response to Ebola."
+        "ru": "Совет Безопасности ООН одобрил резолюцию, предусматривающую вывод миротворцев UNIFIL из Ливана. Миссия действует в стране почти 50 лет.\n\nРешение определяет дальнейший вывод сил, однако в предоставленных сведениях не указаны сроки или подробности его реализации.",
+        "en": "The UN Security Council approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon. The mission has operated in the country for nearly 50 years.\n\nThe resolution provides for the forces to leave, though the available information does not specify a timetable or details of how the withdrawal will be carried out."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Glava-VOZ-prizval-prekratit-konflikt-meshayushchij-borbe-s-EHboloj-v-Kongo-12-18",
-        "en": "https://telegra.ph/WHO-chief-urges-end-to-conflict-hindering-Congos-fight-against-Ebola-12-18"
+        "ru": "https://telegra.ph/OON-odobrila-vyvod-mirotvorcev-UNIFIL-iz-Livana-12-19",
+        "en": "https://telegra.ph/UN-approves-withdrawal-of-UNIFIL-peacekeepers-from-Lebanon-12-19"
       }
     },
     {
-      "link": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "FDA одобрило анализ крови для выявления рака, но спасает ли он жизни?",
-        "en": "FDA clears cancer blood test, but does it save lives?"
-      },
-      "summary": {
-        "ru": "В США одобрили первый анализ крови, способный одновременно выявлять десятки видов рака. Он обнаруживает некоторые виды, для которых обычно не проводят скрининг, но пропускает примерно две трети случаев.",
-        "en": "The US has approved the first blood test that screens for dozens of cancers at once. It can detect some cancers not routinely screened for, but misses about two in three cases."
-      },
-      "category": {
-        "ru": "Здоровье",
-        "en": "Health"
-      },
-      "longBody": {
-        "ru": "В США одобрили анализ крови, предназначенный для одновременного выявления десятков видов рака. Это первый тест такого типа, получивший одобрение в стране.\n\nОн способен обнаруживать некоторые виды рака, для которых обычно не проводят скрининг. Однако тест пропускает примерно две трети случаев.\n\nПоэтому одобрение не снимает вопроса о том, насколько такой анализ помогает пациентам. В предоставленной информации не приводятся данные о его влиянии на выживаемость.",
-        "en": "The United States has approved a blood test designed to detect dozens of types of cancer at once. It is the first test of this kind to receive approval in the country.\n\nThe test can identify some cancers for which routine screening is not usually carried out. However, it misses about two-thirds of cases.\n\nThe approval leaves open the question of how much the test benefits patients. The information provided does not include evidence about its effect on survival."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/FDA-odobrilo-analiz-krovi-dlya-vyyavleniya-raka-no-spasaet-li-on-zhizni-12-18",
-        "en": "https://telegra.ph/FDA-clears-cancer-blood-test-but-does-it-save-lives-12-18-2"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Трамп заявил, что ему «нечего скрывать», после преодоления Конгрессом вето на публикацию файлов Эпштейна",
-        "en": "Trump says he has ‘nothing to hide’ as Congress overrides veto on Epstein files"
-      },
-      "summary": {
-        "ru": "Пострадавшие начали подавать заявления, добиваясь от Министерства юстиции публикации дополнительных материалов, связанных с Джеффри Эпштейном. Комитет по этике Палаты представителей сообщил, что банковские выписки показывают частые внесения Кори Миллса суммами менее 10 000 долларов, что, по мнению комитета, могло указывать на попытку обойти меры против отмывания денег.",
-        "en": "Survivors have begun filing applications to compel the Justice Department to release more files related to Jeffrey Epstein. The House Ethics Committee said bank records showed Cory Mills making frequent deposits below $10,000, which it said could suggest an effort to evade anti-money-laundering safeguards."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Пострадавшие начали подавать заявления, добиваясь от Министерства юстиции США публикации дополнительных материалов, связанных с Джеффри Эпштейном. Их обращения направлены на то, чтобы ведомство раскрыло больше документов.\n\nТем временем комитет по этике Палаты представителей сообщил, что изучил банковские выписки Кори Миллса. По данным комитета, он часто вносил наличные через банкоматы суммами менее 10 000 долларов, иногда с интервалом в несколько дней или в один и тот же день.\n\nКомитет заявил, что такая схема могла указывать на намерение обойти федеральные меры против отмывания денег. Это оценка комитета, изложенная в его отчёте.",
-        "en": "Survivors have begun filing applications seeking to compel the US Justice Department to release additional material related to Jeffrey Epstein. Their requests aim to make the department disclose more files.\n\nSeparately, the House Ethics Committee said it had examined Cory Mills’s bank records. According to the committee, he frequently made cash deposits at ATMs in amounts below $10,000, sometimes within days of one another or on the same day.\n\nThe committee said the pattern could suggest an intent to evade federal anti-money-laundering safeguards. This was the committee’s assessment, as set out in its report."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-zayavil-chto-emu-nechego-skryvat-posle-preodoleniya-Kongressom-veto-na-publikaciyu-fajlov-EHpshtejna-12-18",
-        "en": "https://telegra.ph/Trump-says-he-has-nothing-to-hide-as-Congress-overrides-veto-on-Epstein-files-12-18"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
       "source": "New York Times",
       "title": {
-        "ru": "Германия наделяет разведывательные службы широкими новыми полномочиями",
-        "en": "Germany gives intelligence agencies sweeping new powers"
+        "ru": "Расследование в Австралии выявило недостатки в выдаче оружия нападавшим в Бонди",
+        "en": "Australia inquiry finds flawed process allowed Bondi gunmen to obtain firearms"
       },
       "summary": {
-        "ru": "Новый закон призван усилить спецслужбы, которые союзники называли неэффективными, на фоне роста напряжённости с Россией. Критики считают, что закон ущемляет гражданские свободы.",
-        "en": "A new law aims to strengthen intelligence services that allies have called ineffective amid rising tensions with Russia. Critics say it infringes on civil liberties."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Германия приняла новый закон, расширяющий полномочия разведывательных служб. Его цель — укрепить ведомства, которые союзники страны ранее называли неэффективными.\n\nЗакон принят на фоне роста напряжённости с Россией. Власти стремятся усилить возможности спецслужб в условиях ухудшения обстановки.\n\nКритики считают, что новые полномочия ущемляют гражданские свободы. В предоставленной информации не уточняется, какие именно меры предусмотрены законом.",
-        "en": "Germany has passed a new law expanding the powers of its intelligence agencies. The measure is intended to strengthen services that the country’s allies have previously described as ineffective.\n\nThe law comes amid rising tensions with Russia. The authorities are seeking to bolster intelligence capabilities as the situation grows more strained.\n\nCritics argue that the new powers infringe on civil liberties. The information provided does not specify the measures included in the law."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Germaniya-nadelyaet-razvedyvatelnye-sluzhby-shirokimi-novymi-polnomochiyami-12-18",
-        "en": "https://telegra.ph/Germany-gives-intelligence-agencies-sweeping-new-powers-12-18"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Верховный суд Канады указал на расовое профилирование, запретив произвольные остановки автомобилей полицией",
-        "en": "Canada’s top court cites racial profiling in banning arbitrary police stops"
-      },
-      "summary": {
-        "ru": "Верховный суд Канады постановил, что законы, позволявшие полиции Квебека останавливать автомобили без оснований, нарушали права водителей. Суд отметил, что такие полномочия непропорционально часто приводили к расовому профилированию.",
-        "en": "Canada’s top court ruled that laws allowing Quebec police to stop motorists without grounds violated drivers’ rights. The court said those powers disproportionately led to racial profiling."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      },
-      "longBody": {
-        "ru": "Верховный суд Канады постановил, что законы, позволявшие полиции Квебека останавливать автомобили без конкретных оснований, нарушали права водителей. Решение касается положений дорожного законодательства провинции.\n\nЭти нормы давали полицейским широкую свободу действий: для остановки автомобиля им не требовалось устанавливать основания, а закон не содержал критериев выбора водителей.\n\nСуд отметил, что такие полномочия непропорционально часто приводили к расовому профилированию. По его оценке, раса играла значительную роль в том, кого останавливали.",
-        "en": "Canada’s Supreme Court ruled that laws allowing Quebec police to stop motorists without specific grounds violated drivers’ rights. The decision concerns provisions of the province’s highway safety legislation.\n\nThe rules gave officers wide discretion: they did not have to establish a reason to stop a vehicle, and the law provided no criteria for deciding whom to pull over.\n\nThe court said these powers disproportionately led to racial profiling. It found that race played a significant role in determining who was stopped."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Verhovnyj-sud-Kanady-ukazal-na-rasovoe-profilirovanie-zapretiv-proizvolnye-ostanovki-avtomobilej-policiej-12-18",
-        "en": "https://telegra.ph/Canadas-top-court-cites-racial-profiling-in-banning-arbitrary-police-stops-12-18"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Власти федеральных земель Германии создали группу для изучения возможного запрета АдГ",
-        "en": "German states appoint working group to examine possible AfD ban"
-      },
-      "summary": {
-        "ru": "Двенадцать из 16 федеральных земель поддержали изучение конституционных оснований для запрета ультраправой партии «Альтернатива для Германии». В Бундесрате выразили обеспокоенность её радикализацией и антиконституционными тенденциями.",
-        "en": "Twelve of Germany’s 16 federal states backed an examination of the constitutional grounds for banning the far-right Alternative for Germany. The Bundesrat cited concern over the party’s radicalisation and anti-constitutional tendencies."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Двенадцать из 16 федеральных земель Германии поддержали изучение конституционных оснований для возможного запрета партии «Альтернатива для Германии». Решение было принято в Бундесрате, верхней палате парламента.\n\nВ принятом предложении выражена серьёзная обеспокоенность радикализацией партии и её антиконституционными тенденциями. Теперь рабочая группа должна рассмотреть, существуют ли правовые основания для запрета.\n\nИнициатива вызвала опасения, что попытка запрета может усилить поддержку партии. Однако голосование поддержало начало изучения вопроса, а не само решение о запрете.",
-        "en": "Twelve of Germany’s 16 federal states backed an examination of the constitutional grounds for a possible ban on the Alternative for Germany party. The decision was taken in the Bundesrat, the upper house of parliament.\n\nThe motion expressed serious concern about the party’s radicalisation and anti-constitutional tendencies. A working group is to examine whether legal grounds for a ban exist.\n\nThe initiative has prompted concern that an attempt to ban the party could increase its support. The vote, however, authorised an examination of the issue rather than a ban itself."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Vlasti-federalnyh-zemel-Germanii-sozdali-gruppu-dlya-izucheniya-vozmozhnogo-zapreta-AdG-12-18",
-        "en": "https://telegra.ph/German-states-appoint-working-group-to-examine-possible-AfD-ban-12-18"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Бернэм не отступает от плана упразднить Палату лордов, несмотря на вмешательство Карла III",
-        "en": "Burnham stands by plan to abolish House of Lords despite King Charles’s intervention"
-      },
-      "summary": {
-        "ru": "Премьер-министр Энди Бернэм заявил, что Великобритания не должна превращаться в «музейное государство», и не отказался от радикальной конституционной реформы. В Букингемском дворце выразили обеспокоенность его планами, а чиновники и эксперты раскритиковали публичное вмешательство короля.",
-        "en": "Prime Minister Andy Burnham said Britain must not become a “museum state” and stood by his plans for radical constitutional reform. Buckingham Palace expressed concern, while officials and experts criticized the king’s public intervention."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Сенат США одобрил многомиллиардный законопроект о сельском хозяйстве и направил его Трампу",
-        "en": "US Senate passes multibillion-dollar farm bill and sends it to Trump"
-      },
-      "summary": {
-        "ru": "Сенат США проголосовал 88 голосами против 9 за законопроект о поддержке фермеров, пострадавших от конфликтов, климатического кризиса, инфляции и тарифной политики Трампа. Палата представителей уже одобрила документ; это один из последних законодательных актов перед приходом нового конгресса с демократическим большинством.",
-        "en": "The US Senate voted 88-9 for a bill to support farmers hit by conflicts, the climate crisis, inflation and Trump’s tariff policy. The House had already passed it; the measure is among Congress’s final legislative acts before a new Democratic-majority Congress takes office."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Голосование ФРС по банковским правилам показало влияние Трампа",
-        "en": "Fed vote on bank rules highlights Trump’s influence"
-      },
-      "summary": {
-        "ru": "Спорное голосование Федеральной резервной системы за смягчение требований к капиталу крупных банков показало последствия усиления влияния исполнительной власти на разработку правил.",
-        "en": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of greater executive-branch influence over rule-making."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Китай призвал Японию «не переходить черту» в вопросе Тайваня",
-        "en": "China warns Japan to “stop crossing the line” over Taiwan"
-      },
-      "summary": {
-        "ru": "Китай и Япония обмениваются резкими заявлениями с ноября 2025 года, когда премьер-министр Японии Санаэ Такаити предупредила об опасности китайского нападения на Тайвань. Новое торговое соглашение Японии и Тайваня может усилить напряжённость.",
-        "en": "China and Japan have traded barbs since November 2025, when Japanese Prime Minister Sanae Takaichi warned of the dangers of a Chinese attack on Taiwan. A new Japan-Taiwan trade deal could heighten tensions."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Милибэнд предостерёг США от возобновления боевых действий против Ирана",
-        "en": "Miliband warns US against renewed hostilities with Iran"
-      },
-      "summary": {
-        "ru": "Глава МИД Великобритании Эд Милибэнд заявил на встрече министров в Берлине, что конфликт с Ираном в 2027 году следует завершить дипломатией, а не эскалацией. Он отметил влияние войны на стоимость жизни в Великобритании и подчеркнул, что Иран не должен получить ядерное оружие.",
-        "en": "UK Foreign Secretary Ed Miliband told ministers meeting in Berlin that the Iran conflict must end through diplomacy in 2027, not escalation. He cited the war’s impact on the UK cost of living and said Iran must not acquire a nuclear weapon."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Эйзенкот обвинил израильских ультраправых в разжигании расистского насилия",
-        "en": "Eisenkot accuses Israeli far right of inciting racist violence"
-      },
-      "summary": {
-        "ru": "Премьер-министр Израиля Гади Эйзенкот обвинил ультраправую оппозицию в разжигании насилия против палестинцев ради политической выгоды. После его прихода к власти протесты неоднократно перерастали в нападения толпы, сопровождавшиеся антипалестинскими лозунгами.",
-        "en": "Israeli Prime Minister Gadi Eisenkot accused the far-right opposition of inciting violence against Palestinians for political gain. Since he took office, protests have repeatedly escalated into mob attacks accompanied by anti-Palestinian slogans."
+        "ru": "Итоговый доклад королевской комиссии о крупнейшем теракте в Австралии указал на недостатки процесса, позволившего нападавшим получить огнестрельное оружие. В докладе также отмечен масштаб антисемитизма, но сказано, что сбоя разведки не было.",
+        "en": "The final report of a royal commission into Australia’s worst terrorist attack found flaws in the process that allowed the gunmen to obtain firearms. It also detailed the prevalence of antisemitism but found no intelligence failure."
       },
       "category": {
         "ru": "Общество",
         "en": "Society"
+      },
+      "longBody": {
+        "ru": "Итоговый доклад королевской комиссии, расследовавшей крупнейший теракт в истории Австралии, выявил недостатки в процедурах, которые позволили нападавшим получить огнестрельное оружие.\n\nВ документе также подробно рассматривается распространённость антисемитизма. При этом комиссия пришла к выводу, что сбоя разведки не было.",
+        "en": "The final report of a royal commission investigating Australia’s worst terrorist attack found flaws in the procedures that allowed the gunmen to obtain firearms.\n\nThe report also detailed the prevalence of antisemitism. However, the commission found that there had been no intelligence failure."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Rassledovanie-v-Avstralii-vyyavilo-nedostatki-v-vydache-oruzhiya-napadavshim-v-Bondi-12-19",
+        "en": "https://telegra.ph/Australia-inquiry-finds-flawed-process-allowed-Bondi-gunmen-to-obtain-firearms-12-19"
       }
     },
     {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Российский удар поджёг деревянную украинскую церковь",
-        "en": "Russian strike sets wooden Ukrainian church ablaze"
-      },
-      "summary": {
-        "ru": "После российского удара в Запорожье загорелась деревянная церковь в казацком стиле. На видеозаписи здание охвачено пламенем.",
-        "en": "A wooden Cossack-style church in Zaporizhzhia caught fire after a Russian strike. Footage showed the building engulfed in flames."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Украина атаковала железнодорожный мост через Керченский пролив",
-        "en": "Ukraine attacks Kerch rail bridge linking Crimea to Russia"
-      },
-      "summary": {
-        "ru": "По сообщению Москвы, украинские беспилотники атаковали железнодорожную часть Керченского моста, соединяющего аннексированный Крым с Россией. Движение поездов временно остановили, но вскоре возобновили; первоначальные сообщения указывали на незначительный ущерб.",
-        "en": "Ukrainian drones attacked the rail section of the Kerch Bridge linking annexed Crimea to Russia, Moscow said. Train traffic was temporarily halted and later resumed; initial reports indicated limited damage."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Meta проиграла суд против штрафов Ofcom по закону о безопасности в интернете",
-        "en": "Meta loses legal challenge to Ofcom fines under Online Safety Act"
-      },
-      "summary": {
-        "ru": "Meta оспорила право британского регулятора Ofcom рассчитывать штрафы на основе глобальной выручки компаний, назвав такой подход несоразмерным. Суд отклонил иск компании.",
-        "en": "Meta challenged UK regulator Ofcom’s power to calculate fines based on companies’ global revenue, calling the approach disproportionate. The court rejected the company’s challenge."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-rdf",
+      "link": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "title": {
-        "ru": "Франция исключила «супружескую обязанность» из гражданского кодекса",
-        "en": "France removes “conjugal duty” from civil code"
+        "ru": "Верховный суд Канады признал случайные остановки водителей в Квебеке расовым профилированием",
+        "en": "Canada’s Supreme Court rules random traffic stops in Quebec amount to racial profiling"
       },
       "summary": {
-        "ru": "Парламент Франции принял закон, исключающий из гражданского кодекса норму, которую некоторые суды трактовали как обязанность супругов регулярно заниматься сексом.",
-        "en": "France’s parliament passed a law removing a civil-code provision that some courts had interpreted as requiring married couples to have sex regularly."
+        "ru": "Верховный суд Канады постановил, что случайные остановки автомобилей в Квебеке причиняют значительный вред чернокожим людям. Истец Джозеф-Кристофер Луамба за 18 месяцев был остановлен почти дюжину раз.",
+        "en": "Canada’s Supreme Court ruled that random traffic stops in Quebec cause significant harm to Black people. The case was brought by Joseph-Christopher Luamba, who was stopped nearly a dozen times in 18 months."
       },
       "category": {
         "ru": "Право",
         "en": "Law"
+      },
+      "longBody": {
+        "ru": "Верховный суд Канады постановил, что случайные остановки автомобилей в Квебеке причиняют значительный вред чернокожим людям. Решение вынесено по делу Джозефа-Кристофера Луамбы.\n\nПо материалам дела, за 18 месяцев его останавливали почти дюжину раз. Судебное разбирательство оспаривало практику случайных проверок на дорогах.",
+        "en": "Canada’s Supreme Court ruled that random traffic stops in Quebec impose significant harms on Black people. The decision came in a case brought by Joseph-Christopher Luamba.\n\nAccording to the case details, he was stopped nearly a dozen times over 18 months. The legal challenge contested the practice of random roadside checks."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Verhovnyj-sud-Kanady-priznal-sluchajnye-ostanovki-voditelej-v-Kvebeke-rasovym-profilirovaniem-12-19",
+        "en": "https://telegra.ph/Canadas-Supreme-Court-rules-random-traffic-stops-in-Quebec-amount-to-racial-profiling-12-19"
       }
     },
     {
-      "link": "https://www.euronews.com/2026/12/18/denmark-in-talks-with-afghanistan-over-forced-returns-says-immigration-ministry",
-      "source": "Euronews",
+      "link": "https://www.nytimes.com/2026/12/18/climate/epa-truck-pollution-rule.html",
+      "source": "New York Times",
       "title": {
-        "ru": "Дания ведёт переговоры с Афганистаном о принудительном возвращении мигрантов",
-        "en": "Denmark in talks with Afghanistan on forced returns"
+        "ru": "Агентство по охране окружающей среды США ослабило ограничения на выбросы грузовиков",
+        "en": "US EPA weakens limits on truck pollution"
       },
       "summary": {
-        "ru": "По данным министерства по делам иммиграции, Дания обсуждает с Афганистаном депортации. Германия, Франция и Швеция также начали переговоры с властями талибов; правозащитные организации критикуют эту инициативу.",
-        "en": "Denmark is discussing deportations with Afghanistan, according to its immigration ministry. Germany, France and Sweden have also begun talks with Taliban authorities, drawing criticism from human rights groups."
+        "ru": "Новое правило смягчает меры по сокращению выбросов токсичных газов, которые могут вызывать астму и другие проблемы со здоровьем.",
+        "en": "A new rule loosens measures to reduce poisonous gases from trucks that can cause asthma and other health problems."
+      },
+      "category": {
+        "ru": "Климат",
+        "en": "Climate"
+      },
+      "longBody": {
+        "ru": "Новое правило Агентства по охране окружающей среды США смягчает меры, направленные на сокращение выбросов от грузовиков. Речь идёт о токсичных газах, которые могут вызывать астму и другие проблемы со здоровьем.\n\nПредоставленные сведения не уточняют, какие именно требования изменены и насколько ослаблены ограничения.",
+        "en": "A new US Environmental Protection Agency rule loosens measures intended to reduce truck emissions. The pollutants at issue are poisonous gases that can cause asthma and other health problems.\n\nThe available information does not specify which requirements have changed or the extent of the easing."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Agentstvo-po-ohrane-okruzhayushchej-sredy-SSHA-oslabilo-ogranicheniya-na-vybrosy-gruzovikov-12-19",
+        "en": "https://telegra.ph/US-EPA-weakens-limits-on-truck-pollution-12-19"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Во Франции принят бюджет на фоне протестов и финансового кризиса",
+        "en": "France passes budget amid protests and fiscal crisis"
+      },
+      "summary": {
+        "ru": "Премьер-министр Себастьен Лекорню в пятницу пережил несколько голосований о недоверии, обеспечив принятие бюджета. Следующее испытание ожидается в субботу, когда запланированы новые протесты.",
+        "en": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday, securing passage of the budget. The next test is expected on Saturday, when more protests are planned."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Премьер-министр Франции Себастьен Лекорню пережил несколько голосований о недоверии в пятницу, обеспечив принятие бюджета. Голосования проходили на фоне протестов и бюджетного кризиса.\n\nСледующее испытание для правительства ожидается в субботу: на этот день запланированы новые протесты.",
+        "en": "French Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday, securing passage of the budget. The votes took place amid protests and a fiscal crisis.\n\nThe government faces another test on Saturday, when further protests are planned."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Vo-Francii-prinyat-byudzhet-na-fone-protestov-i-finansovogo-krizisa-12-19",
+        "en": "https://telegra.ph/France-passes-budget-amid-protests-and-fiscal-crisis-12-19"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Colossal Biosciences заявила о воссоздании вымерших ужасных волков — но что произошло на самом деле",
-        "en": "Colossal Biosciences said it recreated dire wolves. What really happened?"
-      },
-      "summary": {
-        "ru": "Стартап Colossal Biosciences стоимостью 10 миллиардов долларов утверждает, что способен решить кризис вымирания видов. Однако созданные им животные, представленные как доказательство, оказались не теми, за кого их выдавала компания.",
-        "en": "Colossal Biosciences, a $10 billion start-up, says it can solve the extinction crisis. But the animals it engineered as proof were not what the company claimed."
-      },
-      "category": {
-        "ru": "Наука",
-        "en": "Science"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Австралия отклонила расширение субсидирования препарата Wegovy для снижения веса",
-        "en": "Australia rejects bid to expand Wegovy subsidy for weight loss"
-      },
-      "summary": {
-        "ru": "Австралийский экспертный комитет по лекарствам не рекомендовал субсидировать препарат Wegovy, отклонив пересмотренное предложение производителя Novo Nordisk. Австралийцам, использующим препараты для снижения веса, придётся и дальше оплачивать их самостоятельно.",
-        "en": "Australia’s pharmaceutical advisory committee rejected Novo Nordisk’s revised proposal to subsidise Wegovy. Australians using weight-loss drugs will continue to pay for them privately."
-      },
-      "category": {
-        "ru": "Здоровье",
-        "en": "Health"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "В Чили пожарные устроили смертоносный пожар. Полиция выясняет почему",
-        "en": "Firefighters started a deadly fire in Chile. Police still ask why"
-      },
-      "summary": {
-        "ru": "Лесной пожар в Чили два года назад унёс жизни 138 человек. Следователи установили, что его устроили люди, чья работа заключалась в борьбе с пожарами.",
-        "en": "A wildfire in Chile killed 138 people two years ago. Investigators found that it had been started by people whose job was to fight fires."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Израиль вернул тела двух палестинских подростков после нескольких месяцев удержания",
-        "en": "Israel returns bodies of Palestinian teenagers after months of withholding them"
+        "ru": "Рубио открыл путь к депортации сомалийских беженцев без постоянного вида на жительство",
+        "en": "Rubio clears way to deport Somali refugees without permanent residence"
       },
       "summary": {
-        "ru": "Семьи двух палестинских подростков похоронили их на оккупированном Западном берегу после того, как Израиль вернул тела.",
-        "en": "Families of two Palestinian teenagers buried them in the occupied West Bank after Israel returned their bodies."
+        "ru": "Госдепартамент США считает сомалийских беженцев без грин-карт потенциальной угрозой национальной безопасности.",
+        "en": "The US State Department considers Somali refugees without green cards a potential national security threat."
       },
       "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Госдепартамент США считает сомалийских беженцев, у которых нет грин-карт, потенциальной угрозой национальной безопасности. Это касается людей без постоянного вида на жительство в США.\n\nПредоставленные сведения не содержат подробностей о том, как эта оценка будет применяться или какие меры последуют.",
+        "en": "The US State Department considers Somali refugees who do not have green cards to be potential national security threats. The assessment concerns people without permanent residence in the United States.\n\nThe available information does not explain how the designation will be applied or what measures may follow."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Rubio-otkryl-put-k-deportacii-somalijskih-bezhencev-bez-postoyannogo-vida-na-zhitelstvo-12-19",
+        "en": "https://telegra.ph/Rubio-clears-way-to-deport-Somali-refugees-without-permanent-residence-12-19-2"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "В Бельгии следователи по делам о подделках изъяли тысячи произведений искусства",
-        "en": "Belgian forgery investigators seize thousands of artworks"
+        "ru": "Судья запретил содержать мигрантов в Гуантанамо в ожидании депортации",
+        "en": "Judge bars use of Guantanamo to detain immigrants awaiting deportation"
       },
       "summary": {
-        "ru": "Расследование касается подделок работ Пабло Пикассо, Клода Моне, Сальвадора Дали и других художников.",
-        "en": "The investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet, Salvador Dalí and others."
+        "ru": "Федеральный судья постановил, что закон не позволяет Министерству внутренней безопасности использовать зарубежные объекты как центры содержания мигрантов.",
+        "en": "A federal judge ruled that the law does not allow the Department of Homeland Security to use overseas sites as immigration detention centres."
       },
       "category": {
-        "ru": "Культура",
-        "en": "Culture"
+        "ru": "Право",
+        "en": "Law"
+      },
+      "longBody": {
+        "ru": "Федеральный судья постановил, что закон не разрешает Министерству внутренней безопасности США использовать зарубежные объекты в качестве центров содержания мигрантов, ожидающих депортации.\n\nРешение касается правовых оснований для такого содержания за пределами США. Предоставленные сведения не уточняют, какие объекты затронуты и как ведомство намерено действовать дальше.",
+        "en": "A federal judge ruled that US law does not allow the Department of Homeland Security to use overseas facilities as detention centres for immigrants awaiting deportation.\n\nThe decision concerns the legal authority to hold people in immigration detention outside the United States. The available information does not specify which facilities are affected or what steps the department will take next."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Sudya-zapretil-soderzhat-migrantov-v-Guantanamo-v-ozhidanii-deportacii-12-19",
+        "en": "https://telegra.ph/Judge-bars-use-of-Guantanamo-to-detain-immigrants-awaiting-deportation-12-19"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Число кибератак достигло невиданного уровня. Вот почему они происходят",
-        "en": "Cyber-attacks reach unprecedented levels. Here’s why they are happening"
+        "ru": "ООН назначит временного руководителя после неудачи с выбором нового генсека",
+        "en": "UN to appoint interim leader after failing to choose new secretary-general"
       },
       "summary": {
-        "ru": "За последние два месяца резко выросло число взломов, затронувших как службы, так и крупные бренды.",
-        "en": "Hacking has surged over the past two months, affecting services and major brands alike."
+        "ru": "По словам дипломатов, Кэтрин Поллард выдвинули на пост временного главы ООН. Срок полномочий Антониу Гутерриша заканчивается 31 декабря.",
+        "en": "Diplomats say Catherine Pollard has been put forward as interim UN chief. António Guterres’s term ends on December 31."
+      },
+      "category": {
+        "ru": "Мир",
+        "en": "World"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "США внесли десятки компаний в торговый чёрный список",
+        "en": "U.S. adds dozens of companies to trade blacklist"
+      },
+      "summary": {
+        "ru": "Администрация Трампа ограничила деятельность 47 компаний на фоне критики за недостаточный контроль экспорта ИИ-технологий. Среди них — компании, связанные с Megaspeed, фигурировавшей в скандале вокруг Nvidia.",
+        "en": "The Trump administration restricted 47 targets amid criticism over lax oversight of AI exports. They included companies linked to Megaspeed, which was involved in the Nvidia scandal."
       },
       "category": {
         "ru": "Технологии",
@@ -521,31 +281,95 @@
       }
     },
     {
-      "link": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
-      "source": "Euronews",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Во время протестов сторонников «Хезболлы» в Бейруте вспыхнул пожар у здания правительства Ливана",
-        "en": "Fire breaks out near Lebanese government headquarters during Hezbollah supporters’ protest"
+        "ru": "США ввели новые санкции против Кубы на фоне падения ВВП",
+        "en": "U.S. imposes new sanctions on Cuba as GDP slumps"
       },
       "summary": {
-        "ru": "Сторонники «Хезболлы» запускали фейерверки в сторону сил безопасности в Бейруте, и рядом с правительственным комплексом Гранд-Серай вспыхнул пожар. Протесты проходили из-за дела о взрывчатых веществах.",
-        "en": "Hezbollah supporters fired fireworks at security forces in Beirut, and a blaze broke out near the Grand Serail government complex. The protests concerned an explosives case."
+        "ru": "США объявили о новых санкциях против финансового сектора, промышленности и энергетики Кубы.",
+        "en": "The U.S. announced new sanctions targeting Cuba’s financial services, manufacturing and energy sectors."
       },
       "category": {
-        "ru": "Политика",
-        "en": "Politics"
+        "ru": "Экономика",
+        "en": "Economy"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Американцу, которому назначали девять дат казни, судья разрешил выйти на свободу",
-        "en": "US man who faced nine execution dates told by judge he can walk free"
+        "ru": "Дроны атаковали три судна у берегов Румынии, капитан пропал",
+        "en": "Drones hit three ships off Romania; one captain is missing"
       },
       "summary": {
-        "ru": "Ричард Глоссип был осуждён за убийство в 1997 году. Его борьба за доказательство невиновности получила поддержку знаменитостей.",
-        "en": "Richard Glossip was convicted of murder in 1997. His fight to prove his innocence has received celebrity backing."
+        "ru": "Атаки произошли в две волны у румынского порта Сулина, недалеко от границы с Украиной.",
+        "en": "The attacks took place in two waves near the Romanian port of Sulina, close to the Ukrainian border."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Украина нанесла удар по мосту в Крым, заявила Россия",
+        "en": "Ukraine strikes bridge to Crimea, Russia says"
+      },
+      "summary": {
+        "ru": "По данным Минтранса России, движение поездов временно приостанавливали. Масштаб повреждений неясен.",
+        "en": "Train services were temporarily suspended, Russia’s transport ministry said. The extent of the damage is unclear."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Фиджи продлили режим бедствия из-за сильной засухи, вызванной Эль-Ниньо",
+        "en": "Fiji extends disaster status as El Niño fuels severe drought"
+      },
+      "summary": {
+        "ru": "Запасы воды также под угрозой: более 65% контролируемых источников в стране достигли критического уровня.",
+        "en": "Water supplies are also under threat, with more than 65% of the country’s monitored sources at critical levels."
+      },
+      "category": {
+        "ru": "Климат",
+        "en": "Climate"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "В Мексике обнаружили тайные места захоронений пропавших людей",
+        "en": "Secret burial sites found in Mexico amid outcry over missing people"
+      },
+      "summary": {
+        "ru": "Власти Мексики и родственники пропавших людей обнаружили не менее 10 мест захоронений на севере страны.",
+        "en": "Mexican authorities and relatives of missing people have found at least 10 burial sites in northern Mexico."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "В Чили пожарных и лесных работников приговорили к длительным срокам за смертельный поджог",
+        "en": "Chile firefighters and forestry workers get long prison terms for fatal arson"
+      },
+      "summary": {
+        "ru": "Обвиняемые получили от 21 до 38 лет тюрьмы за поджоги, вызвавшие лесные пожары, в которых в 2024 году погибли 138 человек.",
+        "en": "The defendants were sentenced to 21 to 38 years in prison for starting wildfires that killed 138 people in 2024."
       },
       "category": {
         "ru": "Право",
@@ -553,19 +377,115 @@
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+      "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
       "source": "New York Times",
       "title": {
-        "ru": "Крупная страховая компания UnitedHealthcare остаётся объектом возмущения клиентов",
-        "en": "Giant insurer UnitedHealthcare remains a target of consumer outrage"
+        "ru": "В FAA предлагают передать ИИ часть функций управления воздушным движением",
+        "en": "FAA officials privately push for AI to take over some air traffic duties"
       },
       "summary": {
-        "ru": "Рост расходов на здравоохранение и задержки с покрытием медицинской помощи продолжают привлекать внимание к страховой корпорации.",
-        "en": "Rising health care costs and delays in coverage for medical care continue to keep the insurance conglomerate in the spotlight."
+        "ru": "На недавней встрече с руководителями авиадиспетчерской службы высокопоставленный представитель FAA описал инициативу, при которой люди будут контролировать полёты высотных воздушных судов лишь «в исключительных случаях».",
+        "en": "At a recent meeting with air traffic leaders, a senior FAA official described an initiative to use human controllers only by “exception” to oversee high-altitude aircraft."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "США расширят возврат пошлин для малых импортёров",
+        "en": "U.S. to extend Trump tariff refunds to small importers"
+      },
+      "summary": {
+        "ru": "Малым импортёрам, ранее исключённым из электронной системы возврата пошлин, теперь предоставят к ней доступ.",
+        "en": "Small importers previously excluded from the government’s electronic tariff refund system will now be given access."
+      },
+      "category": {
+        "ru": "Экономика",
+        "en": "Economy"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Другу-активисту добавили 10 лет тюрьмы — он боится, что о нём забудут",
+        "en": "Activist friend gets 10 more years in prison and fears being forgotten"
+      },
+      "summary": {
+        "ru": "Письма гонконгского активиста Джошуа Вонга друзьям помогают ему сохранять связь с городом, пока его мир застыл.",
+        "en": "Letters from Hong Kong activist Joshua Wong to friends help him hold on to the city as his world has stopped."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Экваториальная Гвинея может отправить депортированного из США мужчину обратно в Эритрею, предупреждает ООН",
+        "en": "Equatorial Guinea may send man deported by US back to Eritrea, UN warns"
+      },
+      "summary": {
+        "ru": "Эритреец Филимон Гирмай, искавший убежища в США, был депортирован в Экваториальную Гвинею, откуда его могут отправить на родину. Судья США постановил, что его нельзя возвращать в Эритрею, где ему грозит преследование, сообщили эксперты ООН.",
+        "en": "Filimon Ghirmay, an Eritrean who sought refuge in the US, was deported to Equatorial Guinea and may be sent back to his home country. A US judge ruled he could not be returned to Eritrea, where he faces persecution, UN experts said."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "«Защищая семьи от краха»: йеменские женщины берутся за низкооплачиваемую работу",
+        "en": "‘Shielding families from collapse’: Yemeni women take low-paid jobs"
+      },
+      "summary": {
+        "ru": "На фоне роста цен военного времени и резкого спада экономики женщины всё чаще несут на себе это бремя.",
+        "en": "As wartime prices rise and the economy contracts sharply, women are increasingly bearing the burden."
       },
       "category": {
         "ru": "Общество",
         "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "«Чувствую себя нищим»: финансовое бремя для больных раком в Кении",
+        "en": "‘I feel like a beggar’: the financial burden facing cancer patients in Kenya"
+      },
+      "summary": {
+        "ru": "Соглашение о поставках более дешёвых лекарств поможет некоторым пациентам, но эксперты считают, что этого недостаточно.",
+        "en": "A deal to provide cheaper drugs will help some patients, but experts say it does not go far enough."
+      },
+      "category": {
+        "ru": "Здоровье",
+        "en": "Health"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Народ нага впервые вернул останки предков из Британии в Индию",
+        "en": "Indigenous Naga people repatriate ancestors’ remains to India for first time"
+      },
+      "summary": {
+        "ru": "Разделённый народ нага годами добивался возвращения останков предков из Британии. Их захоронение стало ярким проявлением единства.",
+        "en": "The long-divided Naga people spent years seeking the return of their ancestors’ remains from Britain. Their burial was a striking display of unity."
+      },
+      "category": {
+        "ru": "Культура",
+        "en": "Culture"
       }
     }
   ]
