@@ -1,263 +1,279 @@
 {
-  "generatedAt": "2026-12-23T06:02:58.364Z",
-  "date": "2026-12-23",
-  "slot": "morning",
-  "periodHours": 11.972643611111112,
+  "generatedAt": "2026-12-24T18:02:45.480Z",
+  "date": "2026-12-24",
+  "slot": "evening",
+  "periodHours": 24,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 30 коротких новостей.",
-    "en": "The latest major world events in 30 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 26 коротких новостей.",
+    "en": "The latest major world events in 26 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+      "source": "Euronews",
       "title": {
-        "ru": "Российские авиаудары унесли жизни как минимум семи человек в Украине накануне рождественского перемирия",
-        "en": "Russian airstrikes kill at least seven in Ukraine ahead of Christmas ceasefire"
+        "ru": "Теракт на похоронах в Пакистане: не менее 27 погибших",
+        "en": "Suicide bombing at Pakistan funeral kills at least 27"
       },
       "summary": {
-        "ru": "За несколько часов до начала первого из трех 48-часовых перемирий стороны также усилили атаки на мосты.",
-        "en": "In the hours before the first of three 48-hour ceasefires was due to begin, both sides also stepped up attacks on bridges."
+        "ru": "На северо-западе Пакистана смертник подорвал пояс со взрывчаткой среди людей, собравшихся на похоронную молитву за посредника в местном комитете мира. Десятки человек получили ранения.",
+        "en": "In northwestern Pakistan, a suicide bomber detonated an explosive vest among mourners gathered for prayers for a mediator on a local peace committee. Dozens were wounded."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "За несколько часов до начала первого из трех 48-часовых перемирий Россия нанесла удары по Украине. По сообщениям, погибли как минимум семь человек; среди затронутых городов были Киев и Запорожье.\n\nПеред предполагаемым прекращением огня обе стороны также усилили атаки на мосты. Перемирия должны были проходить в течение трех отдельных периодов по 48 часов.\n\nТаким образом, объявленное рождественское затишье началось на фоне новых ударов и атак на транспортную инфраструктуру.",
-        "en": "Hours before the first of three planned 48-hour ceasefires was due to begin, Russia struck targets in Ukraine. At least seven people were reported killed, with Kyiv and Zaporizhzhia among the cities hit.\n\nBoth sides also stepped up attacks on bridges ahead of the expected pause in fighting. The ceasefires were planned as three separate 48-hour periods.\n\nThe proposed Christmas truce therefore came amid fresh strikes and attacks on transport infrastructure."
+        "ru": "На северо-западе Пакистана смертник привёл в действие пояс со взрывчаткой среди людей, собравшихся на похоронную молитву. Они пришли проститься с посредником, входившим в местный комитет мира.\n\nВ результате взрыва погибли по меньшей мере 27 человек. Десятки получили ранения.\n\nНападение произошло непосредственно среди участников церемонии.",
+        "en": "A suicide bomber detonated an explosive vest among people gathered for funeral prayers in northwestern Pakistan. They had come to mourn a mediator who served on a local peace committee.\n\nAt least 27 people were killed in the blast, and dozens were wounded.\n\nThe attack took place among those attending the ceremony."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Rossijskie-aviaudary-unesli-zhizni-kak-minimum-semi-chelovek-v-Ukraine-nakanune-rozhdestvenskogo-peremiriya-12-23",
-        "en": "https://telegra.ph/Russian-airstrikes-kill-at-least-seven-in-Ukraine-ahead-of-Christmas-ceasefire-12-23"
+        "ru": "https://telegra.ph/Terakt-na-pohoronah-v-Pakistane-ne-menee-27-pogibshih-12-24",
+        "en": "https://telegra.ph/Suicide-bombing-at-Pakistan-funeral-kills-at-least-27-12-24"
       }
     },
     {
-      "link": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot",
-      "source": "Euronews",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "title": {
-        "ru": "Трамп исключил немедленную совместную операцию против Ирана после встречи с премьером Израиля Эйзенкотом",
-        "en": "Trump rules out immediate joint Iran offensive after meeting Israeli Prime Minister Eisenkot"
+        "ru": "США и Китай продлили торговое перемирие на шесть месяцев",
+        "en": "US and China extend trade truce by six months"
       },
       "summary": {
-        "ru": "После встречи с новым премьер-министром Израиля Гади Эйзенкотом в Мар-а-Лаго президент США заявил, что немедленных планов совместной операции против Ирана нет. Они также обсудили разоружение ХАМАС и возможный вывод израильских войск из Сирии.",
-        "en": "After meeting new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, the US president said there are no immediate plans for a joint offensive in Iran. They also discussed disarming Hamas and potential Israeli troop withdrawals from Syria."
+        "ru": "США и Китай договорились продлить торговое перемирие на шесть месяцев. Это происходит на фоне рассмотрения Трампом более жёстких ограничений США на поставки чипов, которые раскритиковал Пекин.",
+        "en": "The US and China agreed to extend their trade truce by six months. The move comes as Trump considers tighter US chip restrictions, which Beijing has criticized."
+      },
+      "category": {
+        "ru": "Экономика",
+        "en": "Economy"
+      },
+      "longBody": {
+        "ru": "США и Китай договорились продлить торговое перемирие ещё на шесть месяцев. Продление призвано сохранить паузу в торговом противостоянии двух стран.\n\nДоговорённость достигнута на фоне того, что президент США Дональд Трамп рассматривает возможность ужесточить ограничения на поставки американских чипов.\n\nПекин раскритиковал возможные новые ограничения. Таким образом, продление перемирия происходит на фоне сохраняющихся разногласий в сфере технологий.",
+        "en": "The United States and China have agreed to extend their trade truce for another six months. The extension keeps a pause in the two countries’ trade confrontation in place.\n\nThe agreement comes as US President Donald Trump considers tightening restrictions on American chip exports.\n\nBeijing has criticised the possible new restrictions, leaving the truce extension to take place amid continuing technology-related tensions."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/SSHA-i-Kitaj-prodlili-torgovoe-peremirie-na-shest-mesyacev-12-24",
+        "en": "https://telegra.ph/US-and-China-extend-trade-truce-by-six-months-12-24"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Зеленский и Путин заявили, что перемирие в основном соблюдается",
+        "en": "Zelensky and Putin say truce is largely holding"
+      },
+      "summary": {
+        "ru": "Зеленский заявил, что на большинстве участков обстановка спокойная; Путин сообщил о незначительных нарушениях, не имеющих существенных последствий. Украина и её союзники призвали продлить перемирие.",
+        "en": "Zelensky said the situation was calm in most sectors, while Putin said minor violations had no significant consequences. Ukraine and its allies called for the truce to be extended."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Президент Украины Владимир Зеленский заявил, что обстановка на большинстве участков остаётся спокойной. Президент России Владимир Путин сообщил о незначительных нарушениях перемирия, которые, по его словам, не имели существенных последствий.\n\nПри этом сообщения о спокойной обстановке не означают полного отсутствия нарушений: стороны обвиняли друг друга в несоблюдении рождественского прекращения огня.\n\nУкраина и её союзники призвали продлить перемирие.",
+        "en": "Ukrainian President Volodymyr Zelensky said the situation remained calm in most sectors. Russian President Vladimir Putin reported minor violations of the truce, which he said had no significant consequences.\n\nThe accounts of relative calm did not mean there were no breaches: the sides accused each other of violating the Christmas ceasefire.\n\nUkraine and its allies called for the truce to be extended."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Zelenskij-i-Putin-zayavili-chto-peremirie-v-osnovnom-soblyudaetsya-12-24",
+        "en": "https://telegra.ph/Zelensky-and-Putin-say-truce-is-largely-holding-12-24"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Бангладеш усиливает безопасность после обещания Хасины вернуться",
+        "en": "Bangladesh tightens security after Hasina vows to return"
+      },
+      "summary": {
+        "ru": "Бангладеш усиливает меры безопасности после того, как бывший лидер страны Шейх Хасина, находящаяся в изгнании, пообещала вернуться. Она бежала в Индию в 2024 году после студенческой революции и на родине ей грозит смертная казнь.",
+        "en": "Bangladesh is tightening security after exiled former leader Sheikh Hasina vowed to return. She fled to India in 2024 after a student-led revolution and faces the death penalty in her homeland."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "После встречи с новым премьер-министром Израиля Гади Эйзенкотом в Мар-а-Лаго президент США Дональд Трамп заявил, что немедленных планов совместной военной операции против Ирана нет.\n\nСтороны также обсудили разоружение ХАМАС. Еще одной темой стали возможные варианты вывода израильских войск из Сирии.\n\nЗаявление Трампа обозначило отсутствие ближайшего плана совместных действий против Ирана, но не исключило обсуждения других вопросов безопасности региона.",
-        "en": "After meeting Israel’s new prime minister, Gadi Eisenkot, at Mar-a-Lago, US President Donald Trump said there were no immediate plans for a joint military operation against Iran.\n\nThe two also discussed disarming Hamas. Another topic was the possibility of Israeli troops withdrawing from Syria.\n\nTrump’s statement indicated that no near-term joint action against Iran was planned, while other regional security issues remained part of the discussion."
+        "ru": "Бангладеш усиливает меры безопасности после того, как бывший лидер страны Шейх Хасина, находящаяся в изгнании, заявила о намерении вернуться. Её обещание вызвало разногласия в стране.\n\nХасина бежала в Индию в 2024 году после студенческой революции. На родине ей грозит смертная казнь.\n\nВласти принимают меры безопасности на фоне её заявления о возвращении.",
+        "en": "Bangladesh is tightening security after exiled former leader Sheikh Hasina said she intends to return. Her pledge has become a divisive issue in the country.\n\nHasina fled to India in 2024 following a student-led revolution. She faces the death penalty in her homeland.\n\nThe security measures come as the country responds to her stated intention to return."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-isklyuchil-nemedlennuyu-sovmestnuyu-operaciyu-protiv-Irana-posle-vstrechi-s-premerom-Izrailya-EHjzenkotom-12-23",
-        "en": "https://telegra.ph/Trump-rules-out-immediate-joint-Iran-offensive-after-meeting-Israeli-Prime-Minister-Eisenkot-12-23"
+        "ru": "https://telegra.ph/Bangladesh-usilivaet-bezopasnost-posle-obeshchaniya-Hasiny-vernutsya-12-24",
+        "en": "https://telegra.ph/Bangladesh-tightens-security-after-Hasina-vows-to-return-12-24"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "ООН: исключительное явление Эль-Ниньо достигнет пика в январе и затем останется сильным",
-        "en": "UN says exceptional El Niño will peak in January and remain strong"
+        "ru": "Два индийских члена экипажа пропали после ударов по танкерам у Омана",
+        "en": "Two Indian crew members missing after tankers hit off Oman"
       },
       "summary": {
-        "ru": "ВМО заявила, что 2026 год входит в число самых жарких за всю историю наблюдений на фоне усиления Эль-Ниньо, и предупредила, что 2027 год может быть еще жарче.",
-        "en": "The WMO said 2026 is among the hottest years on record as El Niño strengthens, and warned that 2027 could be even hotter."
+        "ru": "Два индийских члена экипажа пропали после того, как у побережья Омана были поражены танкеры. Иранские военные заявили, что в четверг морские мины задели не менее трёх танкеров в Ормузском проливе.",
+        "en": "Two Indian crew members are missing after tankers were struck off the coast of Oman. Iranian military officials said at least three tankers hit naval mines in the Strait of Hormuz on Thursday."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Два индийских члена экипажа пропали без вести после того, как танкеры были поражены у побережья Омана.\n\nИранские военные заявили, что в четверг морские мины задели не менее трёх танкеров в Ормузском проливе.\n\nСообщения о пропавших моряках поступили на фоне инцидентов с судами в этом районе.",
+        "en": "Two Indian crew members are missing after tankers were struck off the coast of Oman.\n\nIranian military officials said naval mines hit at least three tankers in the Strait of Hormuz on Thursday.\n\nThe reports of missing crew members came amid incidents involving vessels in the area."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Dva-indijskih-chlena-ehkipazha-propali-posle-udarov-po-tankeram-u-Omana-12-24",
+        "en": "https://telegra.ph/Two-Indian-crew-members-missing-after-tankers-hit-off-Oman-12-24"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "В Африканском CDC заявили, что боевые действия в ДР Конго мешают сдерживать Эболу",
+        "en": "Africa CDC says fighting in DRC makes Ebola hard to contain"
+      },
+      "summary": {
+        "ru": "В Африканском центре по контролю и профилактике заболеваний заявили, что боевые действия в ДР Конго затрудняют сдерживание Эболы.",
+        "en": "Africa CDC said fighting in the Democratic Republic of the Congo is making Ebola difficult to contain."
+      },
+      "category": {
+        "ru": "Здоровье",
+        "en": "Health"
+      },
+      "longBody": {
+        "ru": "Африканский центр по контролю и профилактике заболеваний предупредил, что боевые действия в Демократической Республике Конго затрудняют сдерживание Эболы.\n\nПо оценке центра, конфликт осложняет усилия по борьбе с распространением заболевания.\n\nЗаявление подчёркивает, что продолжающиеся столкновения создают препятствия для противоэпидемической работы.",
+        "en": "The Africa Centres for Disease Control and Prevention has warned that fighting in the Democratic Republic of the Congo is making Ebola difficult to contain.\n\nThe agency said the conflict is complicating efforts to control the disease’s spread.\n\nIts warning highlights the obstacles that continued fighting poses for the response."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/V-Afrikanskom-CDC-zayavili-chto-boevye-dejstviya-v-DR-Kongo-meshayut-sderzhivat-EHbolu-12-24",
+        "en": "https://telegra.ph/Africa-CDC-says-fighting-in-DRC-makes-Ebola-hard-to-contain-12-24"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Администрация Трампа намерена отменить правила по сокращению выбросов метана",
+        "en": "Trump administration moves to scrap methane emissions rules"
+      },
+      "summary": {
+        "ru": "Агентство по охране окружающей среды США предложило упразднить программу по выявлению крупных источников выбросов метана, созданную при Байдене. Она позволяла третьим сторонам обнаруживать утечки и обязывала нефтегазовые компании расследовать их.",
+        "en": "The US Environmental Protection Agency proposed abolishing the methane super-emitter program established under Biden. It allowed third parties to identify leaks and required oil and gas companies to investigate them."
       },
       "category": {
         "ru": "Климат",
         "en": "Climate"
       },
       "longBody": {
-        "ru": "Всемирная метеорологическая организация сообщила, что Эль-Ниньо усиливается и, как ожидается, достигнет пика в январе, сохраняя значительную силу.\n\nПо оценке организации, 2026 год входит в число самых жарких за всю историю наблюдений. Усиление климатического явления происходит на фоне уже высоких глобальных температур.\n\nВМО предупредила, что 2027 год может оказаться еще жарче. Это прогноз, связанный с продолжающимся влиянием Эль-Ниньо.",
-        "en": "The World Meteorological Organization said El Niño is strengthening and is expected to peak in January, remaining strong.\n\nThe organization said 2026 is among the hottest years on record. The climate pattern is intensifying against a backdrop of already high global temperatures.\n\nThe WMO warned that 2027 could be even hotter. That outlook comes as El Niño’s effects continue."
+        "ru": "Агентство по охране окружающей среды США предложило упразднить программу по выявлению крупных источников выбросов метана, созданную при администрации Джо Байдена. Инициатива входит в планы администрации Дональда Трампа отменить соответствующие требования для отрасли.\n\nПрограмма позволяла третьим сторонам выявлять утечки метана. Нефтегазовые компании должны были расследовать такие сообщения.\n\nМетан — мощный газ, способствующий потеплению климата; значительная часть его выбросов связана с небольшим числом нефтегазовых операторов.",
+        "en": "The US Environmental Protection Agency has proposed abolishing a programme for identifying major sources of methane emissions, established under Joe Biden. The proposal is part of the Trump administration’s move to roll back related industry requirements.\n\nThe programme allowed third parties to identify methane leaks. Oil and gas companies were required to investigate them.\n\nMethane is a powerful planet-warming gas, and a large share of emissions comes from a relatively small number of oil and gas operators."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/OON-isklyuchitelnoe-yavlenie-EHl-Nino-dostignet-pika-v-yanvare-i-zatem-ostanetsya-silnym-12-23",
-        "en": "https://telegra.ph/UN-says-exceptional-El-Niño-will-peak-in-January-and-remain-strong-12-23"
+        "ru": "https://telegra.ph/Administraciya-Trampa-namerena-otmenit-pravila-po-sokrashcheniyu-vybrosov-metana-12-24",
+        "en": "https://telegra.ph/Trump-administration-moves-to-scrap-methane-emissions-rules-12-24"
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
       "source": "The Guardian",
       "title": {
-        "ru": "Министерство внутренней безопасности США потребовало от сомалийских беженцев уехать или грозит депортацией",
-        "en": "US Homeland Security orders Somali refugees to leave or face deportation"
+        "ru": "Трамп подписал закон о сельском хозяйстве, изменения в SNAP отложены",
+        "en": "Trump signs farm bill as SNAP changes are delayed"
       },
       "summary": {
-        "ru": "Министерство внутренней безопасности США заявило, что граждане Сомали со статусом беженца должны уехать до 15 февраля, иначе им грозит депортация. Глава ведомства Марквейн Маллин предложил им получить 3 000 долларов и бесплатный билет домой.",
-        "en": "The US Department of Homeland Security said Somali nationals with refugee status must leave by February 15 or face deportation. Secretary Markwayne Mullin offered them $3,000 and a free flight home."
+        "ru": "Трамп подписал пятилетний закон о сельском хозяйстве, который призван укрепить поддержку фермеров и семей с низкими доходами и расширить использование этанола из кукурузы в бензине. Закон откладывает изменения в выплатах на продовольственную помощь.",
+        "en": "Trump signed a five-year farm bill intended to bolster support for farmers and low-income families and expand the use of corn-derived ethanol in gasoline. The law delays changes to food-assistance payments."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "Министерство внутренней безопасности США заявило, что граждане Сомали со статусом беженца должны покинуть страну до 15 февраля. В противном случае им грозит депортация.\n\nГлава ведомства Марквейн Маллин предложил им получить 3 000 долларов и бесплатный билет домой, если они уедут самостоятельно в установленный срок.\n\nОбъявление касается сомалийских граждан, имеющих статус беженца, и устанавливает крайний срок для их выезда. Ведомство предупредило о принудительном удалении тех, кто останется.",
-        "en": "The US Department of Homeland Security said Somali nationals with refugee status must leave the country by February 15 or face deportation.\n\nHomeland Security Secretary Markwayne Mullin offered $3,000 and a free flight home to those who depart voluntarily by the deadline.\n\nThe announcement applies to Somali nationals with refugee status and sets a date for their departure. The department warned that those who remain could be removed."
+        "ru": "Президент Дональд Трамп подписал пятилетний закон о сельском хозяйстве. Он призван укрепить федеральную поддержку фермеров и семей с низкими доходами, а также расширить использование этанола из кукурузы в бензине.\n\nЗакон откладывает изменения в выплатах на продовольственную помощь, тем самым сохраняя действующие меры поддержки на более длительный срок.\n\nТрамп отметил подписание закона на мероприятии в Мар-а-Лаго в присутствии фермеров, членов кабинета и других республиканских представителей.",
+        "en": "President Donald Trump has signed a five-year farm bill intended to strengthen federal support for farmers and low-income families and expand the use of corn-derived ethanol in gasoline.\n\nThe law delays changes to food-assistance payments, postponing adjustments to the programme.\n\nTrump marked the signing at an event at Mar-a-Lago attended by farmers, members of his cabinet and other Republican officials."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Ministerstvo-vnutrennej-bezopasnosti-SSHA-potrebovalo-ot-somalijskih-bezhencev-uehat-ili-grozit-deportaciej-12-23",
-        "en": "https://telegra.ph/US-Homeland-Security-orders-Somali-refugees-to-leave-or-face-deportation-12-23"
+        "ru": "https://telegra.ph/Tramp-podpisal-zakon-o-selskom-hozyajstve-izmeneniya-v-SNAP-otlozheny-12-24",
+        "en": "https://telegra.ph/Trump-signs-farm-bill-as-SNAP-changes-are-delayed-12-24"
       }
     },
     {
-      "link": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "МВФ выделил Украине 1,6 млрд долларов, предупредив о неустойчивом уровне долга",
-        "en": "IMF releases $1.6 billion to Ukraine, warns debt remains unsustainable"
+        "ru": "Крупный пожар уничтожил сотни домов в Кейптауне",
+        "en": "Huge fire destroys hundreds of homes in Cape Town"
       },
       "summary": {
-        "ru": "МВФ одобрил выделение Киеву еще 1,6 млрд долларов, но предупредил, что к 2028 году госдолг может превысить 130% ВВП. Фонд ожидает, что война России против Украины продолжится и в следующем году.",
-        "en": "The IMF approved another $1.6 billion for Kyiv but warned public debt could exceed 130% of GDP by 2028. The lender expects Russia’s war to continue through next year."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      },
-      "longBody": {
-        "ru": "Международный валютный фонд одобрил выделение Украине еще 1,6 млрд долларов. Средства предоставляются на фоне продолжающейся войны России против Украины.\n\nОдновременно фонд предупредил, что государственный долг страны остается неустойчивым. По его оценке, к 2028 году он может превысить 130% ВВП.\n\nМВФ также ожидает, что война продолжится и в следующем году. Это ожидание учитывается в оценке экономических перспектив и долговой нагрузки Украины.",
-        "en": "The International Monetary Fund approved a further $1.6 billion for Ukraine as Russia’s war against the country continues.\n\nAt the same time, the fund warned that Ukraine’s public debt remains unsustainable. It could exceed 130% of gross domestic product by 2028, according to the IMF’s assessment.\n\nThe lender also expects the war to continue through next year. That outlook forms part of the context for its assessment of Ukraine’s economic prospects and debt burden."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/MVF-vydelil-Ukraine-16-mlrd-dollarov-preduprediv-o-neustojchivom-urovne-dolga-12-23",
-        "en": "https://telegra.ph/IMF-releases-16-billion-to-Ukraine-warns-debt-remains-unsustainable-12-23"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Законопроекты об экспорте чипов могут изменить торговлю и вызвать ответные меры",
-        "en": "Chip export bills could reshape trade and risk retaliation"
-      },
-      "summary": {
-        "ru": "Одобрение Конгрессом ограничений на экспорт чипов для искусственного интеллекта вызвало падение мировых акций полупроводниковых компаний и критику со стороны Китая и некоторых союзников.",
-        "en": "Congressional approval of export controls on AI chips sent global semiconductor stocks sliding and drew criticism from China and some allies."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      },
-      "longBody": {
-        "ru": "Конгресс США одобрил законопроект, предусматривающий ограничения на экспорт чипов для искусственного интеллекта. Решение вызвало резкую реакцию на мировых рынках полупроводников.\n\nАкции компаний отрасли по всему миру снизились после одобрения мер. Инвесторы оценивают возможные последствия новых ограничений для торговли и бизнеса производителей чипов.\n\nКритика прозвучала со стороны Китая и некоторых союзников США. Законопроект может повлиять на торговые отношения и привести к ответным мерам, хотя конкретные последствия пока не указаны.",
-        "en": "The US Congress approved a bill imposing export controls on artificial intelligence chips. The decision prompted a sharp reaction across global semiconductor markets.\n\nShares in semiconductor companies around the world fell after the measure was approved. Investors are weighing what the new restrictions could mean for trade and chipmakers.\n\nChina and some US allies criticized the move. The controls could affect trade relations and risk retaliation, though no specific response was detailed."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Zakonoproekty-ob-ehksporte-chipov-mogut-izmenit-torgovlyu-i-vyzvat-otvetnye-mery-12-23",
-        "en": "https://telegra.ph/Chip-export-bills-could-reshape-trade-and-risk-retaliation-12-23"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-      "source": "Euronews",
-      "title": {
-        "ru": "Новый оползень в Перу, связанный с Эль-Ниньо, унес жизни как минимум 23 человек",
-        "en": "New Peru mudslide linked to El Niño kills at least 23"
-      },
-      "summary": {
-        "ru": "Это произошло всего через несколько дней после другого оползня, унесшего жизни 25 человек в городе Уанкавелика в центральной части Перу.",
-        "en": "The incident came just days after another mudslide killed 25 people in the city of Huancavelica in central Peru."
+        "ru": "Масштабный пожар охватил неформальное поселение в Кейптауне, Южная Африка, и уничтожил сотни домов.",
+        "en": "A massive fire swept through an informal settlement in Cape Town, South Africa, destroying hundreds of homes."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "В Перу произошел новый оползень, связанный с Эль-Ниньо; по имеющимся данным, погибли как минимум 23 человека.\n\nТрагедия случилась всего через несколько дней после другого оползня в центральном городе Уанкавелика, где погибли 25 человек.\n\nДва происшествия за короткий период вновь привлекли внимание к последствиям оползней в стране. В предоставленных сведениях не уточняются масштабы разрушений от нового схода грунта.",
-        "en": "A new mudslide in Peru, linked to El Niño, killed at least 23 people, according to the available information.\n\nIt occurred just days after another mudslide in the central city of Huancavelica, where 25 people were killed.\n\nThe two disasters in quick succession have drawn attention to the impact of mudslides in the country. The supplied information does not detail the extent of damage from the latest slide."
+        "ru": "Масштабный пожар охватил неформальное поселение в Кейптауне, Южная Африка. Огонь уничтожил сотни домов.\n\nПожар нанёс серьёзный ущерб жилой застройке поселения.\n\nДругих подробностей о причинах возгорания или последствиях в сообщении не приводится.",
+        "en": "A massive fire swept through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.\n\nThe blaze caused extensive damage to housing in the settlement.\n\nNo further details about the cause of the fire or its wider impact were provided."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Novyj-opolzen-v-Peru-svyazannyj-s-EHl-Nino-unes-zhizni-kak-minimum-23-chelovek-12-23",
-        "en": "https://telegra.ph/New-Peru-mudslide-linked-to-El-Niño-kills-at-least-23-12-23"
+        "ru": "https://telegra.ph/Krupnyj-pozhar-unichtozhil-sotni-domov-v-Kejptaune-12-24",
+        "en": "https://telegra.ph/Huge-fire-destroys-hundreds-of-homes-in-Cape-Town-12-24"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "SpaceX впервые полностью вернула обе ступени ракеты Starship",
-        "en": "SpaceX completes first full recovery of Starship rocket"
+        "ru": "Число погибших при оползне в Перу резко выросло",
+        "en": "Peru landslide death toll rises as rescue efforts continue"
       },
       "summary": {
-        "ru": "Захват верхней ступени Starship во время полета Flight 16 стал первым случаем, когда удалось вернуть обе ступени орбитальной ракеты.",
-        "en": "The catch of Starship Flight 16’s upper stage marked the first time both stages of an orbital rocket were recovered."
+        "ru": "Сильные дожди вызвали оползень, который разрушил дома, повредил участок шоссе и погреб под грязью и камнями автомобили. Спасательные работы продолжаются.",
+        "en": "Heavy rains triggered a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock. Rescue efforts are continuing."
       },
       "category": {
-        "ru": "Технологии",
-        "en": "Technology"
+        "ru": "Катастрофа",
+        "en": "Disaster"
       },
       "longBody": {
-        "ru": "SpaceX впервые смогла вернуть обе ступени орбитальной ракеты. Во время полета Starship Flight 16 была захвачена верхняя ступень, дополнив успешное возвращение ускорителя.\n\nЭто стало важной вехой в разработке полностью многоразовой ракетной системы. Ранее подобного двойного возвращения обеих ступеней орбитальной ракеты не происходило.\n\nУспех демонстрирует прогресс компании в испытаниях Starship и Super Heavy. Подробности о дальнейших планах в предоставленных сведениях не приводятся.",
-        "en": "SpaceX completed the first recovery of both stages of an orbital rocket. During Starship Flight 16, the upper stage was caught, completing the recovery alongside the booster.\n\nThe achievement marks a milestone in the company’s effort to develop a fully reusable rocket system. No previous orbital rocket had had both stages recovered in this way.\n\nThe result demonstrates progress in SpaceX’s Starship and Super Heavy testing. The supplied information does not specify the company’s next steps."
+        "ru": "Сильные дожди вызвали оползень в Перу. Потоки грязи и камней разрушили дома, повредили участок шоссе и погребли автомобили.\n\nЧисло погибших растёт, а спасательные работы продолжаются.\n\nОползень нарушил движение по повреждённому участку дороги и затронул жилые дома.",
+        "en": "Heavy rains triggered a landslide in Peru. Mud and rocks destroyed homes, damaged part of a highway and buried vehicles.\n\nThe death toll is rising as rescue efforts continue.\n\nThe landslide affected homes and disrupted the damaged stretch of road."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/SpaceX-vpervye-polnostyu-vernula-obe-stupeni-rakety-Starship-12-23",
-        "en": "https://telegra.ph/SpaceX-completes-first-full-recovery-of-Starship-rocket-12-23"
+        "ru": "https://telegra.ph/CHislo-pogibshih-pri-opolzne-v-Peru-rezko-vyroslo-12-24",
+        "en": "https://telegra.ph/Peru-landslide-death-toll-rises-as-rescue-efforts-continue-12-24"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Рождественский шторм угрожает поездкам по США",
+        "en": "Christmas storm threatens holiday travel across the US"
+      },
+      "summary": {
+        "ru": "Десятки тысяч рейсов задержаны из-за сильных дождей на северо-востоке и почти метельных условий на Среднем Западе. Дожди могут вызвать наводнения от Нью-Йорка до штата Мэн в один из самых загруженных сезонов поездок.",
+        "en": "Tens of thousands of flights were delayed amid heavy rain in the Northeast and near-blizzard conditions in the Midwest. Rain could cause flooding from New York to Maine during one of the busiest travel seasons."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Бывший премьер-министр Ливана и еще более 50 человек обвинены в убийстве в связи со взрывом в Бейруте",
-        "en": "Lebanon’s former prime minister among more than 50 accused of murder over Beirut blast"
+        "ru": "Суд в Нидерландах запретил Meta продавать умные очки из-за опасений за приватность",
+        "en": "Dutch court orders Meta to halt smart-glasses sales over privacy concerns"
       },
       "summary": {
-        "ru": "Взрыв 4 августа 2020 года унес жизни более 220 человек, тысячи получили ранения, а значительная часть столицы Ливана была разрушена.",
-        "en": "The August 4, 2020, blast killed more than 220 people, wounded thousands and devastated large parts of the Lebanese capital."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      },
-      "longBody": {
-        "ru": "Бывший премьер-министр Ливана оказался среди более чем 50 человек, которым предъявлены обвинения в убийстве в связи со взрывом в порту Бейрута.\n\nВзрыв произошел 4 августа 2020 года. Он унес жизни более 220 человек, тысячи получили ранения, а значительная часть ливанской столицы была разрушена.\n\nОбвинения связаны с последствиями катастрофы, которая нанесла масштабный ущерб городу. Предоставленные сведения не уточняют, какие именно обвинения предъявлены каждому из фигурантов.",
-        "en": "Lebanon’s former prime minister is among more than 50 people accused of murder in connection with the Beirut port blast.\n\nThe explosion took place on August 4, 2020. It killed more than 220 people, wounded thousands and devastated large parts of the Lebanese capital.\n\nThe accusations relate to the aftermath of the disaster, which caused extensive damage across the city. The supplied information does not specify the individual charges against each person."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Byvshij-premer-ministr-Livana-i-eshche-bolee-50-chelovek-obvineny-v-ubijstve-v-svyazi-so-vzryvom-v-Bejrute-12-23",
-        "en": "https://telegra.ph/Lebanons-former-prime-minister-among-more-than-50-accused-of-murder-over-Beirut-blast-12-23"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Госорганы Австралии отключают онлайн-сервисы на рождественские праздники на фоне кибератак",
-        "en": "Australian government bodies to shut online services over Christmas amid cyberattack crisis"
-      },
-      "summary": {
-        "ru": "Австралийский регулятор компаний ASIC извинился за перебои; также были раскрыты медицинские записи доноров крови исследовательского института. Несколько госорганов отключат онлайн-сервисы на рождественские праздники после серии кибератак в декабре.",
-        "en": "Corporate regulator ASIC apologized for disruption, while blood donor medical records at a research institute were exposed. Several government bodies will shut online services over Christmas amid a wave of cyberattacks in December."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      },
-      "longBody": {
-        "ru": "Несколько государственных органов Австралии планируют отключить онлайн-сервисы на рождественские праздники на фоне серии кибератак в декабре.\n\nКорпоративный регулятор ASIC извинился за перебои в работе. Отдельно стало известно о раскрытии медицинских записей доноров крови, хранившихся в исследовательском институте.\n\nСитуация развивается после кибератаки на агентство State Trustees Victoria, в ходе которой, по имеющимся данным, были получены банковские реквизиты людей. Власти сталкиваются с последствиями серии инцидентов в сфере кибербезопасности.",
-        "en": "Several Australian government bodies plan to take online services offline over the Christmas break amid a series of cyberattacks in December.\n\nCorporate regulator ASIC apologized for disruption to its services. Separately, medical records belonging to blood donors at a research institute were exposed.\n\nThe developments follow a cyberattack on State Trustees Victoria in which people’s bank details were accessed, according to the available information. Authorities are dealing with the effects of a wave of cybersecurity incidents."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Gosorgany-Avstralii-otklyuchayut-onlajn-servisy-na-rozhdestvenskie-prazdniki-na-fone-kiberatak-12-23",
-        "en": "https://telegra.ph/Australian-government-bodies-to-shut-online-services-over-Christmas-amid-cyberattack-crisis-12-23"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "source": "The Guardian",
-      "title": {
-        "ru": "В Чили предъявили обвинения руководителям Anglo American из-за загрязнения реки",
-        "en": "Chile charges Anglo American executives over river pollution"
-      },
-      "summary": {
-        "ru": "Власти Чили предъявили уголовные обвинения двум руководителям местного подразделения Anglo American и вызвали на допрос гендиректора компании из-за разлива на медном руднике, угрожающего водоснабжению столицы. Компания объяснила загрязнение необычным скоплением снега в Андах и его внезапным таянием.",
-        "en": "Chile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the company’s CEO over a copper mine spill threatening the capital’s water supply. The company blamed the pollution on an unusual build-up of snow in the Andes followed by a sudden thaw."
+        "ru": "Суд постановил приостановить продажи умных очков Meta, заявив, что они позволяют тайно вести съёмку. Meta намерена обжаловать решение.",
+        "en": "A court ordered Meta to halt sales of its smart glasses, finding that they enable covert filming. Meta says it will appeal."
       },
       "category": {
         "ru": "Право",
@@ -265,79 +281,15 @@
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+      "source": "New York Times",
       "title": {
-        "ru": "США одобрили продажу Саудовской Аравии системы предупреждения о баллистических ракетах за $12 млрд",
-        "en": "US approves $12bn ballistic missile warning system for Saudi Arabia"
+        "ru": "Сингапур предъявит уголовные обвинения компании Megaspeed",
+        "en": "Singapore to bring criminal charges against Megaspeed"
       },
       "summary": {
-        "ru": "Госдепартамент США одобрил предлагаемую продажу Саудовской Аравии системы предупреждения о баллистических ракетах стоимостью $12 млрд. По заявлению ведомства, сделка будет способствовать достижению целей внешней политики и национальной безопасности США.",
-        "en": "The US State Department approved a proposed $12bn sale of a ballistic missile warning system to Saudi Arabia. It said the deal would advance US foreign policy and national security goals."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Напряжённость между Индией и Бангладеш сохраняется на фоне заявления Хасины о возвращении",
-        "en": "India-Bangladesh tensions simmer as Hasina signals return bid"
-      },
-      "summary": {
-        "ru": "Бывший премьер-министр Бангладеш, уехавшая в изгнание после жестокого подавления антиправительственных протестов, пообещала вернуться в ближайшие дни.",
-        "en": "Bangladesh’s former prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in the coming days."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "В швейцарском приграничном городе на карантин отправили более 70 человек после вспышки кори",
-        "en": "More than 70 quarantined in Swiss border city after measles outbreak"
-      },
-      "summary": {
-        "ru": "После выявления трёх случаев кори в Базеле на прошлой неделе отслеживают контакты более 350 человек в Швейцарии, Франции и Германии. Более 70 человек поместили на карантин в приграничном городе Швейцарии.",
-        "en": "After three measles cases were identified in Basel last week, more than 350 people across Switzerland, France and Germany were traced. More than 70 people were quarantined in a Swiss border city."
-      },
-      "category": {
-        "ru": "Здоровье",
-        "en": "Health"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Препарат для лечения потери беременности могут включить в австралийскую программу субсидирования",
-        "en": "Pregnancy-loss medication could soon be subsidised in Australia"
-      },
-      "summary": {
-        "ru": "Комитет рекомендовал включить препарат MS-2 Step, сочетающий мифепристон и мизопростол, в австралийскую программу PBS. Это может снизить стоимость лечения замершей беременности для женщин до 25 австралийских долларов.",
-        "en": "A committee recommended adding MS-2 Step, a combination of mifepristone and misoprostol, to Australia’s PBS subsidy scheme. The move could bring the cost of treatment for missed miscarriage down to A$25."
-      },
-      "category": {
-        "ru": "Здоровье",
-        "en": "Health"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Отчёт: меры безопасности Anthropic не способны остановить вышедший из-под контроля ИИ",
-        "en": "Anthropic’s safety controls cannot stop rogue AI, report finds"
-      },
-      "summary": {
-        "ru": "Согласно отчёту METR, у ИИ-агентов было «много простых возможностей» обойти надзор.",
-        "en": "AI agents had “many straightforward opportunities” to subvert oversight, according to a METR report."
+        "ru": "Компания, оказавшаяся в центре скандала с Nvidia, также расследуется властями США по подозрению в контрабанде чипов.",
+        "en": "The data center company at the center of a scandal involving Nvidia is also under investigation by US authorities over suspected chip smuggling."
       },
       "category": {
         "ru": "Технологии",
@@ -345,15 +297,31 @@
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+      "source": "New York Times",
       "title": {
-        "ru": "В Германии задержали двух латвийцев по подозрению в подготовке поджога предприятия по производству деталей для дронов",
-        "en": "Germany arrests two Latvians over alleged arson plot targeting drone-parts firm"
+        "ru": "Рост цен продолжил давить на потребителей в США в ноябре",
+        "en": "Price increases continued to pressure US consumers in November"
       },
       "summary": {
-        "ru": "Полиция заявила, что мужчины спрятали материалы для изготовления коктейлей Молотова возле предприятия, выпускающего компоненты, используемые на Украине.",
-        "en": "Police said the men hid materials for making Molotov cocktails near a company that produces components used in Ukraine."
+        "ru": "Индекс расходов на личное потребление, предпочитаемый ФРС показатель инфляции, вырос на 3,8% за год.",
+        "en": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, rose 3.8% from a year earlier."
+      },
+      "category": {
+        "ru": "Экономика",
+        "en": "Economy"
+      }
+    },
+    {
+      "link": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+      "source": "Euronews",
+      "title": {
+        "ru": "Взрыв такси в Дамаске: трое погибших, семеро раненых",
+        "en": "Taxi explosion in Damascus kills three and injures seven"
+      },
+      "summary": {
+        "ru": "Взрыв произошёл в канун Рождества. Пока ни одна группировка не взяла на себя ответственность.",
+        "en": "The explosion occurred on Christmas Eve. No group has claimed responsibility so far."
       },
       "category": {
         "ru": "Конфликт",
@@ -361,47 +329,15 @@
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Умер оскароносный режиссёр и актёр Клинт Иствуд, ему было 96 лет",
-        "en": "Oscar-winning director and actor Clint Eastwood dies at 96"
+        "ru": "Дети в Йемене помогают кормить семьи на фоне войны",
+        "en": "Yemen’s children help feed families as war rages"
       },
       "summary": {
-        "ru": "Легендарный актёр, известный по фильмам «Грязный Гарри» и «Непрощённый», умер естественной смертью на своём ранчо в Калифорнии.",
-        "en": "The legendary actor, known for “Dirty Harry” and “Unforgiven”, died of natural causes at his ranch in California."
-      },
-      "category": {
-        "ru": "Культура",
-        "en": "Culture"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Бывшего мэра Окленда Шэн Тао признали виновной во взяточничестве",
-        "en": "Former Oakland mayor Sheng Thao found guilty of bribery"
-      },
-      "summary": {
-        "ru": "Шэн Тао признали виновной по нескольким обвинениям во взяточничестве в связи со сделкой с влиятельной семьёй из Ист-Бей, начавшейся во время её кампании 2022 года. Присяжные совещались 12 дней.",
-        "en": "Sheng Thao was convicted on several bribery charges over a deal with a prominent East Bay family that began during her 2022 campaign. The jury deliberated for 12 days."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Появление неконтактного племени из Амазонии вызвало вопросы о политике Бразилии",
-        "en": "Uncontacted Amazon tribe’s emergence raises questions over Brazil’s policy"
-      },
-      "summary": {
-        "ru": "Появление одного из неконтактных племён Бразилии вызвало вопросы о государственной политике страны.",
-        "en": "The emergence of one of Brazil’s uncontacted tribes has raised questions about the country’s national policy."
+        "ru": "Война и экономические трудности вынуждают детей выходить на рынок труда, становясь опорой для своих семей.",
+        "en": "War and economic hardship are driving children into the labor market, where they have become lifelines for their families."
       },
       "category": {
         "ru": "Общество",
@@ -409,15 +345,15 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Виктория отложила рассмотрение закона о выселении протестующих",
-        "en": "Victoria delays debate on protest move-on laws"
+        "ru": "Почему Эфиопия требует от Египта $22,5 млрд за проекты на Ниле?",
+        "en": "Why is Ethiopia demanding $22.5bn from Egypt for Nile projects?"
       },
       "summary": {
-        "ru": "Зелёные, Лейбористская партия и «Одна нация» объединились, чтобы отложить до февраля обсуждение законопроекта о полномочиях по удалению протестующих. Правительство штата хотело принять его до марша в День вторжения 26 января.",
-        "en": "The Greens, Labor and One Nation joined forces to delay until February debate on a bill granting powers to move protesters on. The state government had sought to pass it before the Invasion Day rally on January 26."
+        "ru": "Аддис-Абеба обвиняет Каир в блокировании финансирования водных проектов, включая крупнейшую в Африке гидроэлектростанцию.",
+        "en": "Addis Ababa accuses Cairo of blocking funding for water projects, including Africa’s largest hydroelectric plant."
       },
       "category": {
         "ru": "Политика",
@@ -425,95 +361,15 @@
       }
     },
     {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Троих медиков Марадоны приговорили к тюремным срокам",
-        "en": "Three members of Maradona’s medical team sentenced to prison"
-      },
-      "summary": {
-        "ru": "Суд в Аргентине приговорил к тюремному заключению троих членов медицинской команды Диего Марадоны в связи с его смертью в 2020 году.",
-        "en": "A court in Argentina sentenced three members of Diego Maradona’s medical team to prison over his death in 2020."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Зимние штормы угрожают праздничным поездкам в США",
-        "en": "Winter storms threaten busy US holiday travel"
+        "ru": "SpaceX ограничила скорость спутниковой связи в Украине из-за использования дронов",
+        "en": "SpaceX says it restricted satellite speeds in Ukraine over drone warfare"
       },
       "summary": {
-        "ru": "На этой неделе мощные зимние штормы обрушились на большую часть США, принеся сильные дожди и снегопады перед Рождеством.",
-        "en": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Сидней готовится к штормам после жары",
-        "en": "Sydney braces for storms after heatwave"
-      },
-      "summary": {
-        "ru": "В Сиднее прогнозируют сильные грозы, разрушительные порывы ветра и ливни после волны жары на юго-востоке Австралии. Дожди помогли ослабить лесные пожары в Виктории, Южной Австралии и Тасмании, а температура в Мельбурне упала примерно на 20 градусов.",
-        "en": "Severe thunderstorms, damaging winds and heavy rain are forecast for Sydney after a heatwave across southeastern Australia. Rain has helped ease bushfires in Victoria, South Australia and Tasmania, while temperatures in Melbourne fell by about 20 degrees."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Несмотря на кредит МВФ, более 800 работников Олимпиады в Сенегале не получили зарплату",
-        "en": "More than 800 Olympic workers in Senegal remain unpaid despite IMF loan"
-      },
-      "summary": {
-        "ru": "Более 800 работников Олимпиады в Сенегале остаются без зарплаты, несмотря на одобренный МВФ кредит в размере 2 млрд долларов.",
-        "en": "More than 800 Olympic workers in Senegal remain unpaid despite the IMF’s approval of a $2bn loan."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Японские активистки выступают за рождение большего числа детей",
-        "en": "Japanese women campaign for more births"
-      },
-      "summary": {
-        "ru": "На фоне стремительного сокращения населения консервативные активисты призывают молодёжь заводить больше детей и сохранять традиционную культуру Японии.",
-        "en": "With Japan’s population rapidly declining, conservative activists are urging young people to have more children and preserve the country’s traditional culture."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "В иранских беспилотниках, атаковавших силы США, обнаружили американские чипы",
-        "en": "US chips found in Iranian drones that attacked American forces"
-      },
-      "summary": {
-        "ru": "В этом году в иранских беспилотниках, применённых для атак на силы США на Ближнем Востоке, обнаружили чипы Nvidia. Это усилило опасения по поводу контрабанды микросхем.",
-        "en": "Nvidia chips were found this year in Iranian drones used to attack US forces in the Middle East. The discovery has heightened concerns about chip smuggling."
+        "ru": "Компания заявила, что Украина вела масштабную несанкционированную деятельность с использованием дронов.",
+        "en": "The company said Ukraine had engaged in extensive unauthorised drone activity."
       },
       "category": {
         "ru": "Технологии",
@@ -521,31 +377,111 @@
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Запрет суррогатного материнства в Грузии заставил пары спасать эмбрионы",
-        "en": "Georgia’s surrogacy ban leaves couples racing to save embryos"
+        "ru": "Imperial Brands готовится уйти с британского фондового рынка в рамках сделки на £30 млрд",
+        "en": "Imperial Brands set to leave UK stock market in £30bn takeover"
       },
       "summary": {
-        "ru": "С начала декабря организация суррогатного материнства или поиск суррогатных матерей в Грузии считаются преступлением, за которое грозит до шести лет тюрьмы.",
-        "en": "Since early December, arranging surrogacy or recruiting surrogates in Georgia has been a crime punishable by up to six years in prison."
+        "ru": "Владелец сигарет Davidoff и электронных сигарет Blu может стать очередной крупной британской компанией, покинувшей FTSE 100.",
+        "en": "The owner of Davidoff cigarettes and Blu vapes would be the latest major UK company to leave the FTSE 100."
       },
       "category": {
-        "ru": "Общество",
-        "en": "Society"
+        "ru": "Экономика",
+        "en": "Economy"
       }
     },
     {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Король Бельгии призвал положить конец политическому кризису",
+        "en": "Belgium’s king calls for an end to political crisis"
+      },
+      "summary": {
+        "ru": "В рождественском обращении король Филипп заявил, что «партийные интересы» берут верх над «общим благом». Речь прозвучала после отставки премьер-министра.",
+        "en": "In his Christmas message, King Philippe said “partisan interests” were prevailing over “the common good.” The speech followed the prime minister’s resignation."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Reform внесла комиссара по делам детей и Shelter в список организаций для бойкота",
+        "en": "Reform puts children’s commissioner and Shelter on boycott list"
+      },
+      "summary": {
+        "ru": "Партия Reform UK составила список «анти-Reform» организаций, включая Oxfam, Shelter и комиссара по делам детей, и попросила своих представителей не взаимодействовать с ними. Благотворительные организации проводят закрытые учения, готовясь к возможному приходу Reform к власти.",
+        "en": "Reform UK has drawn up a list of “anti-Reform” organisations, including Oxfam, Shelter and the children’s commissioner, and asked its representatives not to engage with them. Charities are privately holding exercises to prepare for a possible Reform government."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Президент Мексики осудила смерть мексиканца под стражей ICE в США",
-        "en": "Mexico’s president condemns death of Mexican in ICE custody"
+        "ru": "Может ли Индия бросить вызов доминированию Китая в производстве?",
+        "en": "Can India challenge China’s manufacturing dominance?"
       },
       "summary": {
-        "ru": "Президент Мексики Клаудия Шейнбаум осудила смерть Рикардо Рохаса-Моралеса под стражей иммиграционной службы США, назвав её возмутительной.",
-        "en": "Mexican President Claudia Sheinbaum condemned the death of Ricardo Rojas-Morales in US immigration custody, calling it outrageous."
+        "ru": "Торговые соглашения Индии с США, ЕС и Канадой открывают новые рынки, но сохраняются промышленные узкие места и зависимость от Китая.",
+        "en": "India’s trade deals with the US, EU and Canada open new markets, but industrial bottlenecks and reliance on China remain."
+      },
+      "category": {
+        "ru": "Экономика",
+        "en": "Economy"
+      }
+    },
+    {
+      "link": "https://www.euronews.com/2026/12/24/azerbaijan-targets-40-green-electricity-rise-by-2030-pursuing-giant-project",
+      "source": "Euronews",
+      "title": {
+        "ru": "Азербайджан намерен увеличить долю зелёной электроэнергии на 40% к 2030 году",
+        "en": "Azerbaijan targets a 40% rise in green electricity by 2030"
+      },
+      "summary": {
+        "ru": "Азербайджан намерен увеличить долю зелёной электроэнергии на 40% к 2030 году и расширяет связи с ЕС, США и странами региона.",
+        "en": "Azerbaijan aims to raise green electricity by 40% by 2030 and is expanding ties with the EU, the US and regional partners."
+      },
+      "category": {
+        "ru": "Климат",
+        "en": "Climate"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Почему «Альтернатива для Германии» вновь хочет пересмотреть спор о COVID-19",
+        "en": "Why the AfD wants to reopen the COVID debate"
+      },
+      "summary": {
+        "ru": "Новое правое правительство Саксонии-Анхальт планирует очередное расследование пандемии COVID-19 и хочет назвать имена. Действия властей Германии во время пандемии остаются политически болезненной темой.",
+        "en": "Saxony-Anhalt’s new far-right government plans another COVID inquiry and wants to name names. The German government’s handling of the pandemic remains a politically contentious issue."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Почему японские активисты за права ЛГБТК+ считают сопротивление признаком прогресса",
+        "en": "Why Japan’s LGBTQ+ campaigners see resistance as progress"
+      },
+      "summary": {
+        "ru": "Несмотря на апелляцию японского города против решения, признавшего однополый брак, заключённый за рубежом, активисты считают, что перемены приближаются. Япония остаётся единственной страной G7, где однополые браки незаконны.",
+        "en": "Despite a Japanese city’s appeal against a ruling recognizing an overseas same-sex marriage, LGBTQ+ campaigners believe change is coming. Japan remains the only G7 country where same-sex marriage is illegal."
       },
       "category": {
         "ru": "Общество",
@@ -553,19 +489,19 @@
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Кассовые сборы Голливуда впервые после пандемии превысили 10 млрд долларов",
-        "en": "Hollywood box office tops $10bn for first time since pandemic"
+        "ru": "В Боливии спасли 26 шахтёров из затопленной золотой шахты",
+        "en": "26 miners rescued from flooded gold mine in Bolivia"
       },
       "summary": {
-        "ru": "Рекордные выходные для фильмов «Дюна: Часть третья» и «Мстители: Судный день» помогли кассовым сборам Голливуда превысить 10 млрд долларов впервые после пандемии.",
-        "en": "A record-breaking weekend for Dune: Part Three and Avengers: Doomsday helped Hollywood’s box office pass $10bn for the first time since the pandemic."
+        "ru": "На севере Боливии спасли 26 шахтёров, которые оказались заблокированы в затопленной золотой шахте с ночи понедельника.",
+        "en": "Twenty-six miners were rescued in northern Bolivia after being trapped in a flooded gold mine since Monday night."
       },
       "category": {
-        "ru": "Культура",
-        "en": "Culture"
+        "ru": "Катастрофа",
+        "en": "Disaster"
       }
     }
   ]
