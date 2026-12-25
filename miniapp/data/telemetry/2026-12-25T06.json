@@ -1,0 +1,899 @@
+{
+  "model": "gpt-6-luna",
+  "periodHours": 11.978451388888889,
+  "poolSize": 79,
+  "candidateCount": 79,
+  "maxStories": 17,
+  "telegramTopN": 10,
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 2,
+      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html"
+    },
+    {
+      "index": 3,
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss"
+    },
+    {
+      "index": 4,
+      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb"
+    },
+    {
+      "index": 5,
+      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html"
+    },
+    {
+      "index": 6,
+      "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+    },
+    {
+      "index": 7,
+      "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html"
+    },
+    {
+      "index": 8,
+      "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
+    },
+    {
+      "index": 9,
+      "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html"
+    },
+    {
+      "index": 10,
+      "title": "Photos: Christmas Celebrations Around the World",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html"
+    },
+    {
+      "index": 11,
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
+    },
+    {
+      "index": 12,
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai"
+    },
+    {
+      "index": 13,
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress"
+    },
+    {
+      "index": 14,
+      "title": "What Nepal’s Flood Survivors Need to Rebuild",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html"
+    },
+    {
+      "index": 15,
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss"
+    },
+    {
+      "index": 16,
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
+    },
+    {
+      "index": 17,
+      "title": "Trump doesn't rule out US military action against Cuba",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 18,
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss"
+    },
+    {
+      "index": 19,
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss"
+    },
+    {
+      "index": 20,
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather"
+    },
+    {
+      "index": 21,
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss"
+    },
+    {
+      "index": 22,
+      "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss"
+    },
+    {
+      "index": 23,
+      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss"
+    },
+    {
+      "index": 24,
+      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss"
+    },
+    {
+      "index": 25,
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+    },
+    {
+      "index": 26,
+      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss"
+    },
+    {
+      "index": 27,
+      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss"
+    },
+    {
+      "index": 28,
+      "title": "Can Libya overcome its divisions and build a unified army?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss"
+    },
+    {
+      "index": 29,
+      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb"
+    },
+    {
+      "index": 30,
+      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761"
+    },
+    {
+      "index": 31,
+      "title": "Pope Calls for Peace During Christmas Eve Mass",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html"
+    },
+    {
+      "index": 32,
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 33,
+      "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss"
+    },
+    {
+      "index": 34,
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss"
+    },
+    {
+      "index": 35,
+      "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 36,
+      "title": "A Christmas message from the International Space Station",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss"
+    },
+    {
+      "index": 37,
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    },
+    {
+      "index": 38,
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 39,
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
+    },
+    {
+      "index": 40,
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+    },
+    {
+      "index": 41,
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 42,
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+    },
+    {
+      "index": 43,
+      "title": "Kate says need for connection ‘never greater’ in Christmas message",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message"
+    },
+    {
+      "index": 44,
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
+    },
+    {
+      "index": 45,
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 46,
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html"
+    },
+    {
+      "index": 47,
+      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
+    },
+    {
+      "index": 48,
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 49,
+      "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 50,
+      "title": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/22/arts/music/paul-mcguinness-dead.html"
+    },
+    {
+      "index": 51,
+      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us"
+    },
+    {
+      "index": 52,
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
+    },
+    {
+      "index": 53,
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
+    },
+    {
+      "index": 54,
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 55,
+      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 56,
+      "title": "Storms spark US holiday travel chaos",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 57,
+      "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss"
+    },
+    {
+      "index": 58,
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
+    },
+    {
+      "index": 59,
+      "title": "BBC Inside Science",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 60,
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 61,
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 62,
+      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london"
+    },
+    {
+      "index": 63,
+      "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss"
+    },
+    {
+      "index": 64,
+      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
+    },
+    {
+      "index": 65,
+      "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss"
+    },
+    {
+      "index": 66,
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672"
+    },
+    {
+      "index": 67,
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 68,
+      "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss"
+    },
+    {
+      "index": 69,
+      "title": "U.S. and China Extend Trade Truce to July",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html"
+    },
+    {
+      "index": 70,
+      "title": "Why talk of US military action against Cuba is growing",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 71,
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 72,
+      "title": "Diesel Prices Dip Below $5 for First Time in Months",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html"
+    },
+    {
+      "index": 73,
+      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html"
+    },
+    {
+      "index": 74,
+      "title": "Ukraine: Zelenskyy, Putin say Christmas ceasefire is holding",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/ukraine-zelenskyy-putin-say-christmas-ceasefire-is-holding/live-80289926?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 75,
+      "title": "Man arrested over fatal stabbing of 17-year-old boy in south-east London",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/24/man-arrested-in-connection-with-fatal-stabbing-17-year-old-boy-in-south-east-london"
+    },
+    {
+      "index": 76,
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai"
+    },
+    {
+      "index": 77,
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 78,
+      "title": "Several UK festive swims cancelled over new water safety guidelines",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines"
+    },
+    {
+      "index": 79,
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html"
+    }
+  ],
+  "clusters": [
+    {
+      "representativeIndex": 23,
+      "memberIndices": [
+        22,
+        23,
+        45
+      ],
+      "score": 83,
+      "category": "disaster",
+      "rationale": "Deadly flash floods hit Kinshasa, killing at least 115 and displacing thousands."
+    },
+    {
+      "representativeIndex": 13,
+      "memberIndices": [
+        2,
+        7,
+        9,
+        13,
+        14
+      ],
+      "score": 78,
+      "category": "disaster",
+      "rationale": "Nepal’s catastrophic floods leave communities grieving and struggling to rebuild months later."
+    },
+    {
+      "representativeIndex": 37,
+      "memberIndices": [
+        8,
+        16,
+        37
+      ],
+      "score": 78,
+      "category": "technology",
+      "rationale": "US chip-export restrictions sharpen strategic competition with China over advanced AI technology."
+    },
+    {
+      "representativeIndex": 79,
+      "memberIndices": [
+        1,
+        21,
+        25,
+        60,
+        65,
+        67,
+        74,
+        79
+      ],
+      "score": 76,
+      "category": "conflict",
+      "rationale": "A fragile Christmas truce offers limited respite in Russia’s war against Ukraine."
+    },
+    {
+      "representativeIndex": 17,
+      "memberIndices": [
+        17,
+        39,
+        70
+      ],
+      "score": 72,
+      "category": "politics",
+      "rationale": "Trump’s refusal to rule out force raises tensions between Washington and Havana."
+    },
+    {
+      "representativeIndex": 69,
+      "memberIndices": [
+        69
+      ],
+      "score": 70,
+      "category": "economy",
+      "rationale": "US-China trade truce extension temporarily eases fears of renewed economic retaliation."
+    },
+    {
+      "representativeIndex": 40,
+      "memberIndices": [
+        40
+      ],
+      "score": 68,
+      "category": "conflict",
+      "rationale": "Conflicting claims about tanker mine strikes raise risks around the Strait of Hormuz."
+    },
+    {
+      "representativeIndex": 38,
+      "memberIndices": [
+        38
+      ],
+      "score": 66,
+      "category": "politics",
+      "rationale": "Bangladesh faces uncertainty after ousted leader Sheikh Hasina vows to return."
+    },
+    {
+      "representativeIndex": 46,
+      "memberIndices": [
+        46,
+        47
+      ],
+      "score": 64,
+      "category": "politics",
+      "rationale": "Reports raise questions about UN involvement in US deportations and military support."
+    },
+    {
+      "representativeIndex": 44,
+      "memberIndices": [
+        28,
+        44
+      ],
+      "score": 61,
+      "category": "politics",
+      "rationale": "Haftar’s transfer of military command to his son could reshape Libya’s divided power structure."
+    },
+    {
+      "representativeIndex": 51,
+      "memberIndices": [
+        32,
+        51,
+        56,
+        64
+      ],
+      "score": 60,
+      "category": "disaster",
+      "rationale": "A major US winter storm causes widespread outages, flight disruption and flood threats."
+    },
+    {
+      "representativeIndex": 42,
+      "memberIndices": [
+        42
+      ],
+      "score": 56,
+      "category": "politics",
+      "rationale": "France and Iran trade accusations over cyberattacks amid strained relations."
+    },
+    {
+      "representativeIndex": 34,
+      "memberIndices": [
+        34,
+        35
+      ],
+      "score": 52,
+      "category": "world",
+      "rationale": "Tripoli’s main airport reopens after 12 years, marking a step toward normality."
+    },
+    {
+      "representativeIndex": 18,
+      "memberIndices": [
+        18
+      ],
+      "score": 48,
+      "category": "climate",
+      "rationale": "Exceptionally high tides flood Bay Area streets and trigger coastal warnings."
+    },
+    {
+      "representativeIndex": 76,
+      "memberIndices": [
+        76
+      ],
+      "score": 45,
+      "category": "technology",
+      "rationale": "OpenAI’s chief renews calls for federal oversight as AI capabilities accelerate."
+    },
+    {
+      "representativeIndex": 55,
+      "memberIndices": [
+        55,
+        61
+      ],
+      "score": 40,
+      "category": "science",
+      "rationale": "ISS repair spacewalk is disrupted by a faulty connector on a failing coolant pump."
+    },
+    {
+      "representativeIndex": 29,
+      "memberIndices": [
+        29
+      ],
+      "score": 38,
+      "category": "disaster",
+      "rationale": "Five people, including three children, die in a boating disaster off Tasmania."
+    }
+  ],
+  "calls": [
+    {
+      "stage": "cluster",
+      "attempt": 1,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 8431,
+      "usage": {
+        "inputTokens": 6957,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 6954,
+        "outputTokens": 691,
+        "totalTokens": 7648
+      },
+      "estimatedCostUsd": 0.0012150500000000003,
+      "returnedCount": 17,
+      "acceptedCount": 17
+    },
+    {
+      "stage": "localize",
+      "attempt": 1,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 10019,
+      "usage": {
+        "inputTokens": 1194,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 1191,
+        "outputTokens": 1210,
+        "totalTokens": 2404
+      },
+      "estimatedCostUsd": 0.0007541749999999999,
+      "returnedCount": 10,
+      "acceptedCount": 10
+    },
+    {
+      "stage": "localize",
+      "attempt": 2,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 7054,
+      "usage": {
+        "inputTokens": 917,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 0,
+        "outputTokens": 873,
+        "totalTokens": 1790
+      },
+      "estimatedCostUsd": 0.0005282,
+      "returnedCount": 7,
+      "acceptedCount": 7
+    },
+    {
+      "stage": "longCopy",
+      "attempt": 1,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 14860,
+      "usage": {
+        "inputTokens": 1959,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 1956,
+        "outputTokens": 2115,
+        "totalTokens": 4074
+      },
+      "estimatedCostUsd": 0.0013023,
+      "returnedCount": 10,
+      "acceptedCount": 10
+    }
+  ],
+  "generatedAt": "2026-12-25T06:02:35.972Z",
+  "cost": {
+    "currency": "USD",
+    "estimatedTotalUsd": 0.0037997250000000003,
+    "complete": true,
+    "inputTokens": 11027,
+    "outputTokens": 4889,
+    "totalTokens": 15916,
+    "inputUsdPerMillion": 0.1,
+    "outputUsdPerMillion": 0.5
+  },
+  "snapshot": {
+    "miniApp": {
+      "storyCount": 17,
+      "stories": [
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Floods kill at least 115 in DR Congo’s capital"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+          "source": "The Guardian",
+          "title_en": "Nepal flood survivors face slow housing recovery"
+        },
+        {
+          "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "The Guardian",
+          "title_en": "Trump says he will sign curbs on AI chip exports to China"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+          "source": "New York Times",
+          "title_en": "Ukraine Christmas truce mostly holds"
+        },
+        {
+          "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Trump does not rule out US military action against Cuba"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+          "source": "New York Times",
+          "title_en": "US and China extend trade truce to July"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "US calls Iran’s claims of tankers hitting mines in Hormuz false"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Bangladesh fears violence as ousted leader vows to return"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+          "source": "New York Times",
+          "title_en": "How the UN became a partner in Trump’s deportation campaign"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Eastern Libya commander hands military leadership to son"
+        },
+        {
+          "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+          "source": "The Guardian",
+          "title_en": "Christmas storm threatens US holiday travel"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Iranian president rejects cyberattack accusations in call with Macron"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Libya reopens Tripoli International Airport after 12 years"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Christmas Eve flooding hits California’s Bay Area"
+        },
+        {
+          "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+          "source": "The Guardian",
+          "title_en": "OpenAI chief Sam Altman calls for stronger AI oversight"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Christmas Eve spacewalk disrupted by connector problems"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+          "source": "The Guardian",
+          "title_en": "Two men found dead after three children die in Tasmania boat disaster"
+        }
+      ]
+    },
+    "telegram": {
+      "storyCount": 10,
+      "stories": [
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Floods kill at least 115 in DR Congo’s capital"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+          "source": "The Guardian",
+          "title_en": "Nepal flood survivors face slow housing recovery"
+        },
+        {
+          "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "The Guardian",
+          "title_en": "Trump says he will sign curbs on AI chip exports to China"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+          "source": "New York Times",
+          "title_en": "Ukraine Christmas truce mostly holds"
+        },
+        {
+          "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Trump does not rule out US military action against Cuba"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+          "source": "New York Times",
+          "title_en": "US and China extend trade truce to July"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "US calls Iran’s claims of tankers hitting mines in Hormuz false"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Bangladesh fears violence as ousted leader vows to return"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+          "source": "New York Times",
+          "title_en": "How the UN became a partner in Trump’s deportation campaign"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Eastern Libya commander hands military leadership to son"
+        }
+      ],
+      "contentHashes": {
+        "ru": "02ba1033a367ae6c0c8bb3d8eb4b885e2ce9f099b973adfa0ef520401cfce46a",
+        "en": "f6001461d11d7378087989ca9c48ae4b2fa6c55d3993279a1950f44e5bd99d6e"
+      }
+    }
+  }
+}
