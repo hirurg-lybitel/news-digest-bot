@@ -1,327 +1,263 @@
 {
-  "generatedAt": "2026-12-25T06:02:35.972Z",
+  "generatedAt": "2026-12-25T18:02:31.632Z",
   "date": "2026-12-25",
-  "slot": "morning",
-  "periodHours": 11.978451388888889,
+  "slot": "evening",
+  "periodHours": 11.980557777777777,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 17 коротких новостей.",
-    "en": "The latest major world events in 17 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 15 коротких новостей.",
+    "en": "The latest major world events in 15 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "source": "NPR",
       "title": {
-        "ru": "Наводнения в столице ДР Конго унесли жизни не менее 115 человек",
-        "en": "Floods kill at least 115 in DR Congo’s capital"
+        "ru": "Трамп заявил, что подпишет закон об ограничении доступа Китая к передовым американским чипам",
+        "en": "Trump says he will sign bill restricting China’s access to advanced U.S. chips"
       },
       "summary": {
-        "ru": "В Киншасе пострадали 5 600 домохозяйств. Плохой дренаж и быстрая урбанизация повышают уязвимость жителей перед внезапными наводнениями.",
-        "en": "Flooding affected 5,600 households in Kinshasa. Poor drainage and rapid urbanisation leave residents vulnerable to flash floods."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "Наводнения в столице Демократической Республики Конго, Киншасе, унесли жизни как минимум 115 человек. Стихия затронула около 5 600 домохозяйств.\n\nСильные дожди вызвали внезапные паводки, которые смывали автомобили. Плохая дренажная система усугубляет последствия таких ливней.\n\nБыстрая урбанизация повышает уязвимость жителей города перед наводнениями. Эти факторы усиливают риски во время сильных осадков.",
-        "en": "Flooding in Kinshasa, the capital of the Democratic Republic of the Congo, has killed at least 115 people. The disaster affected about 5,600 households.\n\nHeavy rains triggered flash floods that swept away cars. Poor drainage has made the impact of the downpours worse.\n\nRapid urbanisation leaves residents more vulnerable to flooding. These conditions increase the risks during periods of intense rain."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Navodneniya-v-stolice-DR-Kongo-unesli-zhizni-ne-menee-115-chelovek-12-25",
-        "en": "https://telegra.ph/Floods-kill-at-least-115-in-DR-Congos-capital-12-25"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Пережившие наводнение в Непале семьи ждут восстановления жилья",
-        "en": "Nepal flood survivors face slow housing recovery"
-      },
-      "summary": {
-        "ru": "Спустя более трёх месяцев после разрушительных наводнений тысячи семей всё ещё живут во временном жилье. Недовольство медленным восстановлением растёт, а выделенных средств едва хватает на уборку.",
-        "en": "More than three months after devastating floods, thousands of families are still living in temporary housing. Anger over the slow reconstruction is mounting, and available funds barely cover clean-up costs."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "Спустя более трёх месяцев после разрушительных наводнений тысячи семей в Непале по-прежнему живут во временном жилье. Некоторые деревни были смыты, а масштаб ущерба оказался беспрецедентным для страны.\n\nВосстановление идёт медленно, и недовольство действиями правительства растёт. Выделенных средств едва хватает на уборку, не говоря о полноценном восстановлении жилья.\n\nНаводнения, произошедшие в конце августа, стали одним из самых смертоносных стихийных бедствий в истории Непала. Страна испытывает трудности с преодолением масштабов и стоимости разрушений.",
-        "en": "More than three months after devastating floods, thousands of families in Nepal are still living in temporary housing. Some villages were swept away, and the scale of the damage has been unprecedented for the country.\n\nReconstruction is moving slowly, and frustration with the government is growing. Available funds barely cover clean-up costs, let alone the rebuilding of homes.\n\nThe floods in late August were among the deadliest natural disasters in Nepal’s history. The country is struggling to cope with the scale and cost of the destruction."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Perezhivshie-navodnenie-v-Nepale-semi-zhdut-vosstanovleniya-zhilya-12-25",
-        "en": "https://telegra.ph/Nepal-flood-survivors-face-slow-housing-recovery-12-25"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Трамп заявил, что подпишет ограничения на экспорт передовых ИИ-чипов в Китай",
-        "en": "Trump says he will sign curbs on AI chip exports to China"
-      },
-      "summary": {
-        "ru": "Трамп заявил, что подпишет одобренный Конгрессом закон, ограничивающий экспорт в Китай передовых ИИ-чипов и оборудования для их производства. Законопроект был единогласно одобрен Конгрессом.",
-        "en": "Trump said he would sign a Congress-approved bill restricting exports of advanced AI chips and chipmaking equipment to China. Congress approved the bill unanimously."
+        "ru": "Президент Трамп заявил, что подпишет закон, ограничивающий доступ Китая к вычислительным чипам. При этом он намерен использовать предусмотренное законом право решать, какие чипы можно продавать.",
+        "en": "President Trump said he will sign a law restricting China’s access to computing chips. He also plans to use the discretion granted by the law to decide which chips can be sold."
       },
       "category": {
         "ru": "Технологии",
         "en": "Technology"
       },
       "longBody": {
-        "ru": "Дональд Трамп заявил, что подпишет законопроект, ограничивающий экспорт в Китай передовых чипов для искусственного интеллекта и оборудования для их производства. Конгресс одобрил документ единогласно.\n\nТрамп сообщил, что не станет накладывать вето на законопроект. Новые меры направлены на ограничение доступа Китая к чувствительным американским технологиям в сфере микросхем.\n\nИнициатива последовала за скандалом, связанным с руководителем Nvidia Дженсеном Хуангом. Подробности о том, как именно будут применяться ограничения, в предоставленных сообщениях не приводятся.",
-        "en": "Donald Trump said he would sign a bill restricting exports to China of advanced artificial intelligence chips and equipment used to make them. Congress approved the measure unanimously.\n\nTrump said he would not veto the bill. The new restrictions are intended to limit China’s access to sensitive US chip technology.\n\nThe measure followed a scandal involving Nvidia chief executive Jensen Huang. The supplied reports do not detail how the restrictions will be implemented."
+        "ru": "Президент Дональд Трамп заявил, что подпишет закон, ограничивающий доступ Китая к вычислительным чипам. Закон направлен на регулирование продаж передовых американских чипов китайским покупателям.\n\nПри этом Трамп намерен воспользоваться полномочиями, предусмотренными документом, чтобы самому определять, какие именно чипы можно будет продавать. Таким образом, ограничения будут сочетаться с президентским усмотрением при принятии решений о конкретных поставках.\n\nКитай предупреждал, что закон об экспортных ограничениях может вызвать перебои в цепочках поставок и более широкие экономические последствия. Вопрос о том, какие чипы останутся доступными, будет зависеть от решений администрации.",
+        "en": "President Donald Trump said he will sign legislation restricting China’s access to computing chips. The measure is intended to regulate sales of advanced U.S. chips to Chinese buyers.\n\nTrump also plans to use authority granted by the bill to decide which specific chips may be sold. The restrictions would therefore operate alongside presidential discretion over individual sales.\n\nChina has warned that the export measure could disrupt supply chains and have broader economic effects. Which chips remain available will depend on decisions by the administration."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-zayavil-chto-podpishet-ogranicheniya-na-ehksport-peredovyh-II-chipov-v-Kitaj-12-25",
-        "en": "https://telegra.ph/Trump-says-he-will-sign-curbs-on-AI-chip-exports-to-China-12-25"
+        "ru": "https://telegra.ph/Tramp-zayavil-chto-podpishet-zakon-ob-ogranichenii-dostupa-Kitaya-k-peredovym-amerikanskim-chipam-12-25",
+        "en": "https://telegra.ph/Trump-says-he-will-sign-bill-restricting-Chinas-access-to-advanced-US-chips-12-25"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-      "source": "New York Times",
+      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Рождественское перемирие на Украине в основном соблюдается",
-        "en": "Ukraine Christmas truce mostly holds"
+        "ru": "Финляндия заявила, что, вероятно, сбила российскую крылатую ракету",
+        "en": "Finland says it likely shot down a Russian cruise missile"
       },
       "summary": {
-        "ru": "Первое из трёх кратких праздничных перемирий, достигнутых при посредничестве Трампа, принесло передышку, несмотря на многочисленные мелкие нарушения. Оно не изменило общей картины войны России против Украины.",
-        "en": "The first of three brief holiday cease-fires brokered by Trump brought a respite despite many small-scale violations. It did not change the overall outlook in Russia’s war against Ukraine."
+        "ru": "Финляндия вызвала посла России после того, как президент страны заявил, что доказательств намеренного нападения на Финляндию нет.",
+        "en": "Finland summoned Russia’s ambassador after its president said there was no evidence Finland had been deliberately targeted."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Первое из трёх кратких праздничных перемирий между Россией и Украиной, достигнутых при посредничестве Дональда Трампа, в основном соблюдалось и принесло передышку.\n\nПри этом сообщалось о многочисленных мелких нарушениях. Перемирие не изменило общей картины войны и не стало долгосрочным решением.\n\nПраздничная пауза проходила на фоне призывов к продлению прекращения огня и сохраняющейся напряжённости у линии фронта.",
-        "en": "The first of three brief holiday cease-fires between Russia and Ukraine, brokered by Donald Trump, mostly held and brought a respite.\n\nThere were still numerous small-scale violations. The truce did not change the overall course of the war or amount to a lasting resolution.\n\nThe holiday pause came amid calls to extend the cease-fire and continued tension near the front line."
+        "ru": "Финляндия вызвала российского посла после инцидента с объектом, который, по оценке финских властей, вероятно, был российской крылатой ракетой. Президент страны заявил, что доказательств намеренного нападения на Финляндию нет.\n\nФормулировка о вероятном происхождении ракеты указывает на оценку властей, а не на окончательно установленное намерение. При этом вызов посла стал дипломатическим шагом на фоне расследования инцидента.\n\nФинская сторона пока не утверждает, что страна была выбрана целью. Основное внимание сосредоточено на выяснении обстоятельств появления объекта и его возможной связи с Россией.",
+        "en": "Finland summoned Russia’s ambassador after an incident involving an object Finnish authorities said was likely a Russian cruise missile. The country’s president said there was no evidence Finland had been deliberately targeted.\n\nThe description of the object as likely Russian reflects the authorities’ assessment, while the question of intent remains unresolved. Summoning the ambassador was a diplomatic response as the incident is examined.\n\nFinland has not said that the country was selected as a target. The focus is on establishing how the object came to be there and whether it was connected to Russia."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Rozhdestvenskoe-peremirie-na-Ukraine-v-osnovnom-soblyudaetsya-12-25",
-        "en": "https://telegra.ph/Ukraine-Christmas-truce-mostly-holds-12-25"
+        "ru": "https://telegra.ph/Finlyandiya-zayavila-chto-veroyatno-sbila-rossijskuyu-krylatuyu-raketu-12-25",
+        "en": "https://telegra.ph/Finland-says-it-likely-shot-down-a-Russian-cruise-missile-12-25"
       }
     },
     {
-      "link": "https://www.dw.com/en/trump-doesn-t-rule-out-us-military-action-against-cuba/a-80293716?maca=en-rss-en-all-1573-rdf",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Судан обвинил Силы быстрого реагирования в нападениях с территории Эфиопии",
+        "en": "Sudan accuses the RSF of launching attacks from Ethiopia"
+      },
+      "summary": {
+        "ru": "Армия Судана заявила, что бойцы Сил быстрого реагирования пересекли границу из Эфиопии и атаковали в штате Гедареф.",
+        "en": "Sudan’s army said RSF fighters crossed from Ethiopia and launched attacks in Gadarif state."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Армия Судана обвинила Силы быстрого реагирования в том, что их бойцы пересекли границу из Эфиопии и атаковали позиции в штате Гедареф. Заявление касается предполагаемого перехода через международную границу.\n\nСуданские военные сообщили, что отразили атаку. Независимого подтверждения изложенных армией обстоятельств в предоставленных сообщениях нет.\n\nОбвинение прозвучало на фоне продолжающихся столкновений между армией и Силами быстрого реагирования. Оно также переносит внимание на приграничный район и возможное использование территории Эфиопии для атак.",
+        "en": "Sudan’s army accused the Rapid Support Forces of sending fighters across the border from Ethiopia to attack in Gadarif state. The claim concerns an alleged crossing of an international frontier.\n\nThe army said it repelled the attack. The supplied reports do not include independent confirmation of the military’s account.\n\nThe accusation comes amid continuing fighting between the army and the Rapid Support Forces. It also draws attention to the border area and the alleged use of Ethiopian territory for attacks."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Sudan-obvinil-Sily-bystrogo-reagirovaniya-v-napadeniyah-s-territorii-EHfiopii-12-25",
+        "en": "https://telegra.ph/Sudan-accuses-the-RSF-of-launching-attacks-from-Ethiopia-12-25"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Рождественское перемирие между Россией и Украиной сохраняется, но Кремль против его продления",
+        "en": "Russia-Ukraine Christmas truce holds, but Kremlin resists extending it"
+      },
+      "summary": {
+        "ru": "Обе стороны обвинили друг друга в нарушениях, но во второй из трёх коротких пауз в огне ни одна не сообщила о крупных ударах.",
+        "en": "Both sides accused each other of violations, but neither reported major strikes during the second of three short ceasefires."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Рождественское перемирие между Россией и Украиной в целом сохранялось во время второй из трёх коротких пауз в огне. Ни одна из сторон не сообщила о крупных ударах в этот период.\n\nПри этом обе стороны обвиняли друг друга в нарушениях режима прекращения огня. Сообщения о нарушениях не сопровождались сведениями о крупных атаках во время этой паузы.\n\nКремль не поддержал продление перемирия. Таким образом, несмотря на относительное затишье во второй период, дальнейшее продолжение паузы остаётся неопределённым.",
+        "en": "The Christmas truce between Russia and Ukraine largely held during the second of three short pauses in fighting. Neither side reported major strikes during that period.\n\nBoth sides nevertheless accused each other of violating the ceasefire. Those allegations were not accompanied by reports of major attacks during this pause.\n\nThe Kremlin resisted extending the truce. Despite the relative calm in the second interval, whether the pause will continue remains uncertain."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Rozhdestvenskoe-peremirie-mezhdu-Rossiej-i-Ukrainoj-sohranyaetsya-no-Kreml-protiv-ego-prodleniya-12-25",
+        "en": "https://telegra.ph/Russia-Ukraine-Christmas-truce-holds-but-Kremlin-resists-extending-it-12-25"
+      }
+    },
+    {
+      "link": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget",
+      "source": "Euronews",
+      "title": {
+        "ru": "Япония утвердила рекордный оборонный бюджет в 77,3 миллиарда евро",
+        "en": "Japan approves record €77.3 billion defense budget"
+      },
+      "summary": {
+        "ru": "Рост военной активности Китая у юго-западных островов Японии и в Тихом океане встревожил японских чиновников. Это усилило призывы нарастить оборонные расходы.",
+        "en": "China’s growing military activity near southwestern Japan and in the Pacific has alarmed Japanese officials. It has prompted calls to strengthen the country’s defenses."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Япония одобрила рекордный оборонный бюджет в размере 77,3 млрд евро. Решение принято на фоне растущей обеспокоенности военной активностью Китая.\n\nЯпонских чиновников тревожат действия Китая у юго-западных островов страны и в Тихом океане. Эти опасения усилили призывы укрепить оборону и увеличить военные расходы.\n\nУтверждённый бюджет отражает стремление Токио ответить на меняющуюся обстановку в регионе. В предоставленных сведениях не уточняются отдельные направления расходов.",
+        "en": "Japan approved a record defense budget of €77.3 billion. The decision comes amid growing concern about China’s military activity.\n\nJapanese officials have been alarmed by activity near the country’s southwestern islands and in the Pacific. Those concerns have strengthened calls to bolster the nation’s defenses and increase military spending.\n\nThe approved budget reflects Tokyo’s effort to respond to the regional security environment. The supplied information does not specify individual spending areas."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/YAponiya-utverdila-rekordnyj-oboronnyj-byudzhet-v-773-milliarda-evro-12-25",
+        "en": "https://telegra.ph/Japan-approves-record-773-billion-defense-budget-12-25"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Штормы в США оставили без электричества более 200 тысяч человек и нарушили поездки в Рождество",
+        "en": "U.S. storms leave more than 200,000 without power and disrupt Christmas travel"
+      },
+      "summary": {
+        "ru": "Сильнее всего пострадал северо-восток страны. Более 1 800 рейсов задержаны, ещё 360 отменены.",
+        "en": "The Northeast was hit hardest. More than 1,800 flights were delayed and another 360 canceled."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "Сильные зимние штормы нарушили поездки в США в рождественский период и оставили без электричества более 200 тысяч человек. Сильнее всего пострадал северо-восток страны.\n\nПогодные условия вызвали серьёзные сбои в авиасообщении: более 1 800 рейсов задержали, ещё около 360 отменили. Нарушения затронули планы путешественников в один из напряжённых периодов года.\n\nШтормы также сопровождались наводнениями. Масштаб последствий для электроснабжения и транспорта подчёркивает, насколько широко непогода затронула разные части страны.",
+        "en": "Severe winter storms disrupted Christmas travel in the United States and left more than 200,000 people without power. The Northeast was hit hardest.\n\nThe weather caused major disruption to air travel: more than 1,800 flights were delayed and about 360 others canceled. The interruptions affected travelers during a busy holiday period.\n\nThe storms were also accompanied by flooding. The effects on power and transportation show how broadly the severe weather affected the country."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/SHtormy-v-SSHA-ostavili-bez-ehlektrichestva-bolee-200-tysyach-chelovek-i-narushili-poezdki-v-Rozhdestvo-12-25",
+        "en": "https://telegra.ph/US-storms-leave-more-than-200000-without-power-and-disrupt-Christmas-travel-12-25"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
       "source": "Deutsche Welle",
       "title": {
-        "ru": "Трамп не исключил военных действий США против Кубы",
-        "en": "Trump does not rule out US military action against Cuba"
+        "ru": "Бангладеш готовится к возможному возвращению бывшего премьера Шейх Хасины",
+        "en": "Bangladesh braces for possible return of former Prime Minister Sheikh Hasina"
       },
       "summary": {
-        "ru": "Президент Кубы Мигель Диас-Канель предупредил о жёстком ответе на любое нападение. Трамп заявил, что считает недопустимым наличие у Кубы оружия, угрожающего безопасности США.",
-        "en": "Cuban President Miguel Díaz-Canel warned of a fierce response to any attack. Trump said he believes Cuba cannot possess weapons that threaten US security."
+        "ru": "Возможное возвращение Хасины вызвало протесты и беспорядки по всей стране, особенно в её политической опоре — Гопалгандже. Журналисты DW поговорили там с её сторонниками.",
+        "en": "The prospect of Hasina’s return has sparked protests and unrest across Bangladesh, especially in her political stronghold of Gopalganj. DW spoke with her supporters there."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "Президент США Дональд Трамп не исключил военных действий против Кубы. Он заявил, что считает недопустимым наличие у острова оружия, которое угрожает безопасности США.\n\nПрезидент Кубы Мигель Диас-Канель предупредил, что страна даст жёсткий ответ на любое нападение.\n\nЗаявления сторон прозвучали на фоне растущих разговоров о возможном применении США военной силы против Кубы. Конкретных решений о действиях в предоставленных сообщениях не указано.",
-        "en": "US President Donald Trump did not rule out military action against Cuba. He said he considers it unacceptable for the island to possess weapons that threaten US security.\n\nCuban President Miguel Díaz-Canel warned that his country would respond fiercely to any attack.\n\nThe statements came amid growing discussion of possible US military action against Cuba. The supplied reports do not indicate that a decision to act has been made."
+        "ru": "Возможное возвращение бывшего премьер-министра Бангладеш Шейх Хасины вызвало протесты и беспорядки по всей стране. Особенно напряжённая обстановка сложилась в Гопалгандже, её политической опоре.\n\nСторонники Хасины в городе оказались в центре внимания на фоне ожиданий её возможного возвращения. Журналисты поговорили с ними о ситуации и настроениях в регионе.\n\nВласти страны готовятся к развитию событий на фоне общественной напряжённости. Предоставленные сведения не уточняют, вернётся ли Хасина и когда это может произойти.",
+        "en": "The prospect of former Bangladeshi Prime Minister Sheikh Hasina returning has sparked protests and unrest across the country. Tensions have been especially pronounced in Gopalganj, her political stronghold.\n\nHasina’s supporters in the city have drawn attention amid expectations of a possible return. Journalists spoke with them about the situation and local sentiment.\n\nThe country is bracing for developments amid public unrest. The supplied information does not say whether Hasina will return or when that might happen."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-ne-isklyuchil-voennyh-dejstvij-SSHA-protiv-Kuby-12-25",
-        "en": "https://telegra.ph/Trump-does-not-rule-out-US-military-action-against-Cuba-12-25"
+        "ru": "https://telegra.ph/Bangladesh-gotovitsya-k-vozmozhnomu-vozvrashcheniyu-byvshego-premera-SHejh-Hasiny-12-25",
+        "en": "https://telegra.ph/Bangladesh-braces-for-possible-return-of-former-Prime-Minister-Sheikh-Hasina-12-25"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "США и Китай продлили торговое перемирие до июля",
-        "en": "US and China extend trade truce to July"
-      },
-      "summary": {
-        "ru": "Обе страны договорились продлить торговое перемирие на шесть месяцев. Это ослабило опасения возможного ответа Китая на новые ограничения США на поставки чипов.",
-        "en": "The two countries agreed to extend their trade truce by six months. The move eased fears of possible Chinese retaliation against new US chip curbs."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      },
-      "longBody": {
-        "ru": "США и Китай договорились продлить торговое перемирие на шесть месяцев — до июля. Соглашение ослабило опасения по поводу возможного ответа Пекина на новые американские ограничения.\n\nОсобое беспокойство вызывали меры США, касающиеся поставок чипов. Продление перемирия снизило риск того, что эти ограничения приведут к немедленной торговой ответной реакции Китая.\n\nДругих подробностей о договорённости в предоставленных сообщениях нет.",
-        "en": "The United States and China agreed to extend their trade truce by six months, through July. The agreement eased concerns about a possible response from Beijing to new US restrictions.\n\nParticular concern had focused on US curbs affecting chip shipments. Extending the truce reduced fears that the measures would prompt an immediate Chinese trade retaliation.\n\nThe supplied reports provide no further details about the agreement."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/SSHA-i-Kitaj-prodlili-torgovoe-peremirie-do-iyulya-12-25",
-        "en": "https://telegra.ph/US-and-China-extend-trade-truce-to-July-12-25"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "США назвали ложными сообщения Ирана о подрыве танкеров на минах в Ормузском проливе",
-        "en": "US calls Iran’s claims of tankers hitting mines in Hormuz false"
+        "ru": "Предполагаемая кибератака с использованием ИИ затронула данные 860 тысяч путешественников в Южную Корею",
+        "en": "Suspected AI-powered hack compromises data of 860,000 travelers to South Korea"
       },
       "summary": {
-        "ru": "Иран заявил, что за два дня на минах у Ормузского пролива подорвались 14 танкеров. США назвали эти сообщения ложными.",
-        "en": "Iran said 14 tankers hit mines near the Strait of Hormuz in two days. The US called the reports false."
+        "ru": "Власти расследуют крупную утечку данных, затронувшую имена, даты рождения и паспортные данные путешественников.",
+        "en": "Authorities are investigating a major data breach involving travelers’ names, birth dates and passport details."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Власти расследуют крупную утечку данных, затронувшую около 860 тысяч путешественников, связанных с поездками в Южную Корею. Среди раскрытых сведений — имена, даты рождения и паспортные данные.\n\nИнцидент описывается как предполагаемая кибератака с использованием искусственного интеллекта. Однако расследование продолжается, и предоставленные сведения не устанавливают окончательно, как именно была проведена атака.\n\nМасштаб утечки делает защиту персональных данных затронутых путешественников ключевым вопросом. Пока власти выясняют обстоятельства и объём компрометации информации.",
+        "en": "Authorities are investigating a major data breach affecting about 860,000 travelers connected with trips to South Korea. The exposed information includes names, birth dates and passport details.\n\nThe incident has been described as a suspected hack powered by artificial intelligence. The investigation is ongoing, and the supplied information does not establish exactly how the attack was carried out.\n\nThe scale of the breach makes the protection of affected travelers’ personal information a central concern. Authorities are still examining the circumstances and extent of the data exposure."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Predpolagaemaya-kiberataka-s-ispolzovaniem-II-zatronula-dannye-860-tysyach-puteshestvennikov-v-YUzhnuyu-Koreyu-12-25",
+        "en": "https://telegra.ph/Suspected-AI-powered-hack-compromises-data-of-860000-travelers-to-South-Korea-12-25"
+      }
+    },
+    {
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+      "source": "NPR",
+      "title": {
+        "ru": "Кэтрин Поллард станет первой женщиной на посту генсека ООН, но лишь временно",
+        "en": "Catherine Pollard to become first woman UN secretary-general, temporarily"
+      },
+      "summary": {
+        "ru": "ООН назначила первую женщину на пост генерального секретаря, но только на два месяца.",
+        "en": "The UN has named its first woman secretary-general, but only for two months."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Кэтрин Поллард станет первой женщиной, занявшей пост генерального секретаря ООН. Её назначение, однако, будет временным и продлится два месяца.\n\nЭто решение создаёт исторический прецедент для организации, хотя короткий срок означает, что речь идёт о временном руководстве. Предоставленные сведения не уточняют, кто будет занимать пост после завершения этого периода.\n\nНазначение Поллард отмечает первое появление женщины на этой должности. Его практические последствия будут зависеть от дальнейших решений ООН о руководстве секретариатом.",
+        "en": "Catherine Pollard will become the first woman to serve as the United Nations secretary-general. Her appointment, however, is temporary and will last two months.\n\nThe decision sets a historic precedent for the organization, though the short term makes this an interim leadership arrangement. The supplied information does not say who will hold the post after the two-month period.\n\nPollard’s appointment marks the first time a woman has held the position. Its longer-term implications will depend on the UN’s subsequent decisions about leadership of the secretariat."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Kehtrin-Pollard-stanet-pervoj-zhenshchinoj-na-postu-genseka-OON-no-lish-vremenno-12-25",
+        "en": "https://telegra.ph/Catherine-Pollard-to-become-first-woman-UN-secretary-general-temporarily-12-25"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Угрозы России в Европе растут, и компании хотят защитить себя",
+        "en": "Russian threats in Europe are rising, and companies want to defend themselves"
+      },
+      "summary": {
+        "ru": "Опасения за энергетическую, оборонную и транспортную инфраструктуру усилились после неудачной атаки в Германии и смертельного взрыва в Сербии.",
+        "en": "Concerns about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Иран заявил, что за два дня 14 танкеров подорвались на минах вблизи Ормузского пролива. США назвали эти сообщения ложными.\n\nВ предоставленных сообщениях не приводятся дополнительные сведения о судах или обстоятельствах предполагаемых взрывов.\n\nЗаявления сторон расходятся: Тегеран сообщил о происшествиях, тогда как Вашингтон отверг эту информацию.",
-        "en": "Iran said 14 tankers hit mines near the Strait of Hormuz over two days. The United States called the reports false.\n\nThe supplied reports give no further details about the vessels or the circumstances of the alleged incidents.\n\nThe accounts differ: Tehran reported the incidents, while Washington rejected the claims."
+        "ru": "В Европе растут опасения по поводу угроз российской активности для энергетической, оборонной и транспортной инфраструктуры. Компании всё чаще рассматривают, как защитить критически важные объекты.\n\nТревогу усилили неудачная атака в Германии и смертельный взрыв в Сербии. Эти инциденты привлекли внимание к уязвимости инфраструктуры, хотя предоставленные сведения не устанавливают их связь между собой.\n\nНа этом фоне бизнес стремится укрепить меры защиты. Растущие риски ставят перед компаниями и властями задачу обезопасить объекты, от которых зависят ключевые услуги и перевозки.",
+        "en": "Concerns are growing in Europe about threats linked to Russian activity against energy, defense and transport infrastructure. Companies are increasingly considering how to protect critical facilities.\n\nA failed attack in Germany and a deadly blast in Serbia have heightened alarm. The incidents have drawn attention to infrastructure vulnerabilities, though the supplied information does not establish a connection between them.\n\nBusinesses are seeking to strengthen protective measures amid these concerns. The perceived risks leave companies and governments facing the task of securing facilities essential to key services and transportation."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/SSHA-nazvali-lozhnymi-soobshcheniya-Irana-o-podryve-tankerov-na-minah-v-Ormuzskom-prolive-12-25",
-        "en": "https://telegra.ph/US-calls-Irans-claims-of-tankers-hitting-mines-in-Hormuz-false-12-25"
+        "ru": "https://telegra.ph/Ugrozy-Rossii-v-Evrope-rastut-i-kompanii-hotyat-zashchitit-sebya-12-25",
+        "en": "https://telegra.ph/Russian-threats-in-Europe-are-rising-and-companies-want-to-defend-themselves-12-25"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Сторонники свергнутого лидера Бангладеш опасаются насилия после её обещания вернуться",
-        "en": "Bangladesh fears violence as ousted leader vows to return"
-      },
-      "summary": {
-        "ru": "Шейх Хасина настаивает, что вернётся в страну, несмотря на смертный приговор после признания её виновной в преступлениях против человечности. Её заявления вызывают опасения насилия.",
-        "en": "Sheikh Hasina insists she will return despite being sentenced to death after being found guilty of crimes against humanity. Her statements have raised fears of violence."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Бывший премьер-министр Бангладеш Шейх Хасина заявила, что намерена вернуться в страну. Это заявление прозвучало после того, как её признали виновной в преступлениях против человечности и приговорили к смертной казни.\n\nЕё обещание вернуться вызвало опасения возможного насилия. В сообщениях не уточняется, когда она планирует приехать или как именно намерена это сделать.\n\nПолитическая напряжённость вокруг её заявлений сохраняется на фоне вынесенного приговора.",
-        "en": "Former Bangladeshi prime minister Sheikh Hasina said she intends to return to the country. The statement came after she was found guilty of crimes against humanity and sentenced to death.\n\nHer pledge to return has raised fears of possible violence. The reports do not say when she plans to come back or how she would do so.\n\nPolitical tensions surrounding her statements continue amid the sentence."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Storonniki-svergnutogo-lidera-Bangladesh-opasayutsya-nasiliya-posle-eyo-obeshchaniya-vernutsya-12-25",
-        "en": "https://telegra.ph/Bangladesh-fears-violence-as-ousted-leader-vows-to-return-12-25"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
       "source": "New York Times",
       "title": {
-        "ru": "Как ООН стала партнёром кампании Трампа по депортации мигрантов",
-        "en": "How the UN became a partner in Trump’s deportation campaign"
+        "ru": "Иранские беспилотники и политика США ставят под угрозу амбиции стран Персидского залива в сфере ИИ",
+        "en": "Iranian Drones and U.S. Politics Test Gulf States’ AI Ambitions"
       },
       "summary": {
-        "ru": "Депортированные из США мигранты заявили, что агентство ООН по миграции оказывало на них давление, чтобы они вернулись в страны, откуда бежали.",
-        "en": "Migrants deported from the US said the UN migration agency pressured them to return to the countries they had fled."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Мигранты, депортированные из США, заявили, что агентство ООН по миграции оказывало на них давление, чтобы они вернулись в страны, откуда бежали.\n\nПо их словам, помощь агентства сопровождалась призывами вернуться на родину. В предоставленных сообщениях не приводятся подробности о числе мигрантов или конкретных случаях.\n\nЭти заявления касаются роли международной организации в возвращении людей после депортации из США.",
-        "en": "Migrants deported from the United States said the UN migration agency pressured them to return to the countries they had fled.\n\nThey said the agency’s assistance came with appeals to go back. The supplied reports give no details about how many migrants were involved or about specific cases.\n\nThe allegations concern the role of an international organisation in the return of people after their deportation from the US."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Kak-OON-stala-partnyorom-kampanii-Trampa-po-deportacii-migrantov-12-25",
-        "en": "https://telegra.ph/How-the-UN-became-a-partner-in-Trumps-deportation-campaign-12-25"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Командующий на востоке Ливии передал военное руководство сыну",
-        "en": "Eastern Libya commander hands military leadership to son"
-      },
-      "summary": {
-        "ru": "Халифа Хафтар передал командование вооружёнными силами своему сыну Саддаму Хафтару.",
-        "en": "Khalifa Haftar handed command of the armed forces to his son, Saddam Haftar."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Командующий вооружёнными силами на востоке Ливии Халифа Хафтар передал военное руководство своему сыну Саддаму Хафтару.\n\nПередача командования означает, что Саддам Хафтар возглавит силы, которыми ранее руководил его отец. В предоставленных сообщениях не уточняются сроки или обстоятельства этого шага.\n\nСобытие происходит на фоне сохраняющегося разделения Ливии и обсуждений возможности создать единую армию.",
-        "en": "Khalifa Haftar, the military commander in eastern Libya, handed military leadership to his son, Saddam Haftar.\n\nSaddam Haftar will take command of the forces previously led by his father. The supplied reports do not specify the timing or circumstances of the transfer.\n\nThe development comes as Libya remains divided and questions continue over the possibility of building a unified army."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Komanduyushchij-na-vostoke-Livii-peredal-voennoe-rukovodstvo-synu-12-25",
-        "en": "https://telegra.ph/Eastern-Libya-commander-hands-military-leadership-to-son-12-25"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Рождественский шторм угрожает поездкам по США",
-        "en": "Christmas storm threatens US holiday travel"
-      },
-      "summary": {
-        "ru": "Шторм задержал тысячи рейсов и осложнил дорожное движение в центральных и восточных штатах. На северо-востоке сильные дожди могут вызвать наводнения от Нью-Йорка до Мэна.",
-        "en": "The storm delayed thousands of flights and made road travel hazardous across the central and eastern US. Heavy rain in the Northeast could cause flooding from New York to Maine."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Президент Ирана отверг обвинения в кибератаках в разговоре с Макроном",
-        "en": "Iranian president rejects cyberattack accusations in call with Macron"
-      },
-      "summary": {
-        "ru": "Президент Франции призвал Тегеран прекратить «враждебные действия»; Париж обвиняет Корпус стражей исламской революции во взломе холодильников в супермаркетах.",
-        "en": "The French president urged Tehran to stop “hostile actions”; Paris blames the Islamic Revolutionary Guard Corps for hacks targeting supermarket refrigerators."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Ливия вновь открыла международный аэропорт Триполи после 12 лет закрытия",
-        "en": "Libya reopens Tripoli International Airport after 12 years"
-      },
-      "summary": {
-        "ru": "Премьер-министр Дбейба заявил, что терминал 1 готов принимать пассажиров. Строительство второго терминала должно начаться.",
-        "en": "Prime Minister Dbeibah said Terminal 1 is ready to receive passengers. Construction of a second terminal is set to begin."
-      },
-      "category": {
-        "ru": "Мир",
-        "en": "World"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "В канун Рождества наводнение затопило район залива Сан-Франциско",
-        "en": "Christmas Eve flooding hits California’s Bay Area"
-      },
-      "summary": {
-        "ru": "Из-за исключительно высоких приливов улицы в районе залива Сан-Франциско оказались затоплены. Власти объявили предупреждения о прибрежном наводнении.",
-        "en": "Exceptionally high tides flooded streets across California’s Bay Area. Authorities issued coastal flood warnings."
-      },
-      "category": {
-        "ru": "Климат",
-        "en": "Climate"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Глава OpenAI Сэм Альтман призвал усилить надзор за ИИ",
-        "en": "OpenAI chief Sam Altman calls for stronger AI oversight"
-      },
-      "summary": {
-        "ru": "Альтман заявил, что федеральному правительству США следует задать четкое направление развития ИИ, который уже превосходит людей в некоторых ключевых областях. Его призыв прозвучал на фоне ускорения разработок и конкуренции американских компаний с китайскими соперниками.",
-        "en": "Altman said the US federal government should provide clear direction on AI, which can now outperform humans in some key areas. His call comes as development accelerates and US companies compete with Chinese rivals."
+        "ru": "Война вынуждает ОАЭ и другие страны защищать развивающуюся инфраструктуру искусственного интеллекта. Теперь им приходится учитывать перемены в политике доступа к американским технологиям.",
+        "en": "The war is forcing the UAE and other countries to defend their emerging AI infrastructure. They now face shifting U.S. policies on access to American technology."
       },
       "category": {
         "ru": "Технологии",
@@ -329,35 +265,67 @@
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.nytimes.com/video/world/asia/100000011325853/what-nepals-flood-survivors-need-to-rebuild.html",
+      "source": "New York Times",
       "title": {
-        "ru": "Выход в открытый космос в канун Рождества сорвался из-за проблем с разъёмом",
-        "en": "Christmas Eve spacewalk disrupted by connector problems"
+        "ru": "Что нужно пережившим наводнение в Непале для восстановления",
+        "en": "What Nepal’s Flood Survivors Need to Rebuild"
       },
       "summary": {
-        "ru": "Выход в открытый космос для замены неисправного насоса на МКС сорвался из-за проблем с разъёмом, сообщило NASA.",
-        "en": "A spacewalk to replace a faulty pump on the International Space Station was derailed by problems with a connector, NASA said."
-      },
-      "category": {
-        "ru": "Наука",
-        "en": "Science"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-      "source": "The Guardian",
-      "title": {
-        "ru": "У берегов Тасмании найдены тела двух мужчин после гибели троих детей",
-        "en": "Two men found dead after three children die in Tasmania boat disaster"
-      },
-      "summary": {
-        "ru": "После масштабных поисков у восточного побережья Тасмании нашли тела двух мужчин в возрасте 62 и 57 лет. Все пятеро, включая троих детей, погибли после того, как лодка не вернулась в Бичено.",
-        "en": "The bodies of two men, aged 62 and 57, were found after an extensive search off Tasmania’s east coast. All five people, including three children, died after their boat failed to return to Bicheno."
+        "ru": "Через три месяца после разрушительных наводнений жители Непала расчищают дома от грязи лопатами и тачками, пока наступает зима. Восстановление остается неопределенным.",
+        "en": "Three months after catastrophic floods, people in Nepal are clearing mud from their homes with shovels and wheelbarrows as winter begins. The recovery remains uncertain."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Город в Италии голосует за признание пчёл разумными существами",
+        "en": "Italian Town Votes to Recognize Bees as Sentient Beings"
+      },
+      "summary": {
+        "ru": "Сант-Анджело-Лимозано может стать первым муниципалитетом Европы, который признает пчёл разумными существами. Инициатива по изменению отношения человечества к насекомым началась в Перу и распространилась по миру.",
+        "en": "Sant’Angelo Limosano could become the first municipality in Europe to recognize bees as sentient beings. A campaign to change humanity’s relationship with the insects began in Peru and has spread around the world."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Австралию ждёт технологическая нестабильность в 2027 году: от запрета соцсетей для подростков до кибератак с применением ИИ",
+        "en": "Australia Faces Tech Turmoil in 2027, From Teen Social Media Ban to AI-Fueled Cyberattacks"
+      },
+      "summary": {
+        "ru": "В 2026 году Австралия ввела запрет на соцсети для детей младше 16 лет, а также столкнулась с проблемами вокруг дата-центров, умных очков и попыток подростков обойти запрет. Кибератаки с применением ИИ в конце года указывают, что в 2027-м предстоит ещё многое сделать.",
+        "en": "Australia introduced a social media ban for under-16s in 2026 and faced challenges involving datacentres, smartglasses and teens evading the ban. AI-fueled cyberattacks dominated the end of the year, suggesting much remains to be done in 2027."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Индустрия суррогатного материнства в Грузии процветает — но какой ценой?",
+        "en": "Georgia’s Surrogacy Industry Is Booming—but at What Cost?"
+      },
+      "summary": {
+        "ru": "После полномасштабного вторжения России в Украину в 2022 году Грузия стала центром суррогатного материнства. Родители и люди, желавшие ими стать, рассказали о скрытых издержках быстро растущей отрасли.",
+        "en": "Georgia became a hub for surrogacy after Russia’s full-scale invasion of Ukraine in 2022. Parents and people who hoped to become parents described the hidden costs of the booming industry."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
       }
     }
   ]
