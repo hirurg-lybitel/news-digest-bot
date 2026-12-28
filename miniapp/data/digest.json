@@ -1,155 +1,251 @@
 {
-  "generatedAt": "2026-12-27T18:02:57.524Z",
-  "date": "2026-12-27",
-  "slot": "evening",
-  "periodHours": 11.98129138888889,
+  "generatedAt": "2026-12-28T06:03:34.628Z",
+  "date": "2026-12-28",
+  "slot": "morning",
+  "periodHours": 11.978931388888888,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 24 коротких новостей.",
-    "en": "The latest major world events in 24 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 30 коротких новостей.",
+    "en": "The latest major world events in 30 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
-      "source": "Euronews",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "title": {
-        "ru": "Эпидемия Эболы в ДР Конго унесла более 7 000 жизней",
-        "en": "Ebola epidemic kills more than 7,000 in DR Congo"
+        "ru": "Трамп отказался подписать закон об ограничении экспорта ИИ-чипов",
+        "en": "Trump refuses to sign bill restricting AI chip exports"
       },
       "summary": {
-        "ru": "Зарегистрировано почти 14 000 случаев — это самая смертоносная эпидемия в истории страны. Боевые действия и нестабильность на востоке осложняют борьбу с вирусом.",
-        "en": "Nearly 14,000 cases have been recorded, making this the deadliest epidemic in the country’s history. Fighting and insecurity in the east are complicating efforts to contain the virus."
+        "ru": "Трамп заявил, что закон навредит отношениям США с Китаем, но позволит ему вступить в силу без своей подписи.",
+        "en": "Trump said the bill would harm US relations with China but would allow it to take effect without his signature."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Дональд Трамп отказался подписывать законопроект, ограничивающий экспорт микросхем для искусственного интеллекта. Он заявил, что документ может навредить отношениям США с Китаем.\n\nПри этом Трамп не стал блокировать законопроект: он позволит ему вступить в силу без своей подписи.\n\nТаким образом, ограничения на продажу чипов Китаю будут введены, несмотря на его возражения по поводу возможных последствий для двусторонних отношений.",
+        "en": "Donald Trump declined to sign a bill restricting exports of artificial-intelligence chips. He said the measure could harm relations between the United States and China.\n\nTrump will not block the bill, however, and will allow it to take effect without his signature.\n\nThe restrictions on chip sales to China will therefore proceed despite his concerns about the potential impact on bilateral relations."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Tramp-otkazalsya-podpisat-zakon-ob-ogranichenii-ehksporta-II-chipov-12-28",
+        "en": "https://telegra.ph/Trump-refuses-to-sign-bill-restricting-AI-chip-exports-12-28"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Новичок в политике Саичич объявил о победе на выборах президента Сербии",
+        "en": "Political newcomer Saicic declares victory in Serbia’s presidential election"
+      },
+      "summary": {
+        "ru": "Профессор химии Радомир Саичич заявил о победе, набрав 84,75% голосов после подсчёта почти 98% участков. Главная оппозиция бойкотировала выборы.",
+        "en": "Chemistry professor Radomir Saicic declared victory with 84.75% of the vote after nearly 98% of polling stations were counted. The main opposition boycotted the election."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Радомир Саичич, профессор химии и политический новичок, объявил о победе на президентских выборах в Сербии. После подсчёта почти 98% участков ему приписывали 84,75% голосов.\n\nГлавная оппозиция бойкотировала голосование. Победа Саичича связана с движением, возглавляемым студентами, которое ранее одержало исторический успех в октябре.\n\nСаичич заявил о победе на фоне подсчёта почти всех участков; окончательные итоги в предоставленных данных не указаны.",
+        "en": "Radomir Saicic, a chemistry professor and political newcomer, declared victory in Serbia’s presidential election. With nearly 98% of polling stations counted, he had received 84.75% of the vote.\n\nThe main opposition boycotted the election. Saicic’s victory is associated with the student-led movement, which had achieved a historic success in October.\n\nHe announced his win while counting was still under way; the supplied information does not give final results."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Novichok-v-politike-Saichich-obyavil-o-pobede-na-vyborah-prezidenta-Serbii-12-28",
+        "en": "https://telegra.ph/Political-newcomer-Saicic-declares-victory-in-Serbias-presidential-election-12-28"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Шейх Хасина прибыла к границе Бангладеш перед возможным возвращением",
+        "en": "Sheikh Hasina reaches Bangladesh border ahead of planned return"
+      },
+      "summary": {
+        "ru": "Бывший премьер-министр Бангладеш прибыла на индийскую сторону пограничного перехода Петраполе—Бенаполе. Дакка заявляет, что арестует её при въезде в страну.",
+        "en": "Former Bangladeshi Prime Minister Sheikh Hasina arrived on the Indian side of the Petrapole–Benapole border crossing. Dhaka says she will be arrested if she enters the country."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Бывший премьер-министр Бангладеш Шейх Хасина прибыла на индийскую сторону пограничного перехода Петраполе—Бенаполе. Её прибытие происходит на фоне планов вернуться в страну.\n\nВласти Бангладеш заявили, что арестуют Хасину, если она пересечёт границу и въедет в страну.\n\nПредоставленные сведения не уточняют, пересекла ли она границу или что произошло после её прибытия к переходу.",
+        "en": "Former Bangladeshi Prime Minister Sheikh Hasina arrived on the Indian side of the Petrapole–Benapole border crossing amid plans for a return to Bangladesh.\n\nBangladeshi authorities say they will arrest Hasina if she crosses into the country.\n\nThe supplied information does not say whether she crossed the border or what happened after she reached the crossing."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/SHejh-Hasina-pribyla-k-granice-Bangladesh-pered-vozmozhnym-vozvrashcheniem-12-28",
+        "en": "https://telegra.ph/Sheikh-Hasina-reaches-Bangladesh-border-ahead-of-planned-return-12-28"
+      }
+    },
+    {
+      "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+      "source": "Euronews",
+      "title": {
+        "ru": "Судан назвал Эфиопию «государством-агрессором» из-за предполагаемых атак через границу",
+        "en": "Sudan calls Ethiopia an “aggressor state” over alleged cross-border attacks"
+      },
+      "summary": {
+        "ru": "Обвинение прозвучало после столкновений у границы с Эфиопией. Это усилило опасения, что почти четырёхлетняя гражданская война в Судане распространится на регион.",
+        "en": "The accusation followed clashes near the Ethiopian border. It raised fears that Sudan’s nearly four-year civil war could spread further across the region."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Судан назвал Эфиопию «государством-агрессором», обвинив её в предполагаемых трансграничных атаках. Заявление прозвучало после столкновений вблизи границы двух стран.\n\nОбвинения усилили опасения, что гражданская война в Судане, продолжающаяся почти четыре года, может распространиться за пределы страны и затронуть регион.\n\nВ предоставленных сведениях не приводятся подробности столкновений или независимое подтверждение обвинений Судана.",
+        "en": "Sudan called Ethiopia an “aggressor state,” accusing it of alleged cross-border attacks. The statement followed clashes near the two countries’ border.\n\nThe accusations have heightened fears that Sudan’s civil war, now nearing its fourth year, could spread beyond the country and affect the wider region.\n\nThe supplied information gives no further details of the clashes or independent confirmation of Sudan’s allegations."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Sudan-nazval-EHfiopiyu-gosudarstvom-agressorom-iz-za-predpolagaemyh-atak-cherez-granicu-12-28",
+        "en": "https://telegra.ph/Sudan-calls-Ethiopia-an-aggressor-state-over-alleged-cross-border-attacks-12-28"
+      }
+    },
+    {
+      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "source": "NPR",
+      "title": {
+        "ru": "Число подтверждённых случаев Эболы в Конго превысило 14 тысяч",
+        "en": "Confirmed Ebola cases in Congo top 14,000"
+      },
+      "summary": {
+        "ru": "В воскресенье Минздрав Конго сообщил о 14 001 случае с момента объявления вспышки в мае, включая 7 066 смертей.",
+        "en": "On Sunday, Congo’s Health Ministry reported 14,001 cases since the outbreak was declared in May, including 7,066 deaths."
       },
       "category": {
         "ru": "Здоровье",
         "en": "Health"
       },
       "longBody": {
-        "ru": "В Демократической Республике Конго зарегистрировано почти 14 000 случаев Эболы, а число погибших превысило 7 000. Это самая смертоносная эпидемия в истории страны.\n\nБорьбу с распространением вируса осложняют боевые действия и нестабильность на востоке страны. Небезопасная обстановка мешает усилиям по сдерживанию эпидемии.\n\nСообщения о нападении на клинику, пережитом медсестрой, подчёркивают риски для медицинских работников на фоне роста числа случаев.",
-        "en": "Nearly 14,000 Ebola cases have been recorded in the Democratic Republic of the Congo, and more than 7,000 people have died. It is the deadliest epidemic in the country’s history.\n\nFighting and insecurity in the east are complicating efforts to contain the virus. The unstable security situation is obstructing the response to the outbreak.\n\nReports of a nurse surviving an attack on a clinic highlight the risks facing health workers as cases rise."
+        "ru": "Министерство здравоохранения Конго сообщило о 14 001 подтверждённом случае лихорадки Эбола с момента объявления вспышки в мае. Данные были опубликованы в воскресенье.\n\nВ числе зарегистрированных случаев — 7 066 смертей.\n\nДругих сведений о динамике вспышки или мерах реагирования в предоставленных материалах нет.",
+        "en": "Congo’s Health Ministry reported 14,001 confirmed Ebola cases since the outbreak was declared in May. The figures were released on Sunday.\n\nThe reported cases include 7,066 deaths.\n\nThe supplied information provides no further details on the outbreak’s trajectory or the response."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/EHpidemiya-EHboly-v-DR-Kongo-unesla-bolee-7-000-zhiznej-12-27",
-        "en": "https://telegra.ph/Ebola-epidemic-kills-more-than-7000-in-DR-Congo-12-27"
+        "ru": "https://telegra.ph/CHislo-podtverzhdyonnyh-sluchaev-EHboly-v-Kongo-prevysilo-14-tysyach-12-28",
+        "en": "https://telegra.ph/Confirmed-Ebola-cases-in-Congo-top-14000-12-28"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Российские атаки унесли жизни как минимум 12 человек по всей Украине",
-        "en": "Russian attacks kill at least 12 across Ukraine"
+        "ru": "Топливное эмбарго Трампа усугубляет кризис здравоохранения на Кубе",
+        "en": "Trump’s fuel embargo deepens Cuba’s healthcare crisis"
       },
       "summary": {
-        "ru": "Россия продолжает наносить удары беспилотниками и авиабомбами. Украина заявила, что поразила российский завод по производству компонентов для ракет.",
-        "en": "Russia continues drone and aerial bomb attacks. Ukraine says it struck a Russian factory producing missile components."
+        "ru": "ООН предупреждает, что кризис здравоохранения на фоне санкций США привёл Кубу к одному из самых тяжёлых годов в её недавней истории.",
+        "en": "The UN warns that the healthcare crisis under US sanctions has pushed Cuba into one of the most difficult years in its recent history."
       },
       "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
+        "ru": "Политика",
+        "en": "Politics"
       },
       "longBody": {
-        "ru": "Российские силы продолжают наносить удары по Украине беспилотниками и авиабомбами. В результате атак по всей стране погибли как минимум 12 человек.\n\nУкраина заявила, что нанесла удар по российскому заводу, выпускающему компоненты для ракет. Подробности о последствиях удара в предоставленных сообщениях не приводятся.\n\nНа фоне продолжающихся атак также сообщалось о применении Украиной отечественных баллистических ракет и мерах защиты от беспилотников в Харькове.",
-        "en": "Russian forces continue to attack Ukraine with drones and aerial bombs. At least 12 people were killed in strikes across the country.\n\nUkraine said it struck a Russian factory that produces missile components. The supplied reports did not give details about the impact of the strike.\n\nAmid the continuing attacks, reports have also described Ukraine’s use of domestically produced ballistic missiles and anti-drone measures in Kharkiv."
+        "ru": "ООН предупреждает, что топливное эмбарго и санкции США усугубляют кризис здравоохранения на Кубе. По оценке организации, страна переживает один из самых тяжёлых периодов в своей недавней истории.\n\nСообщение связывает ухудшение ситуации в здравоохранении с давлением, вызванным санкциями и нехваткой топлива.\n\nВ предоставленных сведениях не приводятся конкретные показатели или подробности о последствиях для медицинских услуг.",
+        "en": "The United Nations has warned that the fuel embargo and US sanctions are deepening Cuba’s healthcare crisis. The organisation says the country is facing one of the most difficult periods in its recent history.\n\nThe warning links worsening healthcare conditions to pressure from sanctions and fuel shortages.\n\nThe supplied information gives no specific figures or details about the effects on medical services."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Rossijskie-ataki-unesli-zhizni-kak-minimum-12-chelovek-po-vsej-Ukraine-12-27",
-        "en": "https://telegra.ph/Russian-attacks-kill-at-least-12-across-Ukraine-12-27"
+        "ru": "https://telegra.ph/Toplivnoe-ehmbargo-Trampa-usugublyaet-krizis-zdravoohraneniya-na-Kube-12-28",
+        "en": "https://telegra.ph/Trumps-fuel-embargo-deepens-Cubas-healthcare-crisis-12-28"
       }
     },
     {
-      "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-      "source": "NPR",
-      "title": {
-        "ru": "Израиль ликвидировал военного руководителя «Хезболлы» в крупной атаке в Ливане",
-        "en": "Israel kills Hezbollah military chief in major attack in Lebanon"
-      },
-      "summary": {
-        "ru": "В субботу израильские военные нанесли удар по высокопоставленному представителю военного крыла «Хезболлы» в районе горы Ливан, недалеко от Бейрута. Это была ближайшая к ливанской столице израильская атака за несколько месяцев.",
-        "en": "On Saturday, the Israeli military struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut. It was the closest Israeli attack to the Lebanese capital in several months."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "В субботу израильские военные нанесли удар по высокопоставленному представителю военного крыла «Хезболлы» в районе горы Ливан, недалеко от Бейрута. Это была ближайшая к ливанской столице израильская атака за несколько месяцев.\n\nУдар стал крупной атакой в Ливане и привёл к гибели военного руководителя группировки. Позднее «Хезболла» провела его похороны.\n\nСообщения о похоронной процессии описывали собравшиеся толпы и демонстрацию неповиновения. Атака произошла на фоне напряжённости вокруг Израиля и «Хезболлы».",
-        "en": "On Saturday, the Israeli military struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut. It was the closest Israeli attack to the Lebanese capital in several months.\n\nThe strike was a major attack in Lebanon and killed a military chief of the group. Hezbollah later held a funeral for him.\n\nReports on the funeral procession described large crowds and a show of defiance. The attack took place amid tensions involving Israel and Hezbollah."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Izrail-likvidiroval-voennogo-rukovoditelya-Hezbolly-v-krupnoj-atake-v-Livane-12-27",
-        "en": "https://telegra.ph/Israel-kills-Hezbollah-military-chief-in-major-attack-in-Lebanon-12-27"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "В Эр-Рияде обломки перехваченной ракеты хуситов убили двух женщин",
-        "en": "Debris from intercepted Houthi missile kills two women in Riyadh"
+        "ru": "После давки на концерте Тиаколы в Камеруне задержаны организаторы; погибли 21 человек",
+        "en": "Organisers detained after 21 die in crush at Tiakola concert in Cameroon"
       },
       "summary": {
-        "ru": "По словам официальных лиц, это первые смерти в столице Саудовской Аравии в результате боевых действий с поддерживаемой Ираном группировкой с октября.",
-        "en": "Officials said the deaths were the first in the Saudi capital resulting from fighting with the Iran-backed rebel group since October."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "В Эр-Рияде обломки перехваченной ракеты хуситов привели к гибели двух женщин. По словам официальных лиц, это первые смерти в столице Саудовской Аравии, связанные с боевыми действиями против поддерживаемой Ираном группировки, с октября.\n\nРакета была перехвачена, однако её обломки упали в городе и стали причиной гибели людей. Других подробностей о случившемся в предоставленных сообщениях нет.\n\nИнцидент вновь перенёс последствия конфликта с хуситами в саудовскую столицу.",
-        "en": "Debris from an intercepted Houthi missile killed two women in Riyadh. Officials said these were the first deaths in the Saudi capital linked to fighting with the Iran-backed group since October.\n\nThe missile was intercepted, but fragments fell in the city and caused the fatalities. The supplied reports gave no further details about the incident.\n\nThe event brought the consequences of the conflict with the Houthis to the Saudi capital once again."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/V-EHr-Riyade-oblomki-perehvachennoj-rakety-husitov-ubili-dvuh-zhenshchin-12-27-2",
-        "en": "https://telegra.ph/Debris-from-intercepted-Houthi-missile-kills-two-women-in-Riyadh-12-27"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
-      "source": "Euronews",
-      "title": {
-        "ru": "Жара, связанная с Эль-Ниньо, унесла жизни 13 человек в Боливии; в Парагвае эвакуируют город из-за наводнения",
-        "en": "El Niño-linked heat kills 13 in Bolivia as Paraguay town evacuates amid floods"
-      },
-      "summary": {
-        "ru": "По всей видимости, климатическое явление привело к более чем 200 смертям в Латинской Америке и вынудило тысячи людей покинуть дома. Последствия различаются: от проливных дождей до засухи и рекордной жары.",
-        "en": "The climate phenomenon has apparently caused more than 200 deaths in Latin America and displaced thousands. Its effects vary from torrential rain to drought and record temperatures."
-      },
-      "category": {
-        "ru": "Климат",
-        "en": "Climate"
-      },
-      "longBody": {
-        "ru": "Связанная с Эль-Ниньо жара унесла жизни 13 человек в Боливии, а наводнения вынудили жителей одного из городов Парагвая покинуть дома. По оценкам, климатическое явление привело более чем к 200 смертям в Латинской Америке и перемещению тысяч людей.\n\nВоздействие Эль-Ниньо в регионе неодинаково: одни районы сталкиваются с проливными дождями и наводнениями, другие — с засухой и рекордной жарой.\n\nСообщения о разрушениях от наводнений также поступали из Парагвая, Бразилии и Эквадора. В Боливии власти связывают смертельную жару с этим климатическим явлением.",
-        "en": "Heat linked to El Niño has killed 13 people in Bolivia, while flooding has forced residents of a Paraguayan town to evacuate. The climate phenomenon is thought to have caused more than 200 deaths across Latin America and displaced thousands.\n\nIts effects vary across the region: some areas face torrential rain and floods, while others experience drought and record temperatures.\n\nReports have also described flood damage in Paraguay, Brazil and Ecuador. In Bolivia, officials have linked the deadly heat to the climate phenomenon."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/ZHara-svyazannaya-s-EHl-Nino-unesla-zhizni-13-chelovek-v-Bolivii-v-Paragvae-ehvakuiruyut-gorod-iz-za-navodneniya-12-27",
-        "en": "https://telegra.ph/El-Niño-linked-heat-kills-13-in-Bolivia-as-Paraguay-town-evacuates-amid-floods-12-27"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "В давке на концерте Тиаколы в Камеруне погибли более 20 человек",
-        "en": "More than 20 killed in crush at Tiakola concert in Cameroon"
-      },
-      "summary": {
-        "ru": "В давке на военном стадионе в столице Камеруна Яунде погибли более 20 человек. Тысячи людей собрались там на концерт французско-конголезского рэпера Тиаколы.",
-        "en": "More than 20 people died in a crowd crush at a military stadium in Cameroon’s capital, Yaoundé. Thousands had gathered there for a concert by French-Congolese rapper Tiakola."
+        "ru": "По словам министра, на стадион Нгоа-Экеле пришло гораздо больше зрителей, чем он мог вместить.",
+        "en": "A government minister said far more concertgoers arrived at Ngoa-Ekelle stadium than it could hold."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "Более 20 человек погибли в давке на военном стадионе в Яунде, столице Камеруна. Тысячи людей собрались там на концерт французско-конголезского рэпера Тиаколы.\n\nДавка произошла до выступления. В сообщениях о происшествии число погибших указывается как минимум 21 человек.\n\nТрагедия произошла на фоне большого скопления зрителей на площадке. Другие подробности о причинах давки и пострадавших в предоставленных материалах не приводятся.",
-        "en": "More than 20 people died in a crowd crush at a military stadium in Yaoundé, Cameroon’s capital. Thousands had gathered there for a concert by French-Congolese rapper Tiakola.\n\nThe crush occurred before the performance. Reports on the incident put the death toll at at least 21.\n\nThe tragedy unfolded as a large crowd gathered at the venue. The supplied material gave no further details about the cause of the crush or other casualties."
+        "ru": "После давки на концерте рэпера Тиаколы в Камеруне задержали организаторов. В результате происшествия погибли 21 человек.\n\nМинистр заявил, что на стадион Нгоа-Экеле пришло значительно больше зрителей, чем площадка могла вместить.\n\nПредоставленные сведения не уточняют, сколько человек пострадали и какие именно обвинения предъявлены задержанным.",
+        "en": "Organisers were detained after a crush at a concert by rapper Tiakola in Cameroon killed 21 people.\n\nA government minister said far more concertgoers arrived at Ngoa-Ekelle stadium than the venue could accommodate.\n\nThe supplied information does not specify how many people were injured or what charges, if any, the detained organisers face."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/V-davke-na-koncerte-Tiakoly-v-Kamerune-pogibli-bolee-20-chelovek-12-27",
-        "en": "https://telegra.ph/More-than-20-killed-in-crush-at-Tiakola-concert-in-Cameroon-12-27"
+        "ru": "https://telegra.ph/Posle-davki-na-koncerte-Tiakoly-v-Kamerune-zaderzhany-organizatory-pogibli-21-chelovek-12-28",
+        "en": "https://telegra.ph/Organisers-detained-after-21-die-in-crush-at-Tiakola-concert-in-Cameroon-12-28"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Третья давка в Нигерии на Рождество унесла жизни 12 человек",
+        "en": "Third Christmas stampede in Nigeria kills 12"
+      },
+      "summary": {
+        "ru": "В праздничный период в Нигерии произошли три давки, в которых погибли десятки людей.",
+        "en": "Three stampedes during Nigeria’s Christmas holiday period have crushed dozens of people to death."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "В Нигерии в период рождественских праздников произошли три давки, в которых погибли десятки людей. Последняя из них стала третьим подобным происшествием за праздничный период.\n\nСообщения указывают, что люди погибли в давках, однако подробности о местах и обстоятельствах каждого случая не приводятся.\n\nВ предоставленных данных также нет разбивки числа погибших по отдельным происшествиям.",
+        "en": "Three stampedes occurred in Nigeria during the Christmas holiday period, killing dozens of people. The latest incident was the third such disaster during the holidays.\n\nReports say people were crushed to death, but do not provide details about the locations or circumstances of each incident.\n\nThe supplied information also gives no breakdown of fatalities by event."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Tretya-davka-v-Nigerii-na-Rozhdestvo-unesla-zhizni-12-chelovek-12-28",
+        "en": "https://telegra.ph/Third-Christmas-stampede-in-Nigeria-kills-12-12-28"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Рекордные снегопады и дожди в Гималаях повышают риск лавин и оползней",
+        "en": "Record Himalayan snow and rain raise avalanche and landslide risks"
+      },
+      "summary": {
+        "ru": "За последние 48 часов в регионе погибли не менее 12 человек. Эксперты связывают обильные осадки с Эль-Ниньо.",
+        "en": "At least 12 people have died in the region in the past 48 hours. Experts link the heavier precipitation to El Niño."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "В Гималаях рекордные снегопады и дожди повысили риск схода лавин и оползней. За последние 48 часов в регионе погибли не менее 12 человек.\n\nЭксперты связывают усиление осадков с Эль-Ниньо. Неблагоприятные погодные условия создают дополнительные опасности в горной местности.\n\nПредоставленные сведения не уточняют, где именно произошли смертельные случаи и каковы масштабы ущерба.",
+        "en": "Record snowfall and rain in the Himalayas have increased the risk of avalanches and landslides. At least 12 people have died in the region over the past 48 hours.\n\nExperts link the heavier precipitation to El Niño. The severe weather is adding to hazards in mountainous areas.\n\nThe supplied information does not specify where the deaths occurred or the extent of any damage."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Rekordnye-snegopady-i-dozhdi-v-Gimalayah-povyshayut-risk-lavin-i-opolznej-12-28",
+        "en": "https://telegra.ph/Record-Himalayan-snow-and-rain-raise-avalanche-and-landslide-risks-12-28"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "source": "The Guardian",
+      "title": {
+        "ru": "В Австралии прогнозируют сильную жару и катастрофическую пожарную опасность; в Мельбурне ожидается 40 °C",
+        "en": "Extreme heat and catastrophic fire danger forecast in Australia; Melbourne could hit 40°C"
+      },
+      "summary": {
+        "ru": "Во вторник в Виктории и Южной Австралии ожидается катастрофическая пожарная опасность, а в Мельбурне — жара до 40 °C. Фестиваль Beyond the Valley отменил первые два дня; в Сиднее и Брисбене накануне Нового года прогнозируют штормовую погоду.",
+        "en": "Catastrophic fire danger is forecast for Victoria and South Australia on Tuesday, with Melbourne expected to reach 40°C. The Beyond the Valley festival cancelled its first two days, while storms are forecast in Sydney and Brisbane ahead of New Year’s Eve."
+      },
+      "category": {
+        "ru": "Климат",
+        "en": "Climate"
+      },
+      "longBody": {
+        "ru": "На вторник в штатах Виктория и Южная Австралия прогнозируют катастрофическую пожарную опасность на фоне сильной жары. В Мельбурне температура может достичь 40 °C.\n\nИз-за экстремальных условий фестиваль Beyond the Valley в Виктории отменил первые два дня — решение приняли за несколько часов до запланированного начала мероприятия.\n\nПеред Новым годом в Сиднее и Брисбене ожидается штормовая погода. В предоставленных сведениях также говорится о прогнозе резкого изменения температуры в Сиднее к кануну праздника.",
+        "en": "Catastrophic fire danger is forecast for Tuesday in Victoria and South Australia amid intense heat. Melbourne could reach 40°C.\n\nExtreme conditions led the Beyond the Valley festival in Victoria to cancel its first two days, just hours before the event was due to begin.\n\nStormy weather is forecast in Sydney and Brisbane ahead of New Year’s Eve. The supplied information also notes a forecast for temperatures in Sydney to change sharply by the holiday."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/V-Avstralii-prognoziruyut-silnuyu-zharu-i-katastroficheskuyu-pozharnuyu-opasnost-v-Melburne-ozhidaetsya-40-C-12-28",
+        "en": "https://telegra.ph/Extreme-heat-and-catastrophic-fire-danger-forecast-in-Australia-Melbourne-could-hit-40C-12-28"
       }
     },
     {
@@ -160,280 +256,8 @@
         "en": "US Northeast braces for another powerful winter storm"
       },
       "summary": {
-        "ru": "В крупных городах, включая Нью-Йорк, Филадельфию и Вашингтон, объявлены предупреждения о наводнениях. Ожидается, что регион накроет мощный нор’истер.",
-        "en": "Flood watches are in effect in major cities including New York, Philadelphia and Washington. A powerful nor’easter is forecast to sweep through the region."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "На северо-востоке США готовятся к мощному зимнему шторму, который, по прогнозам, пройдёт через регион. Предупреждения о возможном наводнении действуют в крупных городах, включая Нью-Йорк, Филадельфию и Вашингтон.\n\nОжидается, что шторм принесёт сложные погодные условия. Власти и жители региона следят за прогнозами в преддверии его прихода.\n\nПредоставленные сообщения не содержат подробностей о сроках или ожидаемых последствиях шторма.",
-        "en": "The US Northeast is preparing for a powerful winter storm forecast to move across the region. Flood watches are in effect in major cities, including New York, Philadelphia and Washington.\n\nThe storm is expected to bring hazardous weather conditions. Authorities and residents are monitoring forecasts ahead of its arrival.\n\nThe supplied reports did not provide details on the storm’s timing or expected impacts."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Severo-vostok-SSHA-gotovitsya-k-novomu-moshchnomu-zimnemu-shtormu-12-27",
-        "en": "https://telegra.ph/US-Northeast-braces-for-another-powerful-winter-storm-12-27"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Рекордные снегопады и дожди в Гималаях повышают угрозу лавин и оползней",
-        "en": "Record Himalayan snow and rain raise threat of avalanches and landslides"
-      },
-      "summary": {
-        "ru": "За последние 48 часов в регионе погибли как минимум 12 человек. Эксперты связывают обильные осадки с Эль-Ниньо.",
-        "en": "At least 12 people have died in the region in the past 48 hours. Experts link the heavier precipitation to El Niño."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "В Гималаях за последние 48 часов погибли как минимум 12 человек на фоне рекордных снегопадов и дождей. Обильные осадки повысили угрозу лавин и оползней.\n\nЭксперты связывают усиление осадков с Эль-Ниньо. В Кашмире, в частности, в Сринагаре, зафиксирован самый сильный снегопад за несколько десятилетий.\n\nНеблагоприятная погода затронула регион и привела к гибели людей. Дополнительные сведения о масштабах ущерба в предоставленных сообщениях не приводятся.",
-        "en": "At least 12 people have died in the Himalayas over the past 48 hours amid record snowfall and rain. The heavy precipitation has raised the risk of avalanches and landslides.\n\nExperts link the increased precipitation to El Niño. In Kashmir, Srinagar has seen its heaviest snowfall in decades.\n\nSevere weather has affected the region and caused fatalities. The supplied reports gave no further details about the extent of the damage."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Rekordnye-snegopady-i-dozhdi-v-Gimalayah-povyshayut-ugrozu-lavin-i-opolznej-12-27",
-        "en": "https://telegra.ph/Record-Himalayan-snow-and-rain-raise-threat-of-avalanches-and-landslides-12-27"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Беспорядки вокруг Нетаньяху стали первым испытанием для нового правительства Израиля",
-        "en": "Unrest over Netanyahu poses early test for Israel’s new government"
-      },
-      "summary": {
-        "ru": "Гади Айзенкот стал новым лидером Израиля две недели назад, пообещав обеспечить стабильность после многолетней войны. Его соперник, ныне находящийся в оппозиции, заявил, что будет противостоять ему на каждом шагу.",
-        "en": "Gadi Eisenkot became Israel’s new leader two weeks ago, pledging stability after years of war. His rival, now in the opposition, says he will fight him at every turn."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Гади Айзенкот стал лидером Израиля две недели назад, пообещав обеспечить стабильность после многолетней войны. Теперь протесты и беспорядки вокруг Биньямина Нетаньяху становятся одним из первых испытаний для нового правительства.\n\nНетаньяху, ныне находящийся в оппозиции, заявил, что будет противостоять Айзенкоту на каждом шагу. В стране продолжаются столкновения между протестующими и полицией.\n\nСообщения о недавних акциях указывают на раненых среди полицейских и участников протестов. Айзенкот обещал решительные меры в ответ на дальнейшее насилие.",
-        "en": "Gadi Eisenkot became Israel’s leader two weeks ago, pledging stability after years of war. Unrest surrounding Benjamin Netanyahu is now an early test for the new government.\n\nNetanyahu, now in opposition, has said he will oppose Eisenkot at every turn. Protests and clashes with police have continued.\n\nReports on recent demonstrations describe injuries among police officers and protesters. Eisenkot has promised firm action in response to further violence."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Besporyadki-vokrug-Netanyahu-stali-pervym-ispytaniem-dlya-novogo-pravitelstva-Izrailya-12-27",
-        "en": "https://telegra.ph/Unrest-over-Netanyahu-poses-early-test-for-Israels-new-government-12-27"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Возьмётся ли новое правительство Сербии за Россию?",
-        "en": "Will Serbia’s new government take on Russia?"
-      },
-      "summary": {
-        "ru": "Воскресные выборы, вероятно, приведут к новому политическому порядку в Сербии. Обвинения в том, что Москва взорвала сербский завод, станут одним из первых испытаний для нового руководства.",
-        "en": "Sunday’s election is likely to usher in a new political order in Serbia. Accusations that Moscow bombed a Serbian factory will pose one of the new leadership’s first challenges."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Воскресные выборы, вероятно, приведут к новому политическому порядку в Сербии. Одним из первых испытаний для нового руководства могут стать обвинения в том, что Москва взорвала сербский завод.\n\nВыборы проходят на фоне сообщений о взрывах на предприятии. Эти обвинения ставят перед будущим руководством вопрос о том, как реагировать на предполагаемую причастность России.\n\nПредоставленные материалы не сообщают, кто победил на выборах или как власти ответили на обвинения.",
-        "en": "Sunday’s election is likely to usher in a new political order in Serbia. Accusations that Moscow bombed a Serbian factory could become one of the new leadership’s first challenges.\n\nThe vote is taking place amid reports of blasts at the facility. The allegations raise the question of how the incoming leadership will respond to suspected Russian involvement.\n\nThe supplied material does not say who won the election or how the authorities responded to the accusations."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Vozmyotsya-li-novoe-pravitelstvo-Serbii-za-Rossiyu-12-27",
-        "en": "https://telegra.ph/Will-Serbias-new-government-take-on-Russia-12-27-5"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Премьер Ирака балансирует на фоне обострения противостояния с «Катаиб Хезболла»",
-        "en": "Iraq’s PM walks a tightrope as standoff with Kataib Hezbollah escalates"
-      },
-      "summary": {
-        "ru": "Аресты и угрозы «Катаиб Хезболла» ставят премьера Ирака перед выбором между разоружением группировки и конфликтом.",
-        "en": "Arrests and threats from Kataib Hezbollah leave Iraq’s prime minister balancing between disarming the group and conflict."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Глава МИД Афганистана назвал требования Пакистана неприемлемыми",
-        "en": "Afghan foreign minister calls Pakistan’s demands unacceptable"
-      },
-      "summary": {
-        "ru": "Амир Хан Муттаки приветствовал посредничество в конфликте Афганистана и Пакистана и заявил о стремлении улучшить отношения с США.",
-        "en": "Amir Khan Muttaqi welcomed mediation in the Afghanistan-Pakistan conflict and said he seeks better ties with the United States."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Израильские силы обстреляли несколько районов на юге Сирии",
-        "en": "Israeli forces bombard several areas in southern Syria"
-      },
-      "summary": {
-        "ru": "Израильский обстрел вывел из строя насосную станцию, снабжавшую водой 15 тысяч человек.",
-        "en": "Israeli shelling put out of service a pumping station that supplied water to 15,000 people."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/27/diaz-canel-says-cuba-will-not-surrender-to-possible-us-military-aggression",
-      "source": "Euronews",
-      "title": {
-        "ru": "Диас-Канель заявил, что Куба не уступит перед возможной военной агрессией США",
-        "en": "Díaz-Canel says Cuba will not yield to possible US military aggression"
-      },
-      "summary": {
-        "ru": "Лидер Кубы ответил на растущее давление Вашингтона и сообщения о возможном военном вмешательстве. Прибытие 22 самолетов-заправщиков во Флориду и недавние маневры США усиливают напряженность между странами.",
-        "en": "Cuba’s leader responded to mounting pressure from Washington and reports of possible military intervention. The arrival of 22 tanker aircraft in Florida and recent US manoeuvres are heightening tensions between the countries."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Военный бюджет Ирана оставляет работников перед лицом стремительной инфляции",
-        "en": "Wartime budget leaves Iranian workers facing runaway inflation"
-      },
-      "summary": {
-        "ru": "Зарплаты значительно повышают, но они по-прежнему не поспевают за одним из самых высоких в мире уровней инфляции.",
-        "en": "Salaries are rising substantially but still fail to keep pace with one of the world’s highest inflation rates."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Экономические трудности усиливаются, пока президент Нигерии «Ти-Пейн» добивается переизбрания",
-        "en": "Economic hardship bites as Nigeria’s ‘T-Pain’ president seeks re-election"
-      },
-      "summary": {
-        "ru": "Рост стоимости жизни, ухудшение безопасности и перебои с электричеством вызывают недовольство избирателей при администрации Болы Тинубу. Полицейский накануне Рождества искал попутку до рынка, чтобы зарядить фонари для службы.",
-        "en": "Rising living costs, deteriorating security and power cuts are fueling voter frustration under Bola Tinubu’s administration. A police officer sought a ride to a market shortly before Christmas to charge the torches he and his colleagues use on duty."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
-      "source": "Euronews",
-      "title": {
-        "ru": "ОБСЕ договорилась о будущем председательстве после дипломатического тупика",
-        "en": "OSCE reaches deal on future chairmanship after diplomatic deadlock"
-      },
-      "summary": {
-        "ru": "Все 57 государств ОБСЕ начали процедуру молчаливого одобрения нового состава председательства: Норвегия, Азербайджан, Австрия и Армения. Решение ожидается 31 декабря.",
-        "en": "All 57 OSCE states have begun a silence procedure on a new chairmanship lineup of Norway, Azerbaijan, Austria and Armenia. Adoption is pending on December 31."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Правительство Великобритании заявило, что нет оснований считать, что большинство жителей Северной Ирландии хотят выйти из состава страны",
-        "en": "UK government says there is no basis to suggest most in Northern Ireland want to leave the union"
-      },
-      "summary": {
-        "ru": "Правительство Великобритании заявило, что нет оснований полагать, будто большинство жителей Северной Ирландии хотят выйти из состава Соединенного Королевства. Вступающий в должность премьер-министр Ирландии Саймон Харрис заявил, что движение к объединению набирает силу и что планировать его необходимо.",
-        "en": "The UK government said there is no basis to believe a majority in Northern Ireland wants to leave the United Kingdom. Ireland’s incoming taoiseach, Simon Harris, said momentum toward reunification is growing and planning for it is necessary."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Vodafone сообщила о доступе к ограниченным данным некоторых клиентов в результате кибератаки",
-        "en": "Vodafone says cyberattack accessed limited information about some customers"
-      },
-      "summary": {
-        "ru": "Компания заявила, что взлом 22 декабря затронул ограниченные части ее систем и данные менее чем 25 тысяч клиентов. Vodafone стала очередной британской компанией, пострадавшей от кибератаки.",
-        "en": "The company said the December 22 breach affected limited parts of its systems and fewer than 25,000 customers. Vodafone is the latest British company to be hit by a cyberattack."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Главная угроза ИИ может быть направлена на инфраструктуру повседневной жизни",
-        "en": "AI’s biggest threat may be to the infrastructure of daily life"
-      },
-      "summary": {
-        "ru": "Хакерам, использующим искусственный интеллект, стало проще атаковать привычную инфраструктуру повседневной жизни.",
-        "en": "It has become easier for AI-enabled hackers to attack the everyday infrastructure people take for granted."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Тёплая погода нарушила сбор урожая картофеля в Перу",
-        "en": "Warm Weather Disrupts Peru’s Potato Harvest"
-      },
-      "summary": {
-        "ru": "Тёплая погода нарушила сбор картофеля в Перу перед Рождеством. Рестораны Лимы, где подают курицу, были вынуждены изменить порции картофеля фри или ограничить их.",
-        "en": "Warm weather disrupted Peru’s potato harvest before Christmas. Lima chicken restaurants had to change their fries or ration them."
-      },
-      "category": {
-        "ru": "Климат",
-        "en": "Climate"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "В Непале при крушении вертолёта погибли все четверо на борту",
-        "en": "All Four Aboard Helicopter Killed in Nepal Crash"
-      },
-      "summary": {
-        "ru": "Вертолёт перевозил рабочих и строительные материалы к гидроэнергетическому проекту.",
-        "en": "The helicopter was carrying workers and construction supplies to a hydroelectric power project."
+        "ru": "Перед мощным нор’истером, который, по прогнозам, пройдет по региону, в Нью-Йорке, Филадельфии и Вашингтоне объявлены предупреждения о наводнениях.",
+        "en": "Flood watches are in effect in New York, Philadelphia and Washington ahead of a powerful nor’easter forecast to sweep through the region."
       },
       "category": {
         "ru": "Катастрофа",
@@ -441,15 +265,63 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "В Колорадо арестовали 75-летнего мужчину по делу об убийстве девушки в 1970 году",
-        "en": "75-Year-Old Man Arrested in Colorado 1970 Teen Murder Case"
+        "ru": "В Эквадоре при крушении лодки во время штормов погибли не менее шести человек",
+        "en": "At least six killed in Ecuador boat accident amid storms"
       },
       "summary": {
-        "ru": "Уильяма Льюиса обвинили в убийстве 15-летней Марили Бёрт. По данным властей, его ДНК совпала с уликами, обнаруженными на теле девушки.",
-        "en": "William Lewis was charged with the murder of 15-year-old Marilee Burt. Authorities said his DNA matched evidence recovered from her body."
+        "ru": "После крушения лодки в провинции Эсмеральдас пропали без вести еще три человека, в том числе подросток. Штормы связаны с Эль-Ниньо.",
+        "en": "Three more people, including a teenager, are missing after a boat capsized in Esmeraldas province. The storms are linked to El Niño."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Тысячи легальных иммигрантов лишаются доступа к Medicare и Medicaid",
+        "en": "Thousands of legal immigrants lose access to Medicare and Medicaid"
+      },
+      "summary": {
+        "ru": "Администрация Трампа и контролируемый республиканцами Конгресс ужесточили правила участия в программах Medicare и Medicaid, лишив доступа к медицинской помощи давних получателей пособий.",
+        "en": "The Trump administration and the Republican-controlled Congress tightened eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Россия освободила звезду пляжного футбола для возвращения в Бразилию",
+        "en": "Russia frees beach soccer star to return to Brazil"
+      },
+      "summary": {
+        "ru": "В обмен Москва получила российского разведчика, работавшего под прикрытием в Бразилии, сообщил бразильский чиновник.",
+        "en": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, a Brazilian official said."
+      },
+      "category": {
+        "ru": "Мир",
+        "en": "World"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Сингапур предъявил Megaspeed обвинение в незаконной передаче чипов Nvidia",
+        "en": "Singapore charges Megaspeed with illegally transferring Nvidia chips"
+      },
+      "summary": {
+        "ru": "Сингапур стал первой юрисдикцией, предъявившей обвинения компании, оказавшейся в центре скандала с контрабандой чипов Nvidia.",
+        "en": "Singapore is the first jurisdiction to charge the company at the center of the Nvidia chip-smuggling scandal."
       },
       "category": {
         "ru": "Право",
@@ -457,19 +329,243 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "После протестов индуистских националистов из фильма «Король» вырезали сцену",
-        "en": "Scene Cut from ‘King’ After Hindu Nationalist Protests"
+        "ru": "Экономика Китая вступает в 2027 год на фоне слабых потребительских расходов",
+        "en": "China’s economy enters 2027 weighed down by weak consumer spending"
       },
       "summary": {
-        "ru": "Из боевой сцены фильма «Король» с Шахрукхом Кханом убрали женщин, одетых как богиня Дурга. Создатели фильма пошли на это после протестов индуистских правых групп.",
-        "en": "A fight scene in “King,” starring Shah Rukh Khan, showing women dressed as the goddess Durga was removed. The filmmakers acted after protests from Hindu right-wing groups."
+        "ru": "Вторая по величине экономика мира все больше зависит от экспорта и становится уязвимой перед усилением протекционизма.",
+        "en": "The world’s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism."
       },
       "category": {
-        "ru": "Культура",
-        "en": "Culture"
+        "ru": "Экономика",
+        "en": "Economy"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Зеленский приветствовал удар по России только украинскими ракетами",
+        "en": "Zelensky hails strike on Russia using only Ukrainian missiles"
+      },
+      "summary": {
+        "ru": "По словам президента Украины, страна достигла цели и до конца года ввела в боевое применение собственные баллистические ракеты.",
+        "en": "Ukraine’s leader said the country had met its goal of putting domestically made ballistic missiles into operational use before year’s end."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "В южных пригородах Бейрута прогремели три взрыва",
+        "en": "Three explosions reported in Beirut’s southern suburbs"
+      },
+      "summary": {
+        "ru": "В южных пригородах Бейрута, оплоте «Хезболлы», сообщили о трех взрывах.",
+        "en": "Three explosions were reported in Beirut’s southern suburbs, a Hezbollah stronghold."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      }
+    },
+    {
+      "link": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+      "source": "Euronews",
+      "title": {
+        "ru": "Трамп планирует запретить денежные переводы из США в Сомали из-за предполагаемых связей с терроризмом",
+        "en": "Trump plans to ban US money transfers to Somalia over alleged terrorism links"
+      },
+      "summary": {
+        "ru": "Президент США заявил, что деньги, отправляемые домой сомалийскими иммигрантами, регулярно попадают к преступникам и террористическим группам. Он объявил о планах заблокировать переводы по соображениям национальной безопасности.",
+        "en": "The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups. He announced plans to block the transfers on national security grounds."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "По сообщениям СМИ, Япония казнила двух приговоренных к смерти заключенных",
+        "en": "Japan executes two death-row inmates, local media report"
+      },
+      "summary": {
+        "ru": "Сатоси Уэмацу, один из казненных, убил 19 человек во время нападения с ножом в доме престарелых в 2016 году.",
+        "en": "Satoshi Uematsu, one of those executed, killed 19 people in a 2016 stabbing rampage at a care home."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Трамп назвал ФРС США более «опасным» противником, чем Китай или Россия",
+        "en": "Trump calls US Federal Reserve a more ‘dangerous’ enemy than China or Russia"
+      },
+      "summary": {
+        "ru": "Президент США вновь раскритиковал центральный банк и потребовал снизить процентные ставки.",
+        "en": "The US president renewed his attacks on the central bank and demanded lower interest rates."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Астронавты провели шестичасовой выход в космос, чтобы починить насос на МКС",
+        "en": "Astronauts complete six-hour spacewalk to repair faulty ISS pump"
+      },
+      "summary": {
+        "ru": "Анил Менон и Джошуа Кутрик несколько часов пытались починить неисправный насос на Международной космической станции.",
+        "en": "Anil Menon and Joshua Kutryk spent several hours trying to repair a faulty pump on the International Space Station."
+      },
+      "category": {
+        "ru": "Наука",
+        "en": "Science"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Угроза циклона миновала, но на севере Квинсленда идут сильные дожди",
+        "en": "Cyclone threat passes as heavy rain hits far north Queensland"
+      },
+      "summary": {
+        "ru": "Интенсивный шторм обрушился на север Квинсленда, но циклон не сформировался. Во вторник и среду сохраняется риск внезапных наводнений; на мысе Флэттери выпало 96 мм осадков.",
+        "en": "An intense storm hit north Queensland, but no cyclone formed. Flash-flood risk remains on Tuesday and Wednesday, with 96mm of rain recorded at Cape Flattery."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Беспорядки, связанные с Нетаньяху, стали первым испытанием для нового правительства Израиля",
+        "en": "Unrest involving Netanyahu poses early test for Israel’s new government"
+      },
+      "summary": {
+        "ru": "Гади Айзенкот стал новым лидером Израиля две недели назад, пообещав обеспечить стабильность после многолетней войны. Его соперник, ныне находящийся в оппозиции, заявил, что будет противостоять ему на каждом шагу.",
+        "en": "Gadi Eisenkot became Israel’s new leader two weeks ago, pledging stability after years of war. His rival, now in opposition, says he will fight him at every turn."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+      "source": "The Guardian",
+      "title": {
+        "ru": "В Англии могут сделать обязательным обучение соцработников профилактике самоубийств",
+        "en": "Suicide-prevention training may become mandatory for social workers in England"
+      },
+      "summary": {
+        "ru": "Министры рассматривают планы обязательного обучения после смерти Матильды Дэвис, которая покончила с собой вскоре после кризисной встречи с соцработниками. Она воспитывала двоих маленьких детей, один из которых имел инвалидность.",
+        "en": "Ministers are considering mandatory training after Matilda Davis died by suicide shortly after a crisis meeting with social workers. She cared for two young children, one of whom had a disability."
+      },
+      "category": {
+        "ru": "Здоровье",
+        "en": "Health"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Главный детский врач Великобритании заявил, что «вызывающие зависимость» продукты усиливают кризис ожирения",
+        "en": "UK’s top children’s doctor says ‘addictive’ food products fuel obesity crisis"
+      },
+      "summary": {
+        "ru": "Профессор Стив Тёрнер сравнил пищевую индустрию с табачными компаниями и раскритиковал сменявшие друг друга правительства за отсутствие регулирования вредной еды. По его словам, вред нездорового питания со временем будут оценивать так же, как роль курения в развитии рака и болезней сердца.",
+        "en": "Professor Steve Turner compared the food industry to tobacco companies and criticised successive governments for failing to regulate junk food. He said the harm from unhealthy food would eventually be viewed like smoking’s role in cancer and heart disease."
+      },
+      "category": {
+        "ru": "Здоровье",
+        "en": "Health"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Индийские банки сталкиваются с кибератаками; Saraswat Bank приостановил цифровые услуги",
+        "en": "Indian banks face cyberattacks; Saraswat Bank suspends digital services"
+      },
+      "summary": {
+        "ru": "Киберинцидент вынудил Saraswat Bank приостановить цифровые услуги, а Axis Bank также сообщил о нарушении безопасности. В банковском секторе Индии растут опасения по поводу кибербезопасности.",
+        "en": "A cyber incident prompted Saraswat Bank to suspend digital services, while Axis Bank also reported a security breach. Cybersecurity concerns are mounting across India’s banking sector."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Попытка обратить вымирание вспять",
+        "en": "A quest to undo extinction"
+      },
+      "summary": {
+        "ru": "Расследование The New York Times изучает заявления американской компании Colossal Biosciences стоимостью 10 миллиардов долларов о том, что ей удалось возродить доисторических ужасных волков.",
+        "en": "A New York Times investigation examines claims by US company Colossal Biosciences, valued at $10 billion, that it brought back prehistoric dire wolves."
+      },
+      "category": {
+        "ru": "Наука",
+        "en": "Science"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "В судах Индии накопилось более 50 миллионов дел — может ли помочь ИИ?",
+        "en": "India’s courts have over 50 million pending cases — can AI help?"
+      },
+      "summary": {
+        "ru": "Проекты Adalat AI и Nyaay AI ставят вопрос о том, может ли искусственный интеллект разгрузить суды Индии и ускорить правосудие.",
+        "en": "The Adalat AI and Nyaay AI projects raise the question of whether artificial intelligence can ease India’s court backlog and deliver faster justice."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Малайзийская политическая коалиция согласилась остаться в правительстве по просьбе короля",
+        "en": "Key Malaysian political coalition agrees to stay in government at king’s request"
+      },
+      "summary": {
+        "ru": "Король распорядился, чтобы министры коалиции «Барисан Насионал» остались на своих постах ради стабильности.",
+        "en": "The king ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
       }
     }
   ]
