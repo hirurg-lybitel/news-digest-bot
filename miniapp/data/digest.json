@@ -1,343 +1,263 @@
 {
-  "generatedAt": "2026-12-28T06:03:34.628Z",
+  "generatedAt": "2026-12-28T18:02:59.131Z",
   "date": "2026-12-28",
-  "slot": "morning",
-  "periodHours": 11.978931388888888,
+  "slot": "evening",
+  "periodHours": 11.965893611111111,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 30 коротких новостей.",
-    "en": "The latest major world events in 30 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 21 коротких новостей.",
+    "en": "The latest major world events in 21 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+      "source": "New York Times",
       "title": {
-        "ru": "Трамп отказался подписать закон об ограничении экспорта ИИ-чипов",
-        "en": "Trump refuses to sign bill restricting AI chip exports"
+        "ru": "Трамп назвал Кубу «прямой» угрозой, оправдывая удар",
+        "en": "Trump Calls Cuba a ‘Direct’ Threat to Justify Strike"
       },
       "summary": {
-        "ru": "Трамп заявил, что закон навредит отношениям США с Китаем, но позволит ему вступить в силу без своей подписи.",
-        "en": "Trump said the bill would harm US relations with China but would allow it to take effect without his signature."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      },
-      "longBody": {
-        "ru": "Дональд Трамп отказался подписывать законопроект, ограничивающий экспорт микросхем для искусственного интеллекта. Он заявил, что документ может навредить отношениям США с Китаем.\n\nПри этом Трамп не стал блокировать законопроект: он позволит ему вступить в силу без своей подписи.\n\nТаким образом, ограничения на продажу чипов Китаю будут введены, несмотря на его возражения по поводу возможных последствий для двусторонних отношений.",
-        "en": "Donald Trump declined to sign a bill restricting exports of artificial-intelligence chips. He said the measure could harm relations between the United States and China.\n\nTrump will not block the bill, however, and will allow it to take effect without his signature.\n\nThe restrictions on chip sales to China will therefore proceed despite his concerns about the potential impact on bilateral relations."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-otkazalsya-podpisat-zakon-ob-ogranichenii-ehksporta-II-chipov-12-28",
-        "en": "https://telegra.ph/Trump-refuses-to-sign-bill-restricting-AI-chip-exports-12-28"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Новичок в политике Саичич объявил о победе на выборах президента Сербии",
-        "en": "Political newcomer Saicic declares victory in Serbia’s presidential election"
-      },
-      "summary": {
-        "ru": "Профессор химии Радомир Саичич заявил о победе, набрав 84,75% голосов после подсчёта почти 98% участков. Главная оппозиция бойкотировала выборы.",
-        "en": "Chemistry professor Radomir Saicic declared victory with 84.75% of the vote after nearly 98% of polling stations were counted. The main opposition boycotted the election."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Радомир Саичич, профессор химии и политический новичок, объявил о победе на президентских выборах в Сербии. После подсчёта почти 98% участков ему приписывали 84,75% голосов.\n\nГлавная оппозиция бойкотировала голосование. Победа Саичича связана с движением, возглавляемым студентами, которое ранее одержало исторический успех в октябре.\n\nСаичич заявил о победе на фоне подсчёта почти всех участков; окончательные итоги в предоставленных данных не указаны.",
-        "en": "Radomir Saicic, a chemistry professor and political newcomer, declared victory in Serbia’s presidential election. With nearly 98% of polling stations counted, he had received 84.75% of the vote.\n\nThe main opposition boycotted the election. Saicic’s victory is associated with the student-led movement, which had achieved a historic success in October.\n\nHe announced his win while counting was still under way; the supplied information does not give final results."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Novichok-v-politike-Saichich-obyavil-o-pobede-na-vyborah-prezidenta-Serbii-12-28",
-        "en": "https://telegra.ph/Political-newcomer-Saicic-declares-victory-in-Serbias-presidential-election-12-28"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Шейх Хасина прибыла к границе Бангладеш перед возможным возвращением",
-        "en": "Sheikh Hasina reaches Bangladesh border ahead of planned return"
-      },
-      "summary": {
-        "ru": "Бывший премьер-министр Бангладеш прибыла на индийскую сторону пограничного перехода Петраполе—Бенаполе. Дакка заявляет, что арестует её при въезде в страну.",
-        "en": "Former Bangladeshi Prime Minister Sheikh Hasina arrived on the Indian side of the Petrapole–Benapole border crossing. Dhaka says she will be arrested if she enters the country."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Бывший премьер-министр Бангладеш Шейх Хасина прибыла на индийскую сторону пограничного перехода Петраполе—Бенаполе. Её прибытие происходит на фоне планов вернуться в страну.\n\nВласти Бангладеш заявили, что арестуют Хасину, если она пересечёт границу и въедет в страну.\n\nПредоставленные сведения не уточняют, пересекла ли она границу или что произошло после её прибытия к переходу.",
-        "en": "Former Bangladeshi Prime Minister Sheikh Hasina arrived on the Indian side of the Petrapole–Benapole border crossing amid plans for a return to Bangladesh.\n\nBangladeshi authorities say they will arrest Hasina if she crosses into the country.\n\nThe supplied information does not say whether she crossed the border or what happened after she reached the crossing."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/SHejh-Hasina-pribyla-k-granice-Bangladesh-pered-vozmozhnym-vozvrashcheniem-12-28",
-        "en": "https://telegra.ph/Sheikh-Hasina-reaches-Bangladesh-border-ahead-of-planned-return-12-28"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
-      "source": "Euronews",
-      "title": {
-        "ru": "Судан назвал Эфиопию «государством-агрессором» из-за предполагаемых атак через границу",
-        "en": "Sudan calls Ethiopia an “aggressor state” over alleged cross-border attacks"
-      },
-      "summary": {
-        "ru": "Обвинение прозвучало после столкновений у границы с Эфиопией. Это усилило опасения, что почти четырёхлетняя гражданская война в Судане распространится на регион.",
-        "en": "The accusation followed clashes near the Ethiopian border. It raised fears that Sudan’s nearly four-year civil war could spread further across the region."
+        "ru": "Удары США по кубинскому военному объекту стали резкой эскалацией кампании президента Трампа против коммунистического правительства. Куба заявила, что не угрожала США, и пообещала защищать свой суверенитет.",
+        "en": "U.S. strikes on a Cuban military site sharply escalated President Trump’s campaign against the Communist government. Cuba said it posed no threat and vowed to defend its sovereignty."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Судан назвал Эфиопию «государством-агрессором», обвинив её в предполагаемых трансграничных атаках. Заявление прозвучало после столкновений вблизи границы двух стран.\n\nОбвинения усилили опасения, что гражданская война в Судане, продолжающаяся почти четыре года, может распространиться за пределы страны и затронуть регион.\n\nВ предоставленных сведениях не приводятся подробности столкновений или независимое подтверждение обвинений Судана.",
-        "en": "Sudan called Ethiopia an “aggressor state,” accusing it of alleged cross-border attacks. The statement followed clashes near the two countries’ border.\n\nThe accusations have heightened fears that Sudan’s civil war, now nearing its fourth year, could spread beyond the country and affect the wider region.\n\nThe supplied information gives no further details of the clashes or independent confirmation of Sudan’s allegations."
+        "ru": "Удары США по кубинскому военному объекту стали резкой эскалацией кампании президента Дональда Трампа против коммунистического правительства Кубы. Трамп назвал Кубу прямой угрозой, обосновывая этим применение силы.\n\nГавана заявила, что не угрожала Соединенным Штатам, и пообещала защищать суверенитет страны. Кубинский министр иностранных дел заявил, что руководство стремится к миру, но останется на месте и будет сопротивляться.\n\nРешение вызвало быструю критику со стороны законодателей США и осуждение со стороны мировых лидеров. Трамп, в свою очередь, заявил, что США могут пойти до конца.",
+        "en": "U.S. strikes on a Cuban military site marked a sharp escalation in President Donald Trump’s campaign against Cuba’s Communist government. Trump described Cuba as a direct threat to justify the use of force.\n\nHavana said it had not threatened the United States and vowed to defend the country’s sovereignty. Cuba’s foreign minister said the leadership sought peace but would remain in place and fight.\n\nThe decision drew swift criticism from members of Congress and condemnation from world leaders. Trump, meanwhile, said the United States might go all the way."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Sudan-nazval-EHfiopiyu-gosudarstvom-agressorom-iz-za-predpolagaemyh-atak-cherez-granicu-12-28",
-        "en": "https://telegra.ph/Sudan-calls-Ethiopia-an-aggressor-state-over-alleged-cross-border-attacks-12-28"
+        "ru": "https://telegra.ph/Tramp-nazval-Kubu-pryamoj-ugrozoj-opravdyvaya-udar-12-28",
+        "en": "https://telegra.ph/Trump-Calls-Cuba-a-Direct-Threat-to-Justify-Strike-12-28"
       }
     },
     {
-      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-      "source": "NPR",
+      "link": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
+      "source": "Euronews",
       "title": {
-        "ru": "Число подтверждённых случаев Эболы в Конго превысило 14 тысяч",
-        "en": "Confirmed Ebola cases in Congo top 14,000"
+        "ru": "Ночные удары России унесли жизни как минимум четырех человек на Украине и вызвали отключение электричества в Киеве",
+        "en": "Russian Night Strikes Kill at Least Four in Ukraine and Cause Kyiv Blackout"
       },
       "summary": {
-        "ru": "В воскресенье Минздрав Конго сообщил о 14 001 случае с момента объявления вспышки в мае, включая 7 066 смертей.",
-        "en": "On Sunday, Congo’s Health Ministry reported 14,001 cases since the outbreak was declared in May, including 7,066 deaths."
+        "ru": "Украинские вооруженные силы, в свою очередь, нанесли несколько ударов по российским оборонным и промышленным объектам, включая Смоленский авиационный завод, производящий ракеты, применяемые в войне против Украины.",
+        "en": "Ukraine’s armed forces, in turn, launched several strikes on Russian defense and industrial sites, including the Smolensk aircraft plant, which produces missiles used in the war against Ukraine."
       },
       "category": {
-        "ru": "Здоровье",
-        "en": "Health"
+        "ru": "Конфликт",
+        "en": "Conflict"
       },
       "longBody": {
-        "ru": "Министерство здравоохранения Конго сообщило о 14 001 подтверждённом случае лихорадки Эбола с момента объявления вспышки в мае. Данные были опубликованы в воскресенье.\n\nВ числе зарегистрированных случаев — 7 066 смертей.\n\nДругих сведений о динамике вспышки или мерах реагирования в предоставленных материалах нет.",
-        "en": "Congo’s Health Ministry reported 14,001 confirmed Ebola cases since the outbreak was declared in May. The figures were released on Sunday.\n\nThe reported cases include 7,066 deaths.\n\nThe supplied information provides no further details on the outbreak’s trajectory or the response."
+        "ru": "Российские ночные удары по Украине привели к гибели как минимум четырех человек и вызвали отключение электричества в Киеве. Подробности о масштабах перебоев и повреждений в предоставленных данных не приводятся.\n\nУкраинские вооруженные силы в ответ нанесли несколько ударов по российским оборонным и промышленным объектам. Среди целей был Смоленский авиационный завод.\n\nПо имеющимся сведениям, завод производит ракеты, применяемые в войне против Украины. Другие подробности украинских ударов не сообщаются.",
+        "en": "Russian night strikes on Ukraine killed at least four people and caused a blackout in Kyiv. The supplied information does not detail the extent of the outages or damage.\n\nUkraine’s armed forces responded with several strikes on Russian defence and industrial sites. The targets included the Smolensk aircraft plant.\n\nThe plant produces missiles used in the war against Ukraine, according to the supplied information. No further details about the Ukrainian strikes were provided."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/CHislo-podtverzhdyonnyh-sluchaev-EHboly-v-Kongo-prevysilo-14-tysyach-12-28",
-        "en": "https://telegra.ph/Confirmed-Ebola-cases-in-Congo-top-14000-12-28"
+        "ru": "https://telegra.ph/Nochnye-udary-Rossii-unesli-zhizni-kak-minimum-chetyreh-chelovek-na-Ukraine-i-vyzvali-otklyuchenie-ehlektrichestva-v-Kieve-12-28",
+        "en": "https://telegra.ph/Russian-Night-Strikes-Kill-at-Least-Four-in-Ukraine-and-Cause-Kyiv-Blackout-12-28"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
+      "source": "Euronews",
       "title": {
-        "ru": "Топливное эмбарго Трампа усугубляет кризис здравоохранения на Кубе",
-        "en": "Trump’s fuel embargo deepens Cuba’s healthcare crisis"
+        "ru": "Премьер Словакии Фицо раскритиковал санкции ЕС на встрече с Путиным в Москве",
+        "en": "Slovak PM Fico Criticizes EU Sanctions During Moscow Meeting with Putin"
       },
       "summary": {
-        "ru": "ООН предупреждает, что кризис здравоохранения на фоне санкций США привёл Кубу к одному из самых тяжёлых годов в её недавней истории.",
-        "en": "The UN warns that the healthcare crisis under US sanctions has pushed Cuba into one of the most difficult years in its recent history."
+        "ru": "Братислава зависит от российских энергоресурсов и оспаривает в суде решение ЕС прекратить импорт российского газа к концу 2027 года.",
+        "en": "Bratislava relies on Russian energy and is challenging in court an EU decision to end Russian gas imports by late 2027."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
       },
       "longBody": {
-        "ru": "ООН предупреждает, что топливное эмбарго и санкции США усугубляют кризис здравоохранения на Кубе. По оценке организации, страна переживает один из самых тяжёлых периодов в своей недавней истории.\n\nСообщение связывает ухудшение ситуации в здравоохранении с давлением, вызванным санкциями и нехваткой топлива.\n\nВ предоставленных сведениях не приводятся конкретные показатели или подробности о последствиях для медицинских услуг.",
-        "en": "The United Nations has warned that the fuel embargo and US sanctions are deepening Cuba’s healthcare crisis. The organisation says the country is facing one of the most difficult periods in its recent history.\n\nThe warning links worsening healthcare conditions to pressure from sanctions and fuel shortages.\n\nThe supplied information gives no specific figures or details about the effects on medical services."
+        "ru": "Премьер-министр Словакии Роберт Фицо раскритиковал санкции ЕС во время встречи с президентом России Владимиром Путиным в Москве.\n\nСловакия зависит от российских энергоресурсов. Братислава оспаривает в суде решение Евросоюза прекратить импорт российского газа к концу 2027 года.\n\nПредоставленные сведения не содержат подробностей о конкретных заявлениях Фицо по санкциям или о ходе судебного разбирательства.",
+        "en": "Slovak Prime Minister Robert Fico criticised EU sanctions during a meeting with Russian President Vladimir Putin in Moscow.\n\nSlovakia relies on Russian energy. Bratislava is challenging in court the European Union’s decision to end imports of Russian gas by the end of 2027.\n\nThe supplied information gives no further details about Fico’s specific remarks on sanctions or the progress of the court case."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Toplivnoe-ehmbargo-Trampa-usugublyaet-krizis-zdravoohraneniya-na-Kube-12-28",
-        "en": "https://telegra.ph/Trumps-fuel-embargo-deepens-Cubas-healthcare-crisis-12-28"
+        "ru": "https://telegra.ph/Premer-Slovakii-Fico-raskritikoval-sankcii-ES-na-vstreche-s-Putinym-v-Moskve-12-28",
+        "en": "https://telegra.ph/Slovak-PM-Fico-Criticizes-EU-Sanctions-During-Moscow-Meeting-with-Putin-12-28"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "После давки на концерте Тиаколы в Камеруне задержаны организаторы; погибли 21 человек",
-        "en": "Organisers detained after 21 die in crush at Tiakola concert in Cameroon"
-      },
-      "summary": {
-        "ru": "По словам министра, на стадион Нгоа-Экеле пришло гораздо больше зрителей, чем он мог вместить.",
-        "en": "A government minister said far more concertgoers arrived at Ngoa-Ekelle stadium than it could hold."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "После давки на концерте рэпера Тиаколы в Камеруне задержали организаторов. В результате происшествия погибли 21 человек.\n\nМинистр заявил, что на стадион Нгоа-Экеле пришло значительно больше зрителей, чем площадка могла вместить.\n\nПредоставленные сведения не уточняют, сколько человек пострадали и какие именно обвинения предъявлены задержанным.",
-        "en": "Organisers were detained after a crush at a concert by rapper Tiakola in Cameroon killed 21 people.\n\nA government minister said far more concertgoers arrived at Ngoa-Ekelle stadium than the venue could accommodate.\n\nThe supplied information does not specify how many people were injured or what charges, if any, the detained organisers face."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Posle-davki-na-koncerte-Tiakoly-v-Kamerune-zaderzhany-organizatory-pogibli-21-chelovek-12-28",
-        "en": "https://telegra.ph/Organisers-detained-after-21-die-in-crush-at-Tiakola-concert-in-Cameroon-12-28"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Третья давка в Нигерии на Рождество унесла жизни 12 человек",
-        "en": "Third Christmas stampede in Nigeria kills 12"
+        "ru": "Китай пригрозил ответными мерами из-за планируемых ограничений США на экспорт ИИ-чипов",
+        "en": "China Warns of Countermeasures Over Proposed U.S. AI Chip Restrictions"
       },
       "summary": {
-        "ru": "В праздничный период в Нигерии произошли три давки, в которых погибли десятки людей.",
-        "en": "Three stampedes during Nigeria’s Christmas holiday period have crushed dozens of people to death."
+        "ru": "Китай пригрозил «решительными ответными мерами», если США введут предложенные ограничения на экспорт ИИ-чипов.",
+        "en": "China warned of “resolute countermeasures” if the U.S. implements proposed restrictions on AI chip exports."
       },
       "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
+        "ru": "Технологии",
+        "en": "Technology"
       },
       "longBody": {
-        "ru": "В Нигерии в период рождественских праздников произошли три давки, в которых погибли десятки людей. Последняя из них стала третьим подобным происшествием за праздничный период.\n\nСообщения указывают, что люди погибли в давках, однако подробности о местах и обстоятельствах каждого случая не приводятся.\n\nВ предоставленных данных также нет разбивки числа погибших по отдельным происшествиям.",
-        "en": "Three stampedes occurred in Nigeria during the Christmas holiday period, killing dozens of people. The latest incident was the third such disaster during the holidays.\n\nReports say people were crushed to death, but do not provide details about the locations or circumstances of each incident.\n\nThe supplied information also gives no breakdown of fatalities by event."
+        "ru": "Китай предупредил о «решительных ответных мерах», если США введут предложенные ограничения на экспорт чипов для искусственного интеллекта.\n\nОграничения пока представлены как предложение. Предоставленные сведения не уточняют, какие именно чипы или поставки могут быть затронуты.\n\nПекин не сообщил, какие меры может принять в ответ, если Вашингтон реализует этот план.",
+        "en": "China warned of “resolute countermeasures” if the United States implements proposed restrictions on exports of artificial intelligence chips.\n\nThe restrictions remain a proposal. The supplied information does not specify which chips or shipments could be affected.\n\nBeijing did not say what measures it might take if Washington proceeds with the plan."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Tretya-davka-v-Nigerii-na-Rozhdestvo-unesla-zhizni-12-chelovek-12-28",
-        "en": "https://telegra.ph/Third-Christmas-stampede-in-Nigeria-kills-12-12-28"
+        "ru": "https://telegra.ph/Kitaj-prigrozil-otvetnymi-merami-iz-za-planiruemyh-ogranichenij-SSHA-na-ehksport-II-chipov-12-28",
+        "en": "https://telegra.ph/China-Warns-of-Countermeasures-Over-Proposed-US-AI-Chip-Restrictions-12-28"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Рекордные снегопады и дожди в Гималаях повышают риск лавин и оползней",
-        "en": "Record Himalayan snow and rain raise avalanche and landslide risks"
+        "ru": "Шейх Хасине отказали во въезде в Бангладеш при первой попытке вернуться из изгнания с 2024 года",
+        "en": "Sheikh Hasina Denied Entry to Bangladesh in First Return Attempt Since 2024 Exile"
       },
       "summary": {
-        "ru": "За последние 48 часов в регионе погибли не менее 12 человек. Эксперты связывают обильные осадки с Эль-Ниньо.",
-        "en": "At least 12 people have died in the region in the past 48 hours. Experts link the heavier precipitation to El Niño."
+        "ru": "Свергнутый лидер, которой грозит смертный приговор, заявила, что «попробует снова в следующем месяце» после отказа во въезде в Бангладеш.",
+        "en": "The ousted leader, who faces a death sentence, said she would “try again next month” after being refused entry to Bangladesh."
       },
       "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
+        "ru": "Политика",
+        "en": "Politics"
       },
       "longBody": {
-        "ru": "В Гималаях рекордные снегопады и дожди повысили риск схода лавин и оползней. За последние 48 часов в регионе погибли не менее 12 человек.\n\nЭксперты связывают усиление осадков с Эль-Ниньо. Неблагоприятные погодные условия создают дополнительные опасности в горной местности.\n\nПредоставленные сведения не уточняют, где именно произошли смертельные случаи и каковы масштабы ущерба.",
-        "en": "Record snowfall and rain in the Himalayas have increased the risk of avalanches and landslides. At least 12 people have died in the region over the past 48 hours.\n\nExperts link the heavier precipitation to El Niño. The severe weather is adding to hazards in mountainous areas.\n\nThe supplied information does not specify where the deaths occurred or the extent of any damage."
+        "ru": "Шейх Хасина, свергнутый бывший лидер Бангладеш, впервые попыталась вернуться в страну после изгнания в 2024 году, однако ей отказали во въезде.\n\nХасина заявила, что «попробует снова в следующем месяце». Ей грозит смертный приговор.\n\nО попытке возвращения сообщила ее партия. Другие подробности о поездке или причинах отказа во въезде не приводятся.",
+        "en": "Sheikh Hasina, Bangladesh’s ousted former leader, made her first attempt to return to the country since going into exile in 2024, but was refused entry.\n\nHasina said she would “try again next month.” She faces a death sentence.\n\nHer party reported the attempted return. No further details about the trip or the reason for the refusal were provided."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Rekordnye-snegopady-i-dozhdi-v-Gimalayah-povyshayut-risk-lavin-i-opolznej-12-28",
-        "en": "https://telegra.ph/Record-Himalayan-snow-and-rain-raise-avalanche-and-landslide-risks-12-28"
+        "ru": "https://telegra.ph/SHejh-Hasine-otkazali-vo-vezde-v-Bangladesh-pri-pervoj-popytke-vernutsya-iz-izgnaniya-s-2024-goda-12-28",
+        "en": "https://telegra.ph/Sheikh-Hasina-Denied-Entry-to-Bangladesh-in-First-Return-Attempt-Since-2024-Exile-12-28"
       }
     },
     {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
       "source": "The Guardian",
       "title": {
-        "ru": "В Австралии прогнозируют сильную жару и катастрофическую пожарную опасность; в Мельбурне ожидается 40 °C",
-        "en": "Extreme heat and catastrophic fire danger forecast in Australia; Melbourne could hit 40°C"
+        "ru": "Мощные штормы несут сильные дожди и снег на восточное и западное побережья США",
+        "en": "Powerful Storms Bring Heavy Rain and Snow to U.S. Coasts"
       },
       "summary": {
-        "ru": "Во вторник в Виктории и Южной Австралии ожидается катастрофическая пожарная опасность, а в Мельбурне — жара до 40 °C. Фестиваль Beyond the Valley отменил первые два дня; в Сиднее и Брисбене накануне Нового года прогнозируют штормовую погоду.",
-        "en": "Catastrophic fire danger is forecast for Victoria and South Australia on Tuesday, with Melbourne expected to reach 40°C. The Beyond the Valley festival cancelled its first two days, while storms are forecast in Sydney and Brisbane ahead of New Year’s Eve."
+        "ru": "В понедельник усиливающийся шторм принес на восточное побережье сильный снег, проливной дождь и ветер, нарушив поездки после праздничных выходных. От Северной Каролины до Мэна прогнозировали наводнения и отключения электричества; в горах южных Аппалачей снег на несколько часов задержал водителей на дорогах западной Вирджинии.",
+        "en": "An intensifying storm brought heavy snow, drenching rain and strong winds to the East Coast on Monday, disrupting travel after a holiday weekend. Flooding and power outages were forecast from North Carolina to Maine, while snow in the southern Appalachians stranded drivers for hours on roads in western Virginia."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "В понедельник усиливающийся шторм принес на восточное побережье США сильный снег, проливной дождь и мощный ветер. Непогода нарушила поездки после праздничных выходных и осложнила передвижение в последнюю неделю года.\n\nОт Северной Каролины до Мэна прогнозировали наводнения и отключения электричества. В отдельных районах ожидалось несколько дюймов осадков.\n\nСнегопад в южных Аппалачах на несколько часов задержал водителей на дорогах западной Вирджинии. Люди сообщали о многокилометровых пробках.",
+        "en": "An intensifying storm brought heavy snow, drenching rain and strong winds to the U.S. East Coast on Monday. It disrupted travel after a holiday weekend and affected journeys during the final week of the year.\n\nFlooding and power outages were forecast from North Carolina to Maine, with several inches of rain expected in some areas.\n\nSnow in the southern Appalachians left drivers stranded for hours on roads in western Virginia. People reported traffic queues stretching for miles."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Moshchnye-shtormy-nesut-silnye-dozhdi-i-sneg-na-vostochnoe-i-zapadnoe-poberezhya-SSHA-12-28",
+        "en": "https://telegra.ph/Powerful-Storms-Bring-Heavy-Rain-and-Snow-to-US-Coasts-12-28"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Стрельба в сикхском храме в Калифорнии: несколько пострадавших",
+        "en": "Shooting at Sikh Temple in California Leaves Several Injured"
+      },
+      "summary": {
+        "ru": "В результате стрельбы в сикхском храме в округе Сан-Хоакин, штат Калифорния, пострадали шесть человек.",
+        "en": "Six people were injured in a shooting at a Sikh temple in California’s San Joaquin County."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      },
+      "longBody": {
+        "ru": "В результате стрельбы в сикхском храме в округе Сан-Хоакин, штат Калифорния, пострадали шесть человек.\n\nПредоставленные сведения не уточняют, насколько тяжелыми были их травмы, и не сообщают о задержаниях или предполагаемом мотиве.\n\nДругих подробностей о происшествии пока не приводится.",
+        "en": "Six people were injured in a shooting at a Sikh temple in San Joaquin County, California.\n\nThe supplied information does not say how serious their injuries were or whether anyone was arrested, and it gives no suspected motive.\n\nNo further details about the incident were provided."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Strelba-v-sikhskom-hrame-v-Kalifornii-neskolko-postradavshih-12-28",
+        "en": "https://telegra.ph/Shooting-at-Sikh-Temple-in-California-Leaves-Several-Injured-12-28"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Самые значительные послабления правил Агентством по охране окружающей среды США при Трампе в 2026 году",
+        "en": "The Trump EPA’s Most Significant Rollbacks in 2026"
+      },
+      "summary": {
+        "ru": "При президенте Трампе Агентство по охране окружающей среды ослабило десятки правил, призванных защищать воздух, воду, климат и здоровье населения.",
+        "en": "Under President Trump, the Environmental Protection Agency weakened dozens of rules designed to protect air, water, the climate and public health."
       },
       "category": {
         "ru": "Климат",
         "en": "Climate"
       },
       "longBody": {
-        "ru": "На вторник в штатах Виктория и Южная Австралия прогнозируют катастрофическую пожарную опасность на фоне сильной жары. В Мельбурне температура может достичь 40 °C.\n\nИз-за экстремальных условий фестиваль Beyond the Valley в Виктории отменил первые два дня — решение приняли за несколько часов до запланированного начала мероприятия.\n\nПеред Новым годом в Сиднее и Брисбене ожидается штормовая погода. В предоставленных сведениях также говорится о прогнозе резкого изменения температуры в Сиднее к кануну праздника.",
-        "en": "Catastrophic fire danger is forecast for Tuesday in Victoria and South Australia amid intense heat. Melbourne could reach 40°C.\n\nExtreme conditions led the Beyond the Valley festival in Victoria to cancel its first two days, just hours before the event was due to begin.\n\nStormy weather is forecast in Sydney and Brisbane ahead of New Year’s Eve. The supplied information also notes a forecast for temperatures in Sydney to change sharply by the holiday."
+        "ru": "При президенте Дональде Трампе Агентство по охране окружающей среды США ослабило десятки правил, направленных на защиту воздуха, воды, климата и здоровья населения.\n\nИзменения затрагивают широкий круг экологических норм. Предоставленные сведения не перечисляют конкретные правила и не описывают отдельные решения.\n\nВ них также не приводятся подробности о сроках или последствиях каждого пересмотра.",
+        "en": "Under President Donald Trump, the U.S. Environmental Protection Agency weakened dozens of rules intended to protect air, water, the climate and public health.\n\nThe changes cover a broad range of environmental regulations. The supplied information does not list specific rules or describe individual decisions.\n\nIt also gives no details about the timing or effects of each revision."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/V-Avstralii-prognoziruyut-silnuyu-zharu-i-katastroficheskuyu-pozharnuyu-opasnost-v-Melburne-ozhidaetsya-40-C-12-28",
-        "en": "https://telegra.ph/Extreme-heat-and-catastrophic-fire-danger-forecast-in-Australia-Melbourne-could-hit-40C-12-28"
+        "ru": "https://telegra.ph/Samye-znachitelnye-poslableniya-pravil-Agentstvom-po-ohrane-okruzhayushchej-sredy-SSHA-pri-Trampe-v-2026-godu-12-28",
+        "en": "https://telegra.ph/The-Trump-EPAs-Most-Significant-Rollbacks-in-2026-12-28-2"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Северо-восток США готовится к новому мощному зимнему шторму",
-        "en": "US Northeast braces for another powerful winter storm"
-      },
-      "summary": {
-        "ru": "Перед мощным нор’истером, который, по прогнозам, пройдет по региону, в Нью-Йорке, Филадельфии и Вашингтоне объявлены предупреждения о наводнениях.",
-        "en": "Flood watches are in effect in New York, Philadelphia and Washington ahead of a powerful nor’easter forecast to sweep through the region."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "link": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "В Эквадоре при крушении лодки во время штормов погибли не менее шести человек",
-        "en": "At least six killed in Ecuador boat accident amid storms"
+        "ru": "Перемещенные матери в Дарфуре продают детское лечебное питание, чтобы обеспечить семьи",
+        "en": "Displaced Darfur Mothers Sell Children’s Therapeutic Food to Support Families"
       },
       "summary": {
-        "ru": "После крушения лодки в провинции Эсмеральдас пропали без вести еще три человека, в том числе подросток. Штормы связаны с Эль-Ниньо.",
-        "en": "Three more people, including a teenager, are missing after a boat capsized in Esmeraldas province. The storms are linked to El Niño."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Тысячи легальных иммигрантов лишаются доступа к Medicare и Medicaid",
-        "en": "Thousands of legal immigrants lose access to Medicare and Medicaid"
-      },
-      "summary": {
-        "ru": "Администрация Трампа и контролируемый республиканцами Конгресс ужесточили правила участия в программах Medicare и Medicaid, лишив доступа к медицинской помощи давних получателей пособий.",
-        "en": "The Trump administration and the Republican-controlled Congress tightened eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care."
+        "ru": "В лагере для перемещенных лиц в Судане матери, живущие в крайней нужде, делят и продают назначенную детям питательную смесь от недоедания, чтобы купить предметы первой необходимости.",
+        "en": "In a displacement camp in Sudan, destitute mothers divide and sell prescribed malnutrition paste to buy basic necessities."
       },
       "category": {
         "ru": "Общество",
         "en": "Society"
+      },
+      "longBody": {
+        "ru": "В лагере для перемещенных лиц в Судане матери, живущие в крайней нужде, делят и продают лечебную питательную пасту, назначенную детям при недоедании.\n\nЖенщины используют вырученные деньги, чтобы купить предметы первой необходимости для семей. Таким образом, средство, предназначенное для лечения детского недоедания, становится источником средств на повседневные нужды.\n\nПредоставленные сведения не уточняют, сколько семей прибегают к этому и как продажа влияет на лечение детей.",
+        "en": "In a displacement camp in Sudan, mothers living in extreme hardship divide and sell therapeutic nutritional paste prescribed for children with malnutrition.\n\nThey use the money to buy basic necessities for their families. The product intended to treat child malnutrition is therefore being sold to meet immediate household needs.\n\nThe supplied information does not say how many families do this or how the sales affect children’s treatment."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Peremeshchennye-materi-v-Darfure-prodayut-detskoe-lechebnoe-pitanie-chtoby-obespechit-semi-12-28",
+        "en": "https://telegra.ph/Displaced-Darfur-Mothers-Sell-Childrens-Therapeutic-Food-to-Support-Families-12-28"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
-      "source": "New York Times",
+      "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "source": "The Guardian",
       "title": {
-        "ru": "Россия освободила звезду пляжного футбола для возвращения в Бразилию",
-        "en": "Russia frees beach soccer star to return to Brazil"
+        "ru": "Bayer возобновит программу раннего доступа пациентов в Великобритании к противораковым препаратам",
+        "en": "Bayer to Resume UK Scheme Giving Patients Early Access to Cancer Drugs"
       },
       "summary": {
-        "ru": "В обмен Москва получила российского разведчика, работавшего под прикрытием в Бразилии, сообщил бразильский чиновник.",
-        "en": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, a Brazilian official said."
+        "ru": "Компания Bayer вновь начнет принимать пациентов в программу бесплатного раннего доступа к лекарствам после того, как правительство отменило НДС на бесплатные инновационные препараты. Изменение налоговых правил позволит компании бесплатно предоставлять в Великобритании некоторые противораковые лекарства.",
+        "en": "Bayer will again accept patients into its free early-access medicines scheme after the government removed VAT on donated innovative treatments. The tax change will allow the company to provide certain cancer drugs free of charge in the UK."
       },
       "category": {
-        "ru": "Мир",
-        "en": "World"
+        "ru": "Здоровье",
+        "en": "Health"
+      },
+      "longBody": {
+        "ru": "Компания Bayer вновь начнет принимать пациентов в программу бесплатного раннего доступа к лекарствам в Великобритании. Это стало возможным после изменения налоговых правил, отменившего НДС на бесплатно предоставляемые инновационные препараты.\n\nКомпания заявила, что теперь сможет бесплатно предоставлять в стране некоторые противораковые лекарства. Ранее прием новых пациентов в программу был приостановлен из-за начисления НДС на препараты, передаваемые без оплаты.\n\nИзменение последовало за обращениями фармацевтической отрасли и направлено на устранение налогового препятствия для таких программ. Правительство также стремится привлечь инвестиции в фармацевтический сектор.",
+        "en": "Bayer will again accept patients into its free early-access medicines scheme in the UK. The move follows a change in tax rules that removed VAT on innovative treatments provided free of charge.\n\nThe company said it can now supply certain cancer drugs in the country at no cost. New patient enrolment had previously been paused because VAT was charged on medicines donated free of charge.\n\nThe change followed lobbying by the pharmaceutical industry and removes a tax barrier to such schemes. The government is also seeking to attract investment in the pharmaceutical sector."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Bayer-vozobnovit-programmu-rannego-dostupa-pacientov-v-Velikobritanii-k-protivorakovym-preparatam-12-28",
+        "en": "https://telegra.ph/Bayer-to-Resume-UK-Scheme-Giving-Patients-Early-Access-to-Cancer-Drugs-12-28"
       }
     },
     {
-      "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-      "source": "Al Jazeera",
+      "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+      "source": "The Guardian",
       "title": {
-        "ru": "Сингапур предъявил Megaspeed обвинение в незаконной передаче чипов Nvidia",
-        "en": "Singapore charges Megaspeed with illegally transferring Nvidia chips"
+        "ru": "Poundstretcher близок к процедуре банкротства, под угрозой тысячи рабочих мест",
+        "en": "Poundstretcher nears administration, putting thousands of jobs at risk"
       },
       "summary": {
-        "ru": "Сингапур стал первой юрисдикцией, предъявившей обвинения компании, оказавшейся в центре скандала с контрабандой чипов Nvidia.",
-        "en": "Singapore is the first jurisdiction to charge the company at the center of the Nvidia chip-smuggling scandal."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Экономика Китая вступает в 2027 год на фоне слабых потребительских расходов",
-        "en": "China’s economy enters 2027 weighed down by weak consumer spending"
-      },
-      "summary": {
-        "ru": "Вторая по величине экономика мира все больше зависит от экспорта и становится уязвимой перед усилением протекционизма.",
-        "en": "The world’s second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism."
+        "ru": "Британская сеть бюджетных магазинов может обратиться к администраторам после неудачных попыток найти приемлемое предложение. Уведомление о намерении назначить администраторов могут подать уже во вторник; под угрозой более 3 000 рабочих мест.",
+        "en": "The UK discount retailer may call in administrators after efforts to find a viable offer failed. A notice of intention to appoint administrators could be filed as early as Tuesday, putting more than 3,000 jobs at risk."
       },
       "category": {
         "ru": "Экономика",
@@ -345,47 +265,15 @@
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
       "title": {
-        "ru": "Зеленский приветствовал удар по России только украинскими ракетами",
-        "en": "Zelensky hails strike on Russia using only Ukrainian missiles"
+        "ru": "Почему студенты Южной Кореи утратили доверие к очередному лидеру",
+        "en": "Why South Korean students have lost faith in another leader"
       },
       "summary": {
-        "ru": "По словам президента Украины, страна достигла цели и до конца года ввела в боевое применение собственные баллистические ракеты.",
-        "en": "Ukraine’s leader said the country had met its goal of putting domestically made ballistic missiles into operational use before year’s end."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "В южных пригородах Бейрута прогремели три взрыва",
-        "en": "Three explosions reported in Beirut’s southern suburbs"
-      },
-      "summary": {
-        "ru": "В южных пригородах Бейрута, оплоте «Хезболлы», сообщили о трех взрывах.",
-        "en": "Three explosions were reported in Beirut’s southern suburbs, a Hezbollah stronghold."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
-      "source": "Euronews",
-      "title": {
-        "ru": "Трамп планирует запретить денежные переводы из США в Сомали из-за предполагаемых связей с терроризмом",
-        "en": "Trump plans to ban US money transfers to Somalia over alleged terrorism links"
-      },
-      "summary": {
-        "ru": "Президент США заявил, что деньги, отправляемые домой сомалийскими иммигрантами, регулярно попадают к преступникам и террористическим группам. Он объявил о планах заблокировать переводы по соображениям национальной безопасности.",
-        "en": "The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups. He announced plans to block the transfers on national security grounds."
+        "ru": "Экономические трудности и опасения за независимость судебной системы побуждают студентов протестовать против президента Ли Чжэ Мёна. Демонстрации могут свидетельствовать о более широком кризисе доверия к его руководству.",
+        "en": "Economic woes and concerns about judicial independence are driving student protests against President Lee Jae Myung. The demonstrations could signal a broader crisis of confidence in his leadership."
       },
       "category": {
         "ru": "Политика",
@@ -393,31 +281,15 @@
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "По сообщениям СМИ, Япония казнила двух приговоренных к смерти заключенных",
-        "en": "Japan executes two death-row inmates, local media report"
+        "ru": "Протестующие снесли офис партии свергнутого премьера Бангладеш Шейх Хасины",
+        "en": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina"
       },
       "summary": {
-        "ru": "Сатоси Уэмацу, один из казненных, убил 19 человек во время нападения с ножом в доме престарелых в 2016 году.",
-        "en": "Satoshi Uematsu, one of those executed, killed 19 people in a 2016 stabbing rampage at a care home."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Трамп назвал ФРС США более «опасным» противником, чем Китай или Россия",
-        "en": "Trump calls US Federal Reserve a more ‘dangerous’ enemy than China or Russia"
-      },
-      "summary": {
-        "ru": "Президент США вновь раскритиковал центральный банк и потребовал снизить процентные ставки.",
-        "en": "The US president renewed his attacks on the central bank and demanded lower interest rates."
+        "ru": "В столице Бангладеш Дакке протестующие с помощью экскаватора снесли офис партии «Авами Лиг».",
+        "en": "Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka."
       },
       "category": {
         "ru": "Политика",
@@ -425,31 +297,63 @@
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Астронавты провели шестичасовой выход в космос, чтобы починить насос на МКС",
-        "en": "Astronauts complete six-hour spacewalk to repair faulty ISS pump"
+        "ru": "Правительственные силы Йемена продвигаются в Таизе и Лахдже",
+        "en": "Yemeni government forces advance in Taiz and Lahij"
       },
       "summary": {
-        "ru": "Анил Менон и Джошуа Кутрик несколько часов пытались починить неисправный насос на Международной космической станции.",
-        "en": "Anil Menon and Joshua Kutryk spent several hours trying to repair a faulty pump on the International Space Station."
+        "ru": "Правительство Йемена заявило, что нанесло авиаудары по позициям хуситов в провинциях Таиз, Лахдж и Мариб на фоне ожесточённых боёв.",
+        "en": "Yemen’s government says it has bombed Houthi positions in Taiz, Lahij and Marib amid intense fighting."
       },
       "category": {
-        "ru": "Наука",
-        "en": "Science"
+        "ru": "Конфликт",
+        "en": "Conflict"
       }
     },
     {
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Нападения на арабских граждан со стороны израильских протестующих создают атмосферу страха",
+        "en": "Attacks on Arab citizens by Israeli protesters create a climate of fear"
+      },
+      "summary": {
+        "ru": "Волна насилия, в основном во время антиправительственных протестов, к которым призывал бывший премьер-министр Биньямин Нетаньяху, заставила некоторых арабов опасаться за свою жизнь.",
+        "en": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
       "source": "The Guardian",
       "title": {
-        "ru": "Угроза циклона миновала, но на севере Квинсленда идут сильные дожди",
-        "en": "Cyclone threat passes as heavy rain hits far north Queensland"
+        "ru": "Детский омбудсмен призвала помочь детям до 16 лет привыкнуть к запрету соцсетей",
+        "en": "Children’s commissioner urges family activities to help under-16s adapt to social media ban"
       },
       "summary": {
-        "ru": "Интенсивный шторм обрушился на север Квинсленда, но циклон не сформировался. Во вторник и среду сохраняется риск внезапных наводнений; на мысе Флэттери выпало 96 мм осадков.",
-        "en": "An intense storm hit north Queensland, but no cyclone formed. Flash-flood risk remains on Tuesday and Wednesday, with 96mm of rain recorded at Cape Flattery."
+        "ru": "Рэйчел де Соуза призвала родителей выслушивать тревоги детей и устраивать больше семейных занятий, например прогулок и настольных игр, перед запретом соцсетей. С 26 мая около 200 платформ, включая TikTok, Instagram и Snapchat, станут недоступны для детей младше 16 лет.",
+        "en": "Rachel de Souza urged parents to listen to children’s concerns and arrange more family activities, such as walks and board games, ahead of the social media ban. From May 26, around 200 platforms, including TikTok, Instagram and Snapchat, will be off-limits to under-16s."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Двое арестованы после гибели мужчины и девочки-подростка в инциденте с гидроциклом у Мельбурна",
+        "en": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach"
+      },
+      "summary": {
+        "ru": "Полиция расследует гибель двух пловцов, которых гидроцикл сбил у пирса Алтона в пригороде Мельбурна около 17:30 в понедельник. Премьер штата Виктория Джесс Уилсон назвала случившееся трагедией и пообещала рассмотреть ограничения на использование гидроциклов.",
+        "en": "Police are investigating the deaths of two swimmers struck by a jetski near Altona pier, in a Melbourne suburb, at about 5:30 p.m. on Monday. Victoria Premier Jess Wilson called the deaths devastating and said she would consider restrictions on jetski use."
       },
       "category": {
         "ru": "Катастрофа",
@@ -457,15 +361,15 @@
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
       "source": "New York Times",
       "title": {
-        "ru": "Беспорядки, связанные с Нетаньяху, стали первым испытанием для нового правительства Израиля",
-        "en": "Unrest involving Netanyahu poses early test for Israel’s new government"
+        "ru": "Ведомство Латника использовали для перевода средств TikTok на проекты Трампа",
+        "en": "Lutnick’s department was used to move TikTok funds to Trump’s projects"
       },
       "summary": {
-        "ru": "Гади Айзенкот стал новым лидером Израиля две недели назад, пообещав обеспечить стабильность после многолетней войны. Его соперник, ныне находящийся в оппозиции, заявил, что будет противостоять ему на каждом шагу.",
-        "en": "Gadi Eisenkot became Israel’s new leader two weeks ago, pledging stability after years of war. His rival, now in opposition, says he will fight him at every turn."
+        "ru": "Сенаторы-демократы заявили, что TikTok предоставил сведения о судебном соглашении, средства по которому направили на реконструкцию Вашингтона по инициативе президента Трампа без одобрения Конгресса.",
+        "en": "Democratic senators said TikTok provided details about a legal settlement whose funds were routed to President Trump’s Washington makeover without congressional approval."
       },
       "category": {
         "ru": "Политика",
@@ -473,99 +377,51 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
-      "source": "The Guardian",
-      "title": {
-        "ru": "В Англии могут сделать обязательным обучение соцработников профилактике самоубийств",
-        "en": "Suicide-prevention training may become mandatory for social workers in England"
-      },
-      "summary": {
-        "ru": "Министры рассматривают планы обязательного обучения после смерти Матильды Дэвис, которая покончила с собой вскоре после кризисной встречи с соцработниками. Она воспитывала двоих маленьких детей, один из которых имел инвалидность.",
-        "en": "Ministers are considering mandatory training after Matilda Davis died by suicide shortly after a crisis meeting with social workers. She cared for two young children, one of whom had a disability."
-      },
-      "category": {
-        "ru": "Здоровье",
-        "en": "Health"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Главный детский врач Великобритании заявил, что «вызывающие зависимость» продукты усиливают кризис ожирения",
-        "en": "UK’s top children’s doctor says ‘addictive’ food products fuel obesity crisis"
-      },
-      "summary": {
-        "ru": "Профессор Стив Тёрнер сравнил пищевую индустрию с табачными компаниями и раскритиковал сменявшие друг друга правительства за отсутствие регулирования вредной еды. По его словам, вред нездорового питания со временем будут оценивать так же, как роль курения в развитии рака и болезней сердца.",
-        "en": "Professor Steve Turner compared the food industry to tobacco companies and criticised successive governments for failing to regulate junk food. He said the harm from unhealthy food would eventually be viewed like smoking’s role in cancer and heart disease."
-      },
-      "category": {
-        "ru": "Здоровье",
-        "en": "Health"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Индийские банки сталкиваются с кибератаками; Saraswat Bank приостановил цифровые услуги",
-        "en": "Indian banks face cyberattacks; Saraswat Bank suspends digital services"
-      },
-      "summary": {
-        "ru": "Киберинцидент вынудил Saraswat Bank приостановить цифровые услуги, а Axis Bank также сообщил о нарушении безопасности. В банковском секторе Индии растут опасения по поводу кибербезопасности.",
-        "en": "A cyber incident prompted Saraswat Bank to suspend digital services, while Axis Bank also reported a security breach. Cybersecurity concerns are mounting across India’s banking sector."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Попытка обратить вымирание вспять",
-        "en": "A quest to undo extinction"
-      },
-      "summary": {
-        "ru": "Расследование The New York Times изучает заявления американской компании Colossal Biosciences стоимостью 10 миллиардов долларов о том, что ей удалось возродить доисторических ужасных волков.",
-        "en": "A New York Times investigation examines claims by US company Colossal Biosciences, valued at $10 billion, that it brought back prehistoric dire wolves."
-      },
-      "category": {
-        "ru": "Наука",
-        "en": "Science"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "В судах Индии накопилось более 50 миллионов дел — может ли помочь ИИ?",
-        "en": "India’s courts have over 50 million pending cases — can AI help?"
-      },
-      "summary": {
-        "ru": "Проекты Adalat AI и Nyaay AI ставят вопрос о том, может ли искусственный интеллект разгрузить суды Индии и ускорить правосудие.",
-        "en": "The Adalat AI and Nyaay AI projects raise the question of whether artificial intelligence can ease India’s court backlog and deliver faster justice."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Малайзийская политическая коалиция согласилась остаться в правительстве по просьбе короля",
-        "en": "Key Malaysian political coalition agrees to stay in government at king’s request"
+        "ru": "Министр миграции Греции не стал извиняться за защиту границ страны",
+        "en": "Greek migration minister makes no apologies for ‘protecting its borders’"
       },
       "summary": {
-        "ru": "Король распорядился, чтобы министры коалиции «Барисан Насионал» остались на своих постах ради стабильности.",
-        "en": "The king ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability."
+        "ru": "Министр миграции Греции защитил политику страны по ужесточению мер против просителей убежища и мигрантов без документов.",
+        "en": "Greece’s migration minister defended the country’s policy of cracking down on asylum seekers and undocumented migrants."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "На турнире «Четыре трамплина» впервые выступят женщины",
+        "en": "Women to compete for the first time at the Four Hills Tournament"
+      },
+      "summary": {
+        "ru": "В 75-м турнире «Четыре трамплина» женщины впервые будут соревноваться параллельно с мужчинами. Однако призовые для них составляют лишь малую часть мужских.",
+        "en": "At the 75th Four Hills Tournament, women will compete alongside men for the first time. However, their prize money is only a fraction of the men’s."
+      },
+      "category": {
+        "ru": "Спорт",
+        "en": "Sport"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+      "source": "The Guardian",
+      "title": {
+        "ru": "В Ливерпуле откроют Национальный центр преподавания истории чернокожих",
+        "en": "Liverpool to Open National Centre for Teaching Black History"
+      },
+      "summary": {
+        "ru": "Центр откроется в 2029 году в бывшем здании транспортного управления у исторического дока Альберта. Он будет использовать межпредметный подход и стремиться повлиять на национальную учебную программу, охватывая темы от Древнего Египта и Ананси до истории чернокожих британцев.",
+        "en": "The centre will open in 2029 in a former traffic office at Liverpool’s historic Albert Dock. It will take a cross-curricular approach and seek to influence the national curriculum, covering topics from Ancient Egypt and Anansi to Black British history."
+      },
+      "category": {
+        "ru": "Культура",
+        "en": "Culture"
       }
     }
   ]
