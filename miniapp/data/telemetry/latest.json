@@ -1,710 +1,714 @@
 {
   "model": "gpt-6-luna",
-  "periodHours": 11.965893611111111,
-  "poolSize": 130,
+  "periodHours": 11.976175,
+  "poolSize": 105,
   "candidateCount": 80,
-  "maxStories": 21,
+  "maxStories": 20,
   "telegramTopN": 10,
   "candidates": [
     {
       "index": 1,
-      "title": "Live Updates: Trump Claims Cuba Poses ‘Direct’ Threat as He Seeks to Justify Attack",
+      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb"
+    },
+    {
+      "index": 2,
+      "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana",
       "source": "New York Times",
       "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military"
     },
     {
-      "index": 2,
-      "title": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html"
-    },
-    {
       "index": 3,
-      "title": "Virginia zoo welcomes birth of baby pygmy hippo",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo"
+      "title": "What Trump Wants in Cuba",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/cuba-us-strikes-trump-bangladesh.html"
     },
     {
       "index": 4,
-      "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk"
-    },
-    {
-      "index": 5,
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
-    },
-    {
-      "index": 6,
-      "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
-    },
-    {
-      "index": 7,
-      "title": "Why South Korea's students have lost faith in another leader",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 8,
-      "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cubas-foreign-minister-diplomatic-relations.html"
-    },
-    {
-      "index": 9,
-      "title": "Here’s the latest.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest"
-    },
-    {
-      "index": 10,
-      "title": "What to Know About the U.S. Military Strikes on Cuba",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html"
-    },
-    {
-      "index": 11,
-      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
-    },
-    {
-      "index": 12,
-      "title": "Major airlines halt flights to Cuba after US air strikes",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss"
-    },
-    {
-      "index": 13,
-      "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html"
-    },
-    {
-      "index": 14,
-      "title": "Latest news bulletin | December 28th, 2026 – Evening",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-evening"
-    },
-    {
-      "index": 15,
-      "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html"
-    },
-    {
-      "index": 16,
-      "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss"
-    },
-    {
-      "index": 17,
-      "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss"
-    },
-    {
-      "index": 18,
-      "title": "Why has the US attacked Cuba, and what might happen next?",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next"
-    },
-    {
-      "index": 19,
-      "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html"
-    },
-    {
-      "index": 20,
-      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss"
-    },
-    {
-      "index": 21,
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
-    },
-    {
-      "index": 22,
-      "title": "Nancy Guthrie’s daughter and son-in-law speaks on missing case for first time: ‘There’s no end in sight’",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks"
-    },
-    {
-      "index": 23,
-      "title": "Cuba is forced to fight on two fronts",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss"
-    },
-    {
-      "index": 24,
-      "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss"
-    },
-    {
-      "index": 25,
-      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba"
-    },
-    {
-      "index": 26,
-      "title": "US Congress reacts to Trump’s military attack on Cuba",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss"
-    },
-    {
-      "index": 27,
-      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html"
-    },
-    {
-      "index": 28,
-      "title": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html"
-    },
-    {
-      "index": 29,
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 30,
-      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
-    },
-    {
-      "index": 31,
-      "title": "Why Cuba's economy is collapsing",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 32,
-      "title": "Witness in Havana Recounts Moment U.S. Attacked",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/video/world/americas/100000011368217/cuba-havana-us-attack-reaction.html"
-    },
-    {
-      "index": 33,
-      "title": "EU urges Trump to show restraint after US strikes on Cuba",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/28/eu-urges-trump-to-show-restraint-after-us-strikes-on-cuba"
-    },
-    {
-      "index": 34,
-      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb"
-    },
-    {
-      "index": 35,
-      "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
-    },
-    {
-      "index": 36,
       "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html"
     },
     {
-      "index": 37,
-      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "index": 5,
+      "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+    },
+    {
+      "index": 6,
+      "title": "Thousands march in Havana to condemn US military strikes",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss"
+    },
+    {
+      "index": 7,
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 8,
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 9,
+      "title": "After U.S. Strikes, Cubans Worry What Comes Next",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html"
+    },
+    {
+      "index": 10,
+      "title": "2026 Was a Year of Gold-Fueled Chaos",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html"
+    },
+    {
+      "index": 11,
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+    },
+    {
+      "index": 12,
+      "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html"
+    },
+    {
+      "index": 13,
+      "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space"
+    },
+    {
+      "index": 14,
+      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug"
+    },
+    {
+      "index": 15,
+      "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb"
+    },
+    {
+      "index": 16,
+      "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+    },
+    {
+      "index": 17,
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
+    },
+    {
+      "index": 18,
+      "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "source": "The Block",
+      "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944"
+    },
+    {
+      "index": 19,
+      "title": "‘Take shelter now’: out-of-control bushfires rage in Victoria and SA as temperatures soar",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
+    },
+    {
+      "index": 20,
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
+    },
+    {
+      "index": 21,
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb"
+    },
+    {
+      "index": 22,
+      "title": "US: Powerful storm kills several people on East Coast",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 23,
+      "title": "At least three killed as powerful storm batters US east coast",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
+    },
+    {
+      "index": 24,
+      "title": "At least two dead, several missing in western Germany building collapse",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
+    },
+    {
+      "index": 25,
+      "title": "Here’s the latest.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest"
+    },
+    {
+      "index": 26,
+      "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html"
+    },
+    {
+      "index": 27,
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 28,
+      "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb"
+    },
+    {
+      "index": 29,
+      "title": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss"
+    },
+    {
+      "index": 30,
+      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+    },
+    {
+      "index": 31,
+      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss"
+    },
+    {
+      "index": 32,
+      "title": "What does the US stand to gain from attacking Cuba?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss"
+    },
+    {
+      "index": 33,
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 34,
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 35,
+      "title": "What Is the Guantánamo Bay Base in Cuba?",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html"
+    },
+    {
+      "index": 36,
+      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html"
+    },
+    {
+      "index": 37,
+      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss"
     },
     {
       "index": 38,
-      "title": "Help under-16s adapt to social media ban with family activities, says children’s commissioner",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities"
+      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss"
     },
     {
       "index": 39,
+      "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
+    },
+    {
+      "index": 40,
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+    },
+    {
+      "index": 41,
+      "title": "One person killed and others injured in California Sikh temple shooting",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california"
+    },
+    {
+      "index": 42,
+      "title": "Trump blames Cuba for funding Black Lives Matter protests",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss"
+    },
+    {
+      "index": 43,
+      "title": "Morocco’s Israel ties face public opposition over Gaza war",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+    },
+    {
+      "index": 44,
+      "title": "Why did the US attack Cuba?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss"
+    },
+    {
+      "index": 45,
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 46,
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 47,
+      "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+    },
+    {
+      "index": 48,
+      "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html"
+    },
+    {
+      "index": 49,
+      "title": "What to Know About the U.S. Military Strikes on Cuba",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html"
+    },
+    {
+      "index": 50,
+      "title": "British couple imprisoned in Iran plead for international help",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+    },
+    {
+      "index": 51,
+      "title": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html"
+    },
+    {
+      "index": 52,
       "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html"
     },
     {
-      "index": 40,
-      "title": "Trump says Cuba has been a base for 'foreign powers' after US strikes on Havana",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/28/trump-says-cuba-has-been-a-base-for-foreign-powers-following-strikes-on-havana"
+      "index": 53,
+      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
     },
     {
-      "index": 41,
+      "index": 54,
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss"
+    },
+    {
+      "index": 55,
+      "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html"
+    },
+    {
+      "index": 56,
+      "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html"
+    },
+    {
+      "index": 57,
+      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law"
+    },
+    {
+      "index": 58,
+      "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+    },
+    {
+      "index": 59,
+      "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+    },
+    {
+      "index": 60,
+      "title": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
+    },
+    {
+      "index": 61,
+      "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+    },
+    {
+      "index": 62,
+      "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html"
+    },
+    {
+      "index": 63,
+      "title": "Why did Trump strike Cuba now?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+    },
+    {
+      "index": 64,
+      "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html"
+    },
+    {
+      "index": 65,
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
+    },
+    {
+      "index": 66,
+      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html"
+    },
+    {
+      "index": 67,
       "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
       "source": "New York Times",
       "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html"
     },
     {
-      "index": 42,
-      "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-      "source": "The Block",
-      "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
-    },
-    {
-      "index": 43,
-      "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction"
-    },
-    {
-      "index": 44,
-      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction"
-    },
-    {
-      "index": 45,
-      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html"
-    },
-    {
-      "index": 46,
-      "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss"
-    },
-    {
-      "index": 47,
-      "title": "Four Hills Tournament: Women jump for the first time",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf"
-    },
-    {
-      "index": 48,
-      "title": "US launches strike on Cuba: What we know",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss"
-    },
-    {
-      "index": 49,
-      "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html"
-    },
-    {
-      "index": 50,
-      "title": "Indian students detained during protest against US strike on Cuba",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/2026/12/28/indian-students-detained-during-protest-against-us-strike-on-cuba?traffic_source=rss"
-    },
-    {
-      "index": 51,
-      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-      "source": "NPR",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
-    },
-    {
-      "index": 52,
-      "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester"
-    },
-    {
-      "index": 53,
-      "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office"
-    },
-    {
-      "index": 54,
-      "title": "Russian overnight strikes kill at least four in Ukraine and trigger blackout in Kyiv",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv"
-    },
-    {
-      "index": 55,
-      "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss"
-    },
-    {
-      "index": 56,
-      "title": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba"
-    },
-    {
-      "index": 57,
-      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "index": 58,
-      "title": "Cubans in Miami celebrate US strikes on Cuba",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubans-in-miami-celebrate-us-strikes-on-cuba?traffic_source=rss"
-    },
-    {
-      "index": 59,
-      "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss"
-    },
-    {
-      "index": 60,
-      "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html"
-    },
-    {
-      "index": 61,
-      "title": "Why the United States attacked Cuba after months of pressure",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/28/why-the-united-states-attacked-cuba-after-months-of-pressure"
-    },
-    {
-      "index": 62,
-      "title": "Can Sudan’s war finally end in 2027?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027?traffic_source=rss"
-    },
-    {
-      "index": 63,
-      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss"
-    },
-    {
-      "index": 64,
-      "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html"
-    },
-    {
-      "index": 65,
-      "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss"
-    },
-    {
-      "index": 66,
-      "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma"
-    },
-    {
-      "index": 67,
-      "title": "Sikh temple shooting in California leaves multiple injured",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss"
-    },
-    {
       "index": 68,
-      "title": "Why has the US launched an attack on Cuba?",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+      "title": "Taiwan Rejects Trump’s Claim that Island is Part of China",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
     },
     {
       "index": 69,
-      "title": "'Fireball' meteor shower to end the year and start 2027",
-      "source": "BBC",
-      "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+      "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile"
     },
     {
       "index": 70,
-      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype"
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
     },
     {
       "index": 71,
-      "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss"
+      "title": "Cuba vows defiance after U.S. military strikes",
+      "source": "NPR",
+      "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
     },
     {
       "index": 72,
-      "title": "Can Africa build its own humanoid robots?",
-      "source": "Deutsche Welle",
-      "link": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161?maca=en-rss-en-all-1573-rdf"
+      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss"
     },
     {
       "index": 73,
-      "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+      "title": "World reacts to US strikes on Cuba",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss"
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss"
     },
     {
       "index": 74,
-      "title": "First Thing: Trump says US has attacked Cuba",
-      "source": "The Guardian",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba"
+      "title": "Alain Carpentier Has Died. His Surgical Innovations Saved Millions.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html"
     },
     {
       "index": 75,
-      "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss"
+      "title": "US family killed in crash while driving wrongfully accused son home from jail",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail"
     },
     {
       "index": 76,
-      "title": "Slovak PM Fico criticises EU sanctions as he meets Putin in Moscow",
-      "source": "Euronews",
-      "link": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow"
+      "title": "Unclear What Comes Next For Cuba’s Leaders",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html"
     },
     {
       "index": 77,
-      "title": "The Trump E.P.A.’s Most Significant Rollbacks in 2026",
-      "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html"
+      "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss"
     },
     {
       "index": 78,
-      "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+      "title": "Russia Frees Beach Soccer Star to Return to Brazil",
       "source": "New York Times",
-      "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html"
     },
     {
       "index": 79,
-      "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
+      "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss"
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
     },
     {
       "index": 80,
-      "title": "China warns of countermeasures over proposed US AI chip restrictions",
+      "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss"
+      "link": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss"
     }
   ],
   "clusters": [
     {
-      "representativeIndex": 1,
+      "representativeIndex": 40,
       "memberIndices": [
-        1,
+        2,
+        3,
+        4,
         5,
         6,
-        8,
+        7,
         9,
-        10,
-        18,
-        21,
-        25,
+        16,
         26,
-        28,
-        29,
+        27,
         32,
-        33,
-        36,
+        34,
         37,
-        39,
         40,
-        43,
+        42,
+        44,
+        47,
         48,
         49,
         51,
-        57,
+        52,
+        53,
+        55,
+        59,
         60,
         61,
         63,
         64,
-        68,
-        74
+        65,
+        66,
+        69,
+        71,
+        72,
+        73,
+        76
       ],
-      "score": 99,
+      "score": 98,
       "category": "conflict",
-      "rationale": "U.S. strikes on Cuba risk a major regional escalation and international crisis."
+      "rationale": "U.S. strikes on Cuba risk wider war and a major geopolitical crisis."
+    },
+    {
+      "representativeIndex": 8,
+      "memberIndices": [
+        8,
+        30
+      ],
+      "score": 83,
+      "category": "conflict",
+      "rationale": "Sudan-Ethiopia border fighting is displacing thousands and threatens regional escalation."
     },
     {
       "representativeIndex": 54,
       "memberIndices": [
         54
       ],
-      "score": 83,
+      "score": 78,
       "category": "conflict",
-      "rationale": "Russian strikes killed civilians and caused a Kyiv blackout amid ongoing war."
+      "rationale": "Mass killing in Nigeria underscores worsening insecurity ahead of a political rally."
     },
     {
-      "representativeIndex": 76,
+      "representativeIndex": 70,
       "memberIndices": [
-        76
+        70
       ],
-      "score": 73,
-      "category": "politics",
-      "rationale": "Fico’s Moscow visit exposes EU divisions over sanctions and Russian energy."
+      "score": 76,
+      "category": "conflict",
+      "rationale": "Gaza’s reported death toll reaches 75,000 after more than two years of war."
     },
     {
-      "representativeIndex": 80,
+      "representativeIndex": 19,
       "memberIndices": [
-        80
+        19,
+        38
       ],
-      "score": 72,
-      "category": "technology",
-      "rationale": "Potential U.S. AI-chip restrictions could deepen strategic and trade tensions with China."
-    },
-    {
-      "representativeIndex": 73,
-      "memberIndices": [
-        73,
-        78
-      ],
-      "score": 68,
-      "category": "politics",
-      "rationale": "Exiled former leader Sheikh Hasina’s attempted return highlights Bangladesh’s unresolved political crisis."
-    },
-    {
-      "representativeIndex": 35,
-      "memberIndices": [
-        35
-      ],
-      "score": 64,
+      "score": 74,
       "category": "disaster",
-      "rationale": "Powerful storms threaten flooding, outages and travel disruption across the U.S. East Coast."
+      "rationale": "Extreme heat and catastrophic fire conditions threaten communities across southern Australia."
+    },
+    {
+      "representativeIndex": 23,
+      "memberIndices": [
+        17,
+        22,
+        23
+      ],
+      "score": 70,
+      "category": "disaster",
+      "rationale": "Deadly East Coast storm caused widespread power outages and major travel disruption."
+    },
+    {
+      "representativeIndex": 24,
+      "memberIndices": [
+        24
+      ],
+      "score": 62,
+      "category": "disaster",
+      "rationale": "Building collapse in Germany killed at least two, with several people missing."
+    },
+    {
+      "representativeIndex": 58,
+      "memberIndices": [
+        58,
+        68
+      ],
+      "score": 61,
+      "category": "politics",
+      "rationale": "Trump’s Taiwan remarks challenge longstanding U.S. policy and unsettle cross-strait diplomacy."
+    },
+    {
+      "representativeIndex": 46,
+      "memberIndices": [
+        46,
+        79
+      ],
+      "score": 58,
+      "category": "politics",
+      "rationale": "Hasina’s attempted return sharpens tensions between Bangladesh and India."
+    },
+    {
+      "representativeIndex": 11,
+      "memberIndices": [
+        11,
+        12
+      ],
+      "score": 55,
+      "category": "conflict",
+      "rationale": "Investigation traces Hezbollah’s rebuilding and arms networks through post-Assad Syria."
     },
     {
       "representativeIndex": 67,
       "memberIndices": [
         67
       ],
-      "score": 58,
+      "score": 53,
       "category": "society",
-      "rationale": "Shooting at a Sikh temple injured six, raising concerns about community safety."
+      "rationale": "Attacks on Arab citizens are fueling fear amid Israel’s political unrest."
     },
     {
-      "representativeIndex": 77,
+      "representativeIndex": 43,
       "memberIndices": [
-        77
+        43
       ],
-      "score": 57,
-      "category": "climate",
-      "rationale": "Broad EPA rollbacks weaken protections for public health, air, water and climate."
-    },
-    {
-      "representativeIndex": 17,
-      "memberIndices": [
-        17
-      ],
-      "score": 55,
-      "category": "society",
-      "rationale": "Displaced Darfur mothers are selling therapeutic food amid severe humanitarian deprivation."
-    },
-    {
-      "representativeIndex": 66,
-      "memberIndices": [
-        66
-      ],
-      "score": 52,
-      "category": "health",
-      "rationale": "Bayer’s resumed program restores some UK patients’ early access to cancer medicines."
-    },
-    {
-      "representativeIndex": 4,
-      "memberIndices": [
-        4
-      ],
-      "score": 49,
-      "category": "economy",
-      "rationale": "Retailer’s possible collapse threatens more than 3,000 jobs."
-    },
-    {
-      "representativeIndex": 7,
-      "memberIndices": [
-        7
-      ],
-      "score": 47,
+      "score": 48,
       "category": "politics",
-      "rationale": "Student protests signal growing discontent with South Korea’s president and institutions."
+      "rationale": "Morocco’s new Israel envoy renews domestic opposition to normalization during the Gaza war."
     },
     {
-      "representativeIndex": 71,
+      "representativeIndex": 29,
       "memberIndices": [
-        71
+        29
+      ],
+      "score": 45,
+      "category": "economy",
+      "rationale": "Asian markets rose despite U.S. strikes, offering an early gauge of geopolitical risk."
+    },
+    {
+      "representativeIndex": 57,
+      "memberIndices": [
+        57
       ],
       "score": 43,
-      "category": "politics",
-      "rationale": "Demonstrators’ demolition of an ousted ruling party office reflects Bangladesh’s volatile transition."
+      "category": "law",
+      "rationale": "New U.S. law expands benefits for tens of thousands of combat-injured veterans."
     },
     {
-      "representativeIndex": 59,
+      "representativeIndex": 18,
       "memberIndices": [
-        59
+        18
       ],
-      "score": 42,
-      "category": "conflict",
-      "rationale": "Renewed fighting in Yemen underscores persistent instability and civilian risks."
+      "score": 40,
+      "category": "law",
+      "rationale": "Russia criminalizes illegal crypto mining, adding prison penalties for serious violations."
     },
     {
-      "representativeIndex": 41,
+      "representativeIndex": 20,
       "memberIndices": [
-        41
-      ],
-      "score": 41,
-      "category": "society",
-      "rationale": "Violence against Arab citizens in Israel is creating fear amid political unrest."
-    },
-    {
-      "representativeIndex": 38,
-      "memberIndices": [
-        38
+        20
       ],
       "score": 39,
-      "category": "society",
-      "rationale": "Children’s commissioner urges families to prepare for a sweeping under-16 social-media ban."
+      "category": "technology",
+      "rationale": "UK regulator warns of consumer and financial risks from AI agents handling banking."
     },
     {
-      "representativeIndex": 34,
+      "representativeIndex": 14,
       "memberIndices": [
-        34
+        14
       ],
-      "score": 37,
-      "category": "disaster",
-      "rationale": "Jetski collision killed two swimmers and may prompt tighter safety restrictions."
+      "score": 36,
+      "category": "technology",
+      "rationale": "A 2038 broadcast bug could disrupt millions of UK televisions using terrestrial services."
     },
     {
       "representativeIndex": 15,
       "memberIndices": [
         15
       ],
-      "score": 36,
-      "category": "politics",
-      "rationale": "Senators allege TikTok settlement funds were routed to Trump projects without congressional approval."
-    },
-    {
-      "representativeIndex": 16,
-      "memberIndices": [
-        16
-      ],
       "score": 34,
-      "category": "politics",
-      "rationale": "Greek minister’s defense of migration crackdowns spotlights contentious asylum policy."
+      "category": "health",
+      "rationale": "First Australian seizure of dangerous ‘Happy Water’ raises concerns over synthetic drug harms."
     },
     {
-      "representativeIndex": 47,
+      "representativeIndex": 41,
       "memberIndices": [
-        47
+        41,
+        80
       ],
-      "score": 32,
+      "score": 33,
+      "category": "society",
+      "rationale": "Shooting at a California Sikh temple killed one person and injured five."
+    },
+    {
+      "representativeIndex": 1,
+      "memberIndices": [
+        1
+      ],
+      "score": 31,
       "category": "sport",
-      "rationale": "Women compete in the Four Hills Tournament for the first time, despite unequal prize money."
-    },
-    {
-      "representativeIndex": 53,
-      "memberIndices": [
-        53
-      ],
-      "score": 30,
-      "category": "culture",
-      "rationale": "New UK center aims to shape national teaching of Black history."
+      "rationale": "A prominent Australian footballer’s death in a boating accident draws national attention."
     }
   ],
   "calls": [
@@ -714,17 +718,17 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 7548,
+      "latencyMs": 8144,
       "usage": {
-        "inputTokens": 7249,
+        "inputTokens": 7063,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 7246,
-        "outputTokens": 844,
-        "totalTokens": 8093
+        "cacheWriteTokens": 7060,
+        "outputTokens": 834,
+        "totalTokens": 7897
       },
-      "estimatedCostUsd": 0.00132805,
-      "returnedCount": 21,
-      "acceptedCount": 21
+      "estimatedCostUsd": 0.0012998000000000003,
+      "returnedCount": 20,
+      "acceptedCount": 20
     },
     {
       "stage": "localize",
@@ -732,15 +736,15 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 11119,
+      "latencyMs": 10349,
       "usage": {
-        "inputTokens": 1048,
+        "inputTokens": 1244,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 1045,
-        "outputTokens": 1374,
-        "totalTokens": 2422
+        "cacheWriteTokens": 1241,
+        "outputTokens": 1384,
+        "totalTokens": 2628
       },
-      "estimatedCostUsd": 0.0008179249999999999,
+      "estimatedCostUsd": 0.000847425,
       "returnedCount": 10,
       "acceptedCount": 10
     },
@@ -750,35 +754,17 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 10055,
+      "latencyMs": 7330,
       "usage": {
-        "inputTokens": 1065,
+        "inputTokens": 1164,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 1062,
-        "outputTokens": 1406,
-        "totalTokens": 2471
+        "cacheWriteTokens": 1161,
+        "outputTokens": 1335,
+        "totalTokens": 2499
       },
-      "estimatedCostUsd": 0.00083605,
+      "estimatedCostUsd": 0.0008129249999999999,
       "returnedCount": 10,
       "acceptedCount": 10
-    },
-    {
-      "stage": "localize",
-      "attempt": 3,
-      "ok": true,
-      "model": "gpt-6-luna",
-      "finishReason": "stop",
-      "latencyMs": 4317,
-      "usage": {
-        "inputTokens": 338,
-        "cachedInputTokens": 0,
-        "cacheWriteTokens": 0,
-        "outputTokens": 181,
-        "totalTokens": 519
-      },
-      "estimatedCostUsd": 0.0001243,
-      "returnedCount": 1,
-      "acceptedCount": 1
     },
     {
       "stage": "longCopy",
@@ -786,138 +772,133 @@
       "ok": true,
       "model": "gpt-6-luna",
       "finishReason": "stop",
-      "latencyMs": 11947,
+      "latencyMs": 15009,
       "usage": {
-        "inputTokens": 1913,
+        "inputTokens": 2171,
         "cachedInputTokens": 0,
-        "cacheWriteTokens": 1910,
-        "outputTokens": 2121,
-        "totalTokens": 4034
+        "cacheWriteTokens": 2168,
+        "outputTokens": 2053,
+        "totalTokens": 4224
       },
-      "estimatedCostUsd": 0.00129955,
+      "estimatedCostUsd": 0.0012978,
       "returnedCount": 10,
       "acceptedCount": 10
     }
   ],
-  "generatedAt": "2026-12-28T18:02:59.131Z",
+  "generatedAt": "2026-12-29T06:02:40.881Z",
   "cost": {
     "currency": "USD",
-    "estimatedTotalUsd": 0.004405875,
+    "estimatedTotalUsd": 0.00425795,
     "complete": true,
-    "inputTokens": 11613,
-    "outputTokens": 5926,
-    "totalTokens": 17539,
+    "inputTokens": 11642,
+    "outputTokens": 5606,
+    "totalTokens": 17248,
     "inputUsdPerMillion": 0.1,
     "outputUsdPerMillion": 0.5
   },
   "snapshot": {
     "miniApp": {
-      "storyCount": 21,
+      "storyCount": 20,
       "stories": [
         {
-          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "source": "New York Times",
-          "title_en": "Trump Calls Cuba a ‘Direct’ Threat to Justify Strike"
+          "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "source": "The Guardian",
+          "title_en": "Trump says US may take further action against Cuba"
         },
         {
-          "link": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
-          "source": "Euronews",
-          "title_en": "Russian Night Strikes Kill at Least Four in Ukraine and Cause Kyiv Blackout"
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "UN alarmed by reports of fighting near Sudan-Ethiopia border"
         },
         {
-          "link": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
-          "source": "Euronews",
-          "title_en": "Slovak PM Fico Criticizes EU Sanctions During Moscow Meeting with Putin"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "China Warns of Countermeasures Over Proposed U.S. AI Chip Restrictions"
+          "title_en": "Gunmen kill at least 21 in northwest Nigeria"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Sheikh Hasina Denied Entry to Bangladesh in First Return Attempt Since 2024 Exile"
+          "title_en": "Palestinian death toll in Gaza war reaches 75,000"
+        },
+        {
+          "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+          "source": "The Guardian",
+          "title_en": "Out-of-control bushfires rage in Victoria and South Australia"
         },
         {
           "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
           "source": "The Guardian",
-          "title_en": "Powerful Storms Bring Heavy Rain and Snow to U.S. Coasts"
+          "title_en": "Powerful storm kills at least three on US East Coast"
         },
         {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Shooting at Sikh Temple in California Leaves Several Injured"
+          "title_en": "At least two dead after building collapse in western Germany"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
+          "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
           "source": "New York Times",
-          "title_en": "The Trump EPA’s Most Significant Rollbacks in 2026"
+          "title_en": "Trump’s remarks on Taiwan hint at major US policy shift"
         },
         {
-          "link": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Displaced Darfur Mothers Sell Children’s Therapeutic Food to Support Families"
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Hasina’s failed return tests India’s gamble on Bangladesh"
         },
         {
-          "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-          "source": "The Guardian",
-          "title_en": "Bayer to Resume UK Scheme Giving Patients Early Access to Cancer Drugs"
-        },
-        {
-          "link": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-          "source": "The Guardian",
-          "title_en": "Poundstretcher nears administration, putting thousands of jobs at risk"
-        },
-        {
-          "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "Why South Korean students have lost faith in another leader"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina"
-        },
-        {
-          "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Yemeni government forces advance in Taiz and Lahij"
+          "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+          "source": "New York Times",
+          "title_en": "Hezbollah rebuilt using arms from Assad’s regime in Syria"
         },
         {
           "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
           "source": "New York Times",
-          "title_en": "Attacks on Arab citizens by Israeli protesters create a climate of fear"
+          "title_en": "Attacks by Israeli protesters leave Arab citizens fearful"
         },
         {
-          "link": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
-          "source": "The Guardian",
-          "title_en": "Children’s commissioner urges family activities to help under-16s adapt to social media ban"
-        },
-        {
-          "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-          "source": "The Guardian",
-          "title_en": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach"
-        },
-        {
-          "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
-          "source": "New York Times",
-          "title_en": "Lutnick’s department was used to move TikTok funds to Trump’s projects"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Greek migration minister makes no apologies for ‘protecting its borders’"
+          "title_en": "Morocco’s ties with Israel face public opposition amid Gaza war"
         },
         {
-          "link": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "title_en": "Women to compete for the first time at the Four Hills Tournament"
+          "link": "https://www.aljazeera.com/economy/2026/12/29/asias-stock-markets-climb-shrugging-off-us-strikes-on-cuba?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Asian stock markets rise, shrugging off US strikes on Cuba"
         },
         {
-          "link": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+          "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
           "source": "The Guardian",
-          "title_en": "Liverpool to Open National Centre for Teaching Black History"
+          "title_en": "Trump signs law boosting retirement benefits for combat-injured veterans"
+        },
+        {
+          "link": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+          "source": "The Block",
+          "title_en": "Putin signs law imposing up to five years in prison for illegal crypto mining"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "UK watchdog warns consumers not to share bank logins with AI agents"
+        },
+        {
+          "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+          "source": "The Guardian",
+          "title_en": "Y2K-style bug could disable millions of UK televisions in 2038"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
+          "source": "The Guardian",
+          "title_en": "Extremely dangerous drug cocktail ‘Happy Water’ seized in Australia for first time"
+        },
+        {
+          "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "source": "The Guardian",
+          "title_en": "One killed and five injured in shooting at California Sikh temple"
+        },
+        {
+          "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+          "source": "The Guardian",
+          "title_en": "Hawthorn AFL player Jarman Impey dies in Murray River boating accident"
         }
       ]
     },
@@ -925,59 +906,59 @@
       "storyCount": 10,
       "stories": [
         {
-          "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-          "source": "New York Times",
-          "title_en": "Trump Calls Cuba a ‘Direct’ Threat to Justify Strike"
+          "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+          "source": "The Guardian",
+          "title_en": "Trump says US may take further action against Cuba"
         },
         {
-          "link": "https://www.euronews.com/2026/12/28/russian-overnight-strikes-kill-at-least-four-in-ukraine-and-trigger-blackout-in-kyiv",
-          "source": "Euronews",
-          "title_en": "Russian Night Strikes Kill at Least Four in Ukraine and Cause Kyiv Blackout"
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "UN alarmed by reports of fighting near Sudan-Ethiopia border"
         },
         {
-          "link": "https://www.euronews.com/2026/12/28/slovak-pm-fico-criticises-eu-sanctions-as-he-meets-putin-in-moscow",
-          "source": "Euronews",
-          "title_en": "Slovak PM Fico Criticizes EU Sanctions During Moscow Meeting with Putin"
-        },
-        {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "China Warns of Countermeasures Over Proposed U.S. AI Chip Restrictions"
+          "title_en": "Gunmen kill at least 21 in northwest Nigeria"
         },
         {
-          "link": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Sheikh Hasina Denied Entry to Bangladesh in First Return Attempt Since 2024 Exile"
+          "title_en": "Palestinian death toll in Gaza war reaches 75,000"
+        },
+        {
+          "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+          "source": "The Guardian",
+          "title_en": "Out-of-control bushfires rage in Victoria and South Australia"
         },
         {
           "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
           "source": "The Guardian",
-          "title_en": "Powerful Storms Bring Heavy Rain and Snow to U.S. Coasts"
+          "title_en": "Powerful storm kills at least three on US East Coast"
         },
         {
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+          "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
           "source": "Al Jazeera",
-          "title_en": "Shooting at Sikh Temple in California Leaves Several Injured"
+          "title_en": "At least two dead after building collapse in western Germany"
         },
         {
-          "link": "https://www.nytimes.com/2026/12/28/climate/trump-epa-environmental-rollbacks.html",
+          "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
           "source": "New York Times",
-          "title_en": "The Trump EPA’s Most Significant Rollbacks in 2026"
+          "title_en": "Trump’s remarks on Taiwan hint at major US policy shift"
         },
         {
-          "link": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
-          "source": "Al Jazeera",
-          "title_en": "Displaced Darfur Mothers Sell Children’s Therapeutic Food to Support Families"
+          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Hasina’s failed return tests India’s gamble on Bangladesh"
         },
         {
-          "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
-          "source": "The Guardian",
-          "title_en": "Bayer to Resume UK Scheme Giving Patients Early Access to Cancer Drugs"
+          "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+          "source": "New York Times",
+          "title_en": "Hezbollah rebuilt using arms from Assad’s regime in Syria"
         }
       ],
       "contentHashes": {
-        "ru": "b726c2fc270c15fae801bf3f0e4e89e2d4bc4a3c003a90c411d857121f38579b",
-        "en": "1051081c4ad5b13140f673bb6986bac0fb8898092bc54bd276b7d8569364fd00"
+        "ru": "437201fd073143320d6fe918a45e8810a4b2a06be69488258b30c6f429cab306",
+        "en": "9ce95b684d40361bdef1312e4ef3f60ac5f346a570ca8011b9df6166f395677a"
       }
     }
   }
