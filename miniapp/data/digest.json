@@ -1,35 +1,59 @@
 {
-  "generatedAt": "2026-12-29T18:02:42.475Z",
-  "date": "2026-12-29",
-  "slot": "evening",
-  "periodHours": 11.98068638888889,
+  "generatedAt": "2026-12-30T06:02:40.117Z",
+  "date": "2026-12-30",
+  "slot": "morning",
+  "periodHours": 11.98089,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 20 коротких новостей.",
-    "en": "The latest major world events in 20 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 14 коротких новостей.",
+    "en": "The latest major world events in 14 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "source": "The Guardian",
+      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+      "source": "New York Times",
       "title": {
-        "ru": "США вновь заявили, что удар по Кубе был нанесён для защиты страны",
-        "en": "US reiterates claim that Cuba strikes were meant to protect the homeland"
+        "ru": "На заседании ООН спорят о нападении США на Гавану",
+        "en": "Nations clash at UN over US attack on Havana"
       },
       "summary": {
-        "ru": "Посланник США в ООН заявил, что Куба представляла растущую военную угрозу; генсек ООН назвал применение силы нарушением международного права. Россия и Китай осудили удары, а Владимир Путин выразил солидарность с Кубой.",
-        "en": "The US envoy to the UN said Cuba posed a growing military threat; the UN chief called the use of force a violation of international law. Russia and China condemned the strikes, and Vladimir Putin expressed solidarity with Cuba."
+        "ru": "Посол США защищал удары по Гаване, осужденные на международном уровне, а представитель Кубы заявил, что его страна мирная. Президент Трамп принимает лидеров Латинской Америки на ужине в своем клубе во Флориде.",
+        "en": "The US ambassador defended the internationally condemned strikes on Havana, while Cuba’s representative said the country is peaceful. President Trump is hosting Latin American leaders for dinner at his Florida club."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Посланник США при ООН вновь заявил, что Куба представляла растущую военную угрозу, и охарактеризовал удары как меру защиты американской территории. Это утверждение прозвучало на заседании ООН после атаки на военно-морскую верфь в Гаване.\n\nГенеральный секретарь ООН назвал применение силы нарушением международного права. Россия и Китай осудили удары, а Владимир Путин выразил Кубе твёрдую солидарность.\n\nВ Гаване после атаки прошла демонстрация у посольства США; также сообщалось о протесте военных. Президент Кубы Мигель Диас-Канель выступил перед сторонниками правительства.",
-        "en": "The US envoy to the United Nations again said Cuba posed a growing military threat and described the strikes as intended to protect the US homeland. The claim was made at a UN meeting following an attack on a naval shipyard in Havana.\n\nThe UN secretary-general said the use of force violated international law. Russia and China condemned the strikes, while Vladimir Putin expressed firm solidarity with Cuba.\n\nA demonstration took place near the US embassy in Havana after the attack, and Cuban military personnel were also reported to have protested. President Miguel Díaz-Canel addressed pro-government supporters."
+        "ru": "На заседании ООН представитель США защищал удары по Гаване, которые подверглись международному осуждению. Представитель Кубы в ответ заявил, что его страна является мирной.\n\nСпор развернулся на фоне дипломатических контактов в регионе. Президент Дональд Трамп принимает лидеров стран Латинской Америки на ужине в своем клубе во Флориде.\n\nВ сообщениях также упоминаются переговоры госсекретаря Марко Рубио с кубинскими лидерами и критика США в ООН. Подробности этих контактов в предоставленных материалах не приводятся.",
+        "en": "At the United Nations, the US ambassador defended strikes on Havana that have drawn international condemnation. Cuba’s representative responded by saying the country is peaceful.\n\nThe dispute comes amid diplomatic activity in the region. President Donald Trump is hosting Latin American leaders for dinner at his club in Florida.\n\nRelated reports also refer to Secretary of State Marco Rubio holding talks with Cuban leaders and to criticism of the United States at the UN. The supplied material gives no further details about those contacts."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/SSHA-vnov-zayavili-chto-udar-po-Kube-byl-nanesyon-dlya-zashchity-strany-12-29",
-        "en": "https://telegra.ph/US-reiterates-claim-that-Cuba-strikes-were-meant-to-protect-the-homeland-12-29"
+        "ru": "https://telegra.ph/Na-zasedanii-OON-sporyat-o-napadenii-SSHA-na-Gavanu-12-30",
+        "en": "https://telegra.ph/Nations-clash-at-UN-over-US-attack-on-Havana-12-30"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Год войны в Судане: дроны, перемещение населения и голод",
+        "en": "Sudan’s year of war: drones, displacement and hunger"
+      },
+      "summary": {
+        "ru": "В 2026 году дроны стали причиной наибольшего числа подтвержденных смертей среди мирных жителей. Цены на продукты почти учетверились, а 33,7 млн человек нуждаются в помощи.",
+        "en": "In 2026, drones caused the most confirmed civilian deaths. Food costs nearly quadrupled, and 33.7 million people need aid."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "В Судане продолжается год войны, в котором заметную роль играют беспилотники, массовое перемещение людей и нехватка продовольствия. По имеющимся данным, в 2026 году именно атаки дронов стали причиной наибольшего числа подтвержденных смертей среди мирных жителей.\n\nГуманитарная ситуация остается тяжелой: цены на продукты почти учетверились. В помощи нуждаются 33,7 млн человек.\n\nЭти показатели отражают одновременно последствия боевых действий и растущую нагрузку на население, которому необходима поддержка.",
+        "en": "Sudan’s year of war has been marked by drones, large-scale displacement and hunger. In 2026, drone attacks accounted for the highest number of confirmed civilian deaths, according to the supplied figures.\n\nThe humanitarian situation remains severe: food prices have nearly quadrupled, and 33.7 million people need aid.\n\nTogether, the figures point to the toll of the fighting and the growing pressure on people in need of assistance."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/God-vojny-v-Sudane-drony-peremeshchenie-naseleniya-i-golod-12-30",
+        "en": "https://telegra.ph/Sudans-year-of-war-drones-displacement-and-hunger-12-30"
       }
     },
     {
@@ -40,224 +64,200 @@
         "en": "Palestinian death toll in Gaza passes 75,000"
       },
       "summary": {
-        "ru": "С 10 декабря, когда Гади Айзенкот стал премьер-министром Израиля, в результате авиаударов, обстрелов и стрельбы погибли около 85 человек. Последней жертвой стала 10-летняя девочка, убитая огнём на севере Газы, сообщили медики.",
-        "en": "About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot became Israel’s prime minister on December 10. The latest victim was a 10-year-old girl shot dead in northern Gaza, health officials said."
+        "ru": "С 2023 года в Газе погибли более 75 тысяч палестинцев; около 85 человек были убиты авиаударами, обстрелами и стрельбой с момента прихода к власти нового премьер-министра Израиля Гади Айзенкота 10 декабря. По словам представителей здравоохранения, последней жертвой стала 10-летняя девочка, убитая огнем на севере Газы.",
+        "en": "More than 75,000 Palestinians have been killed in Gaza since 2023; about 85 died in airstrikes, bombardments and shootings since Israel’s new prime minister, Gadi Eisenkot, took office on December 10. Health officials said the latest victim was a 10-year-old girl killed by gunfire in northern Gaza."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Число погибших палестинцев в Газе с 2023 года превысило 75 тысяч. По данным медиков, около 85 человек погибли в результате авиаударов, обстрелов и стрельбы с 10 декабря, когда Гади Айзенкот вступил в должность премьер-министра Израиля.\n\nПоследней из названных жертв стала 10-летняя девочка, убитая огнём на севере Газы. Информацию о её гибели сообщили представители здравоохранения во вторник.\n\nСообщения о новых жертвах поступают на фоне продолжающихся ударов и стрельбы в секторе.",
-        "en": "The number of Palestinians killed in Gaza since 2023 has passed 75,000. Health officials say about 85 people have died in airstrikes, bombardments and shootings since December 10, when Gadi Eisenkot became Israel’s prime minister.\n\nThe latest reported victim was a 10-year-old girl killed by gunfire in northern Gaza. Health officials reported her death on Tuesday.\n\nThe new casualties come amid continuing airstrikes and shootings in the territory."
+        "ru": "Число палестинцев, погибших в Газе с 2023 года, превысило 75 тысяч. Представители здравоохранения сообщили, что около 85 человек погибли в результате авиаударов, обстрелов и стрельбы после вступления Гади Айзенкота в должность премьер-министра Израиля 10 декабря.\n\nПо данным тех же представителей, последней жертвой стала 10-летняя девочка, погибшая от огнестрельного ранения на севере Газы.\n\nСообщения указывают, что число погибших продолжает расти и после смены главы израильского правительства.",
+        "en": "More than 75,000 Palestinians have been killed in Gaza since 2023. Health officials say about 85 people have died in airstrikes, bombardments and shootings since Gadi Eisenkot became Israel’s prime minister on December 10.\n\nThe officials identified the latest victim as a 10-year-old girl killed by gunfire in northern Gaza.\n\nThe reports indicate that deaths have continued since the change in Israel’s leadership."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/CHislo-pogibshih-palestincev-v-Gaze-prevysilo-75-tysyach-12-29",
-        "en": "https://telegra.ph/Palestinian-death-toll-in-Gaza-passes-75000-12-29"
+        "ru": "https://telegra.ph/CHislo-pogibshih-palestincev-v-Gaze-prevysilo-75-tysyach-12-30",
+        "en": "https://telegra.ph/Palestinian-death-toll-in-Gaza-passes-75000-12-30"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-      "source": "New York Times",
+      "link": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
       "title": {
-        "ru": "Хуситы заявили о десятках погибших при ударах Саудовской Аравии по порту в Йемене",
-        "en": "Houthis say Saudi strikes killed dozens in Yemen port city"
+        "ru": "Россия нанесла удар по Киеву перед новогодним перемирием",
+        "en": "Russia strikes Kyiv ahead of New Year ceasefire"
       },
       "summary": {
-        "ru": "Саудовская Аравия не прокомментировала заявления поддерживаемого Ираном движения. Правительство Йемена при поддержке Саудовской Аравии несколько месяцев назад начало операцию по возвращению города Моха под свой контроль.",
-        "en": "Saudi Arabia has not commented on claims by the Iran-backed militia. Yemen’s government, backed by Saudi Arabia, began an operation months ago to retake the city of Mokha from the Houthis."
+        "ru": "Россия нанесла удар по Киеву вскоре после полуночи, ранив трех человек за несколько часов до начала двухдневного перемирия при посредничестве США. В соседнем Борисполе погиб один человек.",
+        "en": "Russia struck Kyiv shortly after midnight, injuring three people hours before a US-brokered two-day truce was due to begin. One person was killed in neighboring Boryspil."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Поддерживаемое Ираном движение хуситов заявило, что саудовские удары в портовом городе Моха привели к гибели десятков людей. Саудовская Аравия не прокомментировала эти утверждения.\n\nПравительство Йемена, которое поддерживает Саудовская Аравия, несколько месяцев назад начало операцию по возвращению Мохи под свой контроль. Город находится в центре противостояния с хуситами.\n\nСведения о числе погибших пока представлены как заявление движения; независимого подтверждения в предоставленных материалах нет.",
-        "en": "The Iran-backed Houthi movement said Saudi strikes in the port city of Mokha killed dozens of people. Saudi Arabia has not commented on the claim.\n\nYemen’s government, backed by Saudi Arabia, began an operation months ago to retake Mokha from the Houthis. The city is part of the ongoing conflict between the sides.\n\nThe reported death toll remains an assertion by the movement; the supplied information contains no independent confirmation."
+        "ru": "Россия нанесла удар по Киеву вскоре после полуночи. Три человека получили ранения за несколько часов до того, как должно было начаться двухдневное перемирие при посредничестве США.\n\nВ соседнем Борисполе в результате удара погиб один человек.\n\nВ связанных сообщениях президент Украины Владимир Зеленский предупреждал о возможной крупной ракетной атаке России в новогоднюю ночь. Других подробностей о перемирии в предоставленных материалах нет.",
+        "en": "Russia struck Kyiv shortly after midnight, injuring three people. The attack came hours before a two-day truce brokered by the United States was due to begin.\n\nOne person was killed in neighboring Boryspil.\n\nRelated reporting says Ukrainian President Volodymyr Zelenskyy warned that Russia was planning a significant New Year’s Eve missile attack. The supplied material provides no further details about the truce."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Husity-zayavili-o-desyatkah-pogibshih-pri-udarah-Saudovskoj-Aravii-po-portu-v-Jemene-12-29",
-        "en": "https://telegra.ph/Houthis-say-Saudi-strikes-killed-dozens-in-Yemen-port-city-12-29"
+        "ru": "https://telegra.ph/Rossiya-nanesla-udar-po-Kievu-pered-novogodnim-peremiriem-12-30",
+        "en": "https://telegra.ph/Russia-strikes-Kyiv-ahead-of-New-Year-ceasefire-12-30"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Российские удары убили троих в Запорожье перед обменом пленными",
-        "en": "Russian strikes kill three in Zaporizhzhia ahead of prisoner swap"
-      },
-      "summary": {
-        "ru": "Киев и Москва планируют обменять по 700 пленных. Украина предупредила о возможной масштабной атаке до новогоднего перемирия.",
-        "en": "Kyiv and Moscow plan to exchange 700 prisoners each. Ukraine warned of a possible major attack before a New Year’s truce."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Российские удары по Запорожью привели к гибели трёх человек, сообщается в заголовке. Атака произошла на фоне подготовки обмена пленными между Киевом и Москвой.\n\nСтороны планируют обменять по 700 человек. Подробности о сроках и порядке обмена в предоставленных материалах не приводятся.\n\nУкраина также предупредила о возможности масштабной российской атаки до новогоднего перемирия.",
-        "en": "Russian strikes on Zaporizhzhia killed three people, according to the headline. The attack came as Kyiv and Moscow prepared a prisoner exchange.\n\nThe two sides plan to exchange 700 people each. The supplied information gives no further details about the timing or arrangements.\n\nUkraine has also warned of a possible large-scale Russian attack before a New Year’s truce."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Rossijskie-udary-ubili-troih-v-Zaporozhe-pered-obmenom-plennymi-12-29",
-        "en": "https://telegra.ph/Russian-strikes-kill-three-in-Zaporizhzhia-ahead-of-prisoner-swap-12-29"
-      }
-    },
-    {
-      "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-      "source": "NPR",
-      "title": {
-        "ru": "В Монголии возвели на высший духовный пост 11-летнего мальчика",
-        "en": "Mongolia enthrones 11-year-old boy as spiritual leader"
-      },
-      "summary": {
-        "ru": "Назначение вызвало критику со стороны Китая. Выбор лидеров тибетского буддизма — предмет политического спора между Китаем и Далай-ламой.",
-        "en": "The appointment drew criticism from China. The selection of Tibetan Buddhist leaders is a political dispute involving China and the Dalai Lama."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "В Монголии 11-летний мальчик занял высший буддийский престол страны и был провозглашён духовным лидером. Назначение вызвало критику со стороны Китая.\n\nВыбор руководителей тибетского буддизма давно стал предметом политического спора между Китаем и Далай-ламой. Поэтому назначение в Монголии рассматривается на фоне более широких разногласий о том, кто вправе определять буддийское преемство.\n\nПредоставленные сведения не уточняют содержание китайской критики или дальнейшие последствия назначения.",
-        "en": "An 11-year-old boy in Mongolia has taken the country’s highest Buddhist throne and been named its spiritual leader. The appointment drew criticism from China.\n\nThe selection of Tibetan Buddhist leaders is a longstanding political dispute involving China and the Dalai Lama. Mongolia’s appointment comes against the backdrop of wider disagreements over who has authority to determine Buddhist succession.\n\nThe supplied information does not specify the substance of China’s criticism or the appointment’s further consequences."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/V-Mongolii-vozveli-na-vysshij-duhovnyj-post-11-letnego-malchika-12-29",
-        "en": "https://telegra.ph/Mongolia-enthrones-11-year-old-boy-as-spiritual-leader-12-29"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Трамп отверг ограничения на ИИ-чипы и назвал Тайвань частью Китая",
-        "en": "Trump rejects AI chip curbs and calls Taiwan part of China"
-      },
-      "summary": {
-        "ru": "Китай пригрозил ответными мерами, а Тайвань выступил с возражениями. Новые американские правила по чипам должны вступить в силу 1 января.",
-        "en": "China has warned of retaliation, while Taiwan has pushed back. New US chip rules are due to take effect on January 1."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Дональд Трамп выступил против ограничений на экспорт чипов для искусственного интеллекта и заявил, что Тайвань является частью Китая. Эти высказывания вызвали возражения со стороны Тайваня.\n\nКитай пригрозил ответными мерами. Между тем новые американские правила в отношении чипов должны вступить в силу 1 января.\n\nПредоставленные сведения не раскрывают подробностей предложенных ограничений или возможных ответных шагов.",
-        "en": "Donald Trump rejected restrictions on exports of artificial-intelligence chips and said Taiwan was part of China. Taiwan pushed back against the remarks.\n\nChina warned that it could retaliate. New US rules on chips are due to take effect on January 1.\n\nThe supplied information does not detail the proposed restrictions or any potential retaliatory measures."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-otverg-ogranicheniya-na-II-chipy-i-nazval-Tajvan-chastyu-Kitaya-12-29",
-        "en": "https://telegra.ph/Trump-rejects-AI-chip-curbs-and-calls-Taiwan-part-of-China-12-29"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Маск, Альтман и Цукерберг выступят в Конгрессе по вопросам безопасности ИИ",
-        "en": "Musk, Altman and Zuckerberg to testify in Congress on AI safety"
-      },
-      "summary": {
-        "ru": "В феврале законодатели планируют опросить руководителей технологических компаний на первых крупных слушаниях в Палате представителей под контролем демократов. Тревога по поводу их технологий растёт.",
-        "en": "Lawmakers plan to question technology executives in February at the first major hearing before the Democratic-led House. Concerns about their technology are mounting."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      },
-      "longBody": {
-        "ru": "В феврале законодатели планируют заслушать руководителей технологических компаний по вопросам безопасности искусственного интеллекта. Среди приглашённых — Илон Маск, Сэм Альтман и Марк Цукерберг.\n\nЭто должны стать первые крупные слушания по теме в Палате представителей, находящейся под контролем демократов. Законодатели намерены задать руководителям вопросы о технологиях их компаний.\n\nПланируемое обсуждение проходит на фоне растущей обеспокоенности влиянием и безопасностью этих технологий.",
-        "en": "Lawmakers plan to question technology executives about artificial-intelligence safety in February. Those expected to testify include Elon Musk, Sam Altman and Mark Zuckerberg.\n\nThe session is set to be the first major hearing on the issue before the Democratic-led House of Representatives. Lawmakers intend to question the executives about their companies’ technologies.\n\nThe planned hearing comes amid mounting concern about the impact and safety of these systems."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Mask-Altman-i-Cukerberg-vystupyat-v-Kongresse-po-voprosam-bezopasnosti-II-12-29",
-        "en": "https://telegra.ph/Musk-Altman-and-Zuckerberg-to-testify-in-Congress-on-AI-safety-12-29"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Google сообщила о краже кода двух моделей ИИ Gemini",
-        "en": "Google says attacker stole code from two Gemini AI models"
-      },
-      "summary": {
-        "ru": "Компания заявила, что посторонний похитил проприетарный код. Это первый случай, когда крупный разработчик ИИ подтвердил такую кражу.",
-        "en": "The company said an outsider stole proprietary code. It was the first time a major AI developer confirmed such a theft."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      },
-      "longBody": {
-        "ru": "Google заявила, что посторонний злоумышленник похитил проприетарный код двух моделей искусственного интеллекта Gemini. Компания подтвердила факт кражи.\n\nЭто первый известный случай, когда крупный разработчик ИИ сообщил о похищении своего закрытого кода внешним лицом.\n\nПредоставленные сведения не уточняют, как произошла кража и какие последствия она может иметь.",
-        "en": "Google said an outside attacker stole proprietary code from two of its Gemini artificial-intelligence models. The company confirmed that the theft had occurred.\n\nIt is the first known case in which a major AI developer has said that an outsider stole its proprietary code.\n\nThe supplied information does not explain how the theft happened or what consequences it may have."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Google-soobshchila-o-krazhe-koda-dvuh-modelej-II-Gemini-12-29",
-        "en": "https://telegra.ph/Google-says-attacker-stole-code-from-two-Gemini-AI-models-12-29"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
       "source": "The Guardian",
       "title": {
-        "ru": "Новый ИИ выявляет воспаление сердца за годы до возможного инфаркта",
-        "en": "New AI tool detects heart inflammation years before a possible heart attack"
+        "ru": "Судья считает, что публикации Трампа в Truth Social могут нарушать Конституцию",
+        "en": "Trump’s Truth Social posts may violate Constitution, judge says"
       },
       "summary": {
-        "ru": "Учёные разработали инструмент для выявления скрытого воспаления сердца на обычных КТ-сканах с низкой дозой излучения, используемых для оценки кальция. Такое воспаление может повреждать сердце и нарушать кровоток, но часто остаётся незамеченным.",
-        "en": "Scientists developed a tool to detect hidden heart inflammation on routine low-radiation CT scans used to measure calcium. The inflammation can damage the heart and disrupt blood flow, but often goes undetected."
+        "ru": "Федеральный судья заявил, что Дональд Трамп, вероятно, нарушает Конституцию, позволяя компаниям с Уолл-стрит платить 100 тысяч долларов в месяц за ранний доступ к влияющим на рынок публикациям в Truth Social. В письменном решении судья сослался на постановление апелляционного суда о рисках монополизации распространения общественной информации государством.",
+        "en": "A federal judge said Donald Trump is likely violating the Constitution by allowing Wall Street firms to pay $100,000 a month for early access to market-moving Truth Social posts. The written ruling cited an appeals court decision on the dangers of government monopolizing the dissemination of public information."
       },
       "category": {
-        "ru": "Здоровье",
-        "en": "Health"
+        "ru": "Право",
+        "en": "Law"
       },
       "longBody": {
-        "ru": "Учёные разработали инструмент на основе искусственного интеллекта, который выявляет скрытое воспаление сердца на обычных КТ-сканах с низкой дозой излучения. Такие исследования уже применяются для оценки уровня кальция.\n\nВоспаление может повреждать сердце, делать стенки сосудов менее устойчивыми, повышать жёсткость сердечной мышцы и нарушать кровоток. При этом оно часто остаётся незамеченным.\n\nПо сообщению о разработке, инструмент способен обнаруживать признаки воспаления за годы до возможного сердечного приступа. Данные о его внедрении или результатах широкого применения не приводятся.",
-        "en": "Scientists have developed an artificial-intelligence tool that detects hidden heart inflammation on routine, low-radiation CT scans. These scans are already used to assess calcium levels.\n\nInflammation can damage the heart, destabilise blood-vessel walls, stiffen the cardiac muscle and disrupt blood flow. It often goes undetected.\n\nThe report says the tool can identify signs of inflammation years before a possible heart attack. It provides no information about deployment or results from widespread use."
+        "ru": "Федеральный судья заявил, что Дональд Трамп, вероятно, нарушает Конституцию, позволяя компаниям с Уолл-стрит платить 100 тысяч долларов в месяц за ранний доступ к публикациям в Truth Social, способным влиять на рынки.\n\nВ письменном решении судья Дж. Пол Откен сослался на постановление федерального апелляционного суда, принятое 40 лет назад. В нем говорилось об опасности предоставления государству монополии на распространение общественной информации.\n\nРешение касается доступа финансовых компаний к сообщениям раньше, чем их получает широкая публика.",
+        "en": "A federal judge said Donald Trump is likely violating the Constitution by allowing Wall Street firms to pay $100,000 a month for early access to market-moving posts on Truth Social.\n\nIn a written ruling, Judge J. Paul Oetken cited a federal appeals court decision from 40 years ago. That decision warned of the dangers of allowing the government to monopolize the dissemination of public information.\n\nThe ruling concerns financial firms receiving the posts before they become available to the general public."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Novyj-II-vyyavlyaet-vospalenie-serdca-za-gody-do-vozmozhnogo-infarkta-12-29",
-        "en": "https://telegra.ph/New-AI-tool-detects-heart-inflammation-years-before-a-possible-heart-attack-12-29"
+        "ru": "https://telegra.ph/Sudya-schitaet-chto-publikacii-Trampa-v-Truth-Social-mogut-narushat-Konstituciyu-12-30",
+        "en": "https://telegra.ph/Trumps-Truth-Social-posts-may-violate-Constitution-judge-says-12-30"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "КНДР похитила рекордные 7 млрд долларов в криптовалюте в 2026 году",
+        "en": "North Korea stole record $7bn in crypto in 2026, Seoul says"
+      },
+      "summary": {
+        "ru": "По данным южнокорейской разведки, рекордная сумма включает октябрьское ограбление Binance. Агентство предупреждает о кибератаках с применением ИИ в следующем году.",
+        "en": "South Korea’s spy agency says the record haul includes October’s Binance heist. It warns of AI-driven attacks next year."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Южнокорейская разведка заявила, что в 2026 году Северная Корея похитила рекордные 7 млрд долларов в криптовалюте. По данным агентства, в эту сумму входит октябрьское ограбление Binance.\n\nРазведывательное ведомство также предупредило о возможном применении искусственного интеллекта в кибератаках в следующем году.\n\nВ предоставленных материалах не приводятся дополнительные подробности о предполагаемых операциях или методах атак.",
+        "en": "South Korea’s intelligence agency says North Korea stole a record $7 billion in cryptocurrency in 2026. The agency’s figure includes the October heist involving Binance.\n\nIt also warned that cyberattacks using artificial intelligence could emerge next year.\n\nThe supplied material gives no further details about the alleged operations or the methods involved."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/KNDR-pohitila-rekordnye-7-mlrd-dollarov-v-kriptovalyute-v-2026-godu-12-30",
+        "en": "https://telegra.ph/North-Korea-stole-record-7bn-in-crypto-in-2026-Seoul-says-12-30"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Китай близок к завершению строительства военной взлетной полосы в Южно-Китайском море",
+        "en": "China nears completion of military runway in South China Sea"
+      },
+      "summary": {
+        "ru": "Китай планирует завершить в 2027 году строительство взлетной полосы на острове Антилоп-Риф у спорной территории Южно-Китайского моря, менее чем в 200 милях от побережья Вьетнама. По мнению аналитиков, база укрепит позиции Пекина в стратегически важном регионе и позволит оказывать давление на Вьетнам.",
+        "en": "China is on track to complete a runway in 2027 on Antelope Reef in the disputed South China Sea, less than 200 miles from Vietnam’s coast. Analysts say the base would strengthen Beijing’s presence in the strategic region and enable it to pressure Vietnam."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Китай, по имеющимся данным, рассчитывает завершить в 2027 году строительство взлетной полосы на рифе Антилоп в спорной части Южно-Китайского моря. Объект расположен менее чем в 200 милях от побережья Вьетнама; спутниковые снимки показывают продолжающееся строительство базы.\n\nАналитики считают, что база укрепит присутствие Пекина в стратегически важном регионе и может дать ему возможность оказывать давление на Вьетнам.\n\nПроект развивается в районе, где уже расположены военные базы и форпосты. В сообщениях также отмечается стратегическое значение этого морского пути.",
+        "en": "China is on track to complete a runway on Antelope Reef in 2027, in the disputed South China Sea. The site is less than 200 miles from Vietnam’s coast, and satellite images show construction continuing at the base.\n\nAnalysts say the facility would strengthen Beijing’s presence in the strategic region and could give it a means to pressure Vietnam.\n\nThe project is taking shape in an area that already contains military bases and outposts. Reports also emphasize the strategic importance of the waterway."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Kitaj-blizok-k-zaversheniyu-stroitelstva-voennoj-vzletnoj-polosy-v-YUzhno-Kitajskom-more-12-30",
+        "en": "https://telegra.ph/China-nears-completion-of-military-runway-in-South-China-Sea-12-30"
+      }
+    },
+    {
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
+      "title": {
+        "ru": "Google заявила о краже передового кода ИИ во время рождественской кибератаки",
+        "en": "Google says cutting-edge AI code stolen in Christmas hack"
+      },
+      "summary": {
+        "ru": "Google сообщила, что во время рождественской кибератаки был похищен передовой код ИИ. Инцидент стал частью волны кибератак, связанных с развитием новых продвинутых систем ИИ.",
+        "en": "Google said cutting-edge AI code was stolen in a Christmas cyberattack. The breach adds to a wave of attacks linked to the rise of advanced AI systems."
+      },
+      "category": {
+        "ru": "Технологии",
+        "en": "Technology"
+      },
+      "longBody": {
+        "ru": "Google сообщила, что во время кибератаки на Рождество был похищен передовой код, связанный с искусственным интеллектом. Компания не предоставила в исходных материалах дополнительных подробностей о масштабе утечки.\n\nИнцидент происходит на фоне волны кибератак, которую связывают с развитием новых продвинутых систем ИИ.\n\nПредоставленная информация не уточняет, кто стоял за атакой и какие именно системы или данные были затронуты помимо кода.",
+        "en": "Google said cutting-edge artificial intelligence code was stolen in a cyberattack over Christmas. The supplied material gives no further details about the scale of the breach.\n\nThe incident comes amid a wave of cyberattacks linked to the development of advanced AI systems.\n\nThe information provided does not identify who was behind the attack or specify which systems or data, beyond the code, were affected."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Google-zayavila-o-krazhe-peredovogo-koda-II-vo-vremya-rozhdestvenskoj-kiberataki-12-30",
+        "en": "https://telegra.ph/Google-says-cutting-edge-AI-code-stolen-in-Christmas-hack-12-30-13"
       }
     },
     {
       "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Трое погибли из-за штормов на северо-востоке США; на западном побережье ждут непогоду",
-        "en": "Three dead after storms in US Northeast as West Coast braces for severe weather"
+        "ru": "Штормы на северо-востоке США унесли четыре жизни; на Западе ждут непогоду",
+        "en": "Storms kill four in US Northeast as West Coast braces for severe weather"
       },
       "summary": {
-        "ru": "После сильных штормов на прошлой неделе в некоторых районах востока США сохраняются отключения электричества и затопленные дороги. На западном побережье ожидается новая непогода.",
-        "en": "After severe storms last week, parts of the eastern US are still dealing with power outages and flooded roads. More severe weather is expected on the West Coast."
+        "ru": "После сильных штормов на прошлой неделе на востоке США сохраняются отключения электричества и затопленные дороги. На западном побережье готовятся к новой суровой непогоде.",
+        "en": "After severe storms last week, parts of the eastern US are dealing with power outages and flooded roads. The West Coast is bracing for more severe weather."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "После сильных штормов на прошлой неделе в некоторых районах востока США сохраняются перебои с электричеством и затопленные дороги. В результате штормов погибли три человека.\n\nТем временем на западном побережье ожидается новая непогода. Предупреждение прозвучало после того, как восточные штаты уже столкнулись с последствиями сильных штормов.\n\nПредоставленные сведения не уточняют, какие именно районы пострадали сильнее всего и когда ожидается ухудшение погоды на западе.",
-        "en": "Parts of the eastern United States are still dealing with power outages and flooded roads after severe storms last week. Three people died in the storms.\n\nMeanwhile, more severe weather is expected on the West Coast. The warning comes as eastern states continue to cope with the effects of the earlier storms.\n\nThe supplied information does not specify which areas were hit hardest or when conditions are expected to worsen in the West."
+        "ru": "После сильных штормов на прошлой неделе в некоторых районах востока США сохраняются перебои с электричеством и затопленные дороги. Последствия непогоды продолжают осложнять ситуацию для жителей региона.\n\nТем временем западное побережье готовится к новой волне суровой погоды.\n\nВ связанных сообщениях говорится о смертельном шторме на восточном побережье и угрозе мощных штормов на западе. В предоставленных материалах указано, что в результате штормов погибли четыре человека.",
+        "en": "Parts of the eastern United States are still dealing with power outages and flooded roads after severe storms last week. The aftermath continues to disrupt conditions for residents in the region.\n\nMeanwhile, the West Coast is preparing for another spell of severe weather.\n\nRelated reporting describes a deadly storm on the East Coast and the threat of powerful storms in the West. The supplied material says four people died in the storms."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Troe-pogibli-iz-za-shtormov-na-severo-vostoke-SSHA-na-zapadnom-poberezhe-zhdut-nepogodu-12-29",
-        "en": "https://telegra.ph/Three-dead-after-storms-in-US-Northeast-as-West-Coast-braces-for-severe-weather-12-29"
+        "ru": "https://telegra.ph/SHtormy-na-severo-vostoke-SSHA-unesli-chetyre-zhizni-na-Zapade-zhdut-nepogodu-12-30",
+        "en": "https://telegra.ph/Storms-kill-four-in-US-Northeast-as-West-Coast-braces-for-severe-weather-12-30"
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Лесной пожар на Большом острове Гавайев угрожает домам и вынуждает жителей эвакуироваться",
-        "en": "Brush Fire on Hawaii’s Big Island Threatens Homes and Forces Evacuations"
+        "ru": "В этом году более 5 700 человек погибли, пытаясь добраться до Испании",
+        "en": "More than 5,700 died trying to reach Spain this year, aid group says"
       },
       "summary": {
-        "ru": "За ночь пожар разросся более чем до 400 акров, а пламя приблизилось на несколько сотен футов к жилым домам. Во вторник власти объявили обязательную эвакуацию десятков домов.",
-        "en": "The fire grew to more than 400 acres overnight, with flames coming within several hundred feet of homes. Authorities ordered dozens of homes evacuated on Tuesday."
+        "ru": "По данным гуманитарной организации, в этом году более 5 700 человек погибли, пытаясь добраться до Испании. Атлантический маршрут давно считается одним из самых смертоносных миграционных коридоров в мире.",
+        "en": "An aid group says more than 5,700 people died trying to reach Spain this year. The Atlantic crossing has long been one of the world’s deadliest migration routes."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      },
+      "longBody": {
+        "ru": "По данным гуманитарной организации, в этом году более 5 700 человек погибли, пытаясь добраться до Испании. Речь идет о людях, которые отправились в опасное путешествие через Атлантику.\n\nЭтот маршрут давно считается одним из самых смертоносных миграционных коридоров в мире.\n\nПредоставленные материалы не уточняют, где именно произошли гибели и каким образом организация подсчитала число жертв.",
+        "en": "An aid group says more than 5,700 people died this year while trying to reach Spain. They were undertaking a dangerous journey across the Atlantic.\n\nThe route has long been regarded as one of the world’s deadliest migration corridors.\n\nThe supplied material does not specify where the deaths occurred or how the organization calculated the toll."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/V-ehtom-godu-bolee-5-700-chelovek-pogibli-pytayas-dobratsya-do-Ispanii-12-30",
+        "en": "https://telegra.ph/More-than-5700-died-trying-to-reach-Spain-this-year-aid-group-says-12-30"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "В центральной Нигерии в аварии грузовика погибли не менее 41 человека",
+        "en": "At Least 41 Killed in Truck Crash in Central Nigeria"
+      },
+      "summary": {
+        "ru": "Не менее 41 человека погибли после того, как грузовик с домашним скотом, товарами и более чем 100 людьми потерпел крушение.",
+        "en": "At least 41 people were killed after a truck carrying livestock, goods and more than 100 people crashed."
       },
       "category": {
         "ru": "Катастрофа",
@@ -265,47 +265,15 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Администрация Трампа просит Верховный суд разрешить реформу программы помощи бездомным на $4 млрд",
-        "en": "Trump Administration Asks Supreme Court to Allow Overhaul of $4bn Homelessness Program"
-      },
-      "summary": {
-        "ru": "Администрация Трампа просит Верховный суд разрешить перераспределить около $1,3 млрд в рамках программы Continuum of Care стоимостью более $4 млрд. Нижестоящий суд ранее отклонил эту инициативу Министерства жилищного строительства и городского развития.",
-        "en": "The Trump administration is asking the Supreme Court to allow it to reallocate about $1.3bn within the more than $4bn Continuum of Care program. A lower court had rejected the Department of Housing and Urban Development’s effort."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Финляндия усиливает противовоздушную оборону после перехвата российской ракеты",
-        "en": "Finland Boosts Air Defences After Intercepting Russian Missile"
-      },
-      "summary": {
-        "ru": "Финляндия, член НАТО, закупает радар для обнаружения передовых беспилотников за $85 млн после перехвата российской ракеты.",
-        "en": "Finland, a NATO member, is buying an advanced drone-detection radar for $85m after intercepting a Russian missile."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html",
+      "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
       "source": "New York Times",
       "title": {
-        "ru": "Кибератака на издателя журнала Nature затруднила научные исследования",
-        "en": "Cyberattack on Publisher of Nature Stymies Scientific Research"
+        "ru": "Маск, Альтман, Цукерберг и другие выступят в Конгрессе по вопросам безопасности ИИ",
+        "en": "Musk, Altman, Zuckerberg and Others to Testify in Congress on AI Safety"
       },
       "summary": {
-        "ru": "Сайты академического издательства не работают после киберинцидента 24 декабря.",
-        "en": "The academic publisher’s websites are down following a cybersecurity incident on December 24."
+        "ru": "В феврале законодатели намерены заслушать руководителей технологических компаний на первых крупных слушаниях в Палате представителей под руководством демократов на фоне растущей тревоги из-за их технологий.",
+        "en": "In February, lawmakers plan to question tech executives at the first major hearing before the new Democratic-led House, amid growing anxiety about their technology."
       },
       "category": {
         "ru": "Технологии",
@@ -313,99 +281,35 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Poundstretcher уведомила о намерении назначить внешних управляющих; под угрозой 3 000 рабочих мест",
-        "en": "Poundstretcher Files Notice of Intent to Appoint Administrators, Putting 3,000 Jobs at Risk"
+        "ru": "Астронавты завершили выход в открытый космос для ремонта системы охлаждения МКС",
+        "en": "Astronauts Complete Spacewalk to Repair ISS Cooling System"
       },
       "summary": {
-        "ru": "Британская сеть магазинов Poundstretcher подала уведомление о намерении назначить внешних управляющих после того, как не смогла найти покупателя. Под угрозой около 3 000 рабочих мест; компания принадлежит американской Fortress.",
-        "en": "UK retailer Poundstretcher filed a notice of intent to appoint administrators after failing to find a buyer. About 3,000 jobs are at risk; the company is owned by US firm Fortress."
+        "ru": "Астронавты NASA и CSA Аннил Менон и Джошуа Катрик завершили шестичасовой выход в открытый космос, чтобы отремонтировать неисправный насос охлаждения.",
+        "en": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump."
       },
       "category": {
-        "ru": "Экономика",
-        "en": "Economy"
+        "ru": "Наука",
+        "en": "Science"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+      "source": "The Guardian",
       "title": {
-        "ru": "При стрельбе в сикхском храме в Калифорнии погиб один человек, пятеро ранены",
-        "en": "One Dead and Five Injured in Shooting at California Sikh Temple"
+        "ru": "Население Великобритании может впервые более чем за 40 лет сократиться в 2027 году",
+        "en": "UK Population Could Shrink in 2027 for First Time in More Than 40 Years"
       },
       "summary": {
-        "ru": "Полиция сообщила, что воскресная стрельба, по всей видимости, была единичным инцидентом. Пока нет признаков того, что сикхскую общину намеренно выбрали целью.",
-        "en": "Police said Sunday’s shooting appeared to be an isolated incident. There is currently no indication that the Sikh community was intentionally targeted."
+        "ru": "По прогнозу PwC, к июню 2027 года население Великобритании вырастет всего на 47 000 человек — это самый низкий годовой прирост в этом столетии. В 2027 году число жителей в возрасте 65 лет и старше может впервые превысить число людей младше 18 лет.",
+        "en": "PwC projects that the UK population will grow by just 47,000 in the year to June 2027, the smallest annual increase this century. In 2027, people aged 65 and over could outnumber those under 18 for the first time."
       },
       "category": {
         "ru": "Общество",
         "en": "Society"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Соперничающие лидеры борются за влияние на фоне срыва переговоров о единстве Ливии",
-        "en": "Rival Leaders Manoeuvre for Power as Libya Unity Talks Falter"
-      },
-      "summary": {
-        "ru": "По словам аналитиков, премьер-министр Дбейба и восточный военный руководитель Саддам Хафтар предпринимают шаги для укрепления собственной власти.",
-        "en": "Analysts say Prime Minister Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Чили обязала Anglo American убрать остатки загрязнения на руднике Лос-Бронсес",
-        "en": "Chile Orders Anglo American to Clear Spill Residue at Los Bronces Mine"
-      },
-      "summary": {
-        "ru": "Экологический регулятор Чили обязал Anglo American убрать остатки загрязнения на руднике Лос-Бронсес. Он также подтвердил приостановку работ на объекте до 15 января.",
-        "en": "Chile’s environmental regulator ordered Anglo American to clear spill residue at the Los Bronces mine. It also reaffirmed the suspension of operations at the site until January 15."
-      },
-      "category": {
-        "ru": "Климат",
-        "en": "Climate"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Скандал с «секс-контрактами» потряс Колумбию и Густаво Петро",
-        "en": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro"
-      },
-      "summary": {
-        "ru": "Петро отверг обвинения в обмене государственных должностей на секс. Обвинения прозвучали на фоне того, как новое консервативное правительство преследует оппозиционных деятелей и критически настроенных журналистов.",
-        "en": "Petro denied exchanging government jobs for sex. The accusations come as a new conservative government targets opposition figures and critical journalists."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "В индийской части Кашмира лавина унесла жизни четырёх военнослужащих",
-        "en": "Avalanche Kills Four Soldiers in Indian-Administered Kashmir"
-      },
-      "summary": {
-        "ru": "По данным индийской армии, военнослужащие погибли в понедельник при исполнении служебных обязанностей в округе Купвара.",
-        "en": "India’s army said the soldiers were killed while on operational duty in Kupwara district on Monday."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
       }
     }
   ]
