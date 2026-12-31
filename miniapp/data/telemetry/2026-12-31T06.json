@@ -1,0 +1,952 @@
+{
+  "model": "gpt-6-luna",
+  "periodHours": 7.228405277777778,
+  "poolSize": 61,
+  "candidateCount": 61,
+  "maxStories": 28,
+  "telegramTopN": 10,
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Germany 2027: A fateful year for Chancellor Merz?",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 2,
+      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html"
+    },
+    {
+      "index": 3,
+      "title": "The Lives They Lived",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html"
+    },
+    {
+      "index": 4,
+      "title": "India news: Severe cold wave disrupt northern India's New Year plans",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/india-news-severe-cold-wave-disrupt-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 5,
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+    },
+    {
+      "index": 6,
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 7,
+      "title": "Brazilian footballer Diogenes dies in speedboat accident",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss"
+    },
+    {
+      "index": 8,
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    },
+    {
+      "index": 9,
+      "title": "Hezbollah supporters block Beirut roads with burning tyres",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/31/hezbollah-supporters-block-beirut-roads-with-burning-tyres"
+    },
+    {
+      "index": 10,
+      "title": "Inside the US exit from UNESCO and the $757m left unpaid",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss"
+    },
+    {
+      "index": 11,
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+    },
+    {
+      "index": 12,
+      "title": "Cuban Officials Say They Are Digging In for a Fight",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html"
+    },
+    {
+      "index": 13,
+      "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html"
+    },
+    {
+      "index": 14,
+      "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html"
+    },
+    {
+      "index": 15,
+      "title": "Chinese engines are powering new wave of Russian drones, experts say",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine"
+    },
+    {
+      "index": 16,
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+    },
+    {
+      "index": 17,
+      "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline"
+    },
+    {
+      "index": 18,
+      "title": "Antonio Guterres bids farewell as the UN Secretary-General",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss"
+    },
+    {
+      "index": 19,
+      "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html"
+    },
+    {
+      "index": 20,
+      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    },
+    {
+      "index": 21,
+      "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss"
+    },
+    {
+      "index": 22,
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 23,
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb"
+    },
+    {
+      "index": 24,
+      "title": "'Wallace & Gromit' creator Nick Park knighted by King Charles",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/wallace-gromit-creator-nick-park-knighted-by-king-charles/a-80323555?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 25,
+      "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
+    },
+    {
+      "index": 26,
+      "title": "Israeli president condemns racist attacks against Arab minority",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss"
+    },
+    {
+      "index": 27,
+      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"
+    },
+    {
+      "index": 28,
+      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html"
+    },
+    {
+      "index": 29,
+      "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss"
+    },
+    {
+      "index": 30,
+      "title": "Trump reportedly mulling new attacks on Iran",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    },
+    {
+      "index": 31,
+      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss"
+    },
+    {
+      "index": 32,
+      "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss"
+    },
+    {
+      "index": 33,
+      "title": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
+    },
+    {
+      "index": 34,
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 35,
+      "title": "Who’s in Charge in Cuba",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html"
+    },
+    {
+      "index": 36,
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 37,
+      "title": "Hyundai and Kia to Pay $80 Million Settlement Over Fire-Prone Engines",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html"
+    },
+    {
+      "index": 38,
+      "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 39,
+      "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss"
+    },
+    {
+      "index": 40,
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 41,
+      "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch"
+    },
+    {
+      "index": 42,
+      "title": "Judge rejects Google, Meta and TikTok bid to block California youth social media law",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok"
+    },
+    {
+      "index": 43,
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+    },
+    {
+      "index": 44,
+      "title": "Drone attack kills Al Jazeera cameraman Eltayib Hassan in Sudan",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss"
+    },
+    {
+      "index": 45,
+      "title": "California hit with record breaking storm, impacting millions",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss"
+    },
+    {
+      "index": 46,
+      "title": "Judge Rejects Move by Google, Meta and TikTok to Block California Restrictions",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+    },
+    {
+      "index": 47,
+      "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm"
+    },
+    {
+      "index": 48,
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 49,
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 50,
+      "title": "Why does Gadarif matter in Sudan’s war?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss"
+    },
+    {
+      "index": 51,
+      "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday"
+    },
+    {
+      "index": 52,
+      "title": "Hong Kong lights up skies with its largest-ever drone show",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss"
+    },
+    {
+      "index": 53,
+      "title": "Iran war live: Trump weighs new strikes; more Hormuz tankers ablaze",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss"
+    },
+    {
+      "index": 54,
+      "title": "UK study finds Black and Asian women much less likely to have successful IVF",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study"
+    },
+    {
+      "index": 55,
+      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
+    },
+    {
+      "index": 56,
+      "title": "Trump Considers Blocking Somalis From Sending Money Home",
+      "source": "New York Times",
+      "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html"
+    },
+    {
+      "index": 57,
+      "title": "India sets up commission to redraw country's electoral map",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf"
+    },
+    {
+      "index": 58,
+      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+      "source": "The Guardian",
+      "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+    },
+    {
+      "index": 59,
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "source": "BBC",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "index": 60,
+      "title": "Leverkusen building collapse: crews clear debris after eight killed",
+      "source": "Euronews",
+      "link": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed"
+    },
+    {
+      "index": 61,
+      "title": "'Germany sticks together,' says Merz in New Year's address",
+      "source": "Deutsche Welle",
+      "link": "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf"
+    }
+  ],
+  "clusters": [
+    {
+      "representativeIndex": 11,
+      "memberIndices": [
+        11,
+        30,
+        53
+      ],
+      "score": 98,
+      "category": "conflict",
+      "rationale": "Escalating Iran conflict threatens regional stability and vital Strait of Hormuz shipping."
+    },
+    {
+      "representativeIndex": 58,
+      "memberIndices": [
+        58,
+        33
+      ],
+      "score": 96,
+      "category": "conflict",
+      "rationale": "Russian strikes and fragile ceasefires shape the continuing war in Ukraine."
+    },
+    {
+      "representativeIndex": 20,
+      "memberIndices": [
+        20,
+        12,
+        35,
+        39
+      ],
+      "score": 94,
+      "category": "politics",
+      "rationale": "US-Cuba confrontation and reported strikes raise risks of regime change and repression."
+    },
+    {
+      "representativeIndex": 6,
+      "memberIndices": [
+        6,
+        8
+      ],
+      "score": 82,
+      "category": "economy",
+      "rationale": "Long-term US ban on Chinese vehicles marks a major trade and security escalation."
+    },
+    {
+      "representativeIndex": 16,
+      "memberIndices": [
+        16
+      ],
+      "score": 79,
+      "category": "society",
+      "rationale": "Mass expulsion threatens tens of thousands with displacement and statelessness in Niger."
+    },
+    {
+      "representativeIndex": 29,
+      "memberIndices": [
+        29
+      ],
+      "score": 77,
+      "category": "conflict",
+      "rationale": "Deadly violence in Papua underscores a longstanding conflict and urgent calls for talks."
+    },
+    {
+      "representativeIndex": 45,
+      "memberIndices": [
+        45,
+        34,
+        47
+      ],
+      "score": 75,
+      "category": "disaster",
+      "rationale": "Powerful California storm threatens millions with blizzards, flooding and dangerous winds."
+    },
+    {
+      "representativeIndex": 42,
+      "memberIndices": [
+        42,
+        46
+      ],
+      "score": 73,
+      "category": "law",
+      "rationale": "Ruling clears California restrictions on youth social media use to take effect."
+    },
+    {
+      "representativeIndex": 22,
+      "memberIndices": [
+        22,
+        44
+      ],
+      "score": 70,
+      "category": "conflict",
+      "rationale": "Drone strike killing a journalist highlights dangers facing media workers in Sudan’s war."
+    },
+    {
+      "representativeIndex": 40,
+      "memberIndices": [
+        40
+      ],
+      "score": 68,
+      "category": "conflict",
+      "rationale": "Reported mass beheadings signal continued militant violence against civilians in Mozambique."
+    },
+    {
+      "representativeIndex": 57,
+      "memberIndices": [
+        57
+      ],
+      "score": 67,
+      "category": "politics",
+      "rationale": "India’s electoral redistricting could reshape parliamentary representation and intensify partisan disputes."
+    },
+    {
+      "representativeIndex": 25,
+      "memberIndices": [
+        25
+      ],
+      "score": 65,
+      "category": "economy",
+      "rationale": "Fed officials’ inflation concerns could influence interest rates and global financial conditions."
+    },
+    {
+      "representativeIndex": 51,
+      "memberIndices": [
+        51
+      ],
+      "score": 63,
+      "category": "law",
+      "rationale": "Major UK employment-law change expands unfair-dismissal protections to millions of workers."
+    },
+    {
+      "representativeIndex": 5,
+      "memberIndices": [
+        5,
+        36
+      ],
+      "score": 61,
+      "category": "technology",
+      "rationale": "Cyberattacks caused major retailer losses and disrupted services, underscoring business vulnerabilities."
+    },
+    {
+      "representativeIndex": 14,
+      "memberIndices": [
+        14
+      ],
+      "score": 59,
+      "category": "climate",
+      "rationale": "Climate-driven heat and drought are increasing wildfire risks in carbon-rich Scottish peatlands."
+    },
+    {
+      "representativeIndex": 2,
+      "memberIndices": [
+        2
+      ],
+      "score": 57,
+      "category": "economy",
+      "rationale": "Proposed aircraft tariffs could disrupt airline operations and raise costs for travelers."
+    },
+    {
+      "representativeIndex": 31,
+      "memberIndices": [
+        31
+      ],
+      "score": 55,
+      "category": "law",
+      "rationale": "Brazil’s court rejects a bid to reduce Bolsonaro’s lengthy prison sentence."
+    },
+    {
+      "representativeIndex": 43,
+      "memberIndices": [
+        43
+      ],
+      "score": 54,
+      "category": "conflict",
+      "rationale": "Israeli strike in Lebanon risks widening cross-border tensions involving Hezbollah."
+    },
+    {
+      "representativeIndex": 4,
+      "memberIndices": [
+        4
+      ],
+      "score": 53,
+      "category": "disaster",
+      "rationale": "Severe cold, avalanches and icy roads have caused casualties across northern India."
+    },
+    {
+      "representativeIndex": 38,
+      "memberIndices": [
+        38
+      ],
+      "score": 52,
+      "category": "technology",
+      "rationale": "France warns AI is enabling industrial-scale cyberattacks against public institutions."
+    },
+    {
+      "representativeIndex": 54,
+      "memberIndices": [
+        54
+      ],
+      "score": 49,
+      "category": "health",
+      "rationale": "Study finds persistent ethnic disparities in IVF success, raising concerns about equitable care."
+    },
+    {
+      "representativeIndex": 10,
+      "memberIndices": [
+        10
+      ],
+      "score": 48,
+      "category": "politics",
+      "rationale": "US departure from UNESCO leaves substantial unpaid dues and shifts influence within the agency."
+    },
+    {
+      "representativeIndex": 27,
+      "memberIndices": [
+        27
+      ],
+      "score": 46,
+      "category": "politics",
+      "rationale": "UNIFIL’s mandate ends, with peacekeepers’ withdrawal from Lebanon scheduled through 2027."
+    },
+    {
+      "representativeIndex": 56,
+      "memberIndices": [
+        56
+      ],
+      "score": 45,
+      "category": "politics",
+      "rationale": "Proposed US remittance ban could affect Somali families and a major source of income."
+    },
+    {
+      "representativeIndex": 60,
+      "memberIndices": [
+        60
+      ],
+      "score": 44,
+      "category": "disaster",
+      "rationale": "Apartment-building collapse killed eight people in Germany."
+    },
+    {
+      "representativeIndex": 37,
+      "memberIndices": [
+        37
+      ],
+      "score": 43,
+      "category": "law",
+      "rationale": "Automakers will pay an $80 million settlement over delayed recalls of fire-prone engines."
+    },
+    {
+      "representativeIndex": 49,
+      "memberIndices": [
+        49
+      ],
+      "score": 42,
+      "category": "economy",
+      "rationale": "Rising costs and blackout fears spotlight Britain’s energy-security challenges."
+    },
+    {
+      "representativeIndex": 32,
+      "memberIndices": [
+        32,
+        41
+      ],
+      "score": 41,
+      "category": "law",
+      "rationale": "New investigation condemns official failures to pursue abuse allegations at Epstein’s ranch."
+    }
+  ],
+  "calls": [
+    {
+      "stage": "cluster",
+      "attempt": 1,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 10813,
+      "usage": {
+        "inputTokens": 5584,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 5581,
+        "outputTokens": 1144,
+        "totalTokens": 6728
+      },
+      "estimatedCostUsd": 0.001269925,
+      "returnedCount": 30,
+      "acceptedCount": 28
+    },
+    {
+      "stage": "localize",
+      "attempt": 1,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 10115,
+      "usage": {
+        "inputTokens": 1259,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 1256,
+        "outputTokens": 1408,
+        "totalTokens": 2667
+      },
+      "estimatedCostUsd": 0.0008613,
+      "returnedCount": 10,
+      "acceptedCount": 10
+    },
+    {
+      "stage": "localize",
+      "attempt": 2,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 9876,
+      "usage": {
+        "inputTokens": 976,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 0,
+        "outputTokens": 1377,
+        "totalTokens": 2353
+      },
+      "estimatedCostUsd": 0.0007861,
+      "returnedCount": 10,
+      "acceptedCount": 10
+    },
+    {
+      "stage": "localize",
+      "attempt": 3,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 7646,
+      "usage": {
+        "inputTokens": 746,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 0,
+        "outputTokens": 973,
+        "totalTokens": 1719
+      },
+      "estimatedCostUsd": 0.0005611,
+      "returnedCount": 8,
+      "acceptedCount": 8
+    },
+    {
+      "stage": "longCopy",
+      "attempt": 1,
+      "ok": true,
+      "model": "gpt-6-luna",
+      "finishReason": "stop",
+      "latencyMs": 13519,
+      "usage": {
+        "inputTokens": 2184,
+        "cachedInputTokens": 0,
+        "cacheWriteTokens": 2181,
+        "outputTokens": 1921,
+        "totalTokens": 4105
+      },
+      "estimatedCostUsd": 0.001233425,
+      "returnedCount": 10,
+      "acceptedCount": 10
+    }
+  ],
+  "generatedAt": "2026-12-31T06:02:49.414Z",
+  "cost": {
+    "currency": "USD",
+    "estimatedTotalUsd": 0.00471185,
+    "complete": true,
+    "inputTokens": 10749,
+    "outputTokens": 6823,
+    "totalTokens": 17572,
+    "inputUsdPerMillion": 0.1,
+    "outputUsdPerMillion": 0.5
+  },
+  "snapshot": {
+    "miniApp": {
+      "storyCount": 28,
+      "stories": [
+        {
+          "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+          "source": "New York Times",
+          "title_en": "How Tehran’s Secret Plans and a Critical Mistake Reshaped the Iran War"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "source": "The Guardian",
+          "title_en": "Ukraine Hit by Huge Missile and Drone Attack Shortly Before Ceasefire"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "source": "The Guardian",
+          "title_en": "Cuban President Vows Never to Surrender as US Urges Americans to Consider Leaving"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Trump Signs Legislation to Ban Chinese Cars from US Market"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+          "source": "The Guardian",
+          "title_en": "Tens of Thousands of Arab Nomads Flee Niger Ahead of Mass Expulsion"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Papua ‘Trapped in a Spiral of Violence’ Decades After Dutch Rule"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Record-Breaking Storm Hits California, Affecting Millions"
+        },
+        {
+          "link": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+          "source": "The Guardian",
+          "title_en": "Judge Rejects Google, Meta and TikTok Bid to Block California Youth Social Media Law"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Al Jazeera Cameraman Killed in Drone Strike on Hotel in Sudan"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Bishop Says More Than 30 Christians Beheaded in Mozambique"
+        },
+        {
+          "link": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "India Sets Up Commission to Redraw Electoral Map"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+          "source": "New York Times",
+          "title_en": "Fed Officials Said Progress on Inflation Had “Stalled”"
+        },
+        {
+          "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+          "source": "The Guardian",
+          "title_en": "Millions of Workers to Gain Stronger Unfair Dismissal Rights on Friday"
+        },
+        {
+          "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+          "source": "The Guardian",
+          "title_en": "Woolworths Reports $1bn in Lost Sales from Cyberattacks; David Jones Pauses Gift Cards"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+          "source": "New York Times",
+          "title_en": "Rare Wildfire Scorches Part of the Scottish Highlands"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+          "source": "New York Times",
+          "title_en": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Brazil Supreme Court Justice Rejects Bolsonaro’s Sentence Reduction Request"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Israeli Drone Strikes Passenger Bus in Northern Lebanon"
+        },
+        {
+          "link": "https://www.dw.com/en/india-news-severe-cold-wave-disrupt-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "Severe Cold Wave Disrupts New Year Plans in Northern India"
+        },
+        {
+          "link": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "title_en": "France Faces “Unprecedented” Wave of AI-Powered Cyberattacks, PM Says"
+        },
+        {
+          "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+          "source": "The Guardian",
+          "title_en": "UK study finds Black and Asian women less likely to have a baby through IVF"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "US exit from UNESCO leaves $757 million unpaid"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Guterres praises UNIFIL in Lebanon as its mandate ends"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+          "source": "New York Times",
+          "title_en": "Trump considers blocking money transfers from the US to Somalia"
+        },
+        {
+          "link": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
+          "source": "Euronews",
+          "title_en": "Leverkusen building collapse: crews clear debris after eight deaths"
+        },
+        {
+          "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
+          "source": "New York Times",
+          "title_en": "Hyundai and Kia to pay $80 million settlement over fire-prone engines"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Rising costs and blackout fears fuel debate over keeping Britain's lights on"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "New report details Epstein abuse at Zorro Ranch in New Mexico"
+        }
+      ]
+    },
+    "telegram": {
+      "storyCount": 10,
+      "stories": [
+        {
+          "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+          "source": "New York Times",
+          "title_en": "How Tehran’s Secret Plans and a Critical Mistake Reshaped the Iran War"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+          "source": "The Guardian",
+          "title_en": "Ukraine Hit by Huge Missile and Drone Attack Shortly Before Ceasefire"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "source": "The Guardian",
+          "title_en": "Cuban President Vows Never to Surrender as US Urges Americans to Consider Leaving"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Trump Signs Legislation to Ban Chinese Cars from US Market"
+        },
+        {
+          "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+          "source": "The Guardian",
+          "title_en": "Tens of Thousands of Arab Nomads Flee Niger Ahead of Mass Expulsion"
+        },
+        {
+          "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Papua ‘Trapped in a Spiral of Violence’ Decades After Dutch Rule"
+        },
+        {
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+          "source": "Al Jazeera",
+          "title_en": "Record-Breaking Storm Hits California, Affecting Millions"
+        },
+        {
+          "link": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+          "source": "The Guardian",
+          "title_en": "Judge Rejects Google, Meta and TikTok Bid to Block California Youth Social Media Law"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Al Jazeera Cameraman Killed in Drone Strike on Hotel in Sudan"
+        },
+        {
+          "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC",
+          "title_en": "Bishop Says More Than 30 Christians Beheaded in Mozambique"
+        }
+      ],
+      "contentHashes": {
+        "ru": "261e9ca2dffa4c3af49d5253b8933950bb2b28575ea75f0b9dd6d75e6963b1b8",
+        "en": "312cce30ab2db36871dfbbeda98f9111c42c7be42f979de84170da958c0c5af3"
+      }
+    }
+  }
+}
