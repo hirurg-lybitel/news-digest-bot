@@ -1,295 +1,263 @@
 {
-  "generatedAt": "2026-12-31T06:02:49.414Z",
+  "generatedAt": "2026-12-31T18:02:34.142Z",
   "date": "2026-12-31",
-  "slot": "morning",
-  "periodHours": 7.228405277777778,
+  "slot": "evening",
+  "periodHours": 11.979010277777778,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 28 коротких новостей.",
-    "en": "The latest major world events in 28 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 16 коротких новостей.",
+    "en": "The latest major world events in 16 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Как тайные планы Тегерана и критическая ошибка изменили ход войны с Ираном",
-        "en": "How Tehran’s Secret Plans and a Critical Mistake Reshaped the Iran War"
-      },
-      "summary": {
-        "ru": "Первый залп израильско-американской атаки убил аятоллу Али Хаменеи и высокопоставленных военных. Режим перешёл к плану 110.",
-        "en": "The opening salvo of the Israeli-American attack killed Ayatollah Ali Khamenei and senior military officials. The regime turned to Plan 110."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Первый залп израильско-американской атаки по Ирану привёл к гибели верховного лидера страны аятоллы Али Хаменеи и высокопоставленных военных. Удар сразу затронул руководство и военную верхушку режима.\n\nПосле этого власти перешли к плану 110. Подробности плана в предоставленных сведениях не раскрываются.\n\nНа фоне войны обсуждаются возможные новые удары по Ирану, а также сообщения о возгораниях на танкерах в Ормузском проливе.",
-        "en": "The opening salvo of the Israeli-American attack on Iran killed the country’s supreme leader, Ayatollah Ali Khamenei, and senior military officials. The strike immediately affected the regime’s leadership and military command.\n\nThe authorities then turned to Plan 110. The available information does not detail what the plan entails.\n\nAs the war continues, further attacks on Iran are being considered, while reports have also described tankers ablaze in the Strait of Hormuz."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Kak-tajnye-plany-Tegerana-i-kriticheskaya-oshibka-izmenili-hod-vojny-s-Iranom-12-31",
-        "en": "https://telegra.ph/How-Tehrans-Secret-Plans-and-a-Critical-Mistake-Reshaped-the-Iran-War-12-31-2"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Украина подверглась массированному ракетному и дроновому удару незадолго до перемирия",
-        "en": "Ukraine Hit by Huge Missile and Drone Attack Shortly Before Ceasefire"
-      },
-      "summary": {
-        "ru": "Россия нанесла массированный ракетный и беспилотный удар по Украине незадолго до начала второго из трёх кратких перемирий на рождественские и новогодние праздники. Дональд Трамп заявил, что после разговора с Владимиром Путиным у него сложилось сильное впечатление, что Москва хочет завершить войну.",
-        "en": "Russia launched a huge missile and drone attack on Ukraine shortly before the second of three brief ceasefires for the Christmas and New Year holidays began. Donald Trump said a call with Vladimir Putin left him with a strong feeling that Moscow wanted to end the war."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Россия нанесла по Украине массированный ракетный и беспилотный удар незадолго до начала второго из трёх кратких перемирий на рождественские и новогодние праздники. Сообщалось, что российские удары привели к гибели людей и продолжались накануне перемирия.\n\nВ тот же день Дональд Трамп заявил, что поговорил по телефону с Владимиром Путиным. По словам Трампа, разговор оставил у него сильное впечатление, что российский президент хочет завершить войну.\n\nВскоре после этого вступило в силу краткое перемирие, связанное также с обменом пленными.",
-        "en": "Russia launched a large-scale missile and drone attack on Ukraine shortly before the second of three brief ceasefires for the Christmas and New Year holidays was due to begin. The strikes were reported to have caused deaths and continued on the eve of the truce.\n\nThat day, Donald Trump said he had spoken by phone with Vladimir Putin. Trump said the conversation left him with a strong impression that the Russian president wanted to end the war.\n\nA short ceasefire took effect soon afterwards, alongside a prisoner exchange."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Ukraina-podverglas-massirovannomu-raketnomu-i-dronovomu-udaru-nezadolgo-do-peremiriya-12-31",
-        "en": "https://telegra.ph/Ukraine-Hit-by-Huge-Missile-and-Drone-Attack-Shortly-Before-Ceasefire-12-31"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Президент Кубы заявил, что страна не сдастся, США призвали американцев подумать об отъезде",
-        "en": "Cuban President Vows Never to Surrender as US Urges Americans to Consider Leaving"
-      },
-      "summary": {
-        "ru": "Мигель Диас-Канель заявил, что Куба никогда не сдастся, а бомбардировку верфи назвал нелепой, поскольку страна не угрожает безопасности США. Посольство США на Кубе рекомендовало американцам рассмотреть возможность покинуть остров.",
-        "en": "Miguel Díaz-Canel said Cuba would never surrender and called the bombing of a shipyard ridiculous, saying the country posed no security threat to the US. The US embassy in Cuba advised Americans to consider leaving the island."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "Президент Кубы Мигель Диас-Канель заявил, что страна никогда не сдастся. Он назвал бомбардировку верфи в Гаване нелепой и сказал, что Куба не представляет угрозы безопасности США.\n\nКубинские руководители также отвергли действия администрации Трампа и заявили, что не намерены подчиняться давлению. В сообщениях упоминался удар по военно-морской верфи.\n\nПосольство США на Кубе рекомендовало американским гражданам рассмотреть возможность покинуть остров.",
-        "en": "Cuban President Miguel Díaz-Canel said the country would never surrender. He called the bombing of a shipyard in Havana ridiculous and said Cuba posed no threat to US security.\n\nCuban leaders also rejected the Trump administration’s actions and said they would not submit to pressure. Reports referred to a strike on a naval shipyard.\n\nThe US embassy in Cuba advised American citizens to consider leaving the island."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Prezident-Kuby-zayavil-chto-strana-ne-sdastsya-SSHA-prizvali-amerikancev-podumat-ob-otezde-12-31",
-        "en": "https://telegra.ph/Cuban-President-Vows-Never-to-Surrender-as-US-Urges-Americans-to-Consider-Leaving-12-31"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Трамп подписал закон о запрете китайских автомобилей на рынке США",
-        "en": "Trump Signs Legislation to Ban Chinese Cars from US Market"
+        "ru": "Иран заявил о готовности к бою на фоне сообщений о возможных ударах США",
+        "en": "Iran Says It Is Ready to Fight as Reports Say Trump Weighs US Strikes"
       },
       "summary": {
-        "ru": "Закон запрещает китайские автомобили на рынке США. Эта одна из крупнейших мер Вашингтона в автомобильной отрасли за последние десятилетия принята на фоне опасений за национальную безопасность и рабочие места.",
-        "en": "The law bans Chinese cars from the US market. The measure is one of Washington’s biggest motor industry actions in decades and follows concerns about national security and jobs."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      },
-      "longBody": {
-        "ru": "Дональд Трамп подписал закон, запрещающий продажу китайских автомобилей на рынке США. Эта мера стала одной из крупнейших инициатив Вашингтона в автомобильной отрасли за последние десятилетия.\n\nЗакон принят на фоне опасений по поводу национальной безопасности и рабочих мест. Согласно связанному сообщению, запрет будет действовать как минимум до 2042 года.",
-        "en": "Donald Trump signed legislation banning Chinese cars from the US market. The measure is one of Washington’s biggest actions in the motor industry in decades.\n\nThe law was adopted amid concerns about national security and jobs. A related report says the ban will remain in place until at least 2042."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-podpisal-zakon-o-zaprete-kitajskih-avtomobilej-na-rynke-SSHA-12-31-2",
-        "en": "https://telegra.ph/Trump-Signs-Legislation-to-Ban-Chinese-Cars-from-US-Market-12-31-9"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Десятки тысяч арабов-номадов покидают Нигер перед массовой высылкой",
-        "en": "Tens of Thousands of Arab Nomads Flee Niger Ahead of Mass Expulsion"
-      },
-      "summary": {
-        "ru": "Десятки тысяч арабов-номадов махамид покинули Нигер перед установленным на 31 декабря сроком высылки. Правозащитники предупреждают, что незаконный приказ хунты может лишить их гражданства; власти обвиняют некоторых в поддержке вооружённых группировок в бассейне озера Чад.",
-        "en": "Tens of thousands of Mahamid Arab nomads have fled Niger ahead of a 31 December expulsion deadline. Rights groups warn the junta’s order may leave them stateless; authorities accuse some of supporting armed groups in the Lake Chad basin."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      },
-      "longBody": {
-        "ru": "Десятки тысяч арабов-номадов махамид покинули Нигер перед установленным на 31 декабря сроком высылки. Приказ об их выселении был объявлен в апреле.\n\nВласти обвиняют некоторых представителей общины в поддержке вооружённых группировок, действующих в бассейне озера Чад. Правозащитные организации называют приказ незаконным и предупреждают, что он может оставить людей без гражданства.\n\nВысылка затрагивает общину, члены которой уже начали уезжать из страны до наступления крайнего срока.",
-        "en": "Tens of thousands of Mahamid Arab nomads have left Niger ahead of a 31 December deadline to leave the country. The expulsion order was announced in April.\n\nAuthorities accuse some members of the community of supporting armed groups operating in the Lake Chad basin. Rights groups describe the order as unlawful and warn it could leave people stateless.\n\nThe expulsion affects a community whose members have already begun leaving the country before the deadline."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Desyatki-tysyach-arabov-nomadov-pokidayut-Niger-pered-massovoj-vysylkoj-12-31",
-        "en": "https://telegra.ph/Tens-of-Thousands-of-Arab-Nomads-Flee-Niger-Ahead-of-Mass-Expulsion-12-31"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Папуа оказалась в «спирали насилия» спустя десятилетия после голландского правления",
-        "en": "Papua ‘Trapped in a Spiral of Violence’ Decades After Dutch Rule"
-      },
-      "summary": {
-        "ru": "Папуасские лидеры призвали к мирным переговорам после беспорядков, в которых погибли не менее 62 человек. Конфликт берёт начало в конце колониального правления.",
-        "en": "Papuan leaders called for peace talks after riots killed at least 62 people. The conflict dates back to the end of colonial rule."
+        "ru": "По сообщениям, Трамп обсуждал возобновление крупных боевых операций; после этого цены на нефть выросли более чем на 6%.",
+        "en": "Reports said Trump discussed resuming major combat operations, sending oil prices up more than 6%."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "Папуасские лидеры призвали к мирным переговорам после беспорядков, в которых погибли не менее 62 человек. Насилие происходит на фоне конфликта, история которого восходит к завершению колониального правления.\n\nПризыв к диалогу прозвучал на фоне опасений, что регион остаётся втянутым в затяжной цикл насилия. Дополнительные подробности о беспорядках в предоставленных сведениях не приводятся.",
-        "en": "Papuan leaders have called for peace talks after riots killed at least 62 people. The violence is unfolding amid a conflict whose roots date to the end of colonial rule.\n\nThe appeal for dialogue comes amid concerns that the region remains caught in a prolonged cycle of violence. The available information provides no further details about the riots."
+        "ru": "По сообщениям, Дональд Трамп обсуждал возобновление крупных боевых операций против Ирана. Эти сообщения вызвали резкий рост нефтяных цен.\n\nСтоимость нефти поднялась более чем на 6% после того, как стало известно об обсуждении возможных новых ударов.\n\nМинистр иностранных дел Ирана заявил, что страна готова к войне. Сообщения о возможной эскалации вновь подчеркнули экономические последствия конфликта.",
+        "en": "Donald Trump reportedly discussed resuming major combat operations against Iran. The reports prompted a sharp rise in oil prices.\n\nOil prices climbed by more than 6% after news emerged that renewed strikes were being considered.\n\nIran’s foreign minister said the country was ready for war. The prospect of escalation has again highlighted the conflict’s economic consequences."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Papua-okazalas-v-spirali-nasiliya-spustya-desyatiletiya-posle-gollandskogo-pravleniya-12-31",
-        "en": "https://telegra.ph/Papua-Trapped-in-a-Spiral-of-Violence-Decades-After-Dutch-Rule-12-31"
+        "ru": "https://telegra.ph/Iran-zayavil-o-gotovnosti-k-boyu-na-fone-soobshchenij-o-vozmozhnyh-udarah-SSHA-12-31",
+        "en": "https://telegra.ph/Iran-Says-It-Is-Ready-to-Fight-as-Reports-Say-Trump-Weighs-US-Strikes-12-31"
       }
     },
     {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Калифорнию накрыл рекордный шторм, затронувший миллионы людей",
-        "en": "Record-Breaking Storm Hits California, Affecting Millions"
+        "ru": "Лавина накрыла деревню в Кашмире: погибли не менее 65 человек",
+        "en": "Avalanche Buries Kashmir Village, Killing at Least 65"
       },
       "summary": {
-        "ru": "Мощный зимний шторм обрушился на Калифорнию, вызвав метели и внезапные наводнения.",
-        "en": "A powerful winter storm is battering California, bringing blizzards and flash floods."
+        "ru": "Лавина накрыла отдалённую деревню в долине Гурез в Кашмире. Погибли не менее 65 человек.",
+        "en": "An avalanche buried a remote village in Kashmir’s Gurez Valley. At least 65 people were killed."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "Мощный зимний шторм обрушился на Калифорнию, затронув миллионы людей. Он принёс метели и внезапные наводнения.\n\nИз-за продолжительной непогоды парад Rose Parade перенесли впервые в его истории. В южной части штата шторм характеризовали как потенциально опасный для жизни.",
-        "en": "A powerful winter storm has hit California, affecting millions of people and bringing blizzards and flash floods.\n\nRelentless weather led to the Rose Parade being postponed for the first time in its history. The storm in southern California was described as potentially life-threatening."
+        "ru": "Лавина накрыла отдалённую деревню в долине Гурез в Кашмире. По имеющимся данным, погибли не менее 65 человек.\n\nДеревня находится в удалённой местности, что осложняет ситуацию после схода лавины.\n\nСообщения о числе погибших различались: в некоторых ранних заголовках говорилось о десятках пропавших без вести, однако позднее сообщалось как минимум о 65 погибших.",
+        "en": "An avalanche buried a remote village in Kashmir’s Gurez Valley. At least 65 people were reported killed.\n\nThe village is in an isolated area, adding to the challenges following the avalanche.\n\nEarlier reports described dozens as missing, while subsequent accounts put the death toll at no fewer than 65."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Kaliforniyu-nakryl-rekordnyj-shtorm-zatronuvshij-milliony-lyudej-12-31",
-        "en": "https://telegra.ph/Record-Breaking-Storm-Hits-California-Affecting-Millions-12-31"
+        "ru": "https://telegra.ph/Lavina-nakryla-derevnyu-v-Kashmire-pogibli-ne-menee-65-chelovek-12-31",
+        "en": "https://telegra.ph/Avalanche-Buries-Kashmir-Village-Killing-at-Least-65-12-31"
       }
     },
     {
-      "link": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Судья отклонил иск Google, Meta и TikTok против закона Калифорнии о соцсетях для молодёжи",
-        "en": "Judge Rejects Google, Meta and TikTok Bid to Block California Youth Social Media Law"
+        "ru": "Россия и Украина обменялись 700 пленными и обвинили друг друга в нарушении перемирия",
+        "en": "Russia and Ukraine Swap 700 Prisoners, Accuse Each Other of Truce Violations"
       },
       "summary": {
-        "ru": "Федеральный судья отклонил просьбу Google, Meta и TikTok заблокировать закон Калифорнии, ограничивающий чрезмерное использование соцсетей детьми и подростками. Ограничения, включая запрет на функции, которые могут психологически эксплуатировать пользователей, должны вступить в силу 1 января.",
-        "en": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting excessive social media use by children and teens. Restrictions, including a ban on features deemed psychologically exploitative, are set to take effect on 1 January."
+        "ru": "Россия сообщила о снижении интенсивности боёв на линии фронта, однако усилия по прекращению войны остаются безрезультатными.",
+        "en": "Russia reported reduced fighting along the front line, but efforts to end the war remain stalled."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Россия и Украина обменялись сотнями военнопленных. Сообщения об обмене указывают, что каждая сторона передала по 350 человек.\n\nРоссия заявила о снижении интенсивности боёв вдоль линии фронта. При этом стороны продолжают обвинять друг друга в нарушении перемирия.\n\nУсилия по прекращению войны остаются безрезультатными, несмотря на обмен пленными и сообщения о временном новогоднем прекращении огня.",
+        "en": "Russia and Ukraine exchanged hundreds of prisoners of war. Reports on the swap said each side handed over 350 people.\n\nRussia reported reduced fighting along the front line. The two sides have also accused each other of violating the truce.\n\nEfforts to end the war remain stalled despite the prisoner exchange and reports of a temporary New Year ceasefire."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Rossiya-i-Ukraina-obmenyalis-700-plennymi-i-obvinili-drug-druga-v-narushenii-peremiriya-12-31",
+        "en": "https://telegra.ph/Russia-and-Ukraine-Swap-700-Prisoners-Accuse-Each-Other-of-Truce-Violations-12-31"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Южной Калифорнии угрожает потенциально катастрофический шторм",
+        "en": "Potentially Catastrophic Storm Threatens Southern California"
+      },
+      "summary": {
+        "ru": "Власти распорядились об эвакуации сотен объектов, а празднование Нового года отложили. Прогнозируются сильные дожди и наводнения в ближайшие 36 часов.",
+        "en": "Evacuation orders cover hundreds of properties, and New Year celebrations have been postponed. Heavy rain and flooding are forecast over the next 36 hours."
+      },
+      "category": {
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "Южной Калифорнии угрожает мощный шторм, который синоптики называют редким и потенциально катастрофическим. В ближайшие 36 часов ожидаются сильные дожди и наводнения.\n\nВласти распорядились об эвакуации жителей сотен объектов. Празднование Нового года отложили, а парад Rose Parade перенесли впервые в его истории.\n\nДля побережья и долин южной части округа Санта-Барбара и западной части округа Вентура прогнозируют от 3 до 8 дюймов осадков. В предгорьях и горах может выпасть от 8 до 16 дюймов.",
+        "en": "A powerful storm threatens southern California, with forecasters describing the weather event as rare and potentially catastrophic. Heavy rain and flooding are expected over the next 36 hours.\n\nAuthorities have issued evacuation orders covering hundreds of properties. New Year celebrations have been postponed, and the Rose Parade has been delayed for the first time in its history.\n\nForecast totals are 3 to 8 inches of rain for the coast and valleys of southern Santa Barbara and western Ventura counties. Foothills and mountains could receive 8 to 16 inches."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/YUzhnoj-Kalifornii-ugrozhaet-potencialno-katastroficheskij-shtorm-12-31",
+        "en": "https://telegra.ph/Potentially-Catastrophic-Storm-Threatens-Southern-California-12-31"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Журналист Al Jazeera погиб при ударе беспилотника по отелю в Судане",
+        "en": "Al Jazeera Journalist Killed in Drone Strike on Sudan Hotel"
+      },
+      "summary": {
+        "ru": "Оператор Эльтайиб Хассан погиб вместе с двумя другими мирными жителями при ударе беспилотника. Столкновения между Суданом и Эфиопией грозят перерасти в более широкий конфликт между странами.",
+        "en": "Cameraman Eltayib Hassan and two other civilians were killed in a drone strike. Clashes between Sudan and Ethiopia risk widening into a conflict between the two countries."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Оператор телеканала «Аль-Джазира» Эльтайиб Хассан погиб при ударе беспилотника по гостинице в Судане. Вместе с ним погибли ещё двое мирных жителей.\n\nУдар произошёл на фоне столкновений, связанных с напряжённостью между Суданом и Эфиопией. Эти столкновения вызывают опасения, что конфликт может расшириться и затронуть обе страны.\n\nКоллеги журналиста почтили его память. Подробности о последствиях удара в предоставленных сообщениях не приводятся.",
+        "en": "Al Jazeera cameraman Eltayib Hassan was killed in a drone strike on a hotel in Sudan. Two other civilians also died.\n\nThe strike came amid clashes linked to tensions between Sudan and Ethiopia. The fighting has raised concerns that the conflict could widen to involve both countries.\n\nThe journalist’s colleagues paid tribute to him. The supplied reports did not provide further details about the strike’s consequences."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/ZHurnalist-Al-Jazeera-pogib-pri-udare-bespilotnika-po-otelyu-v-Sudane-12-31",
+        "en": "https://telegra.ph/Al-Jazeera-Journalist-Killed-in-Drone-Strike-on-Sudan-Hotel-12-31"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Бывшего президента Панамы Мартинелли приговорили к 10 годам за отмывание денег",
+        "en": "Former Panama President Martinelli Sentenced to 10 Years for Money Laundering"
+      },
+      "summary": {
+        "ru": "Бывшего лидера признали виновным в получении взяток от бразильской строительной компании Odebrecht во время его президентства с 2009 по 2014 год.",
+        "en": "The former leader was sentenced for taking bribes from Brazilian construction giant Odebrecht while in office from 2009 to 2014."
       },
       "category": {
         "ru": "Право",
         "en": "Law"
       },
       "longBody": {
-        "ru": "Федеральный судья отклонил просьбы Google, Meta и TikTok временно заблокировать действие закона Калифорнии о чрезмерном использовании социальных сетей детьми и подростками. Решение позволяет штату продолжить подготовку к введению ограничений.\n\nЗакон предусматривает ограничения на функции платформ, которые могут психологически эксплуатировать молодых пользователей. Эти положения должны вступить в силу 1 января.\n\nСудья постановил, что компании не получили предварительного судебного запрета, который остановил бы применение соответствующих частей закона.",
-        "en": "A federal judge rejected requests by Google, Meta and TikTok to temporarily block a California law addressing excessive social media use by children and teenagers. The ruling allows the state to proceed with implementing the restrictions.\n\nThe law limits platform features considered capable of psychologically exploiting young users. Those provisions are set to take effect on 1 January.\n\nThe judge denied the companies’ motions for a preliminary injunction that would have halted enforcement of the relevant parts of the law."
+        "ru": "Бывший президент Панамы Рикардо Мартинелли приговорён к десяти годам лишения свободы за отмывание денег.\n\nЕго признали виновным в получении взяток от бразильской строительной компании Odebrecht во время президентства, которое продолжалось с 2009 по 2014 год.\n\nПриговор касается коррупционных выплат, полученных в период его пребывания у власти.",
+        "en": "Former Panamanian president Ricardo Martinelli has been sentenced to 10 years in prison for money laundering.\n\nHe was found guilty of taking bribes from Brazilian construction company Odebrecht while serving as president from 2009 to 2014.\n\nThe sentence concerns payments received during his time in office."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Sudya-otklonil-isk-Google-Meta-i-TikTok-protiv-zakona-Kalifornii-o-socsetyah-dlya-molodyozhi-12-31",
-        "en": "https://telegra.ph/Judge-Rejects-Google-Meta-and-TikTok-Bid-to-Block-California-Youth-Social-Media-Law-12-31"
+        "ru": "https://telegra.ph/Byvshego-prezidenta-Panamy-Martinelli-prigovorili-k-10-godam-za-otmyvanie-deneg-12-31",
+        "en": "https://telegra.ph/Former-Panama-President-Martinelli-Sentenced-to-10-Years-for-Money-Laundering-12-31"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Оператор «Аль-Джазиры» погиб при ударе беспилотника по гостинице в Судане",
-        "en": "Al Jazeera Cameraman Killed in Drone Strike on Hotel in Sudan"
-      },
-      "summary": {
-        "ru": "По сообщению «Аль-Джазиры», Аль-Тайеб Хассан погиб при ударе по гостинице. В городе Гедареф также сообщалось о нескольких взрывах.",
-        "en": "Al-Tayeb Hassan was killed in a strike on a hotel, Al Jazeera said. Multiple explosions were also reported across Gedaref."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Оператор телеканала «Аль-Джазира» Аль-Тайеб Хассан погиб при ударе беспилотника по гостинице в Судане, сообщила телекомпания. Инцидент произошёл в городе Гедареф.\n\nВ городе также сообщалось о нескольких взрывах. Дополнительные сведения об обстоятельствах удара в предоставленной информации отсутствуют.",
-        "en": "Al-Tayeb Hassan, a cameraman for Al Jazeera, was killed in a drone strike on a hotel in Sudan, the broadcaster said. The incident took place in the city of Gedaref.\n\nMultiple explosions were also reported in the city. The available information does not provide further details about the circumstances of the strike."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Operator-Al-Dzhaziry-pogib-pri-udare-bespilotnika-po-gostinice-v-Sudane-12-31",
-        "en": "https://telegra.ph/Al-Jazeera-Cameraman-Killed-in-Drone-Strike-on-Hotel-in-Sudan-12-31-5"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Епископ заявил, что в Мозамбике обезглавили более 30 христиан",
-        "en": "Bishop Says More Than 30 Christians Beheaded in Mozambique"
-      },
-      "summary": {
-        "ru": "Последние нападения вызвали осуждение со стороны стран по всему миру.",
-        "en": "The latest attacks have drawn condemnation from countries around the world."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Епископ заявил, что в Мозамбике обезглавили более 30 христиан. Последние нападения вызвали осуждение со стороны стран по всему миру.\n\nВ предоставленных сведениях не приводятся дополнительные подробности о месте и обстоятельствах нападений.",
-        "en": "A bishop said that more than 30 Christians had been beheaded in Mozambique. The latest attacks have drawn condemnation from countries around the world.\n\nThe available information provides no further details about where or how the attacks took place."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Episkop-zayavil-chto-v-Mozambike-obezglavili-bolee-30-hristian-12-31",
-        "en": "https://telegra.ph/Bishop-Says-More-Than-30-Christians-Beheaded-in-Mozambique-12-31"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Индия создала комиссию по пересмотру границ избирательных округов",
-        "en": "India Sets Up Commission to Redraw Electoral Map"
-      },
-      "summary": {
-        "ru": "Комиссия займётся масштабной реформой избирательной системы, которая также расширит парламент и откроет путь к увеличению числа женщин-депутатов. Оппозиция опасается, что изменения пойдут на пользу правящей партии «Бхаратия джаната».",
-        "en": "The commission will oversee a major electoral overhaul that would also expand parliament and pave the way for more women lawmakers. Opposition parties fear the changes will benefit the ruling BJP."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html",
+      "link": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
       "source": "New York Times",
       "title": {
-        "ru": "Представители ФРС заявили, что прогресс в борьбе с инфляцией «остановился»",
-        "en": "Fed Officials Said Progress on Inflation Had “Stalled”"
+        "ru": "Судья отклонил попытку Google, Meta и TikTok заблокировать ограничения в Калифорнии",
+        "en": "Judge Rejects Google, Meta and TikTok Bid to Block California Restrictions"
       },
       "summary": {
-        "ru": "Протокол декабрьского заседания ФРС показал, что некоторые руководители поддерживали повышение ставки на 0,5 процентного пункта, чтобы приблизить инфляцию к целевому уровню в 2%.",
-        "en": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to bring inflation closer to the central bank’s 2% target."
+        "ru": "Федеральный судья назвал доводы компаний «неубедительными». Это позволит закону штата вступить в силу в пятницу.",
+        "en": "The federal judge called the companies’ arguments “unpersuasive.” The ruling clears the way for the state law to take effect Friday."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      },
+      "longBody": {
+        "ru": "Федеральный судья отклонил попытку Google, Meta и TikTok заблокировать ограничения, установленные законом Калифорнии.\n\nСудья назвал доводы компаний «неубедительными». Решение позволяет закону штата вступить в силу в пятницу.\n\nПредоставленные сведения не уточняют содержание ограничений или дальнейшие шаги компаний.",
+        "en": "A federal judge rejected an effort by Google, Meta and TikTok to block restrictions under a California state law.\n\nThe judge described the companies’ arguments as “unpersuasive.” The ruling clears the way for the law to take effect on Friday.\n\nThe supplied information does not specify the restrictions or the companies’ next steps."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Sudya-otklonil-popytku-Google-Meta-i-TikTok-zablokirovat-ogranicheniya-v-Kalifornii-12-31",
+        "en": "https://telegra.ph/Judge-Rejects-Google-Meta-and-TikTok-Bid-to-Block-California-Restrictions-12-31"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Миллионам домохозяйств в Великобритании грозит резкий рост счетов за энергию",
+        "en": "Millions of UK Households Face Sharp Rise in Energy Bills"
+      },
+      "summary": {
+        "ru": "С Нового года типичный годовой счёт за газ и электричество вырастет на 440 фунтов, нивелировав выплату поддержки в 100 фунтов. Министр энергетики пообещала принять меры для снижения цен.",
+        "en": "From New Year’s Day, the typical annual gas and electricity bill will rise by £440, wiping out £100 energy support payments. The energy secretary pledged action to bring prices down."
       },
       "category": {
         "ru": "Экономика",
         "en": "Economy"
+      },
+      "longBody": {
+        "ru": "С Нового года типичный годовой счёт британского домохозяйства за газ и электричество вырастет на 440 фунтов. Повышение нивелирует выплату энергетической поддержки в размере 100 фунтов.\n\nМиллионы домохозяйств столкнутся с ростом расходов на фоне высоких цен на газ. В сообщениях отмечается, что затраты на энергию в Великобритании остаются одними из самых высоких среди развитых экономик.\n\nМинистр энергетики Миата Фанбулле пообещала принять меры и реформировать энергетический рынок, чтобы снизить цены и приблизить их к европейскому уровню.",
+        "en": "From New Year’s Day, the typical annual gas and electricity bill for a UK household will rise by £440. The increase will wipe out a £100 energy support payment.\n\nMillions of households face higher costs amid steep gas prices. Reports say UK energy costs remain among the highest in developed economies.\n\nEnergy Secretary Miatta Fahnbulleh pledged action to reform the energy market, lower prices and bring them closer to levels in Europe."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Millionam-domohozyajstv-v-Velikobritanii-grozit-rezkij-rost-schetov-za-ehnergiyu-12-31",
+        "en": "https://telegra.ph/Millions-of-UK-Households-Face-Sharp-Rise-in-Energy-Bills-12-31"
       }
     },
     {
-      "link": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+      "link": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
       "source": "The Guardian",
       "title": {
-        "ru": "С пятницы миллионы работников получат усиленную защиту от несправедливого увольнения",
-        "en": "Millions of Workers to Gain Stronger Unfair Dismissal Rights on Friday"
+        "ru": "Фермеры в Индии просят о помощи после гибели урожая из-за Эль-Ниньо",
+        "en": "Indian Farmers Seek Help After El Niño Destroys Crops"
       },
       "summary": {
-        "ru": "Почти 6 миллионов работников Великобритании смогут оспаривать несправедливое увольнение после шести месяцев работы вместо двух лет. Это изменение вводится в рамках закона о трудовых правах.",
-        "en": "Almost 6 million workers across Great Britain will be able to claim unfair dismissal after six months on the job, rather than two years. The change is part of the Employment Rights Act."
+        "ru": "Более 50 фермеров в штате Махараштра обратились к министру за помощью после гибели урожая сои, хлопка и чёрного маша. Они пригрозили покончить с собой.",
+        "en": "More than 50 farmers in Maharashtra appealed to a minister after their soybean, cotton and black gram crops failed. They threatened to kill themselves."
+      },
+      "category": {
+        "ru": "Климат",
+        "en": "Climate"
+      },
+      "longBody": {
+        "ru": "Более 50 фермеров в индийском штате Махараштра обратились к министру за помощью после гибели урожая сои, хлопка и чёрного маша.\n\nФермеры связали потери с последствиями Эль-Ниньо, климатического явления, которое вызывает экстремальные погодные условия в разных регионах мира.\n\nОни пригрозили покончить с собой, если не получат помощи. ООН ранее предупреждала, что Эль-Ниньо может привести к острому голоду 50 миллионов человек до конца 2027 года.",
+        "en": "More than 50 farmers in India’s Maharashtra state appealed to a minister for help after their soybean, cotton and black gram crops failed.\n\nThe farmers’ losses were linked to El Niño, a climate pattern that can contribute to extreme weather around the world.\n\nThey threatened to kill themselves if they did not receive help. The UN has previously warned that El Niño could push 50 million people into acute hunger before the end of 2027."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Fermery-v-Indii-prosyat-o-pomoshchi-posle-gibeli-urozhaya-iz-za-EHl-Nino-12-31",
+        "en": "https://telegra.ph/Indian-Farmers-Seek-Help-After-El-Niño-Destroys-Crops-12-31"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Трамп подписал закон о безопасности авиации после смертельного столкновения самолётов",
+        "en": "Trump Signs Aviation Safety Bill After Deadly Midair Collision"
+      },
+      "summary": {
+        "ru": "Закон стал прямым ответом на столкновение над рекой Потомак близ Вашингтона в 2025 году. Тогда погибли все 67 человек на борту двух самолётов.",
+        "en": "The bill directly responds to a 2025 collision over the Potomac River near Washington. All 67 people aboard the two aircraft were killed."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Дональд Трамп подписал закон о безопасности авиации, принятый в ответ на столкновение двух самолётов над рекой Потомак близ Вашингтона в 2025 году.\n\nВ результате катастрофы погибли все 67 человек, находившихся на борту обоих воздушных судов.\n\nЗакон напрямую связан с этой трагедией. Предоставленные сведения не раскрывают конкретные меры, предусмотренные документом.",
+        "en": "Donald Trump signed an aviation safety bill introduced in response to a collision between two aircraft over the Potomac River near Washington in 2025.\n\nAll 67 people aboard the two aircraft were killed in the crash.\n\nThe legislation is directly tied to the disaster. The supplied information does not detail the specific measures in the bill."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Tramp-podpisal-zakon-o-bezopasnosti-aviacii-posle-smertelnogo-stolknoveniya-samolyotov-12-31",
+        "en": "https://telegra.ph/Trump-Signs-Aviation-Safety-Bill-After-Deadly-Midair-Collision-12-31"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Палестино-американец объявил голодовку в израильском заключении",
+        "en": "Palestinian American on hunger strike in Israeli detention"
+      },
+      "summary": {
+        "ru": "Хатем Мохтасеб, гражданин США палестинского происхождения, содержится без предъявления обвинений после задержания на Западном берегу по возвращении из Восточного Иерусалима. Он объявил голодовку, протестуя против задержания и, по словам адвоката, «очень плохих условий» в тюрьме.",
+        "en": "Hatem Mohtaseb, a Palestinian American citizen, is being held without charge after being detained in the West Bank while returning from East Jerusalem. He is on hunger strike to protest his detention and what his lawyer described as “very bad conditions” in prison."
       },
       "category": {
         "ru": "Право",
@@ -297,31 +265,31 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
       "source": "The Guardian",
       "title": {
-        "ru": "Woolworths сообщила о потере продаж на $1 млрд из-за кибератак; David Jones приостановила использование подарочных карт",
-        "en": "Woolworths Reports $1bn in Lost Sales from Cyberattacks; David Jones Pauses Gift Cards"
+        "ru": "В Венгрии арестовали мужчину после убийства девятилетней девочки-ромки",
+        "en": "Man arrested in Hungary after nine-year-old Roma girl is killed"
       },
       "summary": {
-        "ru": "Woolworths заявила, что две недавние кибератаки привели к потере около $1 млрд продаж с 8 по 30 декабря. David Jones временно приостановила использование подарочных карт и бонусных баллов после подозрительной активности.",
-        "en": "Woolworths said two recent cyberattacks cost it about $1bn in sales between December 8 and 30. David Jones temporarily paused gift card and reward-point redemption after suspected fraudulent activity."
+        "ru": "В Венгрии арестовали 56-летнего мужчину, подозреваемого в публикации расистских угроз в интернете, после того как он застрелил девятилетнюю девочку-ромку. Премьер-министр Петер Мадьяр призвал к спокойствию и пообещал тщательное расследование, в том числе возможного расистского мотива.",
+        "en": "A 56-year-old man suspected of posting racist threats online was arrested in Hungary after shooting and killing a nine-year-old Roma girl. Prime Minister Péter Magyar urged calm and promised a thorough investigation, including into a possible racist motive."
       },
       "category": {
-        "ru": "Технологии",
-        "en": "Technology"
+        "ru": "Общество",
+        "en": "Society"
       }
     },
     {
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
-      "source": "New York Times",
+      "link": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+      "source": "The Guardian",
       "title": {
-        "ru": "Редкий лесной пожар опустошил часть Шотландского нагорья",
-        "en": "Rare Wildfire Scorches Part of the Scottish Highlands"
+        "ru": "Испания делает ставку на солнечную энергетику, сохраняя низкие цены на электричество",
+        "en": "Spain expands solar power while keeping electricity prices low"
       },
       "summary": {
-        "ru": "Из-за изменения климата в Британии усиливаются жара и засухи, повышая риск пожаров на богатых углеродом торфяниках Шотландского нагорья.",
-        "en": "Climate change is bringing unfamiliar heat and drought to Britain, increasing wildfire risks in the carbon-rich peatlands of the Scottish Highlands."
+        "ru": "Испания стимулирует установку солнечных панелей налоговыми льготами: мощность солнечной энергетики выросла с 6,3 ГВт в 2018 году до 41,7 ГВт в 2025-м. Возобновляемые источники составляют 60% энергетических мощностей страны, а цены на электричество остаются низкими и стабильными.",
+        "en": "Spain is encouraging solar installations with tax breaks; solar capacity rose from 6.3 GW in 2018 to 41.7 GW in 2025. Renewables account for 60% of the country’s power capacity, while electricity prices remain low and stable."
       },
       "category": {
         "ru": "Климат",
@@ -333,11 +301,11 @@
       "source": "New York Times",
       "title": {
         "ru": "Авиакомпании США просят Трампа не вводить пошлины на бразильские самолёты",
-        "en": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets"
+        "en": "U.S. airlines urge Trump not to impose tariffs on Brazilian jets"
       },
       "summary": {
-        "ru": "Несколько авиакомпаний и отраслевых объединений заявили, что предлагаемая 10-процентная пошлина на самолёты из Бразилии может нарушить работу перевозчиков и привести к росту тарифов.",
-        "en": "Several airlines and industry groups said a proposed 10% tariff on aircraft from Brazil could disrupt operations and lead to higher fares."
+        "ru": "Несколько авиакомпаний и отраслевых объединений заявили, что предлагаемая 10-процентная пошлина на самолёты из Бразилии может нарушить работу перевозчиков и привести к росту тарифов. Они призвали Дональда Трампа отказаться от её введения.",
+        "en": "Several airlines and industry groups say a proposed 10% tariff on aircraft from Brazil could disrupt operations and lead to higher fares. They have urged Donald Trump not to impose it."
       },
       "category": {
         "ru": "Экономика",
@@ -345,195 +313,35 @@
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Судья Верховного суда Бразилии отклонил просьбу сократить срок Болсонару",
-        "en": "Brazil Supreme Court Justice Rejects Bolsonaro’s Sentence Reduction Request"
-      },
-      "summary": {
-        "ru": "Судья Александр де Мораес отклонил просьбу сократить срок Жаира Болсонару с 27 до 22 лет на основании нового закона.",
-        "en": "Justice Alexandre de Moraes rejected a request to reduce Jair Bolsonaro’s sentence from 27 years to 22 under a new law."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Израильский беспилотник атаковал пассажирский автобус в северном Ливане",
-        "en": "Israeli Drone Strikes Passenger Bus in Northern Lebanon"
-      },
-      "summary": {
-        "ru": "Израильский беспилотник нанёс удар по сирийскому пассажирскому автобусу на севере Ливана. По утверждениям, автобус перевозил оружие для «Хезболлы».",
-        "en": "An Israeli drone struck a Syrian passenger bus in northern Lebanon. The bus was allegedly carrying weapons destined for Hezbollah."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/india-news-severe-cold-wave-disrupt-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Сильные морозы нарушили планы на Новый год на севере Индии",
-        "en": "Severe Cold Wave Disrupts New Year Plans in Northern India"
-      },
-      "summary": {
-        "ru": "Сильное похолодание и густой туман охватили север Индии; ожидаются новые снегопады и дожди. Погодные происшествия привели к нескольким жертвам, в том числе из-за лавин, оползней и аварий на обледенелых дорогах.",
-        "en": "A severe cold front and dense fog have gripped northern India, with more snow and rain forecast. Weather-related incidents have caused several deaths, including in avalanches, landslides and icy-road accidents."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Франция столкнулась с «беспрецедентной» волной кибератак с применением ИИ — премьер-министр",
-        "en": "France Faces “Unprecedented” Wave of AI-Powered Cyberattacks, PM Says"
-      },
-      "summary": {
-        "ru": "По словам премьер-министра Себастьена Лекорню, искусственный интеллект позволяет проводить кибератаки в промышленных масштабах. Последними целями стали сайты Национального собрания Франции и страница о парламентских выборах.",
-        "en": "Artificial intelligence is enabling cyberattacks on an “industrial scale,” French Prime Minister Sébastien Lecornu said. Recent targets included the French National Assembly’s websites and a page on parliamentary elections."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+      "link": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
       "source": "The Guardian",
       "title": {
-        "ru": "Исследование в Великобритании: у чернокожих и азиатских женщин ЭКО реже заканчивается рождением ребёнка",
-        "en": "UK study finds Black and Asian women less likely to have a baby through IVF"
+        "ru": "Китай обвиняют в преследовании неофициальных христианских общин",
+        "en": "China accused of crackdown on unregistered Christian groups"
       },
       "summary": {
-        "ru": "Самое масштабное исследование такого рода показало, что у чернокожих и азиатских женщин в Великобритании значительно ниже вероятность рождения ребёнка после ЭКО. Разрыв сохраняется с учётом возраста, индекса массы тела и социально-экономического положения.",
-        "en": "The most comprehensive study of its kind found that Black and Asian women in the UK are significantly less likely to have a baby through IVF. The gap persists after accounting for age, BMI and socioeconomic status."
+        "ru": "Правозащитные организации и церкви сообщают о рейдах и задержаниях участников незарегистрированных христианских общин в Китае на протяжении 2026 года. По данным обзора сообщений правозащитных групп, каждый месяц происходили инциденты как минимум с одним задержанием.",
+        "en": "Rights groups and churches report raids and arrests targeting unregistered Christian groups in China throughout 2026. A review of rights groups’ reports found incidents involving at least one detention every month."
       },
       "category": {
-        "ru": "Здоровье",
-        "en": "Health"
+        "ru": "Общество",
+        "en": "Society"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Выход США из ЮНЕСКО: Вашингтон оставил неоплаченными 757 млн долларов",
-        "en": "US exit from UNESCO leaves $757 million unpaid"
-      },
-      "summary": {
-        "ru": "США выходят из агентства ООН всего через три года после возвращения в него. Одной из причин возвращения было противодействие влиянию Китая.",
-        "en": "The US is leaving the UN agency just three years after rejoining. One reason for its return was to counter China's influence."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Гутерриш высоко оценил миссию ЮНИФИЛ в Ливане перед окончанием её мандата",
-        "en": "Guterres praises UNIFIL in Lebanon as its mandate ends"
-      },
-      "summary": {
-        "ru": "Несмотря на окончание мандата, ЮНИФИЛ завершит вывод миротворцев из Ливана к концу 2027 года.",
-        "en": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Трамп рассматривает запрет денежных переводов из США в Сомали",
-        "en": "Trump considers blocking money transfers from the US to Somalia"
-      },
-      "summary": {
-        "ru": "Президент Трамп объявил о планах запретить денежные переводы из США в Сомали, заявив без доказательств, что деньги идут на пользу террористам.",
-        "en": "President Trump announced plans to ban money transfers from the US to Somalia, claiming without evidence that the money benefits terrorists."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
-      "source": "Euronews",
-      "title": {
-        "ru": "Обрушение здания в Леверкузене: спасатели разбирают завалы после гибели восьми человек",
-        "en": "Leverkusen building collapse: crews clear debris after eight deaths"
-      },
-      "summary": {
-        "ru": "30 декабря 2026 года в немецком Леверкузене обрушился жилой дом, погибли восемь человек. Спасатели разбирают завалы.",
-        "en": "An apartment building collapsed in Leverkusen, Germany, on December 30, 2026, killing eight people. Emergency crews are clearing the debris."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/30/automobiles/kia-hyundai-settlement-engine-fire-risk.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Hyundai и Kia выплатят 80 млн долларов по делу об опасных двигателях",
-        "en": "Hyundai and Kia to pay $80 million settlement over fire-prone engines"
-      },
-      "summary": {
-        "ru": "Расследование в 50 штатах установило, что компании знали о дефектах, но отложили отзыв 2,5 млн автомобилей на несколько лет.",
-        "en": "A 50-state investigation found that the companies knew about defects but waited several years before recalling 2.5 million vehicles."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Рост расходов и риск отключений: как Британия пытается обеспечить электроснабжение",
-        "en": "Rising costs and blackout fears fuel debate over keeping Britain's lights on"
+        "ru": "В Англии впервые за столетие родились дикие кошки",
+        "en": "Wildcats breed in England for the first time in a century"
       },
       "summary": {
-        "ru": "Вопросы вызывает энергетическая безопасность Великобритании и растущая стоимость системы.",
-        "en": "Questions are being raised about Britain's energy security and the rising cost of its system."
+        "ru": "Критически исчезающий вид диких кошек впервые за сто лет дал потомство в Англии. Животных заметили после того, как их выпустили в графстве Сомерсет в 2025 году.",
+        "en": "The critically endangered wildcat has bred in England for the first time in a century. The animals were spotted after being released in Somerset in 2025."
       },
       "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Новый доклад о насилии Эпштейна на ранчо «Зорро» в Нью-Мексико",
-        "en": "New report details Epstein abuse at Zorro Ranch in New Mexico"
-      },
-      "summary": {
-        "ru": "Комиссия по установлению правды для пострадавших в Нью-Мексико осудила провалы правоохранительных органов, которые помогли Эпштейну избежать пристального внимания. Доклад назвал эти упущения поводом для «дня расплаты».",
-        "en": "New Mexico's Survivors Truth Commission condemned law enforcement failures that helped Epstein evade scrutiny. A related headline called the report a “day of reckoning” over the failures to investigate abuse at the ranch."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
+        "ru": "Наука",
+        "en": "Science"
       }
     }
   ]
