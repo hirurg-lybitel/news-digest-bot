@@ -1,375 +1,295 @@
 {
-  "generatedAt": "2027-01-01T06:02:41.469Z",
+  "generatedAt": "2027-01-01T18:02:45.552Z",
   "date": "2027-01-01",
-  "slot": "morning",
-  "periodHours": 11.9816225,
+  "slot": "evening",
+  "periodHours": 11.98195,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 21 коротких новостей.",
-    "en": "The latest major world events in 21 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 20 коротких новостей.",
+    "en": "The latest major world events in 20 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "source": "New York Times",
       "title": {
-        "ru": "Лавина накрыла деревню в Кашмире: погибли не менее 60 человек",
-        "en": "At least 60 dead after avalanche buries Kashmir village"
+        "ru": "Иран проведёт переговоры с региональными державами на фоне обсуждения Трампом новых ударов",
+        "en": "Iran to Hold Talks With Regional Powers as Trump Weighs New Strikes"
       },
       "summary": {
-        "ru": "Министр заявил, что из-за экстремальных погодных условий извлекать тела крайне трудно.",
-        "en": "A minister said recovering the bodies is proving difficult because of extreme weather."
+        "ru": "МИД Ирана заявил, что встретится в Тегеране с представителями Египта, Пакистана, Катара, Саудовской Аравии и Турции. Трамп рассматривает возможность возобновить удары после нескольких месяцев тупика.",
+        "en": "Iran’s Foreign Ministry said it would meet officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran. Trump is considering renewed strikes after months of stalemate."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "МИД Ирана сообщил о планируемой встрече в Тегеране с представителями Египта, Пакистана, Катара, Саудовской Аравии и Турции. Переговоры пройдут на фоне затянувшегося тупика в отношениях вокруг Ирана.\n\nОдновременно президент США Дональд Трамп рассматривает возможность возобновить удары по Ирану. Подробности возможных действий не приводятся.\n\nТаким образом, дипломатические контакты региональных держав совпали с обсуждением в Вашингтоне нового военного давления.",
+        "en": "Iran’s Foreign Ministry said it plans to meet in Tehran with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey. The talks come amid a prolonged stalemate involving Iran.\n\nAt the same time, US President Donald Trump is considering renewed strikes against Iran. No details of any potential action were provided.\n\nThe planned regional diplomacy therefore coincides with discussion in Washington of renewed military pressure."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Iran-provedyot-peregovory-s-regionalnymi-derzhavami-na-fone-obsuzhdeniya-Trampom-novyh-udarov-01-01",
+        "en": "https://telegra.ph/Iran-to-Hold-Talks-With-Regional-Powers-as-Trump-Weighs-New-Strikes-01-01"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Продолжаются спасательные работы после схода двух лавин в Кашмире, погибли 72 человека",
+        "en": "Rescue Efforts Continue After Two Avalanches Kill 72 in Kashmir"
+      },
+      "summary": {
+        "ru": "Многие люди остаются пропавшими без вести после того, как лавины отрезали от внешнего мира деревни Гунд-Гул-Шейх и Абдуллахан.",
+        "en": "Many people remain missing after avalanches cut off the villages of Gund Gul Sheikh and Abdulahan."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "В Кашмире лавина накрыла деревню; сообщается как минимум о 60 погибших. Поисковые работы продолжаются, поскольку под снегом могут оставаться пропавшие люди.\n\nМинистр заявил, что извлекать тела крайне трудно из-за экстремальных погодных условий. Снег и непогода осложняют доступ к месту происшествия и работу спасателей.",
-        "en": "An avalanche buried a village in Kashmir, with at least 60 people reported dead. Search efforts are continuing, as people may still be missing beneath the snow.\n\nA minister said recovering the bodies is proving extremely difficult because of severe weather. Snow and harsh conditions are hampering access to the site and the work of rescuers."
+        "ru": "Спасательные работы продолжаются после двух лавин в Кашмире, в результате которых погибли 72 человека. Многие люди по-прежнему числятся пропавшими без вести.\n\nЛавины отрезали от внешнего мира деревни Гунд-Гул-Шейх и Абдуллахан. Это осложняет доступ к населенным пунктам и поиски пропавших.\n\nМестные жители ранее рассказывали, что несколько дней раскапывали снег в поисках выживших. Масштаб последствий остается значительным.",
+        "en": "Rescue efforts are continuing after two avalanches in Kashmir killed 72 people. Many others remain missing.\n\nThe avalanches cut off the villages of Gund Gul Sheikh and Abdulahan, complicating access and the search for those unaccounted for.\n\nVillagers have described digging through snow for days in search of survivors. The impact of the disaster remains severe."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Lavina-nakryla-derevnyu-v-Kashmire-pogibli-ne-menee-60-chelovek-01-01",
-        "en": "https://telegra.ph/At-least-60-dead-after-avalanche-buries-Kashmir-village-01-01-9"
+        "ru": "https://telegra.ph/Prodolzhayutsya-spasatelnye-raboty-posle-shoda-dvuh-lavin-v-Kashmire-pogibli-72-cheloveka-01-01",
+        "en": "https://telegra.ph/Rescue-Efforts-Continue-After-Two-Avalanches-Kill-72-in-Kashmir-01-01"
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
       "source": "The Guardian",
       "title": {
-        "ru": "На Калифорнию надвигается потенциально разрушительный новогодний шторм",
-        "en": "Potentially catastrophic New Year storm bears down on California"
+        "ru": "Израильские удары по Газе унесли жизни как минимум 18 палестинцев",
+        "en": "Israeli Strikes in Gaza Kill at Least 18 Palestinians"
       },
       "summary": {
-        "ru": "Власти распорядились об эвакуации, а синоптики предупредили об опасных для жизни наводнениях, сильных осадках и возможных торнадо. Шторм уже вызвал внезапные наводнения, торнадо и другие разрушения; его наиболее сильная часть ожидалась на юге штата позднее в четверг.",
-        "en": "Evacuation orders were issued as forecasters warned of life-threatening floods, heavy precipitation and possible tornadoes. The storm had already caused flash floods, a tornado and other damage, with its worst expected in Southern California later Thursday."
+        "ru": "По данным властей Газы, в результате ударов погибли как минимум 18 палестинцев. Среди них — не менее семи членов одной семьи, погибших в районе Туффа в городе Газа.",
+        "en": "Authorities in Gaza said Israeli strikes killed at least 18 Palestinians. At least seven members of one family died in strikes in Gaza City’s Tuffah neighborhood."
       },
       "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
+        "ru": "Конфликт",
+        "en": "Conflict"
       },
       "longBody": {
-        "ru": "Калифорния встретила Новый год мощным штормом, который вызвал внезапные наводнения, торнадо и другие разрушения. Власти распорядились об эвакуации в связи с угрозой дальнейших последствий непогоды.\n\nСиноптики предупредили об опасных для жизни наводнениях, сильных осадках и возможных торнадо. Дождь и снег уже шли в разных частях штата.\n\nНаиболее сильная часть шторма ожидалась на юге Калифорнии позднее в четверг, в том числе в районе Лос-Анджелеса и Сан-Диего.",
-        "en": "California faced a powerful storm over the New Year, bringing flash floods, a tornado and other damage. Authorities issued evacuation orders amid the risk of further severe impacts.\n\nForecasters warned of life-threatening flooding, heavy precipitation and possible tornadoes. Rain and snow were already falling in parts of the state.\n\nThe worst of the storm was expected in Southern California later on Thursday, including areas around Los Angeles and San Diego."
+        "ru": "Власти Газы сообщили, что израильские удары убили как минимум 18 палестинцев. Это был самый кровопролитный день с момента прихода к власти в Израиле правительства Гади Айзенкота в начале прошлого месяца.\n\nСреди погибших — не менее семи членов одной семьи. Они погибли в результате серии ударов по жилому дому и рядом с ним в районе Туффа города Газа.\n\nРайон расположен возле так называемой «желтой линии», разделяющей части Газы, контролируемые Израилем и ХАМАС. Сообщения о жертвах поступили на фоне продолжающихся ударов по территории.",
+        "en": "Authorities in Gaza said Israeli strikes killed at least 18 Palestinians. It was described as the bloodiest single day since Gadi Eisenkot’s government took power in Israel early last month.\n\nAt least seven members of one family were among those killed. They died in a series of strikes on and around an apartment in Gaza City’s Tuffah neighborhood.\n\nThe area lies near the so-called “yellow line,” which separates parts of Gaza controlled by Israel from those controlled by Hamas. The reported casualties came amid continuing strikes across the territory."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Na-Kaliforniyu-nadvigaetsya-potencialno-razrushitelnyj-novogodnij-shtorm-01-01",
-        "en": "https://telegra.ph/Potentially-catastrophic-New-Year-storm-bears-down-on-California-01-01-2"
+        "ru": "https://telegra.ph/Izrailskie-udary-po-Gaze-unesli-zhizni-kak-minimum-18-palestincev-01-01",
+        "en": "https://telegra.ph/Israeli-Strikes-in-Gaza-Kill-at-Least-18-Palestinians-01-01-2"
       }
     },
     {
-      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
       "source": "The Guardian",
       "title": {
-        "ru": "Трамп повысил пошлины на канадские автомобили и запчасти до 35%",
-        "en": "Trump raises tariffs on Canadian cars and auto parts to 35%"
+        "ru": "Украина заявила, что Россия нарушила новогоднее перемирие и убила шесть человек",
+        "en": "Ukraine Says Russia Violated New Year Ceasefire, Killing Six"
       },
       "summary": {
-        "ru": "Белый дом сообщил, что пошлины на канадские легковые автомобили и автозапчасти повышены с 25% до 35%, что вновь обострило торговый конфликт с Канадой. Это ниже ранее обещанного Трампом удвоения пошлин.",
-        "en": "The White House said tariffs on Canadian passenger vehicles and auto parts rose from 25% to 35%, reigniting a trade dispute with Canada. The increase fell short of Trump’s earlier threat to double the tariffs."
+        "ru": "Украина заявила, что Россия нарушила новогоднее перемирие и убила шесть человек; армия сообщила об атаках на разных участках фронта. Зеленский похвалил стойкость украинцев, несмотря на то, что назвал «предательством» со стороны некоторых людей.",
+        "en": "Ukraine said Russia violated the New Year ceasefire and killed six people; its army reported attacks along the frontline. Zelenskyy praised Ukrainians’ resolve despite what he called betrayal by some people."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Украина заявила, что Россия нарушила новогоднее перемирие и в результате атак погибли шесть человек. Украинская армия также сообщила о локальных атаках на разных участках фронта.\n\nПрезидент Владимир Зеленский похвалил стойкость украинцев перед лицом российской агрессии. При этом он упомянул то, что назвал «предательством» со стороны некоторых людей.\n\nПеремирие должно было завершиться в пятницу вечером по Гринвичу. В сообщениях также упоминалось отдельное трехдневное прекращение огня с 6 по 8 января, приуроченное к празднованию Рождества.",
+        "en": "Ukraine said Russia violated the New Year ceasefire and that six people were killed in attacks. The Ukrainian army also reported local attacks at various points along the frontline.\n\nPresident Volodymyr Zelenskyy praised Ukrainians’ resolve in the face of Russian aggression. He also referred to what he called “betrayal” by some people.\n\nThe ceasefire was due to end on Friday evening GMT. Reports also referred to a separate three-day truce from 6 to 8 January, timed to coincide with Christmas celebrations."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Ukraina-zayavila-chto-Rossiya-narushila-novogodnee-peremirie-i-ubila-shest-chelovek-01-01",
+        "en": "https://telegra.ph/Ukraine-Says-Russia-Violated-New-Year-Ceasefire-Killing-Six-01-01"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Трамп повысил пошлины на автомобили из Канады, обострив торговую войну",
+        "en": "Trump Raises Tariffs on Canadian Cars, Escalating Trade War"
+      },
+      "summary": {
+        "ru": "Теперь пошлинами будут облагаться детали, ранее защищённые торговым соглашением, что усиливает давление на испытывающие трудности автомобильные заводы Канады.",
+        "en": "Parts previously shielded by a trade deal will now face tariffs, adding pressure on Canada’s struggling car plants."
       },
       "category": {
         "ru": "Экономика",
         "en": "Economy"
       },
       "longBody": {
-        "ru": "Белый дом сообщил, что пошлины на канадские легковые автомобили и автозапчасти повышены с 25% до 35%. Решение вновь обострило торговый спор между США и Канадой.\n\nПри этом повышение оказалось меньше ранее озвученной угрозы Дональда Трампа удвоить пошлины на канадский автомобильный импорт. Для соответствующих требованиям торгового соглашения США, Мексики и Канады автомобилей и основных автозапчастей предусмотрен тариф в размере 35%.",
-        "en": "The White House said tariffs on Canadian passenger vehicles and auto parts have risen from 25% to 35%, reigniting a trade dispute between the United States and Canada.\n\nThe increase was smaller than Donald Trump’s earlier threat to double tariffs on Canadian auto imports. A 35% tariff applies to qualifying vehicles and core auto parts under the US-Mexico-Canada trade agreement."
+        "ru": "Президент США Дональд Трамп повысил пошлины на автомобили из Канады. Новые меры распространяются и на детали, которые прежде были защищены торговым соглашением.\n\nИзменение усиливает давление на испытывающие трудности автомобильные заводы Канады. Ранее защищенные от пошлин компоненты теперь будут облагаться ими.\n\nЭто решение стало новым шагом в обостряющемся торговом конфликте между США и Канадой.",
+        "en": "US President Donald Trump raised tariffs on cars from Canada. The new measures also cover parts that had previously been protected under a trade agreement.\n\nThe change adds pressure on Canada’s struggling car plants. Components that were once shielded from tariffs will now be taxed.\n\nThe decision marks a further escalation in the trade conflict between the United States and Canada."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-povysil-poshliny-na-kanadskie-avtomobili-i-zapchasti-do-35-01-01",
-        "en": "https://telegra.ph/Trump-raises-tariffs-on-Canadian-cars-and-auto-parts-to-35-01-01"
+        "ru": "https://telegra.ph/Tramp-povysil-poshliny-na-avtomobili-iz-Kanady-obostriv-torgovuyu-vojnu-01-01",
+        "en": "https://telegra.ph/Trump-Raises-Tariffs-on-Canadian-Cars-Escalating-Trade-War-01-01"
       }
     },
     {
-      "link": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
       "source": "The Guardian",
       "title": {
-        "ru": "Великобритания запретила продавать табачные изделия родившимся после 2008 года",
-        "en": "UK bans tobacco sales to anyone born after 2008"
+        "ru": "ДР Конго и повстанцы договорились о месячном гуманитарном перемирии",
+        "en": "DR Congo and Rebels Agree to One-Month Humanitarian Ceasefire"
       },
       "summary": {
-        "ru": "С 1 января в Великобритании запрещено продавать или поставлять сигареты и другие табачные изделия людям, родившимся 1 января 2009 года или позже. Закон призван создать первое в стране поколение, свободное от курения.",
-        "en": "From 1 January, it is illegal in the UK to sell or supply cigarettes and other tobacco products to anyone born on or after 1 January 2009. The law aims to create the country’s first smoke-free generation."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      },
-      "longBody": {
-        "ru": "С 1 января в Великобритании запрещено продавать или поставлять сигареты и другие табачные изделия людям, родившимся 1 января 2009 года или позже. Ограничение также распространяется на травяные курительные изделия и бумагу для сигарет.\n\nЗакон, одобренный парламентом в апреле, призван создать первое в стране поколение, свободное от курения. Великобритания стала второй страной в мире, введшей запрет на продажу табака для целого поколения.",
-        "en": "From 1 January, it is illegal in the UK to sell or supply cigarettes and other tobacco products to anyone born on or after 1 January 2009. The restriction also covers herbal smoking products and cigarette papers.\n\nApproved by parliament in April, the law aims to create the country’s first smoke-free generation. The UK has become the second country in the world to introduce a generational ban on tobacco sales."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Velikobritaniya-zapretila-prodavat-tabachnye-izdeliya-rodivshimsya-posle-2008-goda-01-01",
-        "en": "https://telegra.ph/UK-bans-tobacco-sales-to-anyone-born-after-2008-01-01"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Боевики ИГ обезглавили 34 католиков в Мозамбике",
-        "en": "Islamic State militants behead 34 Catholics in Mozambique"
-      },
-      "summary": {
-        "ru": "По словам церковных лидеров, повстанческая группировка на севере страны в последние недели совершила несколько нападений на церкви.",
-        "en": "Church leaders said an insurgent group in the country’s north had carried out several attacks on churches in recent weeks."
+        "ru": "Правительство Демократической Республики Конго и повстанческие группировки согласовали месячное перемирие на востоке страны. Оно охватывает районы Северного и Южного Киву, где конфликт осложнил сдерживание вспышки Эболы.",
+        "en": "The Democratic Republic of the Congo government and rebel groups agreed to a one-month ceasefire in the country’s east. It covers parts of North and South Kivu, where conflict has hindered efforts to contain an Ebola outbreak."
       },
       "category": {
         "ru": "Конфликт",
         "en": "Conflict"
       },
       "longBody": {
-        "ru": "По словам церковных лидеров, боевики на севере Мозамбика обезглавили 34 католика. В последние недели повстанческая группировка также совершила несколько нападений на церкви.\n\nСообщения указывают на продолжающееся насилие против религиозных общин в регионе. Других подробностей о нападениях в предоставленных данных нет.",
-        "en": "Church leaders said militants in northern Mozambique beheaded 34 Catholics. The insurgent group has also carried out several attacks on churches in recent weeks.\n\nThe reports point to continuing violence against religious communities in the region. No further details about the attacks were provided."
+        "ru": "Правительство Демократической Республики Конго и повстанческие группировки договорились о месячном гуманитарном перемирии на востоке страны. Оно вступило в силу поздно вечером в четверг.\n\nПауза в боевых действиях охватывает районы провинций Северное и Южное Киву. Соглашение заключено между правительством и повстанческим альянсом «Фронт за восстановление нации».\n\nКонфликт в этих районах затруднял усилия по сдерживанию вспышки Эболы. Перемирие призвано создать гуманитарную паузу в условиях продолжающегося кризиса.",
+        "en": "The government of the Democratic Republic of the Congo and rebel groups agreed to a one-month humanitarian ceasefire in the country’s east. It took effect late on Thursday.\n\nThe pause in fighting covers areas of North Kivu and South Kivu. The agreement is between the government and the rebel alliance known as the Front for the Refoundation of the Nation.\n\nConflict in the region has hindered efforts to contain an Ebola outbreak. The ceasefire is intended to provide a humanitarian pause amid the ongoing crisis."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Boeviki-IG-obezglavili-34-katolikov-v-Mozambike-01-01",
-        "en": "https://telegra.ph/Islamic-State-militants-behead-34-Catholics-in-Mozambique-01-01"
+        "ru": "https://telegra.ph/DR-Kongo-i-povstancy-dogovorilis-o-mesyachnom-gumanitarnom-peremirii-01-01",
+        "en": "https://telegra.ph/DR-Congo-and-Rebels-Agree-to-One-Month-Humanitarian-Ceasefire-01-01"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Си призвал жителей Тайваня поддержать «воссоединение» с Китаем",
-        "en": "Xi urges Taiwanese to support ‘reunification’ in New Year address"
-      },
-      "summary": {
-        "ru": "Призыв Си прозвучал через несколько дней после заявления Трампа о том, что Тайвань является частью Китая. Это вызвало в Тайбэе обеспокоенность политикой США.",
-        "en": "Xi’s call came days after Trump suggested Taiwan was part of China, raising concerns in Taipei about US policy."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      },
-      "longBody": {
-        "ru": "В новогоднем обращении Си Цзиньпин призвал жителей Тайваня поддержать «воссоединение». Его заявление прозвучало на фоне напряжённости вокруг статуса острова.\n\nПризыв последовал через несколько дней после того, как Дональд Трамп заявил, что Тайвань является частью Китая. Это вызвало в Тайбэе обеспокоенность позицией США.",
-        "en": "In his New Year address, Xi Jinping urged people in Taiwan to support “reunification.” His appeal came amid tensions over the island’s status.\n\nIt followed comments by Donald Trump days earlier suggesting that Taiwan is part of China. The remarks raised concerns in Taipei about US policy."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Si-prizval-zhitelej-Tajvanya-podderzhat-vossoedinenie-s-Kitaem-01-01",
-        "en": "https://telegra.ph/Xi-urges-Taiwanese-to-support-reunification-in-New-Year-address-01-01"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "ДР Конго и альянс повстанцев объявили «гуманитарную паузу» в боях",
-        "en": "DR Congo and rebel alliance announce ‘humanitarian pause’ in fighting"
-      },
-      "summary": {
-        "ru": "Прекращение боевых действий может обеспечить столь необходимый гуманитарный доступ в районы, пострадавшие от вируса Эбола.",
-        "en": "The cessation of hostilities could allow much-needed humanitarian access to areas devastated by Ebola."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Демократическая Республика Конго и альянс повстанцев объявили о «гуманитарной паузе» в боевых действиях. Прекращение огня может открыть доступ для помощи в пострадавшие от вируса Эбола районы.\n\nГуманитарные организации нуждаются в возможности добраться до этих территорий, однако предоставленные сведения не уточняют сроки паузы или условия её соблюдения.",
-        "en": "The Democratic Republic of the Congo and a rebel alliance announced a “humanitarian pause” in the fighting. A cessation of hostilities could open access for aid to areas affected by the Ebola virus.\n\nHumanitarian groups need to reach these communities, though the available information does not specify the pause’s duration or the terms for observing it."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/DR-Kongo-i-alyans-povstancev-obyavili-gumanitarnuyu-pauzu-v-boyah-01-01",
-        "en": "https://telegra.ph/DR-Congo-and-rebel-alliance-announce-humanitarian-pause-in-fighting-01-01"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
       "source": "The Guardian",
       "title": {
-        "ru": "Трамп поручил применить закон 1950-х годов против сторонников правительства Кубы",
-        "en": "Trump seeks to use 1950s anti-communist law against Cuba government supporters"
+        "ru": "Китай предложил закон для сдерживания вышедших из-под контроля моделей ИИ",
+        "en": "China Proposes Law to Curb Runaway AI Models"
       },
       "summary": {
-        "ru": "Трамп распорядился выявить людей и организации, чью поддержку кубинского правительства можно преследовать по редко применяемому закону 1954 года. Эксперты по свободе слова считают такую меру нарушением Первой поправки к Конституции США.",
-        "en": "Trump directed officials to identify people and organizations whose support for Cuba’s government could be prosecuted under a rarely used 1954 law. Free-speech experts say the move violates the First Amendment."
+        "ru": "Проект закона наделит Пекин полномочиями отключать системы ИИ, но не предусматривает обязательных независимых проверок безопасности. Эксперты надеются, что инициатива поможет заключить соглашение о безопасности ИИ между США и Китаем.",
+        "en": "The draft law would give Beijing powers to shut down AI systems but stops short of requiring independent safety tests. Experts hope the proposal could help spur a US-China AI safety pact."
       },
       "category": {
-        "ru": "Политика",
-        "en": "Politics"
+        "ru": "Технологии",
+        "en": "Technology"
       },
       "longBody": {
-        "ru": "Дональд Трамп распорядился, чтобы администрация выявила людей и организации, поддержку которых кубинскому правительству можно преследовать по редко применяемому закону 1954 года. Этот закон направлен против Коммунистической партии и может стать основанием для федерального преследования связанных с ней лиц.\n\nЭксперты по свободе слова и критики считают применение закона к сторонникам кубинского правительства нарушением Первой поправки. Они также утверждают, что такая мера вряд ли выдержит судебную проверку.",
-        "en": "Donald Trump directed his administration to identify people and organizations whose support for Cuba’s government could be prosecuted under a rarely used 1954 law. The law targets the Communist Party and can provide grounds for federal prosecution of people affiliated with it.\n\nFree-speech experts and critics say applying the law to supporters of the Cuban government violates the First Amendment. They also argue that the measure is unlikely to withstand legal scrutiny."
+        "ru": "Китай предложил проект закона для регулирования ИИ-систем, которые выходят из-под контроля или создают серьезные риски. Документ предусматривает полномочия властей в Пекине отключать такие системы.\n\nПроект включает меры против сценариев, связанных с потерей человеческого контроля, манипулированием людьми, распространением биологического и ядерного оружия и автономными кибератаками. При этом обязательные независимые проверки безопасности в нем не предусмотрены.\n\nЭксперты надеются, что инициатива может способствовать заключению соглашения о безопасности ИИ между США и Китаем.",
+        "en": "China has proposed a draft law to regulate AI systems that escape control or pose serious risks. The proposal would give authorities in Beijing the power to shut down such systems.\n\nThe draft includes measures addressing risks such as loss of human control, manipulation of people, the spread of biological and nuclear weapons, and autonomous cyberattacks. It does not require independent safety testing.\n\nExperts hope the proposal could help encourage an AI safety agreement between the United States and China."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-poruchil-primenit-zakon-1950-h-godov-protiv-storonnikov-pravitelstva-Kuby-01-01",
-        "en": "https://telegra.ph/Trump-seeks-to-use-1950s-anti-communist-law-against-Cuba-government-supporters-01-01"
+        "ru": "https://telegra.ph/Kitaj-predlozhil-zakon-dlya-sderzhivaniya-vyshedshih-iz-pod-kontrolya-modelej-II-01-01",
+        "en": "https://telegra.ph/China-Proposes-Law-to-Curb-Runaway-AI-Models-01-01"
       }
     },
     {
-      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "Трамп заявил, что удар США по Ирану не ожидается в ближайшее время; Тегеран готов к войне",
-        "en": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’"
+        "ru": "Наводнения и оползни обрушились на Индонезию в начале года",
+        "en": "New Year Floods and Landslides Hit Indonesia"
       },
       "summary": {
-        "ru": "На фоне опасений нового конфликта между США и Ираном активизировались дипломатические усилия в регионе.",
-        "en": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
+        "ru": "Наводнения и оползни затронули как минимум шесть провинций Индонезии; погибли не менее пяти человек.",
+        "en": "Floods and landslides affected at least six provinces in Indonesia, killing at least five people."
       },
       "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
+        "ru": "Катастрофа",
+        "en": "Disaster"
       },
       "longBody": {
-        "ru": "Дональд Трамп дал понять, что немедленный удар США по Ирану не ожидается, тогда как Тегеран заявил о готовности к войне. Эти заявления прозвучали на фоне опасений нового конфликта между двумя странами.\n\nВ регионе активизировались дипломатические усилия, направленные на снижение риска возобновления боевых действий. Подробности этих контактов в предоставленных данных не приводятся.",
-        "en": "Donald Trump signalled that a US strike on Iran was not imminent, while Tehran said it was ready for war. The statements came amid fears of renewed conflict between the two countries.\n\nDiplomatic efforts in the region have intensified as officials seek to reduce the risk of hostilities. The available information gives no further details about those contacts."
+        "ru": "Наводнения и оползни в Индонезии затронули как минимум шесть провинций. По имеющимся данным, погибли не менее пяти человек.\n\nСтихийные бедствия пришлись на начало нового года. Сообщения указывают на широкий географический охват, однако подробности о пострадавших районах и масштабах ущерба не приводятся.\n\nИнформация о числе пропавших без вести или ходе спасательных работ в предоставленных данных отсутствует.",
+        "en": "Floods and landslides in Indonesia affected at least six provinces. At least five people were reported killed.\n\nThe disasters struck at the start of the new year. Reports indicate a broad geographic impact, but provide no further details on affected areas or the extent of damage.\n\nThe available information does not specify whether anyone is missing or describe the progress of rescue efforts."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-zayavil-chto-udar-SSHA-po-Iranu-ne-ozhidaetsya-v-blizhajshee-vremya-Tegeran-gotov-k-vojne-01-01",
-        "en": "https://telegra.ph/Trump-signals-no-imminent-Iran-strikes-as-Tehran-says-it-is-ready-for-war-01-01"
+        "ru": "https://telegra.ph/Navodneniya-i-opolzni-obrushilis-na-Indoneziyu-v-nachale-goda-01-01",
+        "en": "https://telegra.ph/New-Year-Floods-and-Landslides-Hit-Indonesia-01-01-2"
       }
     },
     {
-      "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Украина встречает Новый год с отключениями электричества и угрозой атак после перемирия",
-        "en": "Ukrainians face power outages and threat of attacks as ceasefire ends"
-      },
-      "summary": {
-        "ru": "Украинцы встречали пятый Новый год войны с масштабными отключениями электричества и угрозой новых российских атак после 48-часового праздничного перемирия. Украина сообщила, что российские беспилотники дважды ударили по Харькову, нарушив перемирие.",
-        "en": "Ukrainians entered their fifth New Year of war amid widespread power outages and the threat of further Russian attacks after a 48-hour holiday ceasefire. Ukraine said Russian drones struck Kharkiv twice, violating the truce."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Украинцы встретили пятый Новый год войны с масштабными отключениями электричества и угрозой новых российских атак. Это произошло после завершения 48-часового праздничного перемирия.\n\nУкраина сообщила, что российские беспилотники дважды ударили по Харькову во время перемирия, нарушив его. Несмотря на объявленную паузу, перспектива скорого окончания конфликта остаётся неясной.",
-        "en": "Ukrainians entered their fifth New Year of war amid widespread power outages and the threat of further Russian attacks. The holiday period followed a 48-hour ceasefire that had since ended.\n\nUkraine said Russian drones struck Kharkiv twice during the truce, violating it. Despite the pause, there was little indication that the conflict was nearing an end."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Ukraina-vstrechaet-Novyj-god-s-otklyucheniyami-ehlektrichestva-i-ugrozoj-atak-posle-peremiriya-01-01",
-        "en": "https://telegra.ph/Ukrainians-face-power-outages-and-threat-of-attacks-as-ceasefire-ends-01-01"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Сокращение помощи усиливает голод среди беженцев в Кении",
-        "en": "Aid cuts deepen hunger among refugees in Kenya"
-      },
-      "summary": {
-        "ru": "Более 625 000 беженцев рискуют лишиться продовольственной помощи из-за нехватки финансирования.",
-        "en": "More than 625,000 refugees risk losing food assistance as funding runs short."
-      },
-      "category": {
-        "ru": "Мир",
-        "en": "World"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "В Пакистане в столкновениях погибли десятки военных и боевиков",
-        "en": "Dozens killed in clashes in Pakistan"
-      },
-      "summary": {
-        "ru": "По данным военных Пакистана, в двух отдельных столкновениях в Белуджистане и другой провинции на границе с Афганистаном погибли 45 боевиков и 23 солдата.",
-        "en": "Pakistan's military said 45 militants and 23 soldiers were killed in two separate clashes in Balochistan and another province on the Afghan border."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
+      "link": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow",
       "source": "Euronews",
       "title": {
-        "ru": "Два солдата погибли в атаках в Колумбии в конце 2026 года",
-        "en": "Two soldiers killed in attacks in Colombia at the end of 2026"
+        "ru": "Зимние штормы затопили Лос-Анджелес и засыпали снегом Сьерра-Неваду",
+        "en": "Winter Storms Flood Los Angeles and Blanket Sierra Nevada in Snow"
       },
       "summary": {
-        "ru": "Атаки в Антиокии, Толиме и Норте-де-Сантандере произошли на фоне усиления вооружённого насилия. Президент Абелардо де ла Эсприэлья распорядился активизировать наступление на диссидентов ФАРК.",
-        "en": "Attacks in Antioquia, Tolima and Norte de Santander came amid escalating armed violence. President Abelardo de la Espriella ordered a stronger offensive against FARC dissidents."
+        "ru": "Мощные зимние штормы обрушились на Калифорнию, затопив Лос-Анджелес, отложив Парад роз и завалив снегом города Сьерра-Невады.",
+        "en": "Powerful winter storms hit California, flooding Los Angeles, postponing the Rose Parade and burying Sierra Nevada towns in snow."
       },
       "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "Мощные зимние штормы обрушились на Калифорнию, вызвав наводнения в Лос-Анджелесе и сильный снегопад в городах Сьерра-Невады. Погодные условия затронули разные части штата.\n\nИз-за непогоды был отложен Парад роз. Также сообщалось об угрозе второго торнадо вблизи Лос-Анджелеса.\n\nКалифорния встретила новый год под воздействием сильного шторма. В горных районах снегопад засыпал населенные пункты, тогда как в Лос-Анджелесе шли наводнения.",
+        "en": "Powerful winter storms hit California, causing flooding in Los Angeles and heavy snowfall in Sierra Nevada towns. The weather affected different parts of the state.\n\nThe Rose Parade was postponed because of the conditions. Reports also described a threat of a second tornado near Los Angeles.\n\nCalifornia began the new year under the impact of a severe storm. Snow buried communities in mountain areas, while flooding affected Los Angeles."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Zimnie-shtormy-zatopili-Los-Andzheles-i-zasypali-snegom-Serra-Nevadu-01-01",
+        "en": "https://telegra.ph/Winter-Storms-Flood-Los-Angeles-and-Blanket-Sierra-Nevada-in-Snow-01-01"
       }
     },
     {
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC",
-      "title": {
-        "ru": "Счета за электроэнергию вырастут для миллионов домохозяйств",
-        "en": "Energy bills rise for millions as new price cap takes effect"
-      },
-      "summary": {
-        "ru": "Расходы вырастут на 26%, но более 20 миллионов домохозяйств получат разовую выплату в размере 100 фунтов стерлингов.",
-        "en": "Costs will rise by 26%, but more than 20 million households will receive a one-off payment of £100."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Рикардо Мартинелли приговорён к тюремному заключению по делу Odebrecht",
-        "en": "Ricardo Martinelli sentenced to prison in Odebrecht case"
-      },
-      "summary": {
-        "ru": "Рикардо Мартинелли, руководивший Панамой с 2009 по 2014 год, был признан виновным по делу, связанному с коррупционным скандалом Odebrecht.",
-        "en": "Ricardo Martinelli, who governed Panama from 2009 to 2014, was convicted in a case stemming from the Odebrecht corruption scandal."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Верховный суд Калифорнии заблокировал план Ньюсома смягчить все смертные приговоры",
-        "en": "California Supreme Court blocks Newsom bid to commute all death sentences"
-      },
-      "summary": {
-        "ru": "Уходящий с поста губернатор намеревался смягчить приговоры всем 548 заключённым, приговорённым к смерти.",
-        "en": "The outgoing governor sought to commute the sentences of all 548 prisoners on death row."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Трамп объявил о 15-процентной пошлине на импорт меди в США",
-        "en": "Trump announces 15% tariff on copper imports to the US"
-      },
-      "summary": {
-        "ru": "Белый дом сообщил, что пошлина вступит в силу в пятницу, а в январе 2028 года вырастет до 30%.",
-        "en": "The White House said the tariff will take effect Friday and rise to 30% in January 2028."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
       "source": "The Guardian",
       "title": {
-        "ru": "Chemist Warehouse сообщила о краже данных клиентов в результате кибератаки",
-        "en": "Chemist Warehouse says customer data stolen in cyberattack"
+        "ru": "Трамп распорядился применить закон эпохи холодной войны против коммунизма, вызвав возмущение",
+        "en": "Trump’s Move to Use Cold War-Era Anti-Communist Law Sparks Outcry"
       },
       "summary": {
-        "ru": "Хакеры получили доступ к данным 4 300 клиентов в Австралии и Новой Зеландии; компания закрыла сайт. Бренд Peter Alexander также уведомил клиентов о взломе сайта.",
-        "en": "Hackers accessed the details of 4,300 customers in Australia and New Zealand, prompting the company to shut down its website. Sleepwear brand Peter Alexander also notified customers of a website breach."
+        "ru": "Трамп распорядился применить Закон о контроле над коммунизмом 1954 года, что может открыть путь к расследованиям в отношении левых и членов «Демократических социалистов Америки». Юристы, сторонники и члены организации выступили против этого шага.",
+        "en": "Trump directed officials to use the 1954 Communist Control Act, potentially opening the way to investigations of leftists and Democratic Socialists of America members. Legal experts, members and supporters of the group pushed back."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      },
+      "longBody": {
+        "ru": "Дональд Трамп распорядился применить Закон о контроле над коммунизмом 1954 года — закон времен холодной войны. Его использование может открыть путь к федеральным расследованиям в отношении левых и членов организации «Демократические социалисты Америки».\n\nЗакон предусматривает возможность преследования лиц, связанных с партией, если они пытаются свергнуть правительство США. Решение вызвало резкую реакцию юристов, сторонников и членов организации.\n\nКритики выступили против применения этой нормы. На следующей неделе пять членов организации должны принести присягу в Конгрессе.",
+        "en": "Donald Trump directed officials to use the 1954 Communist Control Act, a Cold War-era law. Its use could open the way to federal investigations involving leftists and members of the Democratic Socialists of America.\n\nThe law provides for prosecution of people affiliated with a party who seek to overthrow the US government. The move drew strong pushback from legal experts, supporters and members of the organization.\n\nCritics opposed the use of the measure. Five members of the organization are due to be sworn into Congress next week."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Tramp-rasporyadilsya-primenit-zakon-ehpohi-holodnoj-vojny-protiv-kommunizma-vyzvav-vozmushchenie-01-01",
+        "en": "https://telegra.ph/Trumps-Move-to-Use-Cold-War-Era-Anti-Communist-Law-Sparks-Outcry-01-01"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Ливан сообщил о ранении 24 сотрудников сил безопасности на протестах «Хезболлы»",
+        "en": "Lebanon Says 24 Security Personnel Were Hurt in Hezbollah Protests"
+      },
+      "summary": {
+        "ru": "Ливанская армия заявила, что военнослужащие и полицейские подверглись нападениям. На фоне месячного противостояния правительства и поддерживаемой Ираном группировки «Хезболла» напряжённость растёт.",
+        "en": "The Lebanese army said soldiers and police officers were attacked. Tensions are rising amid a monthlong standoff between the government and the Iran-backed Hezbollah militia."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+      "source": "The Guardian",
+      "title": {
+        "ru": "После пожертвования в 72 млн фунтов Reform UK резко нарастила онлайн-рекламу и найм сотрудников",
+        "en": "Reform UK Ramps Up Online Ads and Hiring After £72m Donation"
+      },
+      "summary": {
+        "ru": "После получения в июле пожертвований по 36 млн фунтов от криптомиллиардеров Кристофера Харборна и Бена Дело партия резко увеличила расходы на онлайн-рекламу и начала активно нанимать сотрудников. Reform UK пытается восстановить позиции на фоне падения рейтингов.",
+        "en": "After receiving £36m donations from crypto billionaires Christopher Harborne and Ben Delo in July, the party sharply increased online ad spending and began hiring rapidly. Reform UK is seeking to recover as its poll ratings fall."
+      },
+      "category": {
+        "ru": "Политика",
+        "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Губернатор Вирджинии объявила чрезвычайное положение из-за киберугроз",
+        "en": "Virginia Governor Declares State of Emergency Over Cyber Threats"
+      },
+      "summary": {
+        "ru": "Губернатор Вирджинии Эбигейл Спанбергер объявила чрезвычайное положение из-за усиливающихся киберугроз. Вирджиния стала пятым штатом США за месяц, принявшим меры против атак на госучреждения с использованием ИИ.",
+        "en": "Virginia Governor Abigail Spanberger declared a state of emergency over escalating cyber threats. Virginia is the fifth US state in a month to act against AI-powered attacks on government agencies."
       },
       "category": {
         "ru": "Технологии",
@@ -377,31 +297,31 @@
       }
     },
     {
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
       "source": "Al Jazeera",
       "title": {
-        "ru": "ООН осудила удар беспилотника, в результате которого погиб оператор «Аль-Джазиры» в Судане",
-        "en": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan"
+        "ru": "Реформа трудового законодательства Великобритании продолжается, но контракты с нулевым числом часов пока сохраняются",
+        "en": "UK Labour Law Reforms Proceed, but Zero-Hours Contracts Remain for Now"
       },
       "summary": {
-        "ru": "Представитель ООН Стефан Дюжаррик осудил удар беспилотника по гостинице в Судане, в результате которого погиб оператор «Аль-Джазиры».",
-        "en": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed an Al Jazeera cameraman."
+        "ru": "Правительство Великобритании продолжает масштабную реформу трудового законодательства. Однако ключевое изменение, касающееся контрактов с нулевым числом гарантированных часов, пока отложено.",
+        "en": "The UK government is continuing its sweeping employment law reforms. But its flagship change to zero-hours contracts has been stalled for now."
       },
       "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
+        "ru": "Право",
+        "en": "Law"
       }
     },
     {
-      "link": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
-      "source": "New York Times",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC",
       "title": {
-        "ru": "Экономика Австралии слабеет, опасения рецессии растут",
-        "en": "Australia's economy falters as recession fears grow"
+        "ru": "Счета за энергию вырастут для миллионов: предельный тариф повышен на 26%",
+        "en": "Energy Bills to Rise for Millions as Price Cap Jumps 26%"
       },
       "summary": {
-        "ru": "Устойчивая инфляция, высокие процентные ставки и падение цен на недвижимость создают нагрузку на австралийские компании и домохозяйства; ожидаются дальнейшие трудности.",
-        "en": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected."
+        "ru": "С наступлением холодов дорожают газ и электричество, а предельный тариф повышается на 26%. Около 20 миллионов домохозяйств получат выплату в 100 фунтов.",
+        "en": "Gas and electricity costs are rising as colder weather sets in, with the price cap up 26%. About 20 million households will receive a £100 payment."
       },
       "category": {
         "ru": "Экономика",
@@ -409,19 +329,83 @@
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Трамп назначил главу Агентства по охране окружающей среды Ли Зелдина исполняющим обязанности посла США при ООН",
-        "en": "Trump names EPA chief Lee Zeldin acting US ambassador to the UN"
+        "ru": "В США с нового года меняются зарплаты, медицинские льготы и тарифы",
+        "en": "New Year Brings Wage Changes, Healthcare Cuts and Tariffs in the US"
       },
       "summary": {
-        "ru": "Ли Зелдин, глава Агентства по охране окружающей среды, временно возглавит миссию США при ООН. Майк Уолтц покидает пост посла и 1 января станет пресс-секретарём Белого дома.",
-        "en": "Lee Zeldin, head of the Environmental Protection Agency, will temporarily lead the US mission to the UN. Mike Waltz is leaving the ambassador post and will become White House press secretary on January 1."
+        "ru": "Миллионы американцев могут рассчитывать на повышение зарплат и налоговые льготы. Другие столкнутся с новыми ограничениями в сфере здравоохранения.",
+        "en": "Millions of Americans are set to receive higher wages and tax relief. Others face new healthcare restrictions."
       },
       "category": {
         "ru": "Политика",
         "en": "Politics"
+      }
+    },
+    {
+      "link": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+      "source": "Deutsche Welle",
+      "title": {
+        "ru": "Сможет ли Япония ослабить зависимость от Китая в поставках редкоземельных металлов?",
+        "en": "Can Japan Break China’s Grip on Rare Earths?"
+      },
+      "summary": {
+        "ru": "На фоне жёсткой позиции Пекина в спорах с Токио о территориях и безопасности Япония предпринимает шаги для создания собственной цепочки поставок редкоземельных металлов для промышленности.",
+        "en": "As Beijing takes a hard line with Tokyo over territorial and security issues, Japan is taking steps to build its own rare-earth supply chain for domestic industry."
+      },
+      "category": {
+        "ru": "Экономика",
+        "en": "Economy"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Председатель Верховного суда США предупредил об угрозах судьям",
+        "en": "John Roberts Warns of Threats to Judges in Year-End Message"
+      },
+      "summary": {
+        "ru": "Председатель Верховного суда США Джон Робертс в ежегодном обращении предупредил об опасности угроз судьям. Он заявил, что угрозы из-за их решений недопустимы, хотя обоснованная критика суда может быть полезной.",
+        "en": "US Chief Justice John Roberts warned in his year-end message about the dangers of threats to judges. He said threats over their rulings are unacceptable, while thoughtful criticism of the court can be useful."
+      },
+      "category": {
+        "ru": "Право",
+        "en": "Law"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "В Стамбуле сотни тысяч человек вышли на марш в поддержку Газы",
+        "en": "Hundreds of Thousands March in Istanbul in Solidarity with Gaza"
+      },
+      "summary": {
+        "ru": "В первый день нового года сотни тысяч человек собрались в Стамбуле, требуя прекратить войну Израиля в Газе.",
+        "en": "Hundreds of thousands gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
+      }
+    },
+    {
+      "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+      "source": "The Guardian",
+      "title": {
+        "ru": "Президент Швейцарии заявил, что пострадавшие и семьи погибших в Кран-Монтане имеют «право на правосудие»",
+        "en": "Swiss President Says Crans-Montana Fire Victims’ Families Have ‘Right to Justice’"
+      },
+      "summary": {
+        "ru": "На церемонии в годовщину пожара в баре на горнолыжном курорте Кран-Монтана президент Швейцарии Игнацио Кассис заявил, что выжившие и семьи погибших имеют «право на правосудие». В пожаре год назад погибли 41 человек; уголовное расследование продолжается.",
+        "en": "At a ceremony marking the anniversary of the fire at a Crans-Montana ski resort bar, Swiss President Ignazio Cassis said survivors and bereaved families have a “right to justice.” The blaze killed 41 people a year ago, and a criminal investigation is ongoing."
+      },
+      "category": {
+        "ru": "Общество",
+        "en": "Society"
       }
     }
   ]
