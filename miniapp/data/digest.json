@@ -1,411 +1,251 @@
 {
-  "generatedAt": "2027-01-01T18:02:45.552Z",
-  "date": "2027-01-01",
-  "slot": "evening",
-  "periodHours": 11.98195,
+  "generatedAt": "2027-01-02T06:02:26.150Z",
+  "date": "2027-01-02",
+  "slot": "morning",
+  "periodHours": 11.978237222222223,
   "intro": {
-    "ru": "Главные мировые события за последние несколько часов — 20 коротких новостей.",
-    "en": "The latest major world events in 20 concise stories."
+    "ru": "Главные мировые события за последние несколько часов — 10 коротких новостей.",
+    "en": "The latest major world events in 10 concise stories."
   },
   "stories": [
     {
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Иран проведёт переговоры с региональными державами на фоне обсуждения Трампом новых ударов",
-        "en": "Iran to Hold Talks With Regional Powers as Trump Weighs New Strikes"
-      },
-      "summary": {
-        "ru": "МИД Ирана заявил, что встретится в Тегеране с представителями Египта, Пакистана, Катара, Саудовской Аравии и Турции. Трамп рассматривает возможность возобновить удары после нескольких месяцев тупика.",
-        "en": "Iran’s Foreign Ministry said it would meet officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran. Trump is considering renewed strikes after months of stalemate."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "МИД Ирана сообщил о планируемой встрече в Тегеране с представителями Египта, Пакистана, Катара, Саудовской Аравии и Турции. Переговоры пройдут на фоне затянувшегося тупика в отношениях вокруг Ирана.\n\nОдновременно президент США Дональд Трамп рассматривает возможность возобновить удары по Ирану. Подробности возможных действий не приводятся.\n\nТаким образом, дипломатические контакты региональных держав совпали с обсуждением в Вашингтоне нового военного давления.",
-        "en": "Iran’s Foreign Ministry said it plans to meet in Tehran with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey. The talks come amid a prolonged stalemate involving Iran.\n\nAt the same time, US President Donald Trump is considering renewed strikes against Iran. No details of any potential action were provided.\n\nThe planned regional diplomacy therefore coincides with discussion in Washington of renewed military pressure."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Iran-provedyot-peregovory-s-regionalnymi-derzhavami-na-fone-obsuzhdeniya-Trampom-novyh-udarov-01-01",
-        "en": "https://telegra.ph/Iran-to-Hold-Talks-With-Regional-Powers-as-Trump-Weighs-New-Strikes-01-01"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Продолжаются спасательные работы после схода двух лавин в Кашмире, погибли 72 человека",
-        "en": "Rescue Efforts Continue After Two Avalanches Kill 72 in Kashmir"
-      },
-      "summary": {
-        "ru": "Многие люди остаются пропавшими без вести после того, как лавины отрезали от внешнего мира деревни Гунд-Гул-Шейх и Абдуллахан.",
-        "en": "Many people remain missing after avalanches cut off the villages of Gund Gul Sheikh and Abdulahan."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "Спасательные работы продолжаются после двух лавин в Кашмире, в результате которых погибли 72 человека. Многие люди по-прежнему числятся пропавшими без вести.\n\nЛавины отрезали от внешнего мира деревни Гунд-Гул-Шейх и Абдуллахан. Это осложняет доступ к населенным пунктам и поиски пропавших.\n\nМестные жители ранее рассказывали, что несколько дней раскапывали снег в поисках выживших. Масштаб последствий остается значительным.",
-        "en": "Rescue efforts are continuing after two avalanches in Kashmir killed 72 people. Many others remain missing.\n\nThe avalanches cut off the villages of Gund Gul Sheikh and Abdulahan, complicating access and the search for those unaccounted for.\n\nVillagers have described digging through snow for days in search of survivors. The impact of the disaster remains severe."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Prodolzhayutsya-spasatelnye-raboty-posle-shoda-dvuh-lavin-v-Kashmire-pogibli-72-cheloveka-01-01",
-        "en": "https://telegra.ph/Rescue-Efforts-Continue-After-Two-Avalanches-Kill-72-in-Kashmir-01-01"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Израильские удары по Газе унесли жизни как минимум 18 палестинцев",
-        "en": "Israeli Strikes in Gaza Kill at Least 18 Palestinians"
-      },
-      "summary": {
-        "ru": "По данным властей Газы, в результате ударов погибли как минимум 18 палестинцев. Среди них — не менее семи членов одной семьи, погибших в районе Туффа в городе Газа.",
-        "en": "Authorities in Gaza said Israeli strikes killed at least 18 Palestinians. At least seven members of one family died in strikes in Gaza City’s Tuffah neighborhood."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Власти Газы сообщили, что израильские удары убили как минимум 18 палестинцев. Это был самый кровопролитный день с момента прихода к власти в Израиле правительства Гади Айзенкота в начале прошлого месяца.\n\nСреди погибших — не менее семи членов одной семьи. Они погибли в результате серии ударов по жилому дому и рядом с ним в районе Туффа города Газа.\n\nРайон расположен возле так называемой «желтой линии», разделяющей части Газы, контролируемые Израилем и ХАМАС. Сообщения о жертвах поступили на фоне продолжающихся ударов по территории.",
-        "en": "Authorities in Gaza said Israeli strikes killed at least 18 Palestinians. It was described as the bloodiest single day since Gadi Eisenkot’s government took power in Israel early last month.\n\nAt least seven members of one family were among those killed. They died in a series of strikes on and around an apartment in Gaza City’s Tuffah neighborhood.\n\nThe area lies near the so-called “yellow line,” which separates parts of Gaza controlled by Israel from those controlled by Hamas. The reported casualties came amid continuing strikes across the territory."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Izrailskie-udary-po-Gaze-unesli-zhizni-kak-minimum-18-palestincev-01-01",
-        "en": "https://telegra.ph/Israeli-Strikes-in-Gaza-Kill-at-Least-18-Palestinians-01-01-2"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Украина заявила, что Россия нарушила новогоднее перемирие и убила шесть человек",
-        "en": "Ukraine Says Russia Violated New Year Ceasefire, Killing Six"
-      },
-      "summary": {
-        "ru": "Украина заявила, что Россия нарушила новогоднее перемирие и убила шесть человек; армия сообщила об атаках на разных участках фронта. Зеленский похвалил стойкость украинцев, несмотря на то, что назвал «предательством» со стороны некоторых людей.",
-        "en": "Ukraine said Russia violated the New Year ceasefire and killed six people; its army reported attacks along the frontline. Zelenskyy praised Ukrainians’ resolve despite what he called betrayal by some people."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Украина заявила, что Россия нарушила новогоднее перемирие и в результате атак погибли шесть человек. Украинская армия также сообщила о локальных атаках на разных участках фронта.\n\nПрезидент Владимир Зеленский похвалил стойкость украинцев перед лицом российской агрессии. При этом он упомянул то, что назвал «предательством» со стороны некоторых людей.\n\nПеремирие должно было завершиться в пятницу вечером по Гринвичу. В сообщениях также упоминалось отдельное трехдневное прекращение огня с 6 по 8 января, приуроченное к празднованию Рождества.",
-        "en": "Ukraine said Russia violated the New Year ceasefire and that six people were killed in attacks. The Ukrainian army also reported local attacks at various points along the frontline.\n\nPresident Volodymyr Zelenskyy praised Ukrainians’ resolve in the face of Russian aggression. He also referred to what he called “betrayal” by some people.\n\nThe ceasefire was due to end on Friday evening GMT. Reports also referred to a separate three-day truce from 6 to 8 January, timed to coincide with Christmas celebrations."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Ukraina-zayavila-chto-Rossiya-narushila-novogodnee-peremirie-i-ubila-shest-chelovek-01-01",
-        "en": "https://telegra.ph/Ukraine-Says-Russia-Violated-New-Year-Ceasefire-Killing-Six-01-01"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Трамп повысил пошлины на автомобили из Канады, обострив торговую войну",
-        "en": "Trump Raises Tariffs on Canadian Cars, Escalating Trade War"
-      },
-      "summary": {
-        "ru": "Теперь пошлинами будут облагаться детали, ранее защищённые торговым соглашением, что усиливает давление на испытывающие трудности автомобильные заводы Канады.",
-        "en": "Parts previously shielded by a trade deal will now face tariffs, adding pressure on Canada’s struggling car plants."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      },
-      "longBody": {
-        "ru": "Президент США Дональд Трамп повысил пошлины на автомобили из Канады. Новые меры распространяются и на детали, которые прежде были защищены торговым соглашением.\n\nИзменение усиливает давление на испытывающие трудности автомобильные заводы Канады. Ранее защищенные от пошлин компоненты теперь будут облагаться ими.\n\nЭто решение стало новым шагом в обостряющемся торговом конфликте между США и Канадой.",
-        "en": "US President Donald Trump raised tariffs on cars from Canada. The new measures also cover parts that had previously been protected under a trade agreement.\n\nThe change adds pressure on Canada’s struggling car plants. Components that were once shielded from tariffs will now be taxed.\n\nThe decision marks a further escalation in the trade conflict between the United States and Canada."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-povysil-poshliny-na-avtomobili-iz-Kanady-obostriv-torgovuyu-vojnu-01-01",
-        "en": "https://telegra.ph/Trump-Raises-Tariffs-on-Canadian-Cars-Escalating-Trade-War-01-01"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "source": "The Guardian",
-      "title": {
-        "ru": "ДР Конго и повстанцы договорились о месячном гуманитарном перемирии",
-        "en": "DR Congo and Rebels Agree to One-Month Humanitarian Ceasefire"
-      },
-      "summary": {
-        "ru": "Правительство Демократической Республики Конго и повстанческие группировки согласовали месячное перемирие на востоке страны. Оно охватывает районы Северного и Южного Киву, где конфликт осложнил сдерживание вспышки Эболы.",
-        "en": "The Democratic Republic of the Congo government and rebel groups agreed to a one-month ceasefire in the country’s east. It covers parts of North and South Kivu, where conflict has hindered efforts to contain an Ebola outbreak."
-      },
-      "category": {
-        "ru": "Конфликт",
-        "en": "Conflict"
-      },
-      "longBody": {
-        "ru": "Правительство Демократической Республики Конго и повстанческие группировки договорились о месячном гуманитарном перемирии на востоке страны. Оно вступило в силу поздно вечером в четверг.\n\nПауза в боевых действиях охватывает районы провинций Северное и Южное Киву. Соглашение заключено между правительством и повстанческим альянсом «Фронт за восстановление нации».\n\nКонфликт в этих районах затруднял усилия по сдерживанию вспышки Эболы. Перемирие призвано создать гуманитарную паузу в условиях продолжающегося кризиса.",
-        "en": "The government of the Democratic Republic of the Congo and rebel groups agreed to a one-month humanitarian ceasefire in the country’s east. It took effect late on Thursday.\n\nThe pause in fighting covers areas of North Kivu and South Kivu. The agreement is between the government and the rebel alliance known as the Front for the Refoundation of the Nation.\n\nConflict in the region has hindered efforts to contain an Ebola outbreak. The ceasefire is intended to provide a humanitarian pause amid the ongoing crisis."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/DR-Kongo-i-povstancy-dogovorilis-o-mesyachnom-gumanitarnom-peremirii-01-01",
-        "en": "https://telegra.ph/DR-Congo-and-Rebels-Agree-to-One-Month-Humanitarian-Ceasefire-01-01"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Китай предложил закон для сдерживания вышедших из-под контроля моделей ИИ",
-        "en": "China Proposes Law to Curb Runaway AI Models"
-      },
-      "summary": {
-        "ru": "Проект закона наделит Пекин полномочиями отключать системы ИИ, но не предусматривает обязательных независимых проверок безопасности. Эксперты надеются, что инициатива поможет заключить соглашение о безопасности ИИ между США и Китаем.",
-        "en": "The draft law would give Beijing powers to shut down AI systems but stops short of requiring independent safety tests. Experts hope the proposal could help spur a US-China AI safety pact."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      },
-      "longBody": {
-        "ru": "Китай предложил проект закона для регулирования ИИ-систем, которые выходят из-под контроля или создают серьезные риски. Документ предусматривает полномочия властей в Пекине отключать такие системы.\n\nПроект включает меры против сценариев, связанных с потерей человеческого контроля, манипулированием людьми, распространением биологического и ядерного оружия и автономными кибератаками. При этом обязательные независимые проверки безопасности в нем не предусмотрены.\n\nЭксперты надеются, что инициатива может способствовать заключению соглашения о безопасности ИИ между США и Китаем.",
-        "en": "China has proposed a draft law to regulate AI systems that escape control or pose serious risks. The proposal would give authorities in Beijing the power to shut down such systems.\n\nThe draft includes measures addressing risks such as loss of human control, manipulation of people, the spread of biological and nuclear weapons, and autonomous cyberattacks. It does not require independent safety testing.\n\nExperts hope the proposal could help encourage an AI safety agreement between the United States and China."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Kitaj-predlozhil-zakon-dlya-sderzhivaniya-vyshedshih-iz-pod-kontrolya-modelej-II-01-01",
-        "en": "https://telegra.ph/China-Proposes-Law-to-Curb-Runaway-AI-Models-01-01"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Наводнения и оползни обрушились на Индонезию в начале года",
-        "en": "New Year Floods and Landslides Hit Indonesia"
-      },
-      "summary": {
-        "ru": "Наводнения и оползни затронули как минимум шесть провинций Индонезии; погибли не менее пяти человек.",
-        "en": "Floods and landslides affected at least six provinces in Indonesia, killing at least five people."
-      },
-      "category": {
-        "ru": "Катастрофа",
-        "en": "Disaster"
-      },
-      "longBody": {
-        "ru": "Наводнения и оползни в Индонезии затронули как минимум шесть провинций. По имеющимся данным, погибли не менее пяти человек.\n\nСтихийные бедствия пришлись на начало нового года. Сообщения указывают на широкий географический охват, однако подробности о пострадавших районах и масштабах ущерба не приводятся.\n\nИнформация о числе пропавших без вести или ходе спасательных работ в предоставленных данных отсутствует.",
-        "en": "Floods and landslides in Indonesia affected at least six provinces. At least five people were reported killed.\n\nThe disasters struck at the start of the new year. Reports indicate a broad geographic impact, but provide no further details on affected areas or the extent of damage.\n\nThe available information does not specify whether anyone is missing or describe the progress of rescue efforts."
-      },
-      "telegraphUrl": {
-        "ru": "https://telegra.ph/Navodneniya-i-opolzni-obrushilis-na-Indoneziyu-v-nachale-goda-01-01",
-        "en": "https://telegra.ph/New-Year-Floods-and-Landslides-Hit-Indonesia-01-01-2"
-      }
-    },
-    {
-      "link": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow",
+      "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
       "source": "Euronews",
       "title": {
-        "ru": "Зимние штормы затопили Лос-Анджелес и засыпали снегом Сьерра-Неваду",
-        "en": "Winter Storms Flood Los Angeles and Blanket Sierra Nevada in Snow"
+        "ru": "США и Израиль начали новую масштабную операцию против Ирана",
+        "en": "US and Israel launch major new operation against Iran"
       },
       "summary": {
-        "ru": "Мощные зимние штормы обрушились на Калифорнию, затопив Лос-Анджелес, отложив Парад роз и завалив снегом города Сьерра-Невады.",
-        "en": "Powerful winter storms hit California, flooding Los Angeles, postponing the Rose Parade and burying Sierra Nevada towns in snow."
+        "ru": "Иран сообщил о взрывах по всей стране после начала операции США и Израиля, направленной также против высокопоставленных иранских руководителей. Иран выпустил ракеты по Израилю; об атаках также сообщили Саудовская Аравия, Кувейт, Иордания и Ирак, а в Дубае объявили воздушную тревогу.",
+        "en": "Iran reported explosions across the country after the US and Israel launched an operation that also targeted senior Iranian leaders. Iran fired missiles at Israel; Saudi Arabia, Kuwait, Jordan and Iraq also reported attacks, and air raid alerts were issued in Dubai."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Иран сообщил о взрывах в разных районах страны после начала крупной операции США и Израиля. По имеющимся сообщениям, удары были направлены в том числе против высокопоставленных иранских руководителей.\n\nИран ответил ракетными пусками по Израилю. Об атаках также сообщили Саудовская Аравия, Кувейт, Иордания и Ирак.\n\nВ Дубае объявили воздушную тревогу; над городом слышали взрывы. Сообщения указывают на быстрое расширение кризиса за пределы непосредственной зоны ударов.",
+        "en": "Iran reported explosions in several parts of the country after the United States and Israel began a major operation. Reports said the strikes also targeted senior Iranian leaders.\n\nIran responded by firing missiles at Israel. Saudi Arabia, Kuwait, Jordan and Iraq also reported attacks.\n\nAir raid alerts were issued in Dubai, where booms were heard over the city. The reports point to a crisis spreading beyond the immediate area of the strikes."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/SSHA-i-Izrail-nachali-novuyu-masshtabnuyu-operaciyu-protiv-Irana-01-02",
+        "en": "https://telegra.ph/US-and-Israel-launch-major-new-operation-against-Iran-01-02"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Взрывы прогремели в «зелёной зоне» Багдада после ударов по штаб-квартире Сил народной мобилизации",
+        "en": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters"
+      },
+      "summary": {
+        "ru": "На кадрах виден дым над Багдадом; в «зелёной зоне» иракской столицы слышны взрывы и сирены.",
+        "en": "Footage showed smoke rising over Baghdad as explosions and sirens were heard in the Iraqi capital’s Green Zone."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "В Багдаде в районе «зелёной зоны» прозвучали взрывы и сирены. На видеозаписях над иракской столицей был виден поднимающийся дым.\n\nСообщения об инциденте появились после ударов по штаб-квартире Сил народной мобилизации. Подробности о последствиях взрывов в предоставленных данных не приводятся.",
+        "en": "Explosions and sirens were heard in Baghdad’s Green Zone. Video footage showed smoke rising over the Iraqi capital.\n\nThe reports followed strikes on the headquarters of the Popular Mobilization Forces. The supplied information did not detail the consequences of the explosions."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Vzryvy-progremeli-v-zelyonoj-zone-Bagdada-posle-udarov-po-shtab-kvartire-Sil-narodnoj-mobilizacii-01-02",
+        "en": "https://telegra.ph/Explosions-rock-Baghdads-Green-Zone-after-strikes-on-PMF-headquarters-01-02-2"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "По данным медиков, израильские удары унесли жизни 18 человек в Газе",
+        "en": "Israeli strikes kill 18 people in Gaza, health officials say"
+      },
+      "summary": {
+        "ru": "Число погибших стало одним из самых высоких с тех пор, как в прошлом месяце премьер-министром стал Гади Айзенкот. Израильские военные заявили, что убили нескольких палестинских боевиков.",
+        "en": "The death toll was among the highest since Gadi Eisenkot became prime minister last month. The Israeli military said it had killed several Palestinian militants."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "По данным представителей органов здравоохранения Газы, израильские удары унесли жизни 18 человек. Это число стало одним из самых высоких с тех пор, как в прошлом месяце Гади Айзенкот вступил в должность премьер-министра.\n\nИзраильские военные заявили, что в ходе ударов были убиты несколько палестинских боевиков. Других подробностей о погибших и обстоятельствах атак в предоставленных сообщениях нет.",
+        "en": "Health officials in Gaza said Israeli strikes killed 18 people. The toll was among the highest since Gadi Eisenkot took office as prime minister last month.\n\nThe Israeli military said it had killed several Palestinian militants in the strikes. The supplied reports gave no further details about the victims or the circumstances of the attacks."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Po-dannym-medikov-izrailskie-udary-unesli-zhizni-18-chelovek-v-Gaze-01-02",
+        "en": "https://telegra.ph/Israeli-strikes-kill-18-people-in-Gaza-health-officials-say-01-02"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "После окончания новогоднего перемирия по Украине объявили ракетную тревогу",
+        "en": "Missile alerts issued across Ukraine after New Year ceasefire ends"
+      },
+      "summary": {
+        "ru": "Россия и Украина обвинили друг друга в тысячах нарушений перемирия, достигнутого при посредничестве США.",
+        "en": "Russia and Ukraine accused each other of thousands of violations of the US-brokered ceasefire."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "После окончания новогоднего перемирия по всей Украине объявили ракетную тревогу. Россия и Украина обвинили друг друга в тысячах нарушений соглашения о прекращении огня.\n\nПеремирие было достигнуто при посредничестве США. В предоставленных сообщениях не уточняется, где именно фиксировались нарушения и какие последствия они имели.",
+        "en": "Missile alerts were issued across Ukraine after the New Year ceasefire ended. Russia and Ukraine each accused the other of thousands of violations of the truce.\n\nThe ceasefire had been brokered by the United States. The supplied reports did not specify where the alleged violations occurred or what consequences they had."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Posle-okonchaniya-novogodnego-peremiriya-po-Ukraine-obyavili-raketnuyu-trevogu-01-02",
+        "en": "https://telegra.ph/Missile-alerts-issued-across-Ukraine-after-New-Year-ceasefire-ends-01-02-2"
+      }
+    },
+    {
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+      "source": "New York Times",
+      "title": {
+        "ru": "Крупнейшее контрнаступление Украины в этом году: операция «Кит»",
+        "en": "Inside Ukraine’s largest counteroffensive of the year"
+      },
+      "summary": {
+        "ru": "Операция «Кит» показывает, что инициатива на поле боя больше не на стороне России.",
+        "en": "Operation Whale shows that battlefield momentum is no longer on Russia’s side."
+      },
+      "category": {
+        "ru": "Конфликт",
+        "en": "Conflict"
+      },
+      "longBody": {
+        "ru": "Украина провела крупнейшее контрнаступление года, получившее название «Кит». Операция, согласно краткому описанию, свидетельствует о том, что инициатива на поле боя больше не принадлежит России.\n\nПредоставленные сведения не содержат подробностей о ходе операции, её географии или конкретных результатах. Они характеризуют её прежде всего как изменение динамики боевых действий.",
+        "en": "Ukraine carried out its largest counteroffensive of the year, known as Operation Whale. The brief description presents the operation as evidence that battlefield initiative is no longer on Russia’s side.\n\nThe supplied information gives no details about the operation’s course, location or specific results. It characterizes it chiefly as a shift in the momentum of the fighting."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Krupnejshee-kontrnastuplenie-Ukrainy-v-ehtom-godu-operaciya-Kit-01-02",
+        "en": "https://telegra.ph/Inside-Ukraines-largest-counteroffensive-of-the-year-01-02"
+      }
+    },
+    {
+      "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "source": "Al Jazeera",
+      "title": {
+        "ru": "Шторм «Эрик» оставил без электричества 550 тысяч человек во Франции",
+        "en": "Storm Eric leaves 550,000 without power in France"
+      },
+      "summary": {
+        "ru": "Сильный ветер, ливни и снег обрушились на страну; три человека пострадали, двое из них серьёзно.",
+        "en": "Strong winds, heavy rain and snow battered the country, injuring three people, two of them seriously."
       },
       "category": {
         "ru": "Катастрофа",
         "en": "Disaster"
       },
       "longBody": {
-        "ru": "Мощные зимние штормы обрушились на Калифорнию, вызвав наводнения в Лос-Анджелесе и сильный снегопад в городах Сьерра-Невады. Погодные условия затронули разные части штата.\n\nИз-за непогоды был отложен Парад роз. Также сообщалось об угрозе второго торнадо вблизи Лос-Анджелеса.\n\nКалифорния встретила новый год под воздействием сильного шторма. В горных районах снегопад засыпал населенные пункты, тогда как в Лос-Анджелесе шли наводнения.",
-        "en": "Powerful winter storms hit California, causing flooding in Los Angeles and heavy snowfall in Sierra Nevada towns. The weather affected different parts of the state.\n\nThe Rose Parade was postponed because of the conditions. Reports also described a threat of a second tornado near Los Angeles.\n\nCalifornia began the new year under the impact of a severe storm. Snow buried communities in mountain areas, while flooding affected Los Angeles."
+        "ru": "Шторм «Эрик» принёс во Францию сильный ветер, проливные дожди и снег. Из-за непогоды около 550 тысяч человек остались без электричества.\n\nСообщается о трёх пострадавших, двое из которых получили серьёзные травмы. Других подробностей о масштабах ущерба в предоставленных данных нет.",
+        "en": "Storm Eric brought strong winds, heavy rain and snow to France. The severe weather left about 550,000 people without power.\n\nThree people were reported injured, two of them seriously. The supplied information gave no further details about the extent of the damage."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Zimnie-shtormy-zatopili-Los-Andzheles-i-zasypali-snegom-Serra-Nevadu-01-01",
-        "en": "https://telegra.ph/Winter-Storms-Flood-Los-Angeles-and-Blanket-Sierra-Nevada-in-Snow-01-01"
+        "ru": "https://telegra.ph/SHtorm-EHrik-ostavil-bez-ehlektrichestva-550-tysyach-chelovek-vo-Francii-01-02",
+        "en": "https://telegra.ph/Storm-Eric-leaves-550000-without-power-in-France-01-02"
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
-      "source": "The Guardian",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "source": "Al Jazeera",
       "title": {
-        "ru": "Трамп распорядился применить закон эпохи холодной войны против коммунизма, вызвав возмущение",
-        "en": "Trump’s Move to Use Cold War-Era Anti-Communist Law Sparks Outcry"
+        "ru": "В первый день нового года Калифорнию затопили внезапные паводки",
+        "en": "Flash floods hit California on New Year’s Day"
       },
       "summary": {
-        "ru": "Трамп распорядился применить Закон о контроле над коммунизмом 1954 года, что может открыть путь к расследованиям в отношении левых и членов «Демократических социалистов Америки». Юристы, сторонники и члены организации выступили против этого шага.",
-        "en": "Trump directed officials to use the 1954 Communist Control Act, potentially opening the way to investigations of leftists and Democratic Socialists of America members. Legal experts, members and supporters of the group pushed back."
+        "ru": "Мощный зимний шторм вызвал наводнения на улицах Лос-Анджелеса и оползни.",
+        "en": "A powerful winter storm flooded streets in Los Angeles and triggered mudslides."
       },
       "category": {
-        "ru": "Политика",
-        "en": "Politics"
+        "ru": "Катастрофа",
+        "en": "Disaster"
       },
       "longBody": {
-        "ru": "Дональд Трамп распорядился применить Закон о контроле над коммунизмом 1954 года — закон времен холодной войны. Его использование может открыть путь к федеральным расследованиям в отношении левых и членов организации «Демократические социалисты Америки».\n\nЗакон предусматривает возможность преследования лиц, связанных с партией, если они пытаются свергнуть правительство США. Решение вызвало резкую реакцию юристов, сторонников и членов организации.\n\nКритики выступили против применения этой нормы. На следующей неделе пять членов организации должны принести присягу в Конгрессе.",
-        "en": "Donald Trump directed officials to use the 1954 Communist Control Act, a Cold War-era law. Its use could open the way to federal investigations involving leftists and members of the Democratic Socialists of America.\n\nThe law provides for prosecution of people affiliated with a party who seek to overthrow the US government. The move drew strong pushback from legal experts, supporters and members of the organization.\n\nCritics opposed the use of the measure. Five members of the organization are due to be sworn into Congress next week."
+        "ru": "В первый день нового года мощный зимний шторм вызвал внезапные наводнения в Калифорнии. Улицы Лос-Анджелеса оказались затоплены.\n\nШторм также спровоцировал оползни. Дополнительные сведения о пострадавших или ущербе не приводятся.",
+        "en": "A powerful winter storm caused flash flooding in California on New Year’s Day. Streets in Los Angeles were inundated.\n\nThe storm also triggered mudslides. No further information about injuries or damage was provided."
       },
       "telegraphUrl": {
-        "ru": "https://telegra.ph/Tramp-rasporyadilsya-primenit-zakon-ehpohi-holodnoj-vojny-protiv-kommunizma-vyzvav-vozmushchenie-01-01",
-        "en": "https://telegra.ph/Trumps-Move-to-Use-Cold-War-Era-Anti-Communist-Law-Sparks-Outcry-01-01"
+        "ru": "https://telegra.ph/V-pervyj-den-novogo-goda-Kaliforniyu-zatopili-vnezapnye-pavodki-01-02",
+        "en": "https://telegra.ph/Flash-floods-hit-California-on-New-Years-Day-01-02"
       }
     },
     {
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-      "source": "New York Times",
-      "title": {
-        "ru": "Ливан сообщил о ранении 24 сотрудников сил безопасности на протестах «Хезболлы»",
-        "en": "Lebanon Says 24 Security Personnel Were Hurt in Hezbollah Protests"
-      },
-      "summary": {
-        "ru": "Ливанская армия заявила, что военнослужащие и полицейские подверглись нападениям. На фоне месячного противостояния правительства и поддерживаемой Ираном группировки «Хезболла» напряжённость растёт.",
-        "en": "The Lebanese army said soldiers and police officers were attacked. Tensions are rising amid a monthlong standoff between the government and the Iran-backed Hezbollah militia."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
       "source": "The Guardian",
       "title": {
-        "ru": "После пожертвования в 72 млн фунтов Reform UK резко нарастила онлайн-рекламу и найм сотрудников",
-        "en": "Reform UK Ramps Up Online Ads and Hiring After £72m Donation"
+        "ru": "В Перте температура достигла 43 °C на фоне экстремальной жары",
+        "en": "Perth hits 43°C as extreme heat grips Western and northern Australia"
       },
       "summary": {
-        "ru": "После получения в июле пожертвований по 36 млн фунтов от криптомиллиардеров Кристофера Харборна и Бена Дело партия резко увеличила расходы на онлайн-рекламу и начала активно нанимать сотрудников. Reform UK пытается восстановить позиции на фоне падения рейтингов.",
-        "en": "After receiving £36m donations from crypto billionaires Christopher Harborne and Ben Delo in July, the party sharply increased online ad spending and began hiring rapidly. Reform UK is seeking to recover as its poll ratings fall."
+        "ru": "В Перте зафиксировали самую жаркую погоду этого лета; предупреждения об экстремальной жаре действуют в западной и северной Австралии. Метеобюро также предупредило о возможных внезапных паводках из-за тропических циклонов у побережья Квинсленда.",
+        "en": "Perth recorded its hottest day of the summer, with extreme heat warnings in place across western and northern Australia. The weather bureau also warned of possible flash flooding as tropical lows develop off Queensland."
       },
       "category": {
-        "ru": "Политика",
-        "en": "Politics"
+        "ru": "Климат",
+        "en": "Climate"
+      },
+      "longBody": {
+        "ru": "В Перте температура превысила 43°C, и город пережил самый жаркий день этого лета. Предупреждения об экстремальной жаре действуют в западных и северных районах Австралии.\n\nМетеобюро предупредило о возможных внезапных паводках на фоне развития тропических циклонов у побережья Квинсленда. Предупреждение об экстремальной жаре для региона Кимберли на севере Западной Австралии продлено до понедельника; для Пилбары объявлено серьёзное предупреждение.",
+        "en": "Temperatures in Perth exceeded 43°C, making it the city’s hottest day of the summer so far. Extreme heat warnings are in place across western and northern Australia.\n\nThe weather bureau warned of possible flash flooding as tropical lows develop off the Queensland coast. An extreme heat warning for the Kimberley region in northern Western Australia extends into Monday, while a severe warning is in place for the Pilbara."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/V-Perte-temperatura-dostigla-43-C-na-fone-ehkstremalnoj-zhary-01-02",
+        "en": "https://telegra.ph/Perth-hits-43C-as-extreme-heat-grips-Western-and-northern-Australia-01-02"
       }
     },
     {
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Губернатор Вирджинии объявила чрезвычайное положение из-за киберугроз",
-        "en": "Virginia Governor Declares State of Emergency Over Cyber Threats"
-      },
-      "summary": {
-        "ru": "Губернатор Вирджинии Эбигейл Спанбергер объявила чрезвычайное положение из-за усиливающихся киберугроз. Вирджиния стала пятым штатом США за месяц, принявшим меры против атак на госучреждения с использованием ИИ.",
-        "en": "Virginia Governor Abigail Spanberger declared a state of emergency over escalating cyber threats. Virginia is the fifth US state in a month to act against AI-powered attacks on government agencies."
-      },
-      "category": {
-        "ru": "Технологии",
-        "en": "Technology"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "Реформа трудового законодательства Великобритании продолжается, но контракты с нулевым числом часов пока сохраняются",
-        "en": "UK Labour Law Reforms Proceed, but Zero-Hours Contracts Remain for Now"
-      },
-      "summary": {
-        "ru": "Правительство Великобритании продолжает масштабную реформу трудового законодательства. Однако ключевое изменение, касающееся контрактов с нулевым числом гарантированных часов, пока отложено.",
-        "en": "The UK government is continuing its sweeping employment law reforms. But its flagship change to zero-hours contracts has been stalled for now."
-      },
-      "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
       "source": "BBC",
       "title": {
-        "ru": "Счета за энергию вырастут для миллионов: предельный тариф повышен на 26%",
-        "en": "Energy Bills to Rise for Millions as Price Cap Jumps 26%"
+        "ru": "Шторм «Эрик» принёс снег и гололёд в некоторые районы Великобритании",
+        "en": "Storm Eric brings snow and ice to parts of the UK"
       },
       "summary": {
-        "ru": "С наступлением холодов дорожают газ и электричество, а предельный тариф повышается на 26%. Около 20 миллионов домохозяйств получат выплату в 100 фунтов.",
-        "en": "Gas and electricity costs are rising as colder weather sets in, with the price cap up 26%. About 20 million households will receive a £100 payment."
+        "ru": "Выпущены новые предупреждения о гололёде, а скачки в Челтнеме в первый день нового года отменили из-за снега, ветра и дождя.",
+        "en": "New ice warnings were issued, and the Cheltenham New Year’s Day meet was cancelled as snow, wind and rain caused disruption."
       },
       "category": {
-        "ru": "Экономика",
-        "en": "Economy"
+        "ru": "Катастрофа",
+        "en": "Disaster"
+      },
+      "longBody": {
+        "ru": "Шторм «Эрик» принёс снег, гололёд, ветер и дождь в некоторые районы Великобритании. В связи с погодными условиями выпустили новые предупреждения о гололёде.\n\nСкачки в Челтнеме, запланированные на первый день нового года, отменили. Непогода вызвала перебои и нарушения планов.",
+        "en": "Storm Eric brought snow, ice, wind and rain to parts of the United Kingdom. New warnings about icy conditions were issued.\n\nThe Cheltenham New Year’s Day race meeting was cancelled. The weather caused disruption and affected plans."
+      },
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/SHtorm-EHrik-prinyos-sneg-i-gololyod-v-nekotorye-rajony-Velikobritanii-01-02",
+        "en": "https://telegra.ph/Storm-Eric-brings-snow-and-ice-to-parts-of-the-UK-01-02"
       }
     },
     {
-      "link": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "В США с нового года меняются зарплаты, медицинские льготы и тарифы",
-        "en": "New Year Brings Wage Changes, Healthcare Cuts and Tariffs in the US"
-      },
-      "summary": {
-        "ru": "Миллионы американцев могут рассчитывать на повышение зарплат и налоговые льготы. Другие столкнутся с новыми ограничениями в сфере здравоохранения.",
-        "en": "Millions of Americans are set to receive higher wages and tax relief. Others face new healthcare restrictions."
-      },
-      "category": {
-        "ru": "Политика",
-        "en": "Politics"
-      }
-    },
-    {
-      "link": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
-      "source": "Deutsche Welle",
-      "title": {
-        "ru": "Сможет ли Япония ослабить зависимость от Китая в поставках редкоземельных металлов?",
-        "en": "Can Japan Break China’s Grip on Rare Earths?"
-      },
-      "summary": {
-        "ru": "На фоне жёсткой позиции Пекина в спорах с Токио о территориях и безопасности Япония предпринимает шаги для создания собственной цепочки поставок редкоземельных металлов для промышленности.",
-        "en": "As Beijing takes a hard line with Tokyo over territorial and security issues, Japan is taking steps to build its own rare-earth supply chain for domestic industry."
-      },
-      "category": {
-        "ru": "Экономика",
-        "en": "Economy"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+      "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
       "source": "The Guardian",
       "title": {
-        "ru": "Председатель Верховного суда США предупредил об угрозах судьям",
-        "en": "John Roberts Warns of Threats to Judges in Year-End Message"
+        "ru": "Самолёт JetBlue частично съехал со взлётной полосы во Флориде из-за отказа передней стойки шасси",
+        "en": "JetBlue plane slides partly off Florida runway after nose gear failure"
       },
       "summary": {
-        "ru": "Председатель Верховного суда США Джон Робертс в ежегодном обращении предупредил об опасности угроз судьям. Он заявил, что угрозы из-за их решений недопустимы, хотя обоснованная критика суда может быть полезной.",
-        "en": "US Chief Justice John Roberts warned in his year-end message about the dangers of threats to judges. He said threats over their rulings are unacceptable, while thoughtful criticism of the court can be useful."
+        "ru": "После посадки самолёт JetBlue частично съехал со взлётной полосы международного аэропорта Форт-Лодердейл — Голливуд из-за отказа передней стойки шасси. Пассажиры покинули Airbus A320 по надувным трапам.",
+        "en": "A JetBlue plane slid partly off the runway at Fort Lauderdale-Hollywood International Airport after landing with a nose gear failure. Passengers evacuated the Airbus A320 using slides."
       },
       "category": {
-        "ru": "Право",
-        "en": "Law"
-      }
-    },
-    {
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-      "source": "Al Jazeera",
-      "title": {
-        "ru": "В Стамбуле сотни тысяч человек вышли на марш в поддержку Газы",
-        "en": "Hundreds of Thousands March in Istanbul in Solidarity with Gaza"
+        "ru": "Катастрофа",
+        "en": "Disaster"
       },
-      "summary": {
-        "ru": "В первый день нового года сотни тысяч человек собрались в Стамбуле, требуя прекратить войну Израиля в Газе.",
-        "en": "Hundreds of thousands gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza."
+      "longBody": {
+        "ru": "Самолёт JetBlue после посадки частично съехал со взлётно-посадочной полосы международного аэропорта Форт-Лодердейл — Голливуд во Флориде. Причиной, по сообщениям, стал отказ передней стойки шасси.\n\nПассажиры Airbus A320 покинули самолёт по надувным трапам. Других сведений о пострадавших или последствиях происшествия в предоставленных данных нет.",
+        "en": "A JetBlue aircraft slid partly off the runway after landing at Fort Lauderdale-Hollywood International Airport in Florida. Reports attributed the incident to a failure of the nose landing gear.\n\nPassengers evacuated the Airbus A320 using inflatable slides. The supplied information gave no further details about injuries or other consequences."
       },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
-      }
-    },
-    {
-      "link": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
-      "source": "The Guardian",
-      "title": {
-        "ru": "Президент Швейцарии заявил, что пострадавшие и семьи погибших в Кран-Монтане имеют «право на правосудие»",
-        "en": "Swiss President Says Crans-Montana Fire Victims’ Families Have ‘Right to Justice’"
-      },
-      "summary": {
-        "ru": "На церемонии в годовщину пожара в баре на горнолыжном курорте Кран-Монтана президент Швейцарии Игнацио Кассис заявил, что выжившие и семьи погибших имеют «право на правосудие». В пожаре год назад погибли 41 человек; уголовное расследование продолжается.",
-        "en": "At a ceremony marking the anniversary of the fire at a Crans-Montana ski resort bar, Swiss President Ignazio Cassis said survivors and bereaved families have a “right to justice.” The blaze killed 41 people a year ago, and a criminal investigation is ongoing."
-      },
-      "category": {
-        "ru": "Общество",
-        "en": "Society"
+      "telegraphUrl": {
+        "ru": "https://telegra.ph/Samolyot-JetBlue-chastichno-sehal-so-vzlyotnoj-polosy-vo-Floride-iz-za-otkaza-perednej-stojki-shassi-01-02",
+        "en": "https://telegra.ph/JetBlue-plane-slides-partly-off-Florida-runway-after-nose-gear-failure-01-02"
       }
     }
   ]
